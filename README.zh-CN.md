@@ -30,7 +30,7 @@
 
 ## 数据来源
 
-[SEC EDGAR](https://www.sec.gov/edgar)（10-K、8-K 和 XBRL 标记；公开记录）、[iShares IWV 持仓](https://www.ishares.com/)（样本名单）、[Tiingo](https://www.tiingo.com/)（日价格，只以换算到 100 的指数展示）、由浏览器加载的 [TradingView](https://www.tradingview.com/) 组件、用于识别公司的 logo，以及简短引用的新闻和政府来源（均在引用处附链接）。条款与署名见 `docs/REPO_PLAN.md`。
+[SEC EDGAR](https://www.sec.gov/edgar)（10-K、8-K 和 XBRL 标记；公开记录）、[iShares IWV 持仓](https://www.ishares.com/)（样本名单）、[Tiingo](https://www.tiingo.com/)（日价格，只以换算到 100 的指数展示）、由浏览器加载的 [TradingView](https://www.tradingview.com/) 组件、用于识别公司的 logo，以及简短引用的新闻和政府来源（均在引用处附链接）。logo 属于其所有者的商标；Tiingo 和 TradingView 的数据遵守各自条款，原始价格不公开发布。
 
 ## 分析方法
 
@@ -65,7 +65,7 @@ python build_web_data.py
 python -m http.server 8765 --directory web
 ```
 
-然后打开 `http://127.0.0.1:8765/index.html`。详细说明见 [docs/PIPELINE.zh-CN.md](docs/PIPELINE.zh-CN.md) 和 [docs/REPO_PLAN.md](docs/REPO_PLAN.md)。
+然后打开 `http://127.0.0.1:8765/index.html`。原始下载和中间数据表不保存在本仓库，上面的命令会重新生成它们。
 
 ## 反馈
 

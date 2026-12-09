@@ -30,7 +30,7 @@ Figures marked "caution" on the site come from rules that are less reliable; tre
 
 ## Data sources
 
-[SEC EDGAR](https://www.sec.gov/edgar) (10-K, 8-K and XBRL tags; public records), [iShares IWV holdings](https://www.ishares.com/) (the sample list), [Tiingo](https://www.tiingo.com/) (daily prices, shown only as indices rebased to 100), a [TradingView](https://www.tradingview.com/) widget loaded in your browser, company logos for identification, and briefly quoted news and government sources, each linked where used. Terms and credits are in `docs/REPO_PLAN.md`.
+[SEC EDGAR](https://www.sec.gov/edgar) (10-K, 8-K and XBRL tags; public records), [iShares IWV holdings](https://www.ishares.com/) (the sample list), [Tiingo](https://www.tiingo.com/) (daily prices, shown only as indices rebased to 100), a [TradingView](https://www.tradingview.com/) widget loaded in your browser, company logos for identification, and briefly quoted news and government sources, each linked where used. Logos are their owners' trademarks; Tiingo and TradingView data keep their own terms, and raw prices are not published.
 
 ## Methods
 
@@ -65,7 +65,7 @@ python build_web_data.py
 python -m http.server 8765 --directory web
 ```
 
-Then open `http://127.0.0.1:8765/index.html`. Details: [docs/PIPELINE.zh-CN.md](docs/PIPELINE.zh-CN.md) (Chinese) and [docs/REPO_PLAN.md](docs/REPO_PLAN.md).
+Then open `http://127.0.0.1:8765/index.html`. Raw downloads and intermediate tables are not stored in this repository; the commands above regenerate them.
 
 ## Feedback
 

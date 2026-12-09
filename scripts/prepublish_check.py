@@ -23,14 +23,12 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 
-# What goes into the repository (mirrors docs/REPO_PLAN.md). Paths relative to ROOT.
+# What goes into the repository. Paths relative to ROOT.
 REPO_INCLUDE = [
     "README.md", "README.zh-CN.md", "LICENSE", "CONTRIBUTING.md", ".env.example", ".gitignore",
     "requirements.txt", "run_all.py", "build_curated.py", "build_web_data.py", "reextract_tenk.py",
-    "validate_with_sec_api.py", ".github", "src", "scripts", "tests", "docs/img", "docs/PIPELINE.zh-CN.md",
-    "docs/REPO_PLAN.md", "web/index.html", "web/css", "web/js", "web/DESIGN.md", "web/case-unh.html", "web/data",
-    "data/curated", "data/processed", "data/labels", "data/cases", "data/reference",
-    "data/output/russell3000",
+    ".github", "src", "scripts", "tests", "docs/img", "web/index.html", "web/css", "web/js", "web/data",
+    "data/curated/russell3000_v3", "data/labels", "data/cases/content", "data/reference",
 ]
 REPO_EXCLUDE_DIRS = {"__pycache__", ".pytest_cache", "full_8k_scan_20261208", "_site", "_trash"}
 TEXT_EXT = {".py", ".md", ".txt", ".json", ".csv", ".html", ".css", ".js", ".yml", ".yaml", ".toml", ".cfg", ".ini",
@@ -47,9 +45,7 @@ PATTERNS = [
     ("local user path", re.compile(r"(?i)(/Users/|/home/)[A-Za-z0-9_\-.]+")),
 ]
 # Reviewed exceptions: (file, kind) -> reason. Keep this list short and explain every entry.
-ALLOW = {
-    ("data/cases/meta/COIN/8k_1.txt", "e-mail address"): "company investor-relations address quoted from a public SEC filing",
-}
+ALLOW = {}
 SELF = {Path(__file__).resolve(), (ROOT / "tests" / "test_prepublish_check.py").resolve()}
 EMAIL_OK =re.compile(r"(?i)@(example\.(com|org|net)|users\.noreply\.github\.com|noreply\.)|^git@")
 
