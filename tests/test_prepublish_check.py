@@ -68,5 +68,6 @@ def test_built_site_passes():
         idx = (Path(d) / "site" / "index.html").read_text(encoding="utf-8")
         assert idx.startswith("<!doctype html>") and '<meta charset="utf-8">' in idx[:200]
         assert (Path(d) / "site" / "data" / "prices" / "index.json").exists()
+        assert (Path(d) / "site" / "css" / "base.css").exists() and (Path(d) / "site" / "js" / "main.js").exists()
         hits = [h for h in pc.scan([Path(d) / "site"], Path(d) / "site") if h[2] != "OS user name"]
         assert hits == []

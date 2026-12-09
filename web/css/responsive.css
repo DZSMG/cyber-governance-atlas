@@ -1,0 +1,111 @@
+/* Responsive rules (phone 360-430, tablet 768-1024, small laptop 1280) and utilities. Loaded last. DESIGN.md §9.
+   Desktop (>= 1101px, mouse) renders exactly as before: every rule below sits in a media query except the
+   .chart-x wrapper, which is layout-neutral at desktop widths. */
+
+/* Former style="" attributes in index.html (2026-12-09 split); last in the cascade like the attributes were. */
+.m0 { margin: 0 !important; }
+.mb10 { margin-bottom: 10px !important; }
+.mt14 { margin-top: 14px !important; }
+.dot.dot-fill { background: var(--primary) !important; }
+.dot.dot-hollow { box-shadow: inset 0 0 0 1.5px var(--faint) !important; }
+.dot.dot-ring { box-shadow: 0 0 0 1.5px var(--accent) !important; }
+
+/* ---------- chart wrapper: a no-op box on wide screens, a sideways scroller on phones ---------- */
+.chart-x { min-width: 0; }
+.stage > .chart-x, .cv .exhibit > .chart-x { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+.chart-x > svg { flex: 1; }
+
+/* ---------- small laptop, 1101-1280px ---------- */
+@media (max-width: 1280px) and (min-width: 1101px) {
+  .top .wrap { gap: 18px; }
+  .toc a { padding-inline: 8px; }
+  .toc a.on::after { left: 8px; right: 8px; }
+  .cv-grid { gap: 28px; }
+}
+
+/* ---------- tablet and below (<= 900px): two-row header with a sideways section strip ---------- */
+@media (max-width: 900px) {
+  :root { --header-h: 56px; }
+  /* a grid, not a wrapping flex row: brand and controls always share the first row, the brand shrinks first */
+  .top .wrap { height: auto; display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "brand ctrls" "toc toc"; column-gap: 10px; row-gap: 0; }
+  .top .brand { grid-area: brand; height: var(--header-h); min-width: 0; overflow: hidden; }
+  .top .brand span[data-i18n] { overflow: hidden; text-overflow: ellipsis; }
+  .top .ctrls { grid-area: ctrls; height: var(--header-h); }
+  .toc { grid-area: toc; display: flex; margin: 0 -16px; padding: 0 12px 6px; overflow-x: auto; scroll-snap-type: x proximity; }
+  .toc a { scroll-snap-align: start; padding: 10px 11px; }
+  /* sticky offsets: the header is now two rows */
+  .stage { top: calc(var(--header-h) + 52px + env(safe-area-inset-top, 0px)); height: 62vh; }
+  .chapter { padding-block: 64px 40px; scroll-margin-top: calc(var(--header-h) + 44px); }
+  .hero { padding-block: 32px 56px; }
+  .hero-grid { margin-top: 28px; }
+  .cases-head { gap: 16px; }
+  .case-track { padding-inline: 16px; scroll-padding-inline: 16px; }
+  .track-bar { margin-inline: 16px; }
+}
+
+/* ---------- touch screens and narrow windows: targets of at least 44 x 44 px ---------- */
+@media (pointer: coarse), (max-width: 900px) {
+  .iconbtn { width: 44px; height: 44px; }
+  .seg button { min-height: 40px; min-width: 44px; padding-inline: 12px; }
+  .seg { padding: 2px; }
+  .toc a { min-height: 44px; display: inline-flex; align-items: center; }
+  .chip { min-height: 44px; }
+  .cv .tab { min-height: 44px; padding-inline: 14px; }
+  .cv-back { min-height: 44px; white-space: nowrap; }
+  .cv-pager button { min-height: 44px; }
+  .track-btn { width: 44px; height: 44px; }
+  .track-bar { height: 44px; }
+  .track-bar::before { top: 20px; }
+  .track-thumb { top: 18px; }
+  .mnote summary { min-height: 44px; }
+  .quote-links .quote-link { min-height: 44px; }
+  .search input { min-height: 44px; }
+}
+
+/* ---------- phones (<= 600px) ---------- */
+@media (max-width: 600px) {
+  .top .wrap { column-gap: 10px; }
+  .top .brand { font-size: .9rem; gap: 6px; }
+  .top .brand-mark { margin-right: 6px; }
+  .ctrls { gap: 6px; padding-left: 0; border-left: 0; }
+  .exhibit { padding: 16px 14px 12px; }
+  .hero h1 { line-height: 1.18; }
+  .findings { gap: 0; }
+  .ccard { flex-basis: 150px; height: 176px; }
+
+  /* charts with many labels keep a readable drawing width and scroll sideways inside their card */
+  /* tables (method-note accuracy table, case-page tables) scroll sideways instead of spilling out */
+  #tierTable, .mn-body, .cv .story table { overflow-x: auto; max-width: 100%; }
+  .tier-table { min-width: 420px; }
+  /* the scroller must not widen its card: cap every box between it and the page */
+  .scrolly, .scrolly > *, .flat, .flat > *, .bench, .bench > *, .exhibit, .cv-grid > *, .cv .stage { min-width: 0; max-width: 100%; }
+  .chart-x { max-width: calc(100% + 28px); }
+  .chart-x { overflow-x: auto; overflow-y: hidden; overscroll-behavior-x: contain; scrollbar-width: thin; margin-inline: -14px; padding-inline: 14px; }
+  .chart-x > svg { min-width: var(--chart-min, 0px); }
+  .chart-x[data-chart-x="benchChart"], .chart-x[data-chart-x="cCost"], .chart-x[data-chart-x="cMatrix"] { --chart-min: 560px; }
+  .chart-x[data-chart-x="changeChart"], .chart-x[data-chart-x="cPrice"] { --chart-min: 600px; }
+  .chart-x[data-chart-x="timeline"], .chart-x[data-chart-x="cTimeline"] { --chart-min: 640px; }
+  .chart-x[data-chart-x="heat"] { --chart-min: 720px; }
+  .chart-x[data-chart-x="heat"]::before, .chart-x[data-chart-x="changeChart"]::before, .chart-x[data-chart-x="timeline"]::before, .chart-x[data-chart-x="benchChart"]::before,
+  .chart-x[data-chart-x="cTimeline"]::before, .chart-x[data-chart-x="cCost"]::before, .chart-x[data-chart-x="cPrice"]::before, .chart-x[data-chart-x="cMatrix"]::before {
+    content: var(--swipe-hint, "Swipe sideways for the whole chart \2192"); position: sticky; left: 0; display: block; width: max-content;
+    font: 500 11.5px/1.4 var(--font-body); color: var(--faint-ink); margin-bottom: 6px;
+  }
+  :root[data-lang="zh"] .chart-x { --swipe-hint: "左右滑动查看完整图表 \2192"; }
+
+  /* case pages: one column; the bar keeps back, language and theme */
+  .cv-bar .brand { display: none; }
+  .cv-bar .wrap { gap: 10px; }
+  .cv-bar .ctrls { margin-left: auto; }
+  .cv-head { padding-block: 24px 22px; }
+  .cv .stage { height: auto; }
+  .cv .exhibit > .chart-x { flex: none; height: 400px; }
+}
+
+/* the narrowest phones (360-400px): tighter header so brand and controls share one row */
+@media (max-width: 400px) {
+  .top .wrap { column-gap: 8px; }
+  .top .brand { font-size: .84rem; }
+  .ctrls { gap: 4px; }
+  .seg button { padding-inline: 9px; }
+}

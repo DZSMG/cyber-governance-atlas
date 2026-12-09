@@ -35,7 +35,7 @@ jobs:
         with:
           python-version: "3.12"
 
-      # Standard library only: wrap web/index.html into a full HTML document and copy web/data/.
+      # Standard library only: wrap web/index.html into a full HTML document and copy web/css/, web/js/ and web/data/.
       - name: Build static site
         run: python scripts/build_pages_site.py --out _site
 

@@ -3,9 +3,9 @@
     python scripts/check_en_text.py        # exit code 1 and a list when anything is found
 
 Static checks (no browser):
-  1. the English copy tables in web/index.html (T.en for the main page, CT.en for the case pages);
+  1. the English copy tables (T.en for the main page in web/js/i18n-text.js, CT.en for the case pages in web/js/cases.js);
   2. every {"en": ...} value in web/data/cases/*.json and web/data/case-unh.json;
-  3. Chinese string literals in index.html scripts that are not inside a zh table and not behind a
+  3. Chinese string literals in the page scripts (web/js/*.js) that are not inside a zh table and not behind a
      `lang === "zh"` test, i.e. text that would show in both languages.
 The runtime check (switch zh -> en in the browser, scan visible DOM text, aria-label/title/placeholder/alt and
 SVG <title>, then open all 35 case pages) is in DESIGN.md §7B.8; it was run on 2026-12-08 with 0 findings.
@@ -49,9 +49,19 @@ def find_tables(src, name):
     return whole, en, zh
 
 
+JS_SRC = re.compile(r'<script src="(js/[\w.\-]+\.js)"></script>')
+
+
+def page_source(web=WEB):
+    """web/index.html with each local <script src="js/..."> replaced by the file's text (the page's scripts live in
+    web/js/ since 2026-12-09), so the copy tables and code can be read as one document."""
+    html = (web / "index.html").read_text(encoding="utf-8")
+    return JS_SRC.sub(lambda m: "<script>\n" + (web / m.group(1)).read_text(encoding="utf-8") + "</script>", html)
+
+
 def check(web=WEB):
     bad = []
-    src = (web / "index.html").read_text(encoding="utf-8")
+    src = page_source(web)
     spans = []
     for name in ("T", "CT"):
         whole, en, zh = find_tables(src, name)

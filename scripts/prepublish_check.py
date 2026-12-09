@@ -28,12 +28,12 @@ REPO_INCLUDE = [
     "README.md", "README.zh-CN.md", "LICENSE", "CONTRIBUTING.md", ".env.example", ".gitignore",
     "requirements.txt", "run_all.py", "build_curated.py", "build_web_data.py", "reextract_tenk.py",
     "validate_with_sec_api.py", ".github", "src", "scripts", "tests", "docs/img", "docs/PIPELINE.zh-CN.md",
-    "docs/REPO_PLAN.md", "web/index.html", "web/DESIGN.md", "web/case-unh.html", "web/data",
+    "docs/REPO_PLAN.md", "web/index.html", "web/css", "web/js", "web/DESIGN.md", "web/case-unh.html", "web/data",
     "data/curated", "data/processed", "data/labels", "data/cases", "data/reference",
     "data/output/russell3000",
 ]
 REPO_EXCLUDE_DIRS = {"__pycache__", ".pytest_cache", "full_8k_scan_20261208", "_site", "_trash"}
-TEXT_EXT = {".py", ".md", ".txt", ".json", ".csv", ".html", ".js", ".yml", ".yaml", ".toml", ".cfg", ".ini",
+TEXT_EXT = {".py", ".md", ".txt", ".json", ".csv", ".html", ".css", ".js", ".yml", ".yaml", ".toml", ".cfg", ".ini",
             ".ps1", ".mjs", ".example", ".gitignore", ""}
 BAD_NAMES = [re.compile(p, re.I) for p in (r"^\.env$", r"^\.env\..*local$", r".*api.*\.txt$", r".*key.*\.txt$",
                                            r".*\.key$", r".*\.pem$")]

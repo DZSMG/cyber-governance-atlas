@@ -16,7 +16,7 @@ def test_english_copy_has_no_chinese():
 def test_checker_catches_chinese_in_english_copy(tmp_path):
     web = tmp_path / "web"
     (web / "data" / "cases").mkdir(parents=True)
-    src = (ROOT / "web" / "index.html").read_text(encoding="utf-8")
+    src = chk.page_source()  # index.html with web/js/*.js inlined
     src = src.replace('brand: "Cyber Governance Atlas"', 'brand: "网络安全治理图谱"', 1)
     (web / "index.html").write_text(src, encoding="utf-8")
     shutil.copy(ROOT / "web" / "data" / "cases" / "MSFT.json", web / "data" / "cases" / "MSFT.json")
@@ -27,7 +27,7 @@ def test_checker_catches_chinese_in_english_copy(tmp_path):
 
 def test_case_library_labels_follow_language_switch():
     # the static case-library labels used to be set once, so a zh -> en switch left them in Chinese
-    src = (ROOT / "web" / "index.html").read_text(encoding="utf-8")
+    src = (ROOT / "web" / "js" / "cases.js").read_text(encoding="utf-8")
     body = src[src.index("function cards() {"):src.index("/* ---- logos and the hover panel")]
     assert 'querySelectorAll("[data-c]")' in body
     assert "deep_badge" not in body and '"deep"' not in body

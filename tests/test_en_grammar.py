@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 spec = importlib.util.spec_from_file_location("check_en_grammar", ROOT / "scripts" / "check_en_grammar.py")
 chk = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(chk)
-SRC = (ROOT / "web" / "index.html").read_text(encoding="utf-8")
+SRC = chk.page_source()  # index.html with web/js/*.js inlined
 
 
 def js_helpers():

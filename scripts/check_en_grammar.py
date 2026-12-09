@@ -10,7 +10,7 @@ Hard checks (tests/test_en_grammar.py fails on any of them):
   3. a repeated word ("the the"), a double space, or a space before , ; : . ? !;
   4. "a" before a vowel sound or "an" before a consonant sound (acronyms by letter name: an SEC, a CEO, an 8-K).
 Verbatim quotations (text inside “ ” or "", and story quotes) are skipped: they are the company's words.
-Text read: T.en and CT.en in web/index.html and every {"en": ...} value in web/data/cases/*.json and case-unh.json.
+Text read: T.en and CT.en in the page scripts (web/js/, read through check_en_text.page_source) and every {"en": ...} value in web/data/cases/*.json and case-unh.json.
 """
 import json, re, sys
 from pathlib import Path
@@ -18,7 +18,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 WEB = ROOT / "web"
 sys.path.insert(0, str(ROOT / "scripts"))
-from check_en_text import block, find_tables  # noqa: E402
+from check_en_text import block, find_tables, page_source  # noqa: E402
 
 NOUNS = ("filings|companies|incidents|cases|peers|days|years|quarters|weeks|months|mentions|points|pts|words|shares|"
          "sections|reports|filers|firms|practices|sectors|members|hours|employees|customers|people|nodes|examples|amendments")
@@ -87,7 +87,7 @@ def table_strings(js):
 
 def check(web=WEB):
     bad = []
-    src = (web / "index.html").read_text(encoding="utf-8")
+    src = page_source(web)
     for name in ("T", "CT"):
         _, en, _ = find_tables(src, name)
         for k, v in table_strings(en):
