@@ -1,0 +1,171 @@
+{
+ "_about": "Share-price module content for the SYK case page (2026-12-09, batch 4). Merged into web/data/cases/SYK.json by scripts/cases/merge_price.py. Moves computed from Tiingo daily adjusted closes (scripts/cases/price_stats.py -> data/cases/price_stats_SYK.json); filing times from EDGAR acceptance timestamps. Concurrent news is kind=conf and is not attributed to the incident; press figures are quoted only from the linked sources, differences noted.",
+ "src": {
+  "e_q1": "https://www.sec.gov/Archives/edgar/data/310764/000031076426000025/sykex991earningsq12026.htm",
+  "e_q2": "https://www.sec.gov/Archives/edgar/data/310764/000031076426000048/sykex991earningsq22026.htm",
+  "bb_syk": "https://www.insurancejournal.com/news/national/2026/03/12/861563.htm",
+  "bb_bsx": "https://news.bgov.com/health-law-and-business/boston-scientific-unlikely-to-meet-forecasts-after-cyber-attack"
+ },
+ "price": {
+  "win": [
+   "2026-02-25",
+   "2026-09-30"
+  ],
+  "base": "2026-04-09",
+  "peers": [
+   "SPY",
+   "XLV"
+  ],
+  "nodes": [
+   {
+    "d": "2026-03-11",
+    "kind": "sec",
+    "src": "x8_3",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Item 8.01 8-K (after the close)",
+     "zh": "Item 8.01 8-K（收盘后提交）"
+    },
+    "note": {
+     "en": "The disruption was public during the day; the Item 8.01 8-K followed after the close: a global disruption to the Microsoft environment, no indication of ransomware or malware, materiality not yet determined. Bloomberg reported the shares down 3.6% that day; SYK closed −3.6% (SPY −0.1%, XLV −0.2%) and fell 2.5% on 12 March (XLV −1.8%).",
+     "zh": "中断在白天已经公开；收盘后提交 Item 8.01 8-K：微软环境全球性中断，没有勒索软件或恶意软件迹象，重大性尚未确定。彭博社报道当天股价下跌 3.6%；SYK 收盘下跌 3.6%（SPY −0.1%，XLV −0.2%），3月12日 再跌 2.5%（XLV −1.8%）。"
+    },
+    "src2": "bb_syk",
+    "by2": "Bloomberg"
+   },
+   {
+    "d": "2026-03-23",
+    "kind": "sec",
+    "src": "x8_1",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Item 7.01 update (before the open)",
+     "zh": "Item 7.01 更新（开盘前）"
+    },
+    "note": {
+     "en": "Furnished before the open: investigation with Palo Alto Networks’ Unit 42; the actor used a malicious file that could not spread; no malicious activity towards customers found. SYK −0.9% (SPY +1.1%, XLV flat).",
+     "zh": "开盘前提供：与 Palo Alto Networks Unit 42 共同调查；攻击者使用了无法扩散的恶意文件；未发现针对客户的恶意活动。SYK 下跌 0.9%（SPY +1.1%，XLV 持平）。"
+    }
+   },
+   {
+    "d": "2026-04-09",
+    "kind": "sec",
+    "src": "k8_1",
+    "by": "SEC 8-K/A",
+    "label": {
+     "en": "8-K/A under Item 1.05 (after the close)",
+     "zh": "按 Item 1.05 提交的 8-K/A（收盘后）"
+    },
+    "note": {
+     "en": "Filed after the close, 29 days after the incident: material impact on operations and first-quarter 2026 results, not on full-year guidance; fully operational again. SYK flat on 10 April (SPY −0.1%, XLV −1.4%).",
+     "zh": "收盘后提交，距事件 29 天：对运营和 2026 年一季度业绩有重大影响，对全年指引没有；已全面恢复运营。4月10日 SYK 持平（SPY −0.1%，XLV −1.4%）。"
+    }
+   },
+   {
+    "d": "2026-04-30",
+    "kind": "earn",
+    "src": "e_q1",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q1 2026 results (after the close)",
+     "zh": "2026 年一季度业绩（收盘后）"
+    },
+    "note": {
+     "en": "Released after the close: organic sales +2.4%, adjusted operating margin down 180 bps, adjusted EPS −8.5%; full-year guidance kept; the chief executive spoke of recovering from the cyber incident. SYK −6.5% on 1 May (SPY +0.3%, XLV −0.6%).",
+     "zh": "收盘后发布：内生销售增长 2.4%，调整后营业利润率下降 180 个基点，调整后每股收益下降 8.5%；维持全年指引；首席执行官提到从网络事件中恢复。5月1日 SYK 下跌 6.5%（SPY +0.3%，XLV −0.6%）。"
+    }
+   },
+   {
+    "d": "2026-07-30",
+    "kind": "earn",
+    "src": "e_q2",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q2 2026 results (after the close)",
+     "zh": "2026 年二季度业绩（收盘后）"
+    },
+    "note": {
+     "en": "Released after the close: organic sales +9.0%, adjusted EPS +17.9%, guidance narrowed. SYK −6.4% on 31 July (SPY +0.7%, XLV −0.6%).",
+     "zh": "收盘后发布：内生销售增长 9.0%，调整后每股收益增长 17.9%，收窄全年指引。7月31日 SYK 下跌 6.4%（SPY +0.7%，XLV −0.6%）。"
+    }
+   }
+  ]
+ },
+ "ex": {
+  "title": {
+   "en": "SYK fell 3.6% the day the disruption became public and 2.5% the next; the Item 1.05 amendment left it flat, and the larger falls came with results",
+   "zh": "中断公开当天 SYK 下跌 3.6%，次日下跌 2.5%；Item 1.05 修订申报后股价持平，更大的跌幅出现在业绩日"
+  },
+  "src": {
+   "en": "Prices: Tiingo, daily adjusted close, rebased to 100 at the close on 9 Apr 2026 (the 8-K was filed after that close); SPY = S&amp;P 500 ETF, XLV = health-care ETF. Window: 30 trading days before to 120 after. Events: SEC EDGAR, Bloomberg; each marker links to its source. Descriptive only; no abnormal returns.",
+   "zh": "股价：Tiingo 日调整收盘价，以 2026年4月9日收盘为 100（8-K 在当日收盘后提交）；SPY 为标普 500 ETF，XLV 为医疗保健 ETF。窗口：前 30 至后 120 个交易日。事件：SEC EDGAR、彭博社；每个标记都链接到出处。仅作描述，不计算超额收益。"
+  }
+ },
+ "story": {
+  "after": "Outcome",
+  "ex": "price",
+  "nodes": true,
+  "k": {
+   "en": "Share price",
+   "zh": "股价"
+  },
+  "h": {
+   "en": "The market reacted to the outage, not to the materiality filing",
+   "zh": "市场对停运作出反应，而不是对重大性申报"
+  },
+  "ps": [
+   {
+    "en": "The disruption began early on Wednesday 11 March and was reported during the day; Bloomberg (Patrick Howell O’Neill and Ryan Gallagher) said the shares fell 3.6% to $345.78. SYK closed 3.6% lower while SPY and the health-care ETF were nearly flat; the Item 8.01 8-K came after the close, and the shares lost another 2.5% on 12 March (XLV −1.8%). <a data-src='bb_syk'></a> <a data-src='x8_3'></a>",
+    "zh": "中断于 3月11日（周三）凌晨开始，并在白天被报道；彭博社（Patrick Howell O’Neill、Ryan Gallagher）报道股价下跌 3.6%，至 345.78 美元。SYK 收盘下跌 3.6%，SPY 和医疗保健 ETF 基本持平；Item 8.01 8-K 在收盘后提交，3月12日 再跌 2.5%（XLV −1.8%）。 <a data-src='bb_syk'></a> <a data-src='x8_3'></a>"
+   },
+   {
+    "en": "Over the outage weeks, from the close on 11 March to the close on 9 April, SYK lost 1.7% against −1.9% for XLV. The 8-K/A that called the incident material came after the close on 9 April; SYK was unchanged the next day while XLV fell 1.4%. The largest falls in the window came after results: −6.5% on 1 May, when first-quarter margins showed the idle production time, and −6.4% on 31 July, after a stronger second quarter. Both releases carried other news, so these falls are not attributed to the incident. From the close on 9 April to 30 September SYK lost 18.3%, against +12.7% for SPY and +13.7% for XLV. <a data-src='k8_1'></a> <a data-src='e_q1'></a> <a data-src='e_q2'></a>",
+    "zh": "在停运几周内（3月11日收盘至 4月9日收盘），SYK 下跌 1.7%，XLV 下跌 1.9%。认定事件重大的 8-K/A 于 4月9日 收盘后提交；次日 SYK 持平，XLV 下跌 1.4%。窗口内最大的跌幅出现在业绩之后：5月1日 −6.5%，一季度利润率反映了停产时间；7月31日 −6.4%，此时二季度业绩已经好转。两份新闻稿都包含其他消息，因此不把这些跌幅归因于事件。从 4月9日收盘到 9月30日，SYK 下跌 18.3%，SPY 上涨 12.7%，XLV 上涨 13.7%。 <a data-src='k8_1'></a> <a data-src='e_q1'></a> <a data-src='e_q2'></a>"
+   },
+   {
+    "en": "All moves are computed from daily adjusted closes (Tiingo). Bloomberg’s 3.6% for 11 March matches the close (−3.6%). The window’s single largest fall, −8.8% on 8 September, came on a day with no Stryker filing: that morning Boston Scientific said its own cyberattack would cost it its guidance, and Bloomberg (Anna Edney) reported that Stryker’s restoration of manufacturing was taking longer than expected; XLV fell 2.5%. <a data-src='bb_bsx'></a>",
+    "zh": "所有涨跌幅均按 Tiingo 的日调整收盘价计算。彭博社报道的 3月11日 下跌 3.6% 与收盘（−3.6%）一致。窗口内单日最大跌幅是 9月8日 的 −8.8%，当天 Stryker 没有任何申报：当天上午 Boston Scientific 称自身遭受的网络攻击将使其无法达到指引，彭博社（Anna Edney）报道 Stryker 恢复生产所需时间比预期更长；XLV 下跌 2.5%。 <a data-src='bb_bsx'></a>"
+   }
+  ],
+  "after_ps": [
+   {
+    "en": "Dated events in Exhibit C2 (numbers match the chart):",
+    "zh": "图表 C2 中的事件（编号与图中一致）："
+   }
+  ]
+ },
+ "sources": [
+  {
+   "src": "bb_syk",
+   "label": {
+    "en": "Bloomberg (Patrick Howell O’Neill, Ryan Gallagher), repost by Insurance Journal · 12 Mar 2026",
+    "zh": "彭博社（Patrick Howell O’Neill、Ryan Gallagher），Insurance Journal 转载 · 2026年3月12日"
+   }
+  },
+  {
+   "src": "bb_bsx",
+   "label": {
+    "en": "Bloomberg (Anna Edney), Bloomberg Government · 8 Sep 2026",
+    "zh": "彭博社（Anna Edney），Bloomberg Government · 2026年9月8日"
+   }
+  },
+  {
+   "src": "e_q1",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q1 2026 results) · 30 Apr 2026",
+    "zh": "8-K 附件 99.1（2026 年一季度业绩）· 2026年4月30日"
+   }
+  },
+  {
+   "src": "e_q2",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q2 2026 results) · 30 Jul 2026",
+    "zh": "8-K 附件 99.1（2026 年二季度业绩）· 2026年7月30日"
+   }
+  }
+ ],
+ "notes": {
+  "en": "Facts come from the linked filings and dated news reports. Share prices are descriptive context only: no abnormal returns or statistical tests. Filing times are EDGAR acceptance times.",
+  "zh": "事实来自所链接的申报文件和有日期的新闻报道。股价仅作描述性背景，不计算超额收益，不做统计检验。申报时间按 EDGAR 受理时间。"
+ }
+}

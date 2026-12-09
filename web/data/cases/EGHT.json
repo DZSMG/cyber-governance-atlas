@@ -1,1 +1,854 @@
-{"id":"EGHT","ticker":"EGHT","deep":false,"company":"8X8 INC /DE/","cik":"0001023731","short":{"en":"8x8","zh":"8x8"},"sector":"Information Technology","sp500":false,"day0":"2026-06-13","day0_is_filing":false,"filed":"2026-06-23","src":{"k8_1":"https://www.sec.gov/Archives/edgar/data/1023731/000102373126000084/eght-20260617.htm","k260522":"https://www.sec.gov/Archives/edgar/data/1023731/000102373126000041/eght-20260331.htm","q260805":"https://www.sec.gov/Archives/edgar/data/1023731/000102373126000114/eght-20260630.htm","q261105":"https://www.sec.gov/Archives/edgar/data/1023731/000102373126000170/eght-20260930.htm","k240521":"https://www.sec.gov/Archives/edgar/data/1023731/000102373124000042/eght-20240331.htm","k250522":"https://www.sec.gov/Archives/edgar/data/1023731/000102373125000039/eght-20250331.htm"},"eyebrow":{"en":"Case · Item 1.05 incident · Information Technology","zh":"案例 · Item 1.05 事件 · 信息技术"},"h1":{"en":"8x8: reportable, but not expected to be material","zh":"8x8：需要申报，但预计不重大"},"dek":{"en":"An attacker used a third-party sales-intelligence integration to pull customer records out of 8x8’s Salesforce system. 8x8 filed under Item 1.05 because of what the data was, while saying it expected no material impact.","zh":"攻击者利用第三方销售情报集成，从 8x8 的 Salesforce 系统中导出客户记录。8x8 因数据的性质按 Item 1.05 申报，同时表示预计不会产生重大影响。"},"ex":{"timeline":{"title":{"en":"1 Item 1.05 filing and the reports that followed","zh":"1 份 Item 1.05 申报及其后的定期报告"}},"matrix":{"title":{"en":"Item 1C across 3 annual reports","zh":"3 份年报中的 Item 1C"}}},"timeline":[{"d":"2026-05-22","lane":1,"src":"k260522","label":{"en":"10-K FY2026","zh":"10-K 2026 财年"},"short":"10-K 2026","desc":{"en":"Last annual report before the incident (Item 1C)","zh":"事发前最后一份年报（Item 1C）"},"mat":false},{"d":"2026-06-23","lane":0,"src":"k8_1","label":"8-K","desc":{"en":"Item 1.05 8-K: CRM data taken via a third-party integration; not expected to be material","zh":"Item 1.05 8-K：经第三方集成窃取 CRM 数据；预计不重大"},"mat":true},{"d":"2026-08-05","lane":1,"src":"q260805","label":{"en":"10-Q Q2 2026","zh":"10-Q 2026 年 Q2"},"short":"10-Q Q2","desc":{"en":"10-Q: no mention of the incident","zh":"10-Q：未提及该事件"},"mat":false},{"d":"2026-11-05","lane":1,"src":"q261105","label":{"en":"10-Q Q3 2026","zh":"10-Q 2026 年 Q3"},"short":"10-Q Q3","desc":{"en":"10-Q: no mention of the incident","zh":"10-Q：未提及该事件"},"mat":false}],"materiality":[{"from":"2026-06-23","to":"2026-08-05","text":{"en":"Reportable because of the data; not expected to be material","zh":"因数据性质申报；预计不重大"}}],"item1c":{"years":[{"fy":"2024","filed":"2024-05-21","words":948,"src":"k240521"},{"fy":"2025","filed":"2025-05-22","words":501,"src":"k250522"},{"fy":"2026","filed":"2026-05-22","words":558,"src":"k260522"}],"rows":[{"k":"m_lead","v":["CISO","CISO","CISO"],"how":"rule"},{"k":"m_rep","v":["v_legal","v_legal","v_legal"],"how":"rule"},{"k":"m_ciso","v":[true,true,true],"how":"rule"},{"k":"m_comm","v":[true,true,true],"how":"rule"},{"k":"m_q","v":[false,true,true],"how":"rule"},{"k":"m_nist","v":[true,true,true],"how":"rule"},{"k":"m_assess","v":[true,true,true],"how":"rule"},{"k":"m_pen","v":[true,true,true],"how":"rule"},{"k":"m_table","v":[false,false,false],"how":"rule"},{"k":"m_irp","v":[true,true,true],"how":"rule"},{"k":"m_vendor","v":[true,true,true],"how":"rule"},{"k":"m_train","v":[true,true,true],"how":"rule"},{"k":"m_ins","v":[false,false,false],"how":"rule"},{"k":"m_prior","v":[false,false,false],"how":"rule"},{"k":"m_nomat","v":[false,false,false],"how":"rule"}],"empty":{"en":"No Item 1C in the data for this company.","zh":"数据中没有该公司的 Item 1C。"}},"story":[{"ex":"timeline","k":{"en":"Background","zh":"背景"},"h":{"en":"A communications software company whose fiscal year ends in March","zh":"财年截至 3 月的通信软件公司"},"ps":[{"en":"8x8 is in the Information Technology sector. Its last annual report before the incident, the 10-K filed on 22 May 2026, gave Item 1C 558 words; the security lead it named was CISO. <a data-src=\"k260522\"></a>","zh":"8x8 属于信息技术行业。事发前最后一份年报（2026年5月22日 提交的 10-K）的 Item 1C 共 558 词，指明的安全负责人为CISO。<a data-src=\"k260522\"></a>"}]},{"ex":"timeline","k":{"en":"What happened","zh":"经过"},"h":{"en":"A third-party integration into the CRM","zh":"通过第三方集成进入客户关系管理系统"},"ps":[{"en":"On 13 June 2026 8x8 was told that a threat actor had exploited the Klue Labs integration connected to its Salesforce customer relationship management system. Between 11 and 12 June the actor took competitively sensitive data on current, former and prospective customers: contract and opportunity fragments, sales notes and business contact details. <a data-src='k8_1'></a>","zh":"2026 年 6 月 13 日，8x8 获悉攻击者利用了连接其 Salesforce 客户关系管理系统的 Klue Labs 集成。6 月 11 日至 12 日，攻击者窃取了现有、过往和潜在客户的竞争敏感信息，包括合同和商机片段、销售记录以及业务联系方式。<a data-src='k8_1'></a>"},{"en":"8x8, Klue and Salesforce disabled the integration. 8x8 said the incident was isolated to data reachable through that integration, and that its services and systems were not disrupted. <a data-src='k8_1'></a>","zh":"8x8、Klue 和 Salesforce 停用了该集成。8x8 表示事件仅限于通过该集成可访问的数据，服务和系统没有中断。<a data-src='k8_1'></a>"}]},{"ex":"timeline","focus":"mat","k":{"en":"Materiality wording","zh":"重大性措辞"},"h":{"en":"Filed because of the data, not because of the impact","zh":"因数据性质而申报，而非因影响"},"ps":[{"en":"8x8 said it had decided the incident was reportable under Item 1.05 because of the nature of the information, while expecting no material impact on operations, financial condition or results. The pipeline coded the filing as “no statement”, although the text gives a “not expected to be material” view.","zh":"8x8 表示，因所涉信息的性质而判断事件需按 Item 1.05 申报，同时预计不会对运营、财务状况或经营成果产生重大影响。流水线把这份申报编码为“无表述”，但原文其实给出了“预计不重大”的判断。"}],"quotes":[{"src":"k8_1","text":"While the Company has determined this incident is reportable under Item 1.05 of Form 8-K due to the nature of the information accessed, based on the investigation to date, the incident is not expected to have a material impact…","gl":{"en":"Reportable because of the data; not expected to be material.","zh":"因数据性质需要申报；预计不重大。"},"cite":{"en":"8-K · 23 Jun 2026","zh":"8-K · 2026年6月23日"}}],"after":[]},{"ex":"timeline","k":{"en":"Outcome","zh":"结果"},"h":{"en":"No follow-up in the next quarterly report","zh":"下一份季度报告没有后续"},"ps":[{"en":"No 8-K/A was found, and the 10-Q filings for the June and September 2026 quarters do not mention the Klue or Salesforce incident. <a data-src='q260805'></a> <a data-src='q261105'></a>","zh":"没有发现 8-K/A，2026 年 6 月和 9 月季度的 10-Q 也没有提及 Klue 或 Salesforce 事件。<a data-src='q260805'></a> <a data-src='q261105'></a>"}]},{"ex":"matrix","k":{"en":"Item 1C before and after","zh":"事发前后的 Item 1C"},"h":{"en":"What the annual report said about governance","zh":"年报里的治理表述"},"ps":[{"en":"No annual report filed after the incident is in the data yet, so the matrix shows only the years before it.","zh":"数据中还没有事发后提交的年报，因此矩阵只显示事发前的年份。"}]}],"rail":[{"h":{"en":"Company","zh":"公司"},"rows":[[{"en":"Ticker","zh":"代码"},"EGHT"],[{"en":"Name","zh":"名称"},{"en":"8x8","zh":"8x8"}],["CIK","0001023731"],[{"en":"Sector","zh":"行业"},{"en":"Information Technology","zh":"信息技术"}],[{"en":"S&amp;P 500","zh":"标普 500"},{"en":"No","zh":"否"}]]},{"h":{"en":"Incident","zh":"事件"},"rows":[[{"en":"Informed","zh":"获悉日期"},{"en":"13 Jun 2026","zh":"2026年6月13日"}],[{"en":"First 8-K","zh":"首份 8-K"},{"en":"23 Jun 2026","zh":"2026年6月23日"}],[{"en":"Days to 8-K","zh":"提交用时（天）"},"10"],[{"en":"8-K/A filed","zh":"8-K/A 份数"},"0"],[{"en":"Materiality (hand-coded)","zh":"重大性（人工编码）"},{"en":"not material","zh":"不重大"}],[{"en":"Financial effect","zh":"财务影响"},{"en":"not material","zh":"不重大"}],[{"en":"Automatic code","zh":"自动编码"},{"en":"no statement","zh":"无表述"}],[{"en":"Flags","zh":"标记"},{"en":"operations disrupted, data taken","zh":"运营中断、数据被窃取"}]]},{"h":{"en":"Item 1C before the incident","zh":"事发前的 Item 1C"},"rows":[[{"en":"Security lead","zh":"安全负责人"},"CISO"],[{"en":"Reports to","zh":"汇报对象"},{"en":"the legal function","zh":"法务部门"}],[{"en":"Words","zh":"词数"},"558"]]}],"sources":[{"src":"k240521","label":{"en":"10-K FY2024","zh":"10-K 2024 财年"}},{"src":"k250522","label":{"en":"10-K FY2025","zh":"10-K 2025 财年"}},{"src":"k260522","label":{"en":"10-K FY2026","zh":"10-K 2026 财年"}},{"src":"k8_1","label":{"en":"8-K · 23 Jun 2026","zh":"8-K · 2026年6月23日"}},{"src":"q260805","label":{"en":"10-Q Q2 2026","zh":"10-Q 2026 年 Q2"}},{"src":"q261105","label":{"en":"10-Q Q3 2026","zh":"10-Q 2026 年 Q3"}}]}
+{
+ "id": "EGHT",
+ "ticker": "EGHT",
+ "deep": true,
+ "company": "8X8 INC /DE/",
+ "cik": "0001023731",
+ "short": {
+  "en": "8x8",
+  "zh": "8x8"
+ },
+ "sector": "Information Technology",
+ "sp500": false,
+ "day0": "2026-06-13",
+ "day0_is_filing": false,
+ "filed": "2026-06-23",
+ "src": {
+  "k8_1": "https://www.sec.gov/Archives/edgar/data/1023731/000102373126000084/eght-20260617.htm",
+  "k260522": "https://www.sec.gov/Archives/edgar/data/1023731/000102373126000041/eght-20260331.htm",
+  "q260805": "https://www.sec.gov/Archives/edgar/data/1023731/000102373126000114/eght-20260630.htm",
+  "q261105": "https://www.sec.gov/Archives/edgar/data/1023731/000102373126000170/eght-20260930.htm",
+  "k240521": "https://www.sec.gov/Archives/edgar/data/1023731/000102373124000042/eght-20240331.htm",
+  "k250522": "https://www.sec.gov/Archives/edgar/data/1023731/000102373125000039/eght-20250331.htm",
+  "e_q1": "https://www.sec.gov/Archives/edgar/data/1023731/000102373126000107/fy27_q1x8-kexhibitx991.htm",
+  "e_q2": "https://www.sec.gov/Archives/edgar/data/1023731/000102373126000166/q2278-kexhibit991.htm"
+ },
+ "eyebrow": {
+  "en": "Case · Item 1.05 incident · Information Technology",
+  "zh": "案例 · Item 1.05 事件 · 信息技术"
+ },
+ "h1": {
+  "en": "8x8: reportable, but not expected to be material",
+  "zh": "8x8：需要申报，但预计不重大"
+ },
+ "dek": {
+  "en": "An attacker used a third-party sales-intelligence integration to pull customer records out of 8x8’s Salesforce system. 8x8 filed under Item 1.05 because of what the data was, while saying it expected no material impact.",
+  "zh": "攻击者利用第三方销售情报集成，从 8x8 的 Salesforce 系统中导出客户记录。8x8 因数据的性质按 Item 1.05 申报，同时表示预计不会产生重大影响。"
+ },
+ "ex": {
+  "timeline": {
+   "title": {
+    "en": "Reportable “due to the nature of the information accessed”, not material to finances; neither later 10-Q mentions the incident",
+    "zh": "因“所访问信息的性质”而申报，对财务不重大；之后的两份 10-Q 都没有提到事件"
+   },
+   "src": {
+    "en": "Source: SEC EDGAR, 8x8 8-K (Item 1.05) of 23 Jun 2026, 10-Q filings for the quarters ended Jun and Sep 2026 and 10-K filings for fiscal 2024–2026 (years ending in March). No 8-K/A was filed. The left panel zooms into Jun – mid-Aug 2026. The price window is incomplete (about 117 trading days after the 8-K).",
+    "zh": "来源：SEC EDGAR，8x8 2026年6月23日 8-K（Item 1.05）、截至 2026年6月 和 9月 的季度 10-Q、2024 至 2026 财年 10-K（财年截至 3 月）。没有提交 8-K/A。左侧面板放大显示 2026年6月至8月中旬。股价窗口未满（8-K 后约 117 个交易日）。"
+   }
+  },
+  "matrix": {
+   "title": {
+    "en": "Every Item 1C so far predates the incident: a CISO reporting functionally to the Chief Legal Officer",
+    "zh": "目前所有 Item 1C 都早于事件：CISO 职能上向首席法务官汇报"
+   },
+   "src": {
+    "en": "Source: Item 1C of the 10-K for fiscal 2024, 2025 and 2026 (the last filed on 22 May 2026, a month before the incident). Rows are rule-coded by this project’s pipeline. The first annual report after the incident is due in May 2027.",
+    "zh": "来源：2024、2025、2026 财年 10-K 的 Item 1C（最后一份于 2026年5月22日 提交，比事件早一个月）。各行由本项目的规则编码得出。事件后的第一份年报预计在 2027 年 5 月提交。"
+   }
+  },
+  "price": {
+   "title": {
+    "en": "EGHT rose 3.6% the day after the 8-K; it had fallen 6.7% between notice and filing",
+    "zh": "8-K 次日 EGHT 上涨 3.6%；从接到通知到申报下跌 6.7%"
+   },
+   "src": {
+    "en": "Prices: Tiingo, daily adjusted close, rebased to 100 at the close on 23 Jun 2026 (the 8-K was filed after that close); SPY = S&amp;P 500 ETF, XLK = technology ETF. Window: 30 trading days before to 120 after, but incomplete: data end on 8 Dec 2026, about 117 trading days after. Events: SEC EDGAR; each marker links to its source. Descriptive only; no abnormal returns.",
+    "zh": "股价：Tiingo 日调整收盘价，以 2026年6月23日收盘为 100（8-K 在当日收盘后提交）；SPY 为标普 500 ETF，XLK 为科技 ETF。窗口：前 30 至后 120 个交易日，但未满：数据截至 2026年12月8日，约为之后 117 个交易日。事件：SEC EDGAR；每个标记都链接到出处。仅作描述，不计算超额收益。"
+   }
+  }
+ },
+ "timeline": [
+  {
+   "d": "2026-05-22",
+   "lane": 1,
+   "src": "k260522",
+   "label": {
+    "en": "10-K FY2026",
+    "zh": "10-K 2026 财年"
+   },
+   "short": "10-K 2026",
+   "desc": {
+    "en": "Last annual report before the incident (Item 1C)",
+    "zh": "事发前最后一份年报（Item 1C）"
+   },
+   "mat": false
+  },
+  {
+   "d": "2026-06-23",
+   "lane": 0,
+   "src": "k8_1",
+   "label": "8-K",
+   "desc": {
+    "en": "Item 1.05 8-K: CRM data taken via a third-party integration; not expected to be material",
+    "zh": "Item 1.05 8-K：经第三方集成窃取 CRM 数据；预计不重大"
+   },
+   "mat": true
+  },
+  {
+   "d": "2026-08-05",
+   "lane": 1,
+   "src": "q260805",
+   "label": {
+    "en": "10-Q Q2 2026",
+    "zh": "10-Q 2026 年 Q2"
+   },
+   "short": "10-Q Q2",
+   "desc": {
+    "en": "10-Q: no mention of the incident",
+    "zh": "10-Q：未提及该事件"
+   },
+   "mat": false
+  },
+  {
+   "d": "2026-11-05",
+   "lane": 1,
+   "src": "q261105",
+   "label": {
+    "en": "10-Q Q3 2026",
+    "zh": "10-Q 2026 年 Q3"
+   },
+   "short": "10-Q Q3",
+   "desc": {
+    "en": "10-Q: no mention of the incident",
+    "zh": "10-Q：未提及该事件"
+   },
+   "mat": false
+  }
+ ],
+ "materiality": [
+  {
+   "from": "2026-06-23",
+   "to": "2026-08-05",
+   "text": {
+    "en": "Reportable because of the data; not expected to be material",
+    "zh": "因数据性质申报；预计不重大"
+   }
+  }
+ ],
+ "item1c": {
+  "years": [
+   {
+    "fy": "2024",
+    "filed": "2024-05-21",
+    "words": 948,
+    "src": "k240521"
+   },
+   {
+    "fy": "2025",
+    "filed": "2025-05-22",
+    "words": 501,
+    "src": "k250522"
+   },
+   {
+    "fy": "2026",
+    "filed": "2026-05-22",
+    "words": 558,
+    "src": "k260522"
+   }
+  ],
+  "rows": [
+   {
+    "k": "m_lead",
+    "v": [
+     "CISO",
+     "CISO",
+     "CISO"
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_rep",
+    "v": [
+     "v_legal",
+     "v_legal",
+     "v_legal"
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_ciso",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_comm",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_q",
+    "v": [
+     false,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_nist",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_assess",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_pen",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_table",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_irp",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_vendor",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_train",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_ins",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_prior",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_nomat",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   }
+  ],
+  "empty": {
+   "en": "No Item 1C in the data for this company.",
+   "zh": "数据中没有该公司的 Item 1C。"
+  }
+ },
+ "story": [
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "Background",
+    "zh": "背景"
+   },
+   "h": {
+    "en": "A communications software company whose fiscal year ends in March",
+    "zh": "财年截至 3 月的通信软件公司"
+   },
+   "ps": [
+    {
+     "en": "8x8 is in the Information Technology sector. Its last annual report before the incident, the 10-K filed on 22 May 2026, gave Item 1C 558 words; the security lead it named was CISO. <a data-src=\"k260522\"></a>",
+     "zh": "8x8 属于信息技术行业。事发前最后一份年报（2026年5月22日 提交的 10-K）的 Item 1C 共 558 词，指明的安全负责人为CISO。<a data-src=\"k260522\"></a>"
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "What happened",
+    "zh": "经过"
+   },
+   "h": {
+    "en": "A third-party integration into the CRM",
+    "zh": "通过第三方集成进入客户关系管理系统"
+   },
+   "ps": [
+    {
+     "en": "On 13 June 2026 8x8 was told that a threat actor had exploited the Klue Labs integration connected to its Salesforce customer relationship management system. Between 11 and 12 June the actor took competitively sensitive data on current, former and prospective customers: contract and opportunity fragments, sales notes and business contact details. <a data-src='k8_1'></a>",
+     "zh": "2026 年 6 月 13 日，8x8 获悉攻击者利用了连接其 Salesforce 客户关系管理系统的 Klue Labs 集成。6 月 11 日至 12 日，攻击者窃取了现有、过往和潜在客户的竞争敏感信息，包括合同和商机片段、销售记录以及业务联系方式。<a data-src='k8_1'></a>"
+    },
+    {
+     "en": "8x8, Klue and Salesforce disabled the integration. 8x8 said the incident was isolated to data reachable through that integration, and that its services and systems were not disrupted. <a data-src='k8_1'></a>",
+     "zh": "8x8、Klue 和 Salesforce 停用了该集成。8x8 表示事件仅限于通过该集成可访问的数据，服务和系统没有中断。<a data-src='k8_1'></a>"
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "focus": "mat",
+   "k": {
+    "en": "Materiality wording",
+    "zh": "重大性措辞"
+   },
+   "h": {
+    "en": "Filed because of the data, not because of the impact",
+    "zh": "因数据性质而申报，而非因影响"
+   },
+   "ps": [
+    {
+     "en": "8x8 said it had decided the incident was reportable under Item 1.05 because of the nature of the information, while expecting no material impact on operations, financial condition or results. The pipeline coded the filing as “no statement”, although the text gives a “not expected to be material” view.",
+     "zh": "8x8 表示，因所涉信息的性质而判断事件需按 Item 1.05 申报，同时预计不会对运营、财务状况或经营成果产生重大影响。流水线把这份申报编码为“无表述”，但原文其实给出了“预计不重大”的判断。"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "k8_1",
+     "text": "While the Company has determined this incident is reportable under Item 1.05 of Form 8-K due to the nature of the information accessed, based on the investigation to date, the incident is not expected to have a material impact…",
+     "gl": {
+      "en": "Reportable because of the data; not expected to be material.",
+      "zh": "因数据性质需要申报；预计不重大。"
+     },
+     "cite": {
+      "en": "8-K · 23 Jun 2026",
+      "zh": "8-K · 2026年6月23日"
+     }
+    }
+   ],
+   "after": []
+  },
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "Outcome",
+    "zh": "结果"
+   },
+   "h": {
+    "en": "No follow-up in the next quarterly report",
+    "zh": "下一份季度报告没有后续"
+   },
+   "ps": [
+    {
+     "en": "No 8-K/A was found, and the 10-Q filings for the June and September 2026 quarters do not mention the Klue or Salesforce incident. <a data-src='q260805'></a> <a data-src='q261105'></a>",
+     "zh": "没有发现 8-K/A，2026 年 6 月和 9 月季度的 10-Q 也没有提及 Klue 或 Salesforce 事件。<a data-src='q260805'></a> <a data-src='q261105'></a>"
+    },
+    {
+     "en": "No filing gives a cost for the incident, and neither 10-Q filed since mentions it, so there is no cost chart.",
+     "zh": "没有任何申报给出事件成本，此后提交的两份 10-Q 也都没有提到事件，因此不做成本图。"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "k8_1",
+     "text": "The threat actor gained unauthorized access and exfiltrated certain information from 8x8’s Salesforce system.",
+     "gl": {
+      "en": "",
+      "zh": "攻击者未经授权进入并窃取了 8x8 Salesforce 系统中的部分信息。"
+     },
+     "cite": {
+      "en": "8-K (Item 1.05) · 23 Jun 2026",
+      "zh": "8-K（Item 1.05）· 2026年6月23日"
+     }
+    },
+    {
+     "src": "k8_1",
+     "text": "The Company’s ability to serve customers has not been impacted, and its information systems remain operational and undisrupted.",
+     "gl": {
+      "en": "",
+      "zh": "公司服务客户的能力没有受到影响，其信息系统保持运行，未受干扰。"
+     },
+     "cite": {
+      "en": "8-K (Item 1.05) · 23 Jun 2026",
+      "zh": "8-K（Item 1.05）· 2026年6月23日"
+     }
+    }
+   ]
+  },
+  {
+   "ex": "price",
+   "nodes": true,
+   "k": {
+    "en": "Share price",
+    "zh": "股价"
+   },
+   "h": {
+    "en": "A rise after the filing",
+    "zh": "申报后上涨"
+   },
+   "ps": [
+    {
+     "en": "8x8 was told of the intrusion on Saturday 13 June 2026 and filed the 8-K after the close on 23 June. Between notice and filing EGHT lost 6.7% while the technology ETF was flat (−0.2%), including −3.5% on the filing day. The next day EGHT rose 3.6% against −0.6% for XLK, so the two days around the filing were flat for EGHT (0.0%) against −4.7% for XLK. <a data-src='k8_1'></a>",
+     "zh": "8x8 于 2026年6月13日（周六）获知入侵，6月23日 收盘后提交 8-K。从接到通知到申报，EGHT 下跌 6.7%，科技 ETF 基本持平（−0.2%），其中申报当天下跌 3.5%。次日 EGHT 上涨 3.6%，XLK 下跌 0.6%，因此申报前后两天 EGHT 持平（0.0%），XLK 下跌 4.7%。 <a data-src='k8_1'></a>"
+    },
+    {
+     "en": "Neither later 10-Q mentions the incident. The largest later moves came on days with no 8x8 filing (−9.2% on 15 July, −9.8% on 22 July, +15.1% on 23 September). From the close on 23 June to 8 December 2026 EGHT gained 24.1%, against −1.0% for SPY and −13.3% for XLK. <a data-src='e_q1'></a> <a data-src='e_q2'></a>",
+     "zh": "之后的两份 10-Q 都没有提到事件。之后最大的波动当天 8x8 都没有申报（7月15日 −9.2%，7月22日 −9.8%，9月23日 +15.1%）。从 6月23日收盘到 2026年12月8日，EGHT 上涨 24.1%，SPY 下跌 1.0%，XLK 下跌 13.3%。 <a data-src='e_q1'></a> <a data-src='e_q2'></a>"
+    },
+    {
+     "en": "All moves are computed from daily adjusted closes (Tiingo). No bylined Reuters, AP, WSJ, Bloomberg, CNBC or S&amp;P Global report of the filing was found; the reports found online come from security trade sites, so the chart has no press markers and no press figure to compare with. The window is incomplete: prices end on 8 December 2026, about 117 trading days after the 8-K rather than 120.",
+     "zh": "所有涨跌幅均按 Tiingo 的日调整收盘价计算。没有找到路透社、美联社、华尔街日报、彭博社、CNBC 或标普全球对这份申报的署名报道；网上能找到的报道都来自安全行业网站，因此图中没有媒体标记，也没有可对照的媒体数字。窗口未满：股价数据截至 2026年12月8日，为 8-K 后约 117 个交易日，而不是 120 个。"
+    },
+    {
+     "en": "Dated events in Exhibit C2 (numbers match the chart):",
+     "zh": "图表 C2 中的事件（编号与图中一致）："
+    }
+   ]
+  },
+  {
+   "ex": "matrix",
+   "k": {
+    "en": "Item 1C before and after",
+    "zh": "事发前后的 Item 1C"
+   },
+   "h": {
+    "en": "What the annual report said about governance",
+    "zh": "年报里的治理表述"
+   },
+   "ps": [
+    {
+     "en": "8x8’s fiscal year ends in March, so the latest Item 1C, filed on 22 May 2026, predates the incident by a month. It puts a CISO in charge, reporting functionally to the Chief Legal Officer and periodically to the chief executive and the board, and says no cyber threat has materially affected the company. The first annual report after the incident is due in May 2027.",
+     "zh": "8x8 财年截至 3 月，因此最新的 Item 1C 于 2026年5月22日 提交，比事件早一个月。它由 CISO 负责，职能上向首席法务官汇报，并定期向首席执行官和董事会汇报，称没有网络威胁对公司产生重大影响。事件后的第一份年报预计在 2027 年 5 月提交。"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "k260522",
+     "text": "To date, no cybersecurity threats, including as a result of any previous cybersecurity incidents, have materially affected the Company, including our business strategy, results of operations or financial condition.",
+     "gl": {
+      "en": "",
+      "zh": "迄今为止，没有网络安全威胁（包括以往网络安全事件造成的威胁）对公司（包括业务战略、经营成果或财务状况）产生重大影响。"
+     },
+     "cite": {
+      "en": "10-K FY2026 · Item 1C",
+      "zh": "10-K 2026 财年 · Item 1C"
+     }
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "focus": "mat",
+   "k": {
+    "en": "Observations",
+    "zh": "观察"
+   },
+   "h": {
+    "en": "What the filings show, without a verdict",
+    "zh": "申报文件呈现了什么（不作评判）"
+   },
+   "list": [
+    {
+     "en": "<strong>Timing.</strong> Told on Saturday 13 June 2026 of access on 11–12 June; the 8-K came ten days later, after the close on 23 June. No amendment followed.",
+     "zh": "<strong>节奏。</strong>2026年6月13日（周六）获知 6月11日至12日 的入侵；十天后、6月23日 收盘后提交 8-K。之后没有修订。"
+    },
+    {
+     "en": "<strong>Wording.</strong> Filed under Item 1.05 “due to the nature of the information accessed” (customer contract and sales data), while saying the incident is not expected to be material to operations or finances.",
+     "zh": "<strong>措辞。</strong>因“所访问信息的性质”（客户合同和销售数据）按 Item 1.05 申报，同时称事件预计不会对运营或财务产生重大影响。"
+    },
+    {
+     "en": "<strong>Flags.</strong> Operations disrupted is on, but the 8-K says systems remain “operational and undisrupted”; third party is off, although the access came through the Klue integration. The flag values are kept; see the notes beside the flags.",
+     "zh": "<strong>标记。</strong>运营中断为是，但 8-K 称系统“保持运行，未受干扰”；涉及第三方为否，但入侵经由 Klue 集成。标记取值保留，见标记旁的附注。"
+    },
+    {
+     "en": "<strong>Share price.</strong> EGHT lost 6.7% between notice and filing and rose 3.6% the day after; the window ends about 117 trading days after the 8-K, short of 120.",
+     "zh": "<strong>股价。</strong>从接到通知到申报 EGHT 下跌 6.7%，申报次日上涨 3.6%；窗口截至 8-K 后约 117 个交易日，不足 120 个。"
+    }
+   ]
+  }
+ ],
+ "rail": [
+  {
+   "h": {
+    "en": "Company",
+    "zh": "公司"
+   },
+   "rows": [
+    [
+     {
+      "en": "Ticker",
+      "zh": "代码"
+     },
+     "EGHT"
+    ],
+    [
+     {
+      "en": "Name",
+      "zh": "名称"
+     },
+     {
+      "en": "8x8",
+      "zh": "8x8"
+     }
+    ],
+    [
+     "CIK",
+     "0001023731"
+    ],
+    [
+     {
+      "en": "Sector",
+      "zh": "行业"
+     },
+     {
+      "en": "Information Technology",
+      "zh": "信息技术"
+     }
+    ],
+    [
+     {
+      "en": "S&amp;P 500",
+      "zh": "标普 500"
+     },
+     {
+      "en": "No",
+      "zh": "否"
+     }
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Incident",
+    "zh": "事件"
+   },
+   "rows": [
+    [
+     {
+      "en": "Informed",
+      "zh": "获悉日期"
+     },
+     {
+      "en": "13 Jun 2026",
+      "zh": "2026年6月13日"
+     }
+    ],
+    [
+     {
+      "en": "First 8-K",
+      "zh": "首份 8-K"
+     },
+     {
+      "en": "23 Jun 2026",
+      "zh": "2026年6月23日"
+     }
+    ],
+    [
+     {
+      "en": "Days to 8-K",
+      "zh": "提交用时（天）"
+     },
+     "10"
+    ],
+    [
+     {
+      "en": "8-K/A filed",
+      "zh": "8-K/A 份数"
+     },
+     "0"
+    ],
+    [
+     {
+      "en": "Materiality (hand-coded)",
+      "zh": "重大性（人工编码）"
+     },
+     {
+      "en": "not material",
+      "zh": "不重大"
+     }
+    ],
+    [
+     {
+      "en": "Financial effect",
+      "zh": "财务影响"
+     },
+     {
+      "en": "not material",
+      "zh": "不重大"
+     }
+    ],
+    [
+     {
+      "en": "Automatic code",
+      "zh": "自动编码"
+     },
+     {
+      "en": "no statement",
+      "zh": "无表述"
+     }
+    ],
+    [
+     {
+      "en": "Flags",
+      "zh": "标记"
+     },
+     {
+      "en": "operations disrupted, data taken",
+      "zh": "运营中断、数据被窃取"
+     }
+    ],
+    [
+     {
+      "en": "SEC letters on the incident",
+      "zh": "SEC 就事件来函"
+     },
+     {
+      "en": "None public on EDGAR (checked 9 Dec 2026)",
+      "zh": "EDGAR 上没有公开函件（2026年12月9日 查询）"
+     }
+    ],
+    [
+     {
+      "en": "Operations disrupted",
+      "zh": "运营中断"
+     },
+     {
+      "en": "Yes*",
+      "zh": "是*"
+     }
+    ],
+    [
+     {
+      "en": "* Note",
+      "zh": "* 注"
+     },
+     [
+      {
+       "en": "The flag is on. The 8-K says that, other than response and remediation, the incident has not had an impact on the business or operations, and that information systems “remain operational and undisrupted”.",
+       "zh": "该标记为是。8-K 称，除应对和修复工作外，事件没有影响业务或运营，信息系统“remain operational and undisrupted”（保持运行，未受干扰）。"
+      },
+      "k8_1"
+     ]
+    ],
+    [
+     {
+      "en": "Third party",
+      "zh": "涉及第三方"
+     },
+     {
+      "en": "No†",
+      "zh": "否†"
+     }
+    ],
+    [
+     {
+      "en": "† Note",
+      "zh": "† 注"
+     },
+     [
+      {
+       "en": "The flag is off. The 8-K says the actor exploited the Klue “third-party application programming integration” connected to the company’s Salesforce system.",
+       "zh": "该标记为否。8-K 称攻击者利用了连接公司 Salesforce 系统的 Klue“third-party application programming integration”（第三方应用程序集成）。"
+      },
+      "k8_1"
+     ]
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Item 1C before the incident",
+    "zh": "事发前的 Item 1C"
+   },
+   "rows": [
+    [
+     {
+      "en": "Security lead",
+      "zh": "安全负责人"
+     },
+     "CISO"
+    ],
+    [
+     {
+      "en": "Reports to",
+      "zh": "汇报对象"
+     },
+     {
+      "en": "the legal function",
+      "zh": "法务部门"
+     }
+    ],
+    [
+     {
+      "en": "Words",
+      "zh": "词数"
+     },
+     "558"
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "src": "k240521",
+   "label": {
+    "en": "10-K FY2024",
+    "zh": "10-K 2024 财年"
+   }
+  },
+  {
+   "src": "k250522",
+   "label": {
+    "en": "10-K FY2025",
+    "zh": "10-K 2025 财年"
+   }
+  },
+  {
+   "src": "k260522",
+   "label": {
+    "en": "10-K FY2026",
+    "zh": "10-K 2026 财年"
+   }
+  },
+  {
+   "src": "k8_1",
+   "label": {
+    "en": "8-K · 23 Jun 2026",
+    "zh": "8-K · 2026年6月23日"
+   }
+  },
+  {
+   "src": "q260805",
+   "label": {
+    "en": "10-Q Q2 2026",
+    "zh": "10-Q 2026 年 Q2"
+   }
+  },
+  {
+   "src": "q261105",
+   "label": {
+    "en": "10-Q Q3 2026",
+    "zh": "10-Q 2026 年 Q3"
+   }
+  },
+  {
+   "src": "e_q1",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q1 fiscal 2027 results) · 4 Aug 2026",
+    "zh": "8-K 附件 99.1（2027 财年一季度业绩）· 2026年8月4日"
+   }
+  },
+  {
+   "src": "e_q2",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q2 fiscal 2027 results) · 4 Nov 2026",
+    "zh": "8-K 附件 99.1（2027 财年二季度业绩）· 2026年11月4日"
+   }
+  }
+ ],
+ "price": {
+  "win": [
+   "2026-05-08",
+   "2026-12-08"
+  ],
+  "base": "2026-06-23",
+  "peers": [
+   "SPY",
+   "XLK"
+  ],
+  "nodes": [
+   {
+    "d": "2026-06-23",
+    "kind": "sec",
+    "src": "k8_1",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Item 1.05 8-K (after the close)",
+     "zh": "Item 1.05 8-K（收盘后提交）"
+    },
+    "note": {
+     "en": "Filed after the close, ten days after notice: data taken from Salesforce through the Klue integration; reportable because of the information, not expected to be material. EGHT +3.6% on 24 June (XLK −0.6%).",
+     "zh": "收盘后提交，距接到通知十天：数据经 Klue 集成从 Salesforce 被窃取；因信息性质而申报，预计不会产生重大影响。6月24日 EGHT 上涨 3.6%（XLK −0.6%）。"
+    }
+   },
+   {
+    "d": "2026-08-04",
+    "kind": "earn",
+    "src": "e_q1",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q1 fiscal 2027 results (after the close)",
+     "zh": "2027 财年一季度业绩（收盘后）"
+    },
+    "note": {
+     "en": "Released after the close; neither the release nor the 10-Q mentions the incident. EGHT +3.1% on 5 August (XLK −0.5%).",
+     "zh": "收盘后发布；新闻稿和 10-Q 都没有提到事件。8月5日 EGHT 上涨 3.1%（XLK −0.5%）。"
+    }
+   },
+   {
+    "d": "2026-11-04",
+    "kind": "earn",
+    "src": "e_q2",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q2 fiscal 2027 results (after the close)",
+     "zh": "2027 财年二季度业绩（收盘后）"
+    },
+    "note": {
+     "en": "Released after the close. EGHT −0.4% on 5 November, a day when XLK fell 8.0%.",
+     "zh": "收盘后发布。11月5日 EGHT 下跌 0.4%，当天 XLK 下跌 8.0%。"
+    }
+   }
+  ]
+ },
+ "notes": {
+  "en": "Facts come from the linked filings and dated news reports. Share prices are descriptive context only: no abnormal returns or statistical tests. Filing times are EDGAR acceptance times.",
+  "zh": "事实来自所链接的申报文件和有日期的新闻报道。股价仅作描述性背景，不计算超额收益，不做统计检验。申报时间按 EDGAR 受理时间。"
+ },
+ "zoom": [
+  "2026-06-01",
+  "2026-08-14"
+ ]
+}

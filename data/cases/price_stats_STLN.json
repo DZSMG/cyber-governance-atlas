@@ -1,0 +1,179 @@
+{
+ "source": "Tiingo adjClose (cache)",
+ "peers": [
+  "SPY",
+  "XLV"
+ ],
+ "rows": [
+  {
+   "label": "Day after Q1 results (8 May)",
+   "from": "2026-05-07",
+   "to": "2026-05-08",
+   "STLN": -1.72,
+   "SPY": 0.83,
+   "STLN-SPY": -2.55,
+   "XLV": -0.85,
+   "STLN-XLV": -0.87
+  },
+  {
+   "label": "Notice from vendor's administrator (Wed 20 May)",
+   "from": "2026-05-19",
+   "to": "2026-05-20",
+   "STLN": 2.44,
+   "SPY": 1.02,
+   "STLN-SPY": 1.42,
+   "XLV": -0.13,
+   "STLN-XLV": 2.57
+  },
+  {
+   "label": "8-K day, filed after the close (Fri 22 May)",
+   "from": "2026-05-21",
+   "to": "2026-05-22",
+   "STLN": 2.68,
+   "SPY": 0.39,
+   "STLN-SPY": 2.29,
+   "XLV": 1.17,
+   "STLN-XLV": 1.51
+  },
+  {
+   "label": "First trading day after the 8-K (Tue 26 May)",
+   "from": "2026-05-22",
+   "to": "2026-05-26",
+   "STLN": 0.0,
+   "SPY": 0.66,
+   "STLN-SPY": -0.66,
+   "XLV": -0.92,
+   "STLN-XLV": 0.92
+  },
+  {
+   "label": "27 May",
+   "from": "2026-05-26",
+   "to": "2026-05-27",
+   "STLN": 0.44,
+   "SPY": -0.02,
+   "STLN-SPY": 0.46,
+   "XLV": 0.19,
+   "STLN-XLV": 0.25
+  },
+  {
+   "label": "Financing 8-K after the close (7 Jul) -> 8 Jul",
+   "from": "2026-07-07",
+   "to": "2026-07-08",
+   "STLN": -2.59,
+   "SPY": -0.31,
+   "STLN-SPY": -2.28,
+   "XLV": -1.3,
+   "STLN-XLV": -1.29
+  },
+  {
+   "label": "Rename to Starling, before the open (3 Aug)",
+   "from": "2026-07-31",
+   "to": "2026-08-03",
+   "STLN": 5.56,
+   "SPY": 1.42,
+   "STLN-SPY": 4.14,
+   "XLV": -0.19,
+   "STLN-XLV": 5.75
+  },
+  {
+   "label": "Day after Q2 results (7 Aug)",
+   "from": "2026-08-06",
+   "to": "2026-08-07",
+   "STLN": 28.46,
+   "SPY": 0.61,
+   "STLN-SPY": 27.85,
+   "XLV": 0.75,
+   "STLN-XLV": 27.71
+  },
+  {
+   "label": "Day after Q3 results (6 Nov)",
+   "from": "2026-11-05",
+   "to": "2026-11-06",
+   "STLN": -45.97,
+   "SPY": 0.31,
+   "STLN-SPY": -46.28,
+   "XLV": -0.06,
+   "STLN-XLV": -45.91
+  },
+  {
+   "label": "Two days: close 22 May -> close 27 May",
+   "from": "2026-05-22",
+   "to": "2026-05-27",
+   "STLN": 0.44,
+   "SPY": 0.65,
+   "STLN-SPY": -0.21,
+   "XLV": -0.73,
+   "STLN-XLV": 1.17
+  },
+  {
+   "label": "Whole window: close 22 May -> close 12 Nov",
+   "from": "2026-05-22",
+   "to": "2026-11-12",
+   "STLN": -18.3,
+   "SPY": 2.05,
+   "STLN-SPY": -20.35,
+   "XLV": 26.34,
+   "STLN-XLV": -44.64
+  },
+  {
+   "label": "Top daily move (2026-06-04)",
+   "from": "2026-06-03",
+   "to": "2026-06-04",
+   "STLN": 12.06,
+   "SPY": 0.38,
+   "STLN-SPY": 11.68,
+   "XLV": 3.07,
+   "STLN-XLV": 8.99
+  },
+  {
+   "label": "Top daily move (2026-07-15)",
+   "from": "2026-07-14",
+   "to": "2026-07-15",
+   "STLN": -9.87,
+   "SPY": 0.4,
+   "STLN-SPY": -10.27,
+   "XLV": 0.0,
+   "STLN-XLV": -9.87
+  },
+  {
+   "label": "Top daily move (2026-08-07)",
+   "from": "2026-08-06",
+   "to": "2026-08-07",
+   "STLN": 28.46,
+   "SPY": 0.61,
+   "STLN-SPY": 27.85,
+   "XLV": 0.75,
+   "STLN-XLV": 27.71
+  },
+  {
+   "label": "Top daily move (2026-11-06)",
+   "from": "2026-11-05",
+   "to": "2026-11-06",
+   "STLN": -45.97,
+   "SPY": 0.31,
+   "STLN-SPY": -46.28,
+   "XLV": -0.06,
+   "STLN-XLV": -45.91
+  },
+  {
+   "label": "Top daily move (2026-11-09)",
+   "from": "2026-11-06",
+   "to": "2026-11-09",
+   "STLN": 10.5,
+   "SPY": 2.37,
+   "STLN-SPY": 8.13,
+   "XLV": 1.91,
+   "STLN-XLV": 8.59
+  },
+  {
+   "label": "Top daily move (2026-11-12)",
+   "from": "2026-11-11",
+   "to": "2026-11-12",
+   "STLN": -10.71,
+   "SPY": -0.35,
+   "STLN-SPY": -10.36,
+   "XLV": -0.59,
+   "STLN-XLV": -10.12
+  }
+ ]
+}

@@ -1,1 +1,822 @@
-{"id":"NPK","ticker":"NPK","deep":false,"company":"NATIONAL PRESTO INDUSTRIES INC","cik":"0000080172","short":{"en":"National Presto Industries","zh":"National Presto Industries"},"sector":"Industrials","sp500":false,"day0":"2025-03-01","day0_is_filing":false,"filed":"2025-03-06","src":{"k8_1":"https://www.sec.gov/Archives/edgar/data/80172/000143774925006475/npk20250306_8k.htm","k240315":"https://www.sec.gov/Archives/edgar/data/80172/000143774924008099/npk20231231_10k.htm","k250314":"https://www.sec.gov/Archives/edgar/data/80172/000143774925007735/npk20241231_10k.htm","k260313":"https://www.sec.gov/Archives/edgar/data/80172/000143774926008214/npk20251231_10k.htm"},"eyebrow":{"en":"Case · Item 1.05 incident · Industrials","zh":"案例 · Item 1.05 事件 · 工业"},"h1":{"en":"National Presto: an outage, a possible material impact, and then silence","zh":"National Presto：系统中断、可能的重大影响，然后再无下文"},"dek":{"en":"A cyber incident took down systems used for shipping, manufacturing and back-office work. National Presto said the impact could be material, and its later reports never gave a conclusion.","zh":"一起网络事件导致发货、生产和后台系统停摆。National Presto 称影响可能是重大的，但之后的报告再也没有给出结论。"},"ex":{"timeline":{"title":{"en":"1 Item 1.05 filing and the reports that followed","zh":"1 份 Item 1.05 申报及其后的定期报告"}},"matrix":{"title":{"en":"Item 1C across 3 annual reports","zh":"3 份年报中的 Item 1C"}}},"timeline":[{"d":"2024-03-15","lane":1,"src":"k240315","label":{"en":"10-K FY2023","zh":"10-K 2023 财年"},"short":"10-K 2023","desc":{"en":"Last annual report before the incident (Item 1C)","zh":"事发前最后一份年报（Item 1C）"},"mat":false},{"d":"2025-03-06","lane":0,"src":"k8_1","label":"8-K","desc":{"en":"Item 1.05 8-K: outage; could have a material impact","zh":"Item 1.05 8-K：系统中断；可能产生重大影响"},"mat":true},{"d":"2025-03-14","lane":1,"src":"k250314","label":{"en":"10-K FY2024","zh":"10-K 2024 财年"},"short":"10-K 2024","desc":{"en":"10-K FY2024 mentions the outage","zh":"2024 财年 10-K 提及此次中断"},"mat":false},{"d":"2026-03-13","lane":1,"src":"k260313","label":{"en":"10-K FY2025","zh":"10-K 2025 财年"},"short":"10-K 2025","desc":{"en":"10-K FY2025: Item 1C describes the incident","zh":"2025 财年 10-K：Item 1C 描述此次事件"},"mat":false}],"materiality":[{"from":"2025-03-06","to":"2025-03-14","text":{"en":"Could be material; never resolved","zh":"可能重大；始终未下结论"}}],"item1c":{"years":[{"fy":"2023","filed":"2024-03-15","words":340,"src":"k240315"},{"fy":"2024","filed":"2025-03-14","words":452,"src":"k250314"},{"fy":"2025","filed":"2026-03-13","words":474,"src":"k260313"}],"rows":[{"k":"m_lead","v":["v_unspec","v_unspec","v_unspec"],"how":"rule"},{"k":"m_rep","v":["v_unspec","v_unspec","v_unspec"],"how":"rule"},{"k":"m_ciso","v":[false,false,false],"how":"rule"},{"k":"m_comm","v":[false,false,false],"how":"rule"},{"k":"m_q","v":[false,false,false],"how":"rule"},{"k":"m_nist","v":[false,false,false],"how":"rule"},{"k":"m_assess","v":[true,false,false],"how":"rule"},{"k":"m_pen","v":[true,true,true],"how":"rule"},{"k":"m_table","v":[false,false,false],"how":"rule"},{"k":"m_irp","v":[false,false,false],"how":"rule"},{"k":"m_vendor","v":[false,false,false],"how":"rule"},{"k":"m_train","v":[false,true,true],"how":"rule"},{"k":"m_ins","v":[false,false,false],"how":"rule"},{"k":"m_prior","v":[false,true,true],"how":"rule"},{"k":"m_nomat","v":[false,false,false],"how":"rule"}],"empty":{"en":"No Item 1C in the data for this company.","zh":"数据中没有该公司的 Item 1C。"}},"story":[{"ex":"timeline","k":{"en":"Background","zh":"背景"},"h":{"en":"A small industrial company with a short Item 1C","zh":"Item 1C 篇幅很短的小型工业公司"},"ps":[{"en":"National Presto Industries is in the Industrials sector. Its last annual report before the incident, the 10-K filed on 15 Mar 2024, gave Item 1C 340 words; the security lead it named was not stated. <a data-src=\"k240315\"></a>","zh":"National Presto Industries 属于工业行业。事发前最后一份年报（2024年3月15日 提交的 10-K）的 Item 1C 共 340 词，指明的安全负责人为未说明。<a data-src=\"k240315\"></a>"}]},{"ex":"timeline","k":{"en":"What happened","zh":"经过"},"h":{"en":"Shipping, manufacturing and back office disrupted","zh":"发货、生产和后台受影响"},"ps":[{"en":"On 1 March 2025 National Presto had a system outage caused by a cybersecurity incident. Shipping and receiving, some manufacturing processes and back-office functions were affected while systems were restored; temporary measures kept critical functions going. <a data-src='k8_1'></a>","zh":"2025 年 3 月 1 日，National Presto 因网络安全事件出现系统中断。恢复系统期间，收发货、部分生产流程和后台职能受到影响，公司采取临时措施维持关键职能。<a data-src='k8_1'></a>"},{"en":"The forensic investigation had found no conclusive evidence at the time of the 8-K. The company notified law enforcement and said it would notify regulators and consumer protection agencies as required. <a data-src='k8_1'></a>","zh":"提交 8-K 时，取证调查尚未发现确凿证据。公司已通知执法部门，并表示将按规定通知监管机构和消费者保护机构。<a data-src='k8_1'></a>"}]},{"ex":"timeline","focus":"mat","k":{"en":"Materiality wording","zh":"重大性措辞"},"h":{"en":"“Could have the potential” to be material","zh":"“可能有潜在的”重大影响"},"ps":[{"en":"The 8-K said the full scope was not yet known and that the incident could have the potential to have a material impact on financial condition and results. No amendment followed. The pipeline coded the filing as “no statement”.","zh":"8-K 称全部影响范围尚不清楚，事件可能对财务状况和经营成果产生重大影响。此后没有修订。流水线把这份申报编码为“无表述”。"}],"quotes":[{"src":"k8_1","text":"While the full scope of the impact is not yet known, the incident could have the potential to have a material impact on the Registrant’s financial condition and results of operations.","gl":{"en":"A possible material impact, never resolved in a later filing.","zh":"可能产生重大影响，后续申报从未给出结论。"},"cite":{"en":"8-K · 6 Mar 2025","zh":"8-K · 2025年3月6日"}}],"after":[]},{"ex":"timeline","k":{"en":"Outcome","zh":"结果"},"h":{"en":"No amendment, no cost figure","zh":"没有修订，也没有成本数字"},"ps":[{"en":"The 10-K for 2024, filed eight days later, mentions the outage. The 10-K for 2025 describes it in Item 1C as a temporary disruption during which critical functions were maintained. No 8-K/A and no cost figure were found in the filings gathered. <a data-src='k250314'></a> <a data-src='k260313'></a>","zh":"八天后提交的 2024 财年 10-K 提到了此次中断。2025 财年 10-K 在 Item 1C 中将其描述为暂时性中断，期间关键职能得以维持。在收集到的申报中没有找到 8-K/A，也没有成本数字。<a data-src='k250314'></a> <a data-src='k260313'></a>"}]},{"ex":"matrix","k":{"en":"Item 1C before and after","zh":"事发前后的 Item 1C"},"h":{"en":"What the annual report said about governance","zh":"年报里的治理表述"},"ps":[{"en":"Between the 10-K filed on 15 Mar 2024 and the one filed on 13 Mar 2026, Item 1C went from 340 to 474 words. The rule coding finds new mentions of employee training and a past incident. It no longer finds outside assessors. The later Item 1C mentions a past incident.","zh":"从 2024年3月15日 提交的 10-K 到 2026年3月13日 提交的 10-K，Item 1C 从 340 词变为 474 词。规则编码显示新增提及：员工培训、过往事件。不再检出：外部评估机构。后一份 Item 1C 提到了过往事件。"}]}],"rail":[{"h":{"en":"Company","zh":"公司"},"rows":[[{"en":"Ticker","zh":"代码"},"NPK"],[{"en":"Name","zh":"名称"},{"en":"National Presto Industries","zh":"National Presto Industries"}],["CIK","0000080172"],[{"en":"Sector","zh":"行业"},{"en":"Industrials","zh":"工业"}],[{"en":"S&amp;P 500","zh":"标普 500"},{"en":"No","zh":"否"}]]},{"h":{"en":"Incident","zh":"事件"},"rows":[[{"en":"Outage","zh":"系统中断"},{"en":"1 Mar 2025","zh":"2025年3月1日"}],[{"en":"First 8-K","zh":"首份 8-K"},{"en":"6 Mar 2025","zh":"2025年3月6日"}],[{"en":"Days to 8-K","zh":"提交用时（天）"},"5"],[{"en":"8-K/A filed","zh":"8-K/A 份数"},"0"],[{"en":"Materiality (hand-coded)","zh":"重大性（人工编码）"},{"en":"not yet determined","zh":"尚未确定"}],[{"en":"Financial effect","zh":"财务影响"},{"en":"not yet determined","zh":"尚未确定"}],[{"en":"Automatic code","zh":"自动编码"},{"en":"no statement","zh":"无表述"}],[{"en":"Flags","zh":"标记"},{"en":"operations disrupted","zh":"运营中断"}]]},{"h":{"en":"Item 1C before the incident","zh":"事发前的 Item 1C"},"rows":[[{"en":"Security lead","zh":"安全负责人"},{"en":"not stated","zh":"未说明"}],[{"en":"Reports to","zh":"汇报对象"},{"en":"not stated","zh":"未说明"}],[{"en":"Words","zh":"词数"},"340"]]}],"sources":[{"src":"k240315","label":{"en":"10-K FY2023","zh":"10-K 2023 财年"}},{"src":"k8_1","label":{"en":"8-K · 6 Mar 2025","zh":"8-K · 2025年3月6日"}},{"src":"k250314","label":{"en":"10-K FY2024","zh":"10-K 2024 财年"}},{"src":"k260313","label":{"en":"10-K FY2025","zh":"10-K 2025 财年"}}]}
+{
+ "id": "NPK",
+ "ticker": "NPK",
+ "deep": true,
+ "company": "NATIONAL PRESTO INDUSTRIES INC",
+ "cik": "0000080172",
+ "short": {
+  "en": "National Presto Industries",
+  "zh": "National Presto Industries"
+ },
+ "sector": "Industrials",
+ "sp500": false,
+ "day0": "2025-03-01",
+ "day0_is_filing": false,
+ "filed": "2025-03-06",
+ "src": {
+  "k8_1": "https://www.sec.gov/Archives/edgar/data/80172/000143774925006475/npk20250306_8k.htm",
+  "k240315": "https://www.sec.gov/Archives/edgar/data/80172/000143774924008099/npk20231231_10k.htm",
+  "k250314": "https://www.sec.gov/Archives/edgar/data/80172/000143774925007735/npk20241231_10k.htm",
+  "k260313": "https://www.sec.gov/Archives/edgar/data/80172/000143774926008214/npk20251231_10k.htm",
+  "e_q1": "https://www.sec.gov/Archives/edgar/data/80172/000143774925015084/ex_811060.htm"
+ },
+ "eyebrow": {
+  "en": "Case · Item 1.05 incident · Industrials",
+  "zh": "案例 · Item 1.05 事件 · 工业"
+ },
+ "h1": {
+  "en": "National Presto: an outage, a possible material impact, and then silence",
+  "zh": "National Presto：系统中断、可能的重大影响，然后再无下文"
+ },
+ "dek": {
+  "en": "A cyber incident took down systems used for shipping, manufacturing and back-office work. National Presto said the impact could be material, and its later reports never gave a conclusion.",
+  "zh": "一起网络事件导致发货、生产和后台系统停摆。National Presto 称影响可能是重大的，但之后的报告再也没有给出结论。"
+ },
+ "ex": {
+  "timeline": {
+   "title": {
+    "en": "An 8-K five days after the outage said the incident could be material; no update followed until the next annual report, a year later, said no material impact was found",
+    "zh": "停机五天后的 8-K 称事件可能重大；此后没有更新，直到一年后的年报才说未发现重大影响"
+   },
+   "src": {
+    "en": "Source: SEC EDGAR, National Presto 8-K (Item 1.05) of 6 Mar 2025, 10-K filings for 2023, 2024 and 2025, and 10-Q filings for 2025. No 8-K/A was filed. The left panel zooms into mid-Feb – late May 2025.",
+    "zh": "来源：SEC EDGAR，National Presto 2025年3月6日 8-K（Item 1.05）、2023、2024、2025 年 10-K 及 2025 年 10-Q。没有提交 8-K/A。左侧面板放大显示 2025年2月中旬至5月下旬。"
+   }
+  },
+  "matrix": {
+   "title": {
+    "en": "A short Item 1C (340 words) that names no security lead; the 2025 version records the incident and its outcome",
+    "zh": "简短的 Item 1C（340 词），没有点名安全负责人；2025 年版本记录了事件及其结果"
+   },
+   "src": {
+    "en": "Source: Item 1C of the 10-K for 2023, 2024 (filed eight days after the 8-K) and 2025. Rows are rule-coded by this project’s pipeline; the incident sentences were read by hand (see the text).",
+    "zh": "来源：2023、2024（8-K 后八天提交）、2025 年 10-K 的 Item 1C。各行由本项目的规则编码得出；涉及事件的句子为人工阅读原文（见正文）。"
+   }
+  },
+  "price": {
+   "title": {
+    "en": "NPK fell 6.0% over the two days around the after-hours 8-K while XLI rose 0.3%; it recovered with the market over the window",
+    "zh": "收盘后 8-K 前后两天 NPK 下跌 6.0%，XLI 上涨 0.3%；之后随大盘回升"
+   },
+   "src": {
+    "en": "Prices: Tiingo, daily adjusted close, rebased to 100 at the close on 6 Mar 2025 (the 8-K was filed after that close); SPY = S&amp;P 500 ETF, XLI = industrials ETF. Window: 30 trading days before to 120 after. Events: SEC EDGAR; each marker links to its source. Descriptive only; no abnormal returns.",
+    "zh": "股价：Tiingo 日调整收盘价，以 2025年3月6日收盘为 100（8-K 在当日收盘后提交）；SPY 为标普 500 ETF，XLI 为工业 ETF。窗口：前 30 至后 120 个交易日。事件：SEC EDGAR；每个标记都链接到出处。仅作描述，不计算超额收益。"
+   }
+  }
+ },
+ "timeline": [
+  {
+   "d": "2024-03-15",
+   "lane": 1,
+   "src": "k240315",
+   "label": {
+    "en": "10-K FY2023",
+    "zh": "10-K 2023 财年"
+   },
+   "short": "10-K 2023",
+   "desc": {
+    "en": "Last annual report before the incident (Item 1C)",
+    "zh": "事发前最后一份年报（Item 1C）"
+   },
+   "mat": false
+  },
+  {
+   "d": "2025-03-06",
+   "lane": 0,
+   "src": "k8_1",
+   "label": "8-K",
+   "desc": {
+    "en": "Item 1.05 8-K: outage; could have a material impact",
+    "zh": "Item 1.05 8-K：系统中断；可能产生重大影响"
+   },
+   "mat": true
+  },
+  {
+   "d": "2025-03-14",
+   "lane": 1,
+   "src": "k250314",
+   "label": {
+    "en": "10-K FY2024",
+    "zh": "10-K 2024 财年"
+   },
+   "short": "10-K 2024",
+   "desc": {
+    "en": "10-K FY2024 mentions the outage",
+    "zh": "2024 财年 10-K 提及此次中断"
+   },
+   "mat": false
+  },
+  {
+   "d": "2026-03-13",
+   "lane": 1,
+   "src": "k260313",
+   "label": {
+    "en": "10-K FY2025",
+    "zh": "10-K 2025 财年"
+   },
+   "short": "10-K 2025",
+   "desc": {
+    "en": "10-K FY2025: Item 1C describes the incident",
+    "zh": "2025 财年 10-K：Item 1C 描述此次事件"
+   },
+   "mat": false
+  }
+ ],
+ "materiality": [
+  {
+   "from": "2025-03-06",
+   "to": "2026-03-13",
+   "text": {
+    "en": "Could be material; no update for a year",
+    "zh": "可能重大；一年内没有更新"
+   }
+  },
+  {
+   "from": "2026-03-13",
+   "to": "2026-03-27",
+   "text": {
+    "en": "Investigation found no material impact (10-K 2025)",
+    "zh": "调查未发现重大影响（2025 年 10-K）"
+   }
+  }
+ ],
+ "item1c": {
+  "years": [
+   {
+    "fy": "2023",
+    "filed": "2024-03-15",
+    "words": 340,
+    "src": "k240315"
+   },
+   {
+    "fy": "2024",
+    "filed": "2025-03-14",
+    "words": 452,
+    "src": "k250314"
+   },
+   {
+    "fy": "2025",
+    "filed": "2026-03-13",
+    "words": 474,
+    "src": "k260313"
+   }
+  ],
+  "rows": [
+   {
+    "k": "m_lead",
+    "v": [
+     "v_unspec",
+     "v_unspec",
+     "v_unspec"
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_rep",
+    "v": [
+     "v_unspec",
+     "v_unspec",
+     "v_unspec"
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_ciso",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_comm",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_q",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_nist",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_assess",
+    "v": [
+     true,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_pen",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_table",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_irp",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_vendor",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_train",
+    "v": [
+     false,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_ins",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_prior",
+    "v": [
+     false,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_nomat",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   }
+  ],
+  "empty": {
+   "en": "No Item 1C in the data for this company.",
+   "zh": "数据中没有该公司的 Item 1C。"
+  }
+ },
+ "story": [
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "Background",
+    "zh": "背景"
+   },
+   "h": {
+    "en": "A small industrial company with a short Item 1C",
+    "zh": "Item 1C 篇幅很短的小型工业公司"
+   },
+   "ps": [
+    {
+     "en": "National Presto Industries is in the Industrials sector. Its last annual report before the incident, the 10-K filed on 15 Mar 2024, gave Item 1C 340 words; the security lead it named was not stated. <a data-src=\"k240315\"></a>",
+     "zh": "National Presto Industries 属于工业行业。事发前最后一份年报（2024年3月15日 提交的 10-K）的 Item 1C 共 340 词，指明的安全负责人为未说明。<a data-src=\"k240315\"></a>"
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "What happened",
+    "zh": "经过"
+   },
+   "h": {
+    "en": "Shipping, manufacturing and back office disrupted",
+    "zh": "发货、生产和后台受影响"
+   },
+   "ps": [
+    {
+     "en": "On 1 March 2025 National Presto had a system outage caused by a cybersecurity incident. Shipping and receiving, some manufacturing processes and back-office functions were affected while systems were restored; temporary measures kept critical functions going. <a data-src='k8_1'></a>",
+     "zh": "2025 年 3 月 1 日，National Presto 因网络安全事件出现系统中断。恢复系统期间，收发货、部分生产流程和后台职能受到影响，公司采取临时措施维持关键职能。<a data-src='k8_1'></a>"
+    },
+    {
+     "en": "The forensic investigation had found no conclusive evidence at the time of the 8-K. The company notified law enforcement and said it would notify regulators and consumer protection agencies as required. <a data-src='k8_1'></a>",
+     "zh": "提交 8-K 时，取证调查尚未发现确凿证据。公司已通知执法部门，并表示将按规定通知监管机构和消费者保护机构。<a data-src='k8_1'></a>"
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "focus": "mat",
+   "k": {
+    "en": "Materiality wording",
+    "zh": "重大性措辞"
+   },
+   "h": {
+    "en": "“Could have the potential” to be material",
+    "zh": "“可能有潜在的”重大影响"
+   },
+   "ps": [
+    {
+     "en": "The 8-K said the full scope was not yet known and that the incident could have the potential to have a material impact on financial condition and results. No amendment followed. The pipeline coded the filing as “no statement”.",
+     "zh": "8-K 称全部影响范围尚不清楚，事件可能对财务状况和经营成果产生重大影响。此后没有修订。流水线把这份申报编码为“无表述”。"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "k8_1",
+     "text": "While the full scope of the impact is not yet known, the incident could have the potential to have a material impact on the Registrant’s financial condition and results of operations.",
+     "gl": {
+      "en": "A possible material impact, never resolved in a later filing.",
+      "zh": "可能产生重大影响，后续申报从未给出结论。"
+     },
+     "cite": {
+      "en": "8-K · 6 Mar 2025",
+      "zh": "8-K · 2025年3月6日"
+     }
+    }
+   ],
+   "after": []
+  },
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "Outcome",
+    "zh": "结果"
+   },
+   "h": {
+    "en": "No amendment, no cost figure",
+    "zh": "没有修订，也没有成本数字"
+   },
+   "ps": [
+    {
+     "en": "The 10-K for 2024, filed eight days later, mentions the outage. The 10-K for 2025 describes it in Item 1C as a temporary disruption during which critical functions were maintained. No 8-K/A and no cost figure were found in the filings gathered. <a data-src='k250314'></a> <a data-src='k260313'></a>",
+     "zh": "八天后提交的 2024 财年 10-K 提到了此次中断。2025 财年 10-K 在 Item 1C 中将其描述为暂时性中断，期间关键职能得以维持。在收集到的申报中没有找到 8-K/A，也没有成本数字。<a data-src='k250314'></a> <a data-src='k260313'></a>"
+    },
+    {
+     "en": "No filing gives a cost for the incident, so there is no cost chart. The 2025 10-Q filings and results releases do not mention it. The 10-K for 2025, filed on 13 March 2026, says the forensic investigation found no material impact on financial condition or results. A ransomware group’s claim reported in the trade press appears in no filing and is not used.",
+     "zh": "没有任何申报给出事件成本，因此不做成本图。2025 年的 10-Q 和业绩新闻稿都没有提到事件。2026年3月13日 提交的 2025 年 10-K 称，取证调查未发现对财务状况或经营成果的重大影响。行业媒体报道的勒索软件组织认领没有出现在任何申报中，不予采用。"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "k8_1",
+     "text": "The incident has temporarily impacted the Registrant’s operations, including shipping and receiving, some manufacturing processes, and various other back office functions, much of which are in the process of being restored.",
+     "gl": {
+      "en": "",
+      "zh": "该事件暂时影响了公司的运营，包括发货和收货、部分生产流程以及其他各类后台职能，其中大部分正在恢复中。"
+     },
+     "cite": {
+      "en": "8-K (Item 1.05) · 6 Mar 2025",
+      "zh": "8-K（Item 1.05）· 2025年3月6日"
+     }
+    },
+    {
+     "src": "k260313",
+     "text": "The Company conducted a forensic investigation and analysis to assess the potential impact and found that there were no material impacts on the Company's financial condition and results of operations.",
+     "gl": {
+      "en": "",
+      "zh": "公司进行了取证调查和分析以评估潜在影响，发现对公司财务状况和经营成果没有重大影响。"
+     },
+     "cite": {
+      "en": "10-K 2025 · Item 1C",
+      "zh": "10-K 2025 年 · Item 1C"
+     }
+    }
+   ]
+  },
+  {
+   "ex": "price",
+   "nodes": true,
+   "k": {
+    "en": "Share price",
+    "zh": "股价"
+   },
+   "h": {
+    "en": "A fall after the filing, then no gap",
+    "zh": "申报后下跌，之后差距消失"
+   },
+   "ps": [
+    {
+     "en": "National Presto’s systems went down on Saturday 1 March 2025; the 8-K came after the close on 6 March. From the close before the outage to the filing day NPK lost 8.2%, against −2.7% for the industrials ETF, and it fell 3.8% the day after the filing while XLI rose 1.2%. Over the two days around the filing NPK lost 6.0% against +0.3% for XLI. <a data-src='k8_1'></a>",
+     "zh": "National Presto 的系统于 2025年3月1日（周六）停机；8-K 于 3月6日 收盘后提交。从停机前收盘到申报当天，NPK 下跌 8.2%，工业 ETF 下跌 2.7%；申报次日 NPK 再跌 3.8%，XLI 上涨 1.2%。申报前后两天 NPK 下跌 6.0%，XLI 上涨 0.3%。 <a data-src='k8_1'></a>"
+    },
+    {
+     "en": "No later 8-K or 10-Q mentioned the incident, and the 10-K for 2025, filed a year later, said the investigation found no material impact. From the close on 6 March to 27 August 2025 NPK gained 16.0%, in line with XLI (+16.1%; SPY +13.6%). The largest later moves (+7.9% on 9 June, −7.9% on 28 July) came on days with no NPK filing. <a data-src='e_q1'></a> <a data-src='k260313'></a>",
+     "zh": "之后的 8-K 和 10-Q 都没有再提到事件，一年后提交的 2025 年 10-K 称调查未发现重大影响。从 3月6日收盘到 2025年8月27日，NPK 上涨 16.0%，与 XLI（+16.1%）持平（SPY +13.6%）。之后最大的波动（6月9日 +7.9%，7月28日 −7.9%）当天 NPK 都没有申报。 <a data-src='e_q1'></a> <a data-src='k260313'></a>"
+    },
+    {
+     "en": "All moves are computed from daily adjusted closes (Tiingo). No bylined Reuters, AP, WSJ, Bloomberg, CNBC or S&amp;P Global report of the filing was found; the reports found online come from security trade sites, so the chart has no press markers and no press figure to compare with.",
+     "zh": "所有涨跌幅均按 Tiingo 的日调整收盘价计算。没有找到路透社、美联社、华尔街日报、彭博社、CNBC 或标普全球对这份申报的署名报道；网上能找到的报道都来自安全行业网站，因此图中没有媒体标记，也没有可对照的媒体数字。"
+    },
+    {
+     "en": "Dated events in Exhibit C2 (numbers match the chart):",
+     "zh": "图表 C2 中的事件（编号与图中一致）："
+    }
+   ]
+  },
+  {
+   "ex": "matrix",
+   "k": {
+    "en": "Item 1C before and after",
+    "zh": "事发前后的 Item 1C"
+   },
+   "h": {
+    "en": "What the annual report said about governance",
+    "zh": "年报里的治理表述"
+   },
+   "ps": [
+    {
+     "en": "The Item 1C in force before the incident is 340 words and names no security lead. The 2024 10-K, filed eight days after the 8-K, repeats the 8-K’s outage description and says the incident could be material. The 2025 version, filed a year later, says the Board oversees cyber risk, each business segment runs its own programme, the disruption was temporary and the investigation found no material impact.",
+     "zh": "事件前生效的 Item 1C 只有 340 词，没有点名安全负责人。8-K 后八天提交的 2024 年 10-K 重复了 8-K 对停机的描述，并称事件可能重大。一年后提交的 2025 年版本称，董事会监督网络风险，各业务分部自行运行安全项目，中断是暂时的，调查未发现重大影响。"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "k250314",
+     "text": "While the full scope of the impact is not yet known, the incident could have the potential to have a material impact on the Company’s financial condition and results of operations.",
+     "gl": {
+      "en": "",
+      "zh": "虽然影响的全部范围尚不清楚，但该事件有可能对公司的财务状况和经营成果产生重大影响。"
+     },
+     "cite": {
+      "en": "10-K 2024 · 14 Mar 2025",
+      "zh": "10-K 2024 年 · 2025年3月14日"
+     }
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "focus": "mat",
+   "k": {
+    "en": "Observations",
+    "zh": "观察"
+   },
+   "h": {
+    "en": "What the filings show, without a verdict",
+    "zh": "申报文件呈现了什么（不作评判）"
+   },
+   "list": [
+    {
+     "en": "<strong>Timing.</strong> The outage began on Saturday 1 March 2025; the 8-K came five days later, after the close on 6 March. No amendment followed.",
+     "zh": "<strong>节奏。</strong>停机始于 2025年3月1日（周六）；五天后、3月6日 收盘后提交 8-K。之后没有修订。"
+    },
+    {
+     "en": "<strong>Wording.</strong> “Could have the potential to have a material impact” is the loosest materiality wording in the sample. It was not updated until the 10-K for 2025, a year later, said no material impact was found.",
+     "zh": "<strong>措辞。</strong>“有可能产生重大影响”是样本中最宽松的重大性措辞。直到一年后的 2025 年 10-K 才更新，称未发现重大影响。"
+    },
+    {
+     "en": "<strong>Silence.</strong> None of the three 2025 10-Q filings or results releases mentions the incident, so for a year the last word in the filings was “could be material”.",
+     "zh": "<strong>沉默期。</strong>2025 年三份 10-Q 和各季业绩新闻稿都没有提到事件，因此整整一年里申报中的最后说法是“可能重大”。"
+    },
+    {
+     "en": "<strong>Flags.</strong> Operations disrupted is the only flag, as in the 8-K. The trade press reported a ransomware group’s claim, but no filing uses the word, so the ransomware flag stays off.",
+     "zh": "<strong>标记。</strong>唯一的标记是运营中断，与 8-K 一致。行业媒体报道过勒索软件组织认领，但申报中没有这个词，因此勒索软件标记保持为否。"
+    },
+    {
+     "en": "<strong>Share price.</strong> NPK lost 8.2% between the outage and the filing and 3.8% the day after it, while XLI rose; by late August it had caught up with the ETF.",
+     "zh": "<strong>股价。</strong>从停机到申报 NPK 下跌 8.2%，申报次日再跌 3.8%，同期 XLI 上涨；到 8 月下旬已追平 ETF。"
+    }
+   ]
+  }
+ ],
+ "rail": [
+  {
+   "h": {
+    "en": "Company",
+    "zh": "公司"
+   },
+   "rows": [
+    [
+     {
+      "en": "Ticker",
+      "zh": "代码"
+     },
+     "NPK"
+    ],
+    [
+     {
+      "en": "Name",
+      "zh": "名称"
+     },
+     {
+      "en": "National Presto Industries",
+      "zh": "National Presto Industries"
+     }
+    ],
+    [
+     "CIK",
+     "0000080172"
+    ],
+    [
+     {
+      "en": "Sector",
+      "zh": "行业"
+     },
+     {
+      "en": "Industrials",
+      "zh": "工业"
+     }
+    ],
+    [
+     {
+      "en": "S&amp;P 500",
+      "zh": "标普 500"
+     },
+     {
+      "en": "No",
+      "zh": "否"
+     }
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Incident",
+    "zh": "事件"
+   },
+   "rows": [
+    [
+     {
+      "en": "Outage",
+      "zh": "系统中断"
+     },
+     {
+      "en": "1 Mar 2025",
+      "zh": "2025年3月1日"
+     }
+    ],
+    [
+     {
+      "en": "First 8-K",
+      "zh": "首份 8-K"
+     },
+     {
+      "en": "6 Mar 2025",
+      "zh": "2025年3月6日"
+     }
+    ],
+    [
+     {
+      "en": "Days to 8-K",
+      "zh": "提交用时（天）"
+     },
+     "5"
+    ],
+    [
+     {
+      "en": "8-K/A filed",
+      "zh": "8-K/A 份数"
+     },
+     "0"
+    ],
+    [
+     {
+      "en": "Materiality (hand-coded)",
+      "zh": "重大性（人工编码）"
+     },
+     {
+      "en": "not yet determined",
+      "zh": "尚未确定"
+     }
+    ],
+    [
+     {
+      "en": "Financial effect",
+      "zh": "财务影响"
+     },
+     {
+      "en": "not yet determined",
+      "zh": "尚未确定"
+     }
+    ],
+    [
+     {
+      "en": "Automatic code",
+      "zh": "自动编码"
+     },
+     {
+      "en": "no statement",
+      "zh": "无表述"
+     }
+    ],
+    [
+     {
+      "en": "Flags",
+      "zh": "标记"
+     },
+     {
+      "en": "operations disrupted",
+      "zh": "运营中断"
+     }
+    ],
+    [
+     {
+      "en": "SEC letters on the incident",
+      "zh": "SEC 就事件来函"
+     },
+     {
+      "en": "None public on EDGAR (checked 9 Dec 2026)",
+      "zh": "EDGAR 上没有公开函件（2026年12月9日 查询）"
+     }
+    ],
+    [
+     {
+      "en": "Ransomware",
+      "zh": "勒索软件"
+     },
+     {
+      "en": "No*",
+      "zh": "否*"
+     }
+    ],
+    [
+     {
+      "en": "* Note",
+      "zh": "* 注"
+     },
+     [
+      {
+       "en": "The flag is off; no National Presto filing uses the word “ransomware”. A ransomware group’s claim was reported in the security trade press only.",
+       "zh": "该标记为否；National Presto 的申报中没有出现“勒索软件”一词。勒索软件组织的认领只见于安全行业媒体的报道。"
+      },
+      "k8_1"
+     ]
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Item 1C before the incident",
+    "zh": "事发前的 Item 1C"
+   },
+   "rows": [
+    [
+     {
+      "en": "Security lead",
+      "zh": "安全负责人"
+     },
+     {
+      "en": "not stated",
+      "zh": "未说明"
+     }
+    ],
+    [
+     {
+      "en": "Reports to",
+      "zh": "汇报对象"
+     },
+     {
+      "en": "not stated",
+      "zh": "未说明"
+     }
+    ],
+    [
+     {
+      "en": "Words",
+      "zh": "词数"
+     },
+     "340"
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "src": "k240315",
+   "label": {
+    "en": "10-K FY2023",
+    "zh": "10-K 2023 财年"
+   }
+  },
+  {
+   "src": "k8_1",
+   "label": {
+    "en": "8-K · 6 Mar 2025",
+    "zh": "8-K · 2025年3月6日"
+   }
+  },
+  {
+   "src": "k250314",
+   "label": {
+    "en": "10-K FY2024",
+    "zh": "10-K 2024 财年"
+   }
+  },
+  {
+   "src": "k260313",
+   "label": {
+    "en": "10-K FY2025",
+    "zh": "10-K 2025 财年"
+   }
+  },
+  {
+   "src": "e_q1",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q1 2025 results) · 7 May 2025",
+    "zh": "8-K 附件 99.1（2025 年一季度业绩）· 2025年5月7日"
+   }
+  }
+ ],
+ "price": {
+  "win": [
+   "2025-01-22",
+   "2025-08-27"
+  ],
+  "base": "2025-03-06",
+  "peers": [
+   "SPY",
+   "XLI"
+  ],
+  "nodes": [
+   {
+    "d": "2025-03-06",
+    "kind": "sec",
+    "src": "k8_1",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Item 1.05 8-K (after the close)",
+     "zh": "Item 1.05 8-K（收盘后提交）"
+    },
+    "note": {
+     "en": "Filed after the close, five days after the outage: shipping, receiving and some manufacturing hit; the incident could have a material impact. NPK −3.8% on 7 March (XLI +1.2%).",
+     "zh": "收盘后提交，距停机五天：发货、收货和部分生产受影响；事件可能产生重大影响。3月7日 NPK 下跌 3.8%（XLI +1.2%）。"
+    }
+   },
+   {
+    "d": "2025-03-14",
+    "kind": "sec",
+    "src": "k250314",
+    "by": "SEC 10-K",
+    "label": {
+     "en": "10-K for 2024 (after the close)",
+     "zh": "2024 年 10-K（收盘后）"
+    },
+    "note": {
+     "en": "Repeats that the incident could have a material impact and that the forensic investigation continues. NPK −0.3% on 17 March (XLI +1.4%).",
+     "zh": "重申事件可能产生重大影响，取证调查仍在进行。3月17日 NPK 下跌 0.3%（XLI +1.4%）。"
+    }
+   },
+   {
+    "d": "2025-05-07",
+    "kind": "earn",
+    "src": "e_q1",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q1 2025 results (during trading)",
+     "zh": "2025 年一季度业绩（交易时段内）"
+    },
+    "note": {
+     "en": "Released at about 3 p.m. New York time: sales up 35%; the release and the 10-Q do not mention the incident. NPK −0.2% that day and +2.4% on 8 May (XLI +1.4%).",
+     "zh": "约纽约时间下午 3 点发布：销售额增长 35%；新闻稿和 10-Q 都没有提到事件。当天 NPK 下跌 0.2%，5月8日 上涨 2.4%（XLI +1.4%）。"
+    }
+   }
+  ]
+ },
+ "notes": {
+  "en": "Facts come from the linked filings and dated news reports. Share prices are descriptive context only: no abnormal returns or statistical tests. Filing times are EDGAR acceptance times.",
+  "zh": "事实来自所链接的申报文件和有日期的新闻报道。股价仅作描述性背景，不计算超额收益，不做统计检验。申报时间按 EDGAR 受理时间。"
+ },
+ "zoom": [
+  "2025-02-17",
+  "2025-05-23"
+ ]
+}

@@ -1,1 +1,865 @@
-{"id":"HPE","ticker":"HPE","deep":false,"company":"Hewlett Packard Enterprise Co","cik":"0001645590","short":{"en":"Hewlett Packard Enterprise","zh":"慧与"},"sector":"Information Technology","sp500":true,"day0":"2023-12-12","day0_is_filing":false,"filed":"2024-01-24","src":{"k8_1":"https://www.sec.gov/Archives/edgar/data/1645590/000164559024000009/hpe-20240119.htm","k231222":"https://www.sec.gov/Archives/edgar/data/1645590/000164559023000117/hpe-20231031.htm","q240305":"https://www.sec.gov/Archives/edgar/data/1645590/000164559024000069/hpe-20240131.htm","k241219":"https://www.sec.gov/Archives/edgar/data/1645590/000164559024000139/hpe-20241031.htm","k251218":"https://www.sec.gov/Archives/edgar/data/1645590/000164559025000130/hpe-20251031.htm"},"eyebrow":{"en":"Case · Item 1.05 incident · Information Technology","zh":"案例 · Item 1.05 事件 · 信息技术"},"h1":{"en":"Hewlett Packard Enterprise: a state actor in the mailboxes since May","zh":"慧与：国家级攻击者自 5 月起潜伏在邮箱中"},"dek":{"en":"HPE was told in December 2023 that a suspected Russian state actor had been reading some staff mailboxes since May. It filed six weeks later, with no material operational impact and the financial question left open.","zh":"慧与于 2023 年 12 月获悉，一个疑似俄罗斯国家级攻击者自 5 月起就在读取部分员工的邮箱。六周后公司提交 8-K，称运营未受重大影响，对财务影响未作结论。"},"ex":{"timeline":{"title":{"en":"1 Item 1.05 filing and the reports that followed","zh":"1 份 Item 1.05 申报及其后的定期报告"}},"matrix":{"title":{"en":"Item 1C across 2 annual reports","zh":"2 份年报中的 Item 1C"}}},"timeline":[{"d":"2023-12-22","lane":1,"src":"k231222","label":{"en":"10-K FY2023","zh":"10-K 2023 财年"},"short":"10-K 2023","desc":{"en":"Last annual report before the incident (Item 1C)","zh":"事发前最后一份年报（Item 1C）"},"mat":false},{"d":"2024-01-24","lane":0,"src":"k8_1","label":"8-K","desc":{"en":"Item 1.05 8-K: state actor in cloud email; financial impact not determined","zh":"Item 1.05 8-K：国家级攻击者入侵云端邮箱；财务影响尚未确定"},"mat":true},{"d":"2024-03-05","lane":1,"src":"q240305","label":{"en":"10-Q Q1 2024","zh":"10-Q 2024 年 Q1"},"short":"10-Q Q1","desc":{"en":"10-Q cites the incident as an example","zh":"10-Q 以此次事件为例"},"mat":false},{"d":"2024-12-19","lane":1,"src":"k241219","label":{"en":"10-K FY2024","zh":"10-K 2024 财年"},"short":"10-K 2024","desc":{"en":"10-K FY2024: first Item 1C","zh":"2024 财年 10-K：首份 Item 1C"},"mat":false},{"d":"2025-12-18","lane":1,"src":"k251218","label":{"en":"10-K FY2025","zh":"10-K 2025 财年"},"short":"10-K 2025","desc":{"en":"10-K FY2025: risk factor says impacts “have included”","zh":"2025 财年 10-K：风险因素改称影响“已经包括”"},"mat":false}],"materiality":[{"from":"2024-01-24","to":"2024-03-05","text":{"en":"Operations not material; financial impact not determined","zh":"运营不重大；财务影响尚未确定"}}],"item1c":{"years":[{"fy":"2024","filed":"2024-12-19","words":1288,"src":"k241219"},{"fy":"2025","filed":"2025-12-18","words":1184,"src":"k251218"}],"rows":[{"k":"m_lead","v":["CISO","CISO"],"how":"rule"},{"k":"m_rep","v":["COO","COO"],"how":"rule"},{"k":"m_ciso","v":[true,true],"how":"rule"},{"k":"m_comm","v":[true,true],"how":"rule"},{"k":"m_q","v":[true,true],"how":"rule"},{"k":"m_nist","v":[true,true],"how":"rule"},{"k":"m_assess","v":[true,true],"how":"rule"},{"k":"m_pen","v":[false,false],"how":"rule"},{"k":"m_table","v":[true,true],"how":"rule"},{"k":"m_irp","v":[true,true],"how":"rule"},{"k":"m_vendor","v":[true,true],"how":"rule"},{"k":"m_train","v":[true,true],"how":"rule"},{"k":"m_ins","v":[false,false],"how":"rule"},{"k":"m_prior","v":[false,false],"how":"rule"},{"k":"m_nomat","v":[false,false],"how":"rule"}],"empty":{"en":"No Item 1C in the data for this company.","zh":"数据中没有该公司的 Item 1C。"}},"story":[{"ex":"timeline","k":{"en":"Background","zh":"背景"},"h":{"en":"An IT infrastructure company whose fiscal year ends in October","zh":"财年截至 10 月的 IT 基础设施公司"},"ps":[{"en":"Hewlett Packard Enterprise is in the Information Technology sector and in the S&amp;P 500. This project’s data holds no Item 1C from an annual report filed before the incident.","zh":"慧与属于信息技术行业，是标普 500 成分股。本项目的数据中没有事发前年报的 Item 1C。"},{"en":"With a fiscal year ending on 31 October, HPE’s first Item 1C was in the 10-K for fiscal 2024, filed in December 2024, after the incident.","zh":"由于财年截至 10 月 31 日，慧与第一份 Item 1C 出现在 2024 年 12 月提交的 2024 财年 10-K 中，晚于事件发生。"}]},{"ex":"timeline","k":{"en":"What happened","zh":"经过"},"h":{"en":"Cloud email, linked to an earlier SharePoint intrusion","zh":"云端邮箱，与此前的 SharePoint 入侵有关"},"ps":[{"en":"On 12 December 2023 HPE was notified that a suspected nation-state actor, believed to be Midnight Blizzard, had gained access to its cloud-based email. The actor had taken data since May 2023 from a small share of mailboxes, including people in cybersecurity and go-to-market roles. <a data-src='k8_1'></a>","zh":"2023 年 12 月 12 日，慧与获悉一个疑似国家级攻击者（据信为 Midnight Blizzard）进入了其云端邮箱环境。攻击者自 2023 年 5 月起从一小部分邮箱中窃取数据，涉及网络安全和市场销售等职能的员工。<a data-src='k8_1'></a>"},{"en":"HPE linked this to earlier activity it had been told about in June 2023, when a limited number of SharePoint files were taken; at the time it had concluded that activity did not materially affect the company. <a data-src='k8_1'></a>","zh":"慧与认为这与 2023 年 6 月获悉的早先活动有关，当时少量 SharePoint 文件被窃取；公司当时认定那次活动没有对公司造成重大影响。<a data-src='k8_1'></a>"}]},{"ex":"timeline","focus":"mat","k":{"en":"Materiality wording","zh":"重大性措辞"},"h":{"en":"Not determined, six weeks after notice","zh":"获通知六周后仍未确定"},"ps":[{"en":"The 8-K said the incident had not had a material impact on operations and that HPE had not determined it was reasonably likely to materially affect its financial condition or results. The pipeline coded it “not material”; the wording leaves the financial question open.","zh":"8-K 称事件未对运营产生重大影响，慧与尚未确定其是否可能对财务状况或经营成果产生重大影响。流水线编码为“不重大”，但原文对财务问题并没有结论。"}],"quotes":[{"src":"k8_1","text":"…the Company has not determined the incident is reasonably likely to materially impact the Company’s financial condition or results of operations.","gl":{"en":"The financial question was left open.","zh":"对财务影响未作结论。"},"cite":{"en":"8-K · 24 Jan 2024","zh":"8-K · 2024年1月24日"}}],"after":[]},{"ex":"timeline","k":{"en":"Outcome","zh":"结果"},"h":{"en":"No amendment; a quiet change in the risk factor","zh":"没有修订；风险因素措辞悄然变化"},"ps":[{"en":"No 8-K/A was filed. The 10-Q for the quarter ended January 2024 cited the incident as an example. By the 10-K for fiscal 2025, the risk factor on cyber incidents said such impacts “have included and could include” customer remediation costs and lost revenue, where earlier years said “could include”. <a data-src='q240305'></a> <a data-src='k251218'></a>","zh":"慧与没有提交 8-K/A。截至 2024 年 1 月季度的 10-Q 以此次事件为例。到 2025 财年 10-K，网络事件风险因素的措辞从此前的“可能包括”改为“已经包括并可能包括”客户修复成本和收入损失。<a data-src='q240305'></a> <a data-src='k251218'></a>"}]},{"ex":"matrix","k":{"en":"Item 1C before and after","zh":"事发前后的 Item 1C"},"h":{"en":"What the annual report said about governance","zh":"年报里的治理表述"},"ps":[{"en":"Only annual reports filed after the incident are in the data, so there is no before-and-after comparison.","zh":"数据中只有事发后的年报，因此无法做事发前后对比。"}]}],"rail":[{"h":{"en":"Company","zh":"公司"},"rows":[[{"en":"Ticker","zh":"代码"},"HPE"],[{"en":"Name","zh":"名称"},{"en":"Hewlett Packard Enterprise","zh":"慧与"}],["CIK","0001645590"],[{"en":"Sector","zh":"行业"},{"en":"Information Technology","zh":"信息技术"}],[{"en":"S&amp;P 500","zh":"标普 500"},{"en":"Yes","zh":"是"}]]},{"h":{"en":"Incident","zh":"事件"},"rows":[[{"en":"Notified","zh":"获通知日期"},{"en":"12 Dec 2023","zh":"2023年12月12日"}],[{"en":"First 8-K","zh":"首份 8-K"},{"en":"24 Jan 2024","zh":"2024年1月24日"}],[{"en":"Days to 8-K","zh":"提交用时（天）"},"43"],[{"en":"8-K/A filed","zh":"8-K/A 份数"},"0"],[{"en":"Materiality (hand-coded)","zh":"重大性（人工编码）"},{"en":"not yet determined","zh":"尚未确定"}],[{"en":"Financial effect","zh":"财务影响"},{"en":"not yet determined","zh":"尚未确定"}],[{"en":"Automatic code","zh":"自动编码"},{"en":"not material","zh":"不重大"}],[{"en":"Flags","zh":"标记"},{"en":"data taken","zh":"数据被窃取"}]]},{"h":{"en":"Key figures","zh":"关键数字"},"rows":[[{"en":"Activity began","zh":"活动开始"},[{"en":"May 2023","zh":"2023 年 5 月"},"k8_1"]]]}],"sources":[{"src":"k231222","label":{"en":"10-K FY2023","zh":"10-K 2023 财年"}},{"src":"k8_1","label":{"en":"8-K · 24 Jan 2024","zh":"8-K · 2024年1月24日"}},{"src":"q240305","label":{"en":"10-Q Q1 2024","zh":"10-Q 2024 年 Q1"}},{"src":"k241219","label":{"en":"10-K FY2024","zh":"10-K 2024 财年"}},{"src":"k251218","label":{"en":"10-K FY2025","zh":"10-K 2025 财年"}}]}
+{
+ "id": "HPE",
+ "ticker": "HPE",
+ "deep": true,
+ "company": "Hewlett Packard Enterprise Co",
+ "cik": "0001645590",
+ "short": {
+  "en": "Hewlett Packard Enterprise",
+  "zh": "慧与"
+ },
+ "sector": "Information Technology",
+ "sp500": true,
+ "day0": "2023-12-12",
+ "day0_is_filing": false,
+ "filed": "2024-01-24",
+ "src": {
+  "k8_1": "https://www.sec.gov/Archives/edgar/data/1645590/000164559024000009/hpe-20240119.htm",
+  "k231222": "https://www.sec.gov/Archives/edgar/data/1645590/000164559023000117/hpe-20231031.htm",
+  "q240305": "https://www.sec.gov/Archives/edgar/data/1645590/000164559024000069/hpe-20240131.htm",
+  "k241219": "https://www.sec.gov/Archives/edgar/data/1645590/000164559024000139/hpe-20241031.htm",
+  "k251218": "https://www.sec.gov/Archives/edgar/data/1645590/000164559025000130/hpe-20251031.htm",
+  "x_jnpr": "https://www.sec.gov/Archives/edgar/data/1645590/000114036124001613/ny20018436x1_8k.htm",
+  "x_msft": "https://www.sec.gov/Archives/edgar/data/789019/000119312524011295/d708866d8k.htm",
+  "e_q1": "https://www.sec.gov/Archives/edgar/data/1645590/000164559024000058/ex-991x2292024x8k.htm",
+  "e_q2": "https://www.sec.gov/Archives/edgar/data/1645590/000164559024000090/ex-991x642024x8k.htm",
+  "c_sec": "https://www.sec.gov/Archives/edgar/data/1645590/000000000024006387/filename1.pdf",
+  "c_reply": "https://www.sec.gov/Archives/edgar/data/1645590/000164559024000111/filename1.htm",
+  "c_end": "https://www.sec.gov/Archives/edgar/data/1645590/000000000024011726/filename1.pdf"
+ },
+ "eyebrow": {
+  "en": "Case · Item 1.05 incident · Information Technology",
+  "zh": "案例 · Item 1.05 事件 · 信息技术"
+ },
+ "h1": {
+  "en": "Hewlett Packard Enterprise: a state actor in the mailboxes since May",
+  "zh": "慧与：国家级攻击者自 5 月起潜伏在邮箱中"
+ },
+ "dek": {
+  "en": "HPE was told in December 2023 that a suspected Russian state actor had been reading some staff mailboxes since May. It filed six weeks later, with no material operational impact and the financial question left open.",
+  "zh": "慧与于 2023 年 12 月获悉，一个疑似俄罗斯国家级攻击者自 5 月起就在读取部分员工的邮箱。六周后公司提交 8-K，称运营未受重大影响，对财务影响未作结论。"
+ },
+ "ex": {
+  "timeline": {
+   "title": {
+    "en": "An Item 1.05 8-K that did not call the incident material; the SEC staff asked why Item 1.05 was used, and HPE answered that it had chosen the item voluntarily",
+    "zh": "一份没有认定事件重大的 Item 1.05 8-K；SEC 工作人员询问为何使用 Item 1.05，HPE 答复称是自愿选择该条目"
+   },
+   "src": {
+    "en": "Source: SEC EDGAR, HPE 8-K (Item 1.05) of 24 Jan 2024, SEC staff letters of 4 Jun and 18 Oct 2024, HPE reply of 18 Jun 2024, 10-Q for the quarter ended Jan 2024 and 10-K filings for fiscal 2023–2025. No 8-K/A was filed. The left panel zooms into Dec 2023 – mid-Mar 2024.",
+    "zh": "来源：SEC EDGAR，HPE 2024年1月24日 8-K（Item 1.05）、SEC 工作人员 2024年6月4日 和 10月18日 函件、HPE 2024年6月18日 回复、截至 2024年1月 的季度 10-Q、2023 至 2025 财年 10-K。没有提交 8-K/A。左侧面板放大显示 2023年12月至2024年3月中旬。"
+   }
+  },
+  "matrix": {
+   "title": {
+    "en": "Both Item 1C sections came after the incident and say no cyber risk, including previous incidents, has materially affected HPE",
+    "zh": "两份 Item 1C 都在事件之后，并称包括以往事件在内的网络风险都没有对 HPE 产生重大影响"
+   },
+   "src": {
+    "en": "Source: Item 1C of the 10-K for fiscal 2024 and 2025 (fiscal years end on 31 October; the fiscal 2023 10-K of 22 Dec 2023 predates the Item 1C requirement). Rows are rule-coded by this project’s pipeline; the incident sentences were read by hand (see the text).",
+    "zh": "来源：2024、2025 财年 10-K 的 Item 1C（财年截至 10月31日；2023年12月22日 提交的 2023 财年 10-K 早于 Item 1C 要求）。各行由本项目的规则编码得出；涉及事件的句子为人工阅读原文（见正文）。"
+   }
+  },
+  "price": {
+   "title": {
+    "en": "HPE rose 1.0% the day after the Item 1.05 8-K; its largest fall in the window came two weeks earlier, with the Juniper deal",
+    "zh": "Item 1.05 8-K 次日 HPE 上涨 1.0%；窗口内最大跌幅出现在两周前的 Juniper 收购消息"
+   },
+   "src": {
+    "en": "Prices: Tiingo, daily adjusted close, rebased to 100 at the close on 24 Jan 2024 (the 8-K was filed after that close); SPY = S&amp;P 500 ETF, XLK = technology ETF. Window: 30 trading days before to 120 after. Events: SEC EDGAR; each marker links to its source. Descriptive only; no abnormal returns.",
+    "zh": "股价：Tiingo 日调整收盘价，以 2024年1月24日收盘为 100（8-K 在当日收盘后提交）；SPY 为标普 500 ETF，XLK 为科技 ETF。窗口：前 30 至后 120 个交易日。事件：SEC EDGAR；每个标记都链接到出处。仅作描述，不计算超额收益。"
+   }
+  }
+ },
+ "timeline": [
+  {
+   "d": "2023-12-22",
+   "lane": 1,
+   "src": "k231222",
+   "label": {
+    "en": "10-K FY2023",
+    "zh": "10-K 2023 财年"
+   },
+   "short": "10-K 2023",
+   "desc": {
+    "en": "Last annual report before the incident (Item 1C)",
+    "zh": "事发前最后一份年报（Item 1C）"
+   },
+   "mat": false
+  },
+  {
+   "d": "2024-01-24",
+   "lane": 0,
+   "src": "k8_1",
+   "label": "8-K",
+   "desc": {
+    "en": "Item 1.05 8-K: state actor in cloud email; financial impact not determined",
+    "zh": "Item 1.05 8-K：国家级攻击者入侵云端邮箱；财务影响尚未确定"
+   },
+   "mat": true
+  },
+  {
+   "d": "2024-03-05",
+   "lane": 1,
+   "src": "q240305",
+   "label": {
+    "en": "10-Q Q1 2024",
+    "zh": "10-Q 2024 年 Q1"
+   },
+   "short": "10-Q Q1",
+   "desc": {
+    "en": "10-Q cites the incident as an example",
+    "zh": "10-Q 以此次事件为例"
+   },
+   "mat": false
+  },
+  {
+   "d": "2024-12-19",
+   "lane": 1,
+   "src": "k241219",
+   "label": {
+    "en": "10-K FY2024",
+    "zh": "10-K 2024 财年"
+   },
+   "short": "10-K 2024",
+   "desc": {
+    "en": "10-K FY2024: first Item 1C",
+    "zh": "2024 财年 10-K：首份 Item 1C"
+   },
+   "mat": false
+  },
+  {
+   "d": "2025-12-18",
+   "lane": 1,
+   "src": "k251218",
+   "label": {
+    "en": "10-K FY2025",
+    "zh": "10-K 2025 财年"
+   },
+   "short": "10-K 2025",
+   "desc": {
+    "en": "10-K FY2025: risk factor says impacts “have included”",
+    "zh": "2025 财年 10-K：风险因素改称影响“已经包括”"
+   },
+   "mat": false
+  }
+ ],
+ "materiality": [
+  {
+   "from": "2024-01-24",
+   "to": "2024-06-18",
+   "text": {
+    "en": "Operations not material; financial impact not determined",
+    "zh": "运营不重大；财务影响尚未确定"
+   }
+  },
+  {
+   "from": "2024-06-18",
+   "to": "2024-12-19",
+   "text": {
+    "en": "Reply to SEC: not determined to be material; filed voluntarily",
+    "zh": "回复 SEC：未认定重大；自愿申报"
+   }
+  }
+ ],
+ "item1c": {
+  "years": [
+   {
+    "fy": "2024",
+    "filed": "2024-12-19",
+    "words": 1288,
+    "src": "k241219"
+   },
+   {
+    "fy": "2025",
+    "filed": "2025-12-18",
+    "words": 1184,
+    "src": "k251218"
+   }
+  ],
+  "rows": [
+   {
+    "k": "m_lead",
+    "v": [
+     "CISO",
+     "CISO"
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_rep",
+    "v": [
+     "COO",
+     "COO"
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_ciso",
+    "v": [
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_comm",
+    "v": [
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_q",
+    "v": [
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_nist",
+    "v": [
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_assess",
+    "v": [
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_pen",
+    "v": [
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_table",
+    "v": [
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_irp",
+    "v": [
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_vendor",
+    "v": [
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_train",
+    "v": [
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_ins",
+    "v": [
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_prior",
+    "v": [
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_nomat",
+    "v": [
+     false,
+     false
+    ],
+    "how": "rule"
+   }
+  ],
+  "empty": {
+   "en": "No Item 1C in the data for this company.",
+   "zh": "数据中没有该公司的 Item 1C。"
+  }
+ },
+ "story": [
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "Background",
+    "zh": "背景"
+   },
+   "h": {
+    "en": "An IT infrastructure company whose fiscal year ends in October",
+    "zh": "财年截至 10 月的 IT 基础设施公司"
+   },
+   "ps": [
+    {
+     "en": "Hewlett Packard Enterprise is in the Information Technology sector and in the S&amp;P 500. This project’s data holds no Item 1C from an annual report filed before the incident.",
+     "zh": "慧与属于信息技术行业，是标普 500 成分股。本项目的数据中没有事发前年报的 Item 1C。"
+    },
+    {
+     "en": "With a fiscal year ending on 31 October, HPE’s first Item 1C was in the 10-K for fiscal 2024, filed in December 2024, after the incident.",
+     "zh": "由于财年截至 10 月 31 日，慧与第一份 Item 1C 出现在 2024 年 12 月提交的 2024 财年 10-K 中，晚于事件发生。"
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "What happened",
+    "zh": "经过"
+   },
+   "h": {
+    "en": "Cloud email, linked to an earlier SharePoint intrusion",
+    "zh": "云端邮箱，与此前的 SharePoint 入侵有关"
+   },
+   "ps": [
+    {
+     "en": "On 12 December 2023 HPE was notified that a suspected nation-state actor, believed to be Midnight Blizzard, had gained access to its cloud-based email. The actor had taken data since May 2023 from a small share of mailboxes, including people in cybersecurity and go-to-market roles. <a data-src='k8_1'></a>",
+     "zh": "2023 年 12 月 12 日，慧与获悉一个疑似国家级攻击者（据信为 Midnight Blizzard）进入了其云端邮箱环境。攻击者自 2023 年 5 月起从一小部分邮箱中窃取数据，涉及网络安全和市场销售等职能的员工。<a data-src='k8_1'></a>"
+    },
+    {
+     "en": "HPE linked this to earlier activity it had been told about in June 2023, when a limited number of SharePoint files were taken; at the time it had concluded that activity did not materially affect the company. <a data-src='k8_1'></a>",
+     "zh": "慧与认为这与 2023 年 6 月获悉的早先活动有关，当时少量 SharePoint 文件被窃取；公司当时认定那次活动没有对公司造成重大影响。<a data-src='k8_1'></a>"
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "focus": "mat",
+   "k": {
+    "en": "Materiality wording",
+    "zh": "重大性措辞"
+   },
+   "h": {
+    "en": "Not determined, six weeks after notice",
+    "zh": "获通知六周后仍未确定"
+   },
+   "ps": [
+    {
+     "en": "The 8-K said the incident had not had a material impact on operations and that HPE had not determined it was reasonably likely to materially affect its financial condition or results. The pipeline coded it “not material”; the wording leaves the financial question open.",
+     "zh": "8-K 称事件未对运营产生重大影响，慧与尚未确定其是否可能对财务状况或经营成果产生重大影响。流水线编码为“不重大”，但原文对财务问题并没有结论。"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "k8_1",
+     "text": "As of the date of this filing, the incident has not had a material impact on the Company’s operations, and the Company has not determined the incident is reasonably likely to materially impact the Company’s financial condition or results of operations.",
+     "gl": {
+      "en": "",
+      "zh": "截至本申报日，该事件未对公司运营产生重大影响，公司也未认定该事件很可能对公司财务状况或经营成果产生重大影响。"
+     },
+     "cite": {
+      "en": "8-K (Item 1.05) · 24 Jan 2024",
+      "zh": "8-K（Item 1.05）· 2024年1月24日"
+     }
+    },
+    {
+     "src": "c_reply",
+     "text": "Please advise us as to why you determined to file under Item 1.05 of Form 8-K given the statement that the incident has not had a material impact on your operations, and you have not determined the incident is reasonably likely to materially impact your financial condition or results of operations.",
+     "gl": {
+      "en": "",
+      "zh": "鉴于贵公司称该事件未对运营产生重大影响，且未认定其很可能对财务状况或经营成果产生重大影响，请说明贵公司为何决定按 8-K 的 Item 1.05 申报。"
+     },
+     "cite": {
+      "en": "SEC staff comment of 4 Jun 2024, as set out in HPE’s reply (CORRESP) · 18 Jun 2024",
+      "zh": "SEC 工作人员 2024年6月4日 意见，引自 HPE 回复（CORRESP）· 2024年6月18日"
+     }
+    }
+   ],
+   "after": []
+  },
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "Outcome",
+    "zh": "结果"
+   },
+   "h": {
+    "en": "No amendment; a quiet change in the risk factor",
+    "zh": "没有修订；风险因素措辞悄然变化"
+   },
+   "ps": [
+    {
+     "en": "No 8-K/A was filed. The 10-Q for the quarter ended January 2024 cited the incident as an example. By the 10-K for fiscal 2025, the risk factor on cyber incidents said such impacts “have included and could include” customer remediation costs and lost revenue, where earlier years said “could include”. <a data-src='q240305'></a> <a data-src='k251218'></a>",
+     "zh": "慧与没有提交 8-K/A。截至 2024 年 1 月季度的 10-Q 以此次事件为例。到 2025 财年 10-K，网络事件风险因素的措辞从此前的“可能包括”改为“已经包括并可能包括”客户修复成本和收入损失。<a data-src='q240305'></a> <a data-src='k251218'></a>"
+    },
+    {
+     "en": "No filing gives a cost for the incident, so there is no cost chart. The SEC staff letter of 4 June 2024 asked why HPE had filed under Item 1.05 when it had not found a material impact; HPE replied on 18 June that the trigger is a materiality determination about the incident, that it had not made one, and that it had filed under Item 1.05 voluntarily, noting Microsoft’s filing about the same actor. The staff closed the review on 18 October 2024.",
+     "zh": "没有任何申报给出事件成本，因此不做成本图。SEC 工作人员 2024年6月4日 来函询问：既然 HPE 未发现重大影响，为何按 Item 1.05 申报；HPE 于 6月18日 答复称，触发条件是对事件本身的重大性认定，公司并未作出该认定，是自愿按 Item 1.05 申报，并提到微软就同一攻击者的申报。工作人员于 2024年10月18日 结束审阅。"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "c_reply",
+     "text": "While we did not determine that the incident was material to HPE at the time of filing, we believed in good faith that it was appropriate and reasonable to disclose the incident under Item 1.05.",
+     "gl": {
+      "en": "",
+      "zh": "虽然我们在申报时并未认定该事件对 HPE 重大，但我们本着诚信认为，按 Item 1.05 披露该事件是适当且合理的。"
+     },
+     "cite": {
+      "en": "HPE reply to SEC staff (CORRESP) · 18 Jun 2024",
+      "zh": "HPE 回复 SEC 工作人员（CORRESP）· 2024年6月18日"
+     }
+    }
+   ]
+  },
+  {
+   "ex": "price",
+   "nodes": true,
+   "k": {
+    "en": "Share price",
+    "zh": "股价"
+   },
+   "h": {
+    "en": "No visible reaction to the filing",
+    "zh": "申报后没有明显反应"
+   },
+   "ps": [
+    {
+     "en": "HPE was notified on 12 December 2023 and filed the 8-K after the close on 24 January 2024, three trading days after Microsoft’s filing about the same actor. Between notice and filing HPE lost 4.7% while the technology ETF rose 8.2%, but most of that gap came on 9 January (−8.9%), when the Juniper deal was reported. The day after the 8-K HPE rose 1.0%, against +0.4% for XLK. <a data-src='k8_1'></a> <a data-src='x_msft'></a> <a data-src='x_jnpr'></a>",
+     "zh": "HPE 于 2023年12月12日 接到通知，2024年1月24日 收盘后提交 8-K，比微软就同一攻击者的申报晚三个交易日。从接到通知到申报，HPE 下跌 4.7%，科技 ETF 上涨 8.2%，但差距大部分来自 1月9日（−8.9%），即 Juniper 交易见报当天。8-K 次日 HPE 上涨 1.0%，XLK 上涨 0.4%。 <a data-src='k8_1'></a> <a data-src='x_msft'></a> <a data-src='x_jnpr'></a>"
+    },
+    {
+     "en": "The larger later moves were not tied to the incident in any filing: +10.2% on 4 March and +10.7% on 5 June, the day after second-quarter results. From the close on 24 January to 17 July 2024 HPE gained 33.8%, against +15.5% for SPY and +10.8% for XLK. <a data-src='e_q1'></a> <a data-src='e_q2'></a>",
+     "zh": "之后较大的波动在任何申报中都没有与事件挂钩：3月4日 +10.2%，6月5日（二季度业绩次日）+10.7%。从 1月24日收盘到 2024年7月17日，HPE 上涨 33.8%，SPY 上涨 15.5%，XLK 上涨 10.8%。 <a data-src='e_q1'></a> <a data-src='e_q2'></a>"
+    },
+    {
+     "en": "All moves are computed from daily adjusted closes (Tiingo). The 4 March rise came on a day with no HPE filing. Wire reports of the hack found online either give no share-price figure or carry no reporter byline, so none is used.",
+     "zh": "所有涨跌幅均按 Tiingo 的日调整收盘价计算。3月4日 的上涨当天 HPE 没有申报。网上找到的通讯社报道要么没有股价数字，要么没有记者署名，因此都不采用。"
+    },
+    {
+     "en": "Dated events in Exhibit C2 (numbers match the chart; grey rings are concurrent news):",
+     "zh": "图表 C2 中的事件（编号与图中一致；灰色空心圈为同期其他消息）："
+    }
+   ]
+  },
+  {
+   "ex": "matrix",
+   "k": {
+    "en": "Item 1C before and after",
+    "zh": "事发前后的 Item 1C"
+   },
+   "h": {
+    "en": "What the annual report said about governance",
+    "zh": "年报里的治理表述"
+   },
+   "ps": [
+    {
+     "en": "HPE’s fiscal year ends in October, so its first Item 1C came in the 10-K for fiscal 2024, filed in December 2024, after the incident. It puts the programme under a Global CISO and says no cyber risk, including from any previous incident, has materially affected the company; the risk factors in the same report name the email intrusion as an example. In fiscal 2025 the risk factor changed from impacts that “could include” remediation costs and lost revenue to impacts that “have included and could include” them.",
+     "zh": "HPE 财年截至 10 月，因此首份 Item 1C 出现在 2024年12月 提交的 2024 财年 10-K 中，晚于事件。它由全球 CISO 领导安全项目，并称包括以往事件在内的网络风险都没有对公司产生重大影响；同一份年报的风险因素把邮箱入侵作为例子。2025 财年，风险因素的措辞从“可能包括”修复成本和收入损失，改为“已经包括并可能包括”。"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "k241219",
+     "text": "To date, no risks from cybersecurity threats, including as a result of any previous cybersecurity incident, have materially affected us, including our business strategy, results of operations, or financial condition.",
+     "gl": {
+      "en": "",
+      "zh": "迄今为止，网络安全威胁带来的风险（包括以往网络安全事件造成的风险）都没有对我们（包括业务战略、经营成果或财务状况）产生重大影响。"
+     },
+     "cite": {
+      "en": "10-K FY2024 · Item 1C",
+      "zh": "10-K 2024 财年 · Item 1C"
+     }
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "focus": "mat",
+   "k": {
+    "en": "Observations",
+    "zh": "观察"
+   },
+   "h": {
+    "en": "What the filings show, without a verdict",
+    "zh": "申报文件呈现了什么（不作评判）"
+   },
+   "list": [
+    {
+     "en": "<strong>Timing.</strong> Notified on 12 December 2023; the 8-K came 43 days later, after the close on 24 January 2024, three trading days after Microsoft’s Item 1.05 filing about the same actor. No amendment followed.",
+     "zh": "<strong>节奏。</strong>2023年12月12日 接到通知；43 天后、2024年1月24日 收盘后提交 8-K，比微软就同一攻击者的 Item 1.05 申报晚三个交易日。之后没有修订。"
+    },
+    {
+     "en": "<strong>Wording.</strong> Filed under the item for material incidents without calling the incident material. HPE told the SEC staff it had filed under Item 1.05 voluntarily and that the item is triggered by a materiality determination, which it had not made.",
+     "zh": "<strong>措辞。</strong>按重大事件条目提交，却没有认定事件重大。HPE 告诉 SEC 工作人员，它是自愿按 Item 1.05 申报，而该条目的触发条件是重大性认定，公司并未作出。"
+    },
+    {
+     "en": "<strong>SEC review.</strong> The only batch-4 case with SEC letters on the incident: one comment on 4 June 2024, a reply on 18 June and a closing letter on 18 October. HPE said it would take the staff’s May 2024 statement into account for future incidents.",
+     "zh": "<strong>SEC 审阅。</strong>第 4 批中唯一有 SEC 就事件来函的案例：2024年6月4日 一条意见，6月18日 答复，10月18日 结束审阅。HPE 表示今后的事件会考虑工作人员 2024 年 5 月的声明。"
+    },
+    {
+     "en": "<strong>Share price.</strong> HPE rose 1.0% the day after the 8-K. Its largest fall in the window, −8.9% on 9 January, came with the Juniper deal, before the filing.",
+     "zh": "<strong>股价。</strong>8-K 次日 HPE 上涨 1.0%。窗口内最大跌幅是 1月9日 的 −8.9%，来自申报前的 Juniper 收购消息。"
+    }
+   ]
+  }
+ ],
+ "rail": [
+  {
+   "h": {
+    "en": "Company",
+    "zh": "公司"
+   },
+   "rows": [
+    [
+     {
+      "en": "Ticker",
+      "zh": "代码"
+     },
+     "HPE"
+    ],
+    [
+     {
+      "en": "Name",
+      "zh": "名称"
+     },
+     {
+      "en": "Hewlett Packard Enterprise",
+      "zh": "慧与"
+     }
+    ],
+    [
+     "CIK",
+     "0001645590"
+    ],
+    [
+     {
+      "en": "Sector",
+      "zh": "行业"
+     },
+     {
+      "en": "Information Technology",
+      "zh": "信息技术"
+     }
+    ],
+    [
+     {
+      "en": "S&amp;P 500",
+      "zh": "标普 500"
+     },
+     {
+      "en": "Yes",
+      "zh": "是"
+     }
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Incident",
+    "zh": "事件"
+   },
+   "rows": [
+    [
+     {
+      "en": "Notified",
+      "zh": "获通知日期"
+     },
+     {
+      "en": "12 Dec 2023",
+      "zh": "2023年12月12日"
+     }
+    ],
+    [
+     {
+      "en": "First 8-K",
+      "zh": "首份 8-K"
+     },
+     {
+      "en": "24 Jan 2024",
+      "zh": "2024年1月24日"
+     }
+    ],
+    [
+     {
+      "en": "Days to 8-K",
+      "zh": "提交用时（天）"
+     },
+     "43"
+    ],
+    [
+     {
+      "en": "8-K/A filed",
+      "zh": "8-K/A 份数"
+     },
+     "0"
+    ],
+    [
+     {
+      "en": "Materiality (hand-coded)",
+      "zh": "重大性（人工编码）"
+     },
+     {
+      "en": "not yet determined",
+      "zh": "尚未确定"
+     }
+    ],
+    [
+     {
+      "en": "Financial effect",
+      "zh": "财务影响"
+     },
+     {
+      "en": "not yet determined",
+      "zh": "尚未确定"
+     }
+    ],
+    [
+     {
+      "en": "Automatic code",
+      "zh": "自动编码"
+     },
+     {
+      "en": "not material",
+      "zh": "不重大"
+     }
+    ],
+    [
+     {
+      "en": "Flags",
+      "zh": "标记"
+     },
+     {
+      "en": "data taken",
+      "zh": "数据被窃取"
+     }
+    ],
+    [
+     {
+      "en": "SEC letters on the incident",
+      "zh": "SEC 就事件来函"
+     },
+     {
+      "en": "Comment 4 Jun 2024 (why Item 1.05?); reply 18 Jun; review closed 18 Oct 2024",
+      "zh": "2024年6月4日 意见（为何用 Item 1.05）；6月18日 答复；10月18日 结束审阅"
+     }
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Key figures",
+    "zh": "关键数字"
+   },
+   "rows": [
+    [
+     {
+      "en": "Activity began",
+      "zh": "活动开始"
+     },
+     [
+      {
+       "en": "May 2023",
+       "zh": "2023 年 5 月"
+      },
+      "k8_1"
+     ]
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "src": "k231222",
+   "label": {
+    "en": "10-K FY2023",
+    "zh": "10-K 2023 财年"
+   }
+  },
+  {
+   "src": "k8_1",
+   "label": {
+    "en": "8-K · 24 Jan 2024",
+    "zh": "8-K · 2024年1月24日"
+   }
+  },
+  {
+   "src": "q240305",
+   "label": {
+    "en": "10-Q Q1 2024",
+    "zh": "10-Q 2024 年 Q1"
+   }
+  },
+  {
+   "src": "k241219",
+   "label": {
+    "en": "10-K FY2024",
+    "zh": "10-K 2024 财年"
+   }
+  },
+  {
+   "src": "k251218",
+   "label": {
+    "en": "10-K FY2025",
+    "zh": "10-K 2025 财年"
+   }
+  },
+  {
+   "src": "x_msft",
+   "label": {
+    "en": "Microsoft 8-K (Item 1.05) on Midnight Blizzard · 19 Jan 2024",
+    "zh": "微软 8-K（Item 1.05），关于 Midnight Blizzard · 2024年1月19日"
+   }
+  },
+  {
+   "src": "x_jnpr",
+   "label": {
+    "en": "8-K: agreement to acquire Juniper Networks · 10 Jan 2024",
+    "zh": "8-K：收购 Juniper Networks 协议 · 2024年1月10日"
+   }
+  },
+  {
+   "src": "e_q1",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q1 fiscal 2024 results) · 29 Feb 2024",
+    "zh": "8-K 附件 99.1（2024 财年一季度业绩）· 2024年2月29日"
+   }
+  },
+  {
+   "src": "e_q2",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q2 fiscal 2024 results) · 4 Jun 2024",
+    "zh": "8-K 附件 99.1（2024 财年二季度业绩）· 2024年6月4日"
+   }
+  },
+  {
+   "src": "c_sec",
+   "label": {
+    "en": "SEC staff comment letter on the Item 1.05 8-K (UPLOAD) · 4 Jun 2024",
+    "zh": "SEC 工作人员就 Item 1.05 8-K 的意见函（UPLOAD）· 2024年6月4日"
+   }
+  },
+  {
+   "src": "c_reply",
+   "label": {
+    "en": "HPE reply to SEC staff (CORRESP) · 18 Jun 2024",
+    "zh": "HPE 回复 SEC 工作人员（CORRESP）· 2024年6月18日"
+   }
+  },
+  {
+   "src": "c_end",
+   "label": {
+    "en": "SEC staff letter closing the review (UPLOAD) · 18 Oct 2024",
+    "zh": "SEC 工作人员结束审阅的函件（UPLOAD）· 2024年10月18日"
+   }
+  }
+ ],
+ "price": {
+  "win": [
+   "2023-12-08",
+   "2024-07-17"
+  ],
+  "base": "2024-01-24",
+  "peers": [
+   "SPY",
+   "XLK"
+  ],
+  "nodes": [
+   {
+    "d": "2024-01-10",
+    "kind": "conf",
+    "src": "x_jnpr",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Agreement to buy Juniper Networks (8-K before the open)",
+     "zh": "收购 Juniper Networks 协议（开盘前 8-K）"
+    },
+    "note": {
+     "en": "Concurrent news, unrelated to the incident: the deal was reported on 9 January, when HPE fell 8.9% (XLK +0.2%); the 8-K came before the open on 10 January (HPE +1.8%).",
+     "zh": "同期其他消息，与事件无关：交易于 1月9日 见报，当天 HPE 下跌 8.9%（XLK +0.2%）；8-K 于 1月10日 开盘前提交（HPE +1.8%）。"
+    }
+   },
+   {
+    "d": "2024-01-22",
+    "kind": "conf",
+    "src": "x_msft",
+    "by": "SEC 8-K (Microsoft)",
+    "label": {
+     "en": "Microsoft’s Item 1.05 8-K on the same actor (first session after)",
+     "zh": "微软就同一攻击者提交 Item 1.05 8-K（之后首个交易日）"
+    },
+    "note": {
+     "en": "Concurrent news: Microsoft filed an Item 1.05 8-K after the close on Friday 19 January about Midnight Blizzard; HPE later cited it in its reply to the SEC. HPE +0.9% on 22 January (XLK +0.4%).",
+     "zh": "同期其他消息：微软于 1月19日（周五）收盘后就 Midnight Blizzard 提交 Item 1.05 8-K；HPE 后来在回复 SEC 时引用了这份申报。1月22日 HPE 上涨 0.9%（XLK +0.4%）。"
+    }
+   },
+   {
+    "d": "2024-01-24",
+    "kind": "sec",
+    "src": "k8_1",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Item 1.05 8-K (after the close)",
+     "zh": "Item 1.05 8-K（收盘后提交）"
+    },
+    "note": {
+     "en": "Filed after the close, 43 days after notice: a suspected nation-state actor in the cloud email since May 2023; no material impact on operations; financial impact not determined. HPE +1.0% on 25 January (SPY +0.5%, XLK +0.4%).",
+     "zh": "收盘后提交，距接到通知 43 天：疑似国家级攻击者自 2023 年 5 月起进入云邮箱；对运营没有重大影响；财务影响尚未确定。1月25日 HPE 上涨 1.0%（SPY +0.5%，XLK +0.4%）。"
+    }
+   },
+   {
+    "d": "2024-02-29",
+    "kind": "earn",
+    "src": "e_q1",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q1 fiscal 2024 results (after the close)",
+     "zh": "2024 财年一季度业绩（收盘后）"
+    },
+    "note": {
+     "en": "Released after the close; the 10-Q filed on 5 March cites the incident as an example in its risk factors. HPE +2.2% on 1 March (XLK +1.8%).",
+     "zh": "收盘后发布；3月5日 提交的 10-Q 在风险因素中把事件作为例子。3月1日 HPE 上涨 2.2%（XLK +1.8%）。"
+    }
+   },
+   {
+    "d": "2024-06-04",
+    "kind": "earn",
+    "src": "e_q2",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q2 fiscal 2024 results (after the close)",
+     "zh": "2024 财年二季度业绩（收盘后）"
+    },
+    "note": {
+     "en": "Released after the close, the same day the SEC staff asked why HPE had used Item 1.05; the letter was not public until later. HPE +10.7% on 5 June (XLK +2.2%).",
+     "zh": "收盘后发布；同一天 SEC 工作人员来函询问 HPE 为何按 Item 1.05 申报，该函之后才公开。6月5日 HPE 上涨 10.7%（XLK +2.2%）。"
+    },
+    "src2": "c_sec",
+    "by2": "SEC staff letter"
+   }
+  ]
+ },
+ "notes": {
+  "en": "Facts come from the linked filings and dated news reports. Share prices are descriptive context only: no abnormal returns or statistical tests. Filing times are EDGAR acceptance times.",
+  "zh": "事实来自所链接的申报文件和有日期的新闻报道。股价仅作描述性背景，不计算超额收益，不做统计检验。申报时间按 EDGAR 受理时间。"
+ },
+ "zoom": [
+  "2023-12-01",
+  "2024-03-15"
+ ]
+}

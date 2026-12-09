@@ -1,0 +1,139 @@
+{
+ "source": "Tiingo adjClose (cache)",
+ "peers": [
+  "SPY",
+  "XLK"
+ ],
+ "rows": [
+  {
+   "label": "Informed (Sat 13 Jun 2026) -> 15 Jun",
+   "from": "2026-06-12",
+   "to": "2026-06-15",
+   "EGHT": -0.56,
+   "SPY": 1.76,
+   "EGHT-SPY": -2.32,
+   "XLK": 3.78,
+   "EGHT-XLK": -4.34
+  },
+  {
+   "label": "8-K day, filed after the close (23 Jun)",
+   "from": "2026-06-22",
+   "to": "2026-06-23",
+   "EGHT": -3.49,
+   "SPY": -1.45,
+   "EGHT-SPY": -2.04,
+   "XLK": -4.14,
+   "EGHT-XLK": 0.65
+  },
+  {
+   "label": "Day after the 8-K (24 Jun)",
+   "from": "2026-06-23",
+   "to": "2026-06-24",
+   "EGHT": 3.61,
+   "SPY": -0.05,
+   "EGHT-SPY": 3.66,
+   "XLK": -0.62,
+   "EGHT-XLK": 4.23
+  },
+  {
+   "label": "Day after Q1 FY27 results (5 Aug)",
+   "from": "2026-08-04",
+   "to": "2026-08-05",
+   "EGHT": 3.12,
+   "SPY": -0.2,
+   "EGHT-SPY": 3.32,
+   "XLK": -0.53,
+   "EGHT-XLK": 3.65
+  },
+  {
+   "label": "Day after Q2 FY27 results (5 Nov)",
+   "from": "2026-11-04",
+   "to": "2026-11-05",
+   "EGHT": -0.44,
+   "SPY": -4.41,
+   "EGHT-SPY": 3.97,
+   "XLK": -8.0,
+   "EGHT-XLK": 7.56
+  },
+  {
+   "label": "Notice to eve of 8-K: close 12 Jun -> close 23 Jun",
+   "from": "2026-06-12",
+   "to": "2026-06-23",
+   "EGHT": -6.74,
+   "SPY": -0.85,
+   "EGHT-SPY": -5.89,
+   "XLK": -0.21,
+   "EGHT-XLK": -6.53
+  },
+  {
+   "label": "Two days: close 22 Jun -> close 24 Jun",
+   "from": "2026-06-22",
+   "to": "2026-06-24",
+   "EGHT": 0.0,
+   "SPY": -1.5,
+   "EGHT-SPY": 1.5,
+   "XLK": -4.74,
+   "EGHT-XLK": 4.74
+  },
+  {
+   "label": "Whole window: close 23 Jun -> close 8 Dec",
+   "from": "2026-06-23",
+   "to": "2026-12-08",
+   "EGHT": 24.1,
+   "SPY": -1.01,
+   "EGHT-SPY": 25.11,
+   "XLK": -13.28,
+   "EGHT-XLK": 37.38
+  },
+  {
+   "label": "Top daily move (2026-06-01)",
+   "from": "2026-05-29",
+   "to": "2026-06-01",
+   "EGHT": 10.63,
+   "SPY": 0.27,
+   "EGHT-SPY": 10.36,
+   "XLK": 2.48,
+   "EGHT-XLK": 8.15
+  },
+  {
+   "label": "Top daily move (2026-07-15)",
+   "from": "2026-07-14",
+   "to": "2026-07-15",
+   "EGHT": -9.22,
+   "SPY": 0.4,
+   "EGHT-SPY": -9.62,
+   "XLK": -1.11,
+   "EGHT-XLK": -8.11
+  },
+  {
+   "label": "Top daily move (2026-07-22)",
+   "from": "2026-07-21",
+   "to": "2026-07-22",
+   "EGHT": -9.79,
+   "SPY": -0.12,
+   "EGHT-SPY": -9.67,
+   "XLK": -0.28,
+   "EGHT-XLK": -9.51
+  },
+  {
+   "label": "Top daily move (2026-09-23)",
+   "from": "2026-09-22",
+   "to": "2026-09-23",
+   "EGHT": 15.08,
+   "SPY": -0.72,
+   "EGHT-SPY": 15.8,
+   "XLK": -0.47,
+   "EGHT-XLK": 15.55
+  },
+  {
+   "label": "Top daily move (2026-11-19)",
+   "from": "2026-11-18",
+   "to": "2026-11-19",
+   "EGHT": -9.72,
+   "SPY": -1.96,
+   "EGHT-SPY": -7.76,
+   "XLK": -1.9,
+   "EGHT-XLK": -7.82
+  }
+ ]
+}

@@ -1,0 +1,219 @@
+{
+ "source": "Tiingo adjClose (cache)",
+ "peers": [
+  "SPY",
+  "XLV"
+ ],
+ "rows": [
+  {
+   "label": "Day after Q2 results (7 Aug)",
+   "from": "2026-08-06",
+   "to": "2026-08-07",
+   "NUTX": 6.67,
+   "SPY": 0.61,
+   "NUTX-SPY": 6.06,
+   "XLV": 0.75,
+   "NUTX-XLV": 5.92
+  },
+  {
+   "label": "Fifth Circuit No Surprises Act ruling (11 Aug)",
+   "from": "2026-08-10",
+   "to": "2026-08-11",
+   "NUTX": -15.73,
+   "SPY": -0.32,
+   "NUTX-SPY": -15.41,
+   "XLV": -0.26,
+   "NUTX-XLV": -15.47
+  },
+  {
+   "label": "12 Aug",
+   "from": "2026-08-11",
+   "to": "2026-08-12",
+   "NUTX": 3.6,
+   "SPY": 0.25,
+   "NUTX-SPY": 3.35,
+   "XLV": 0.26,
+   "NUTX-XLV": 3.34
+  },
+  {
+   "label": "8.01 day, filed after the close (24 Aug)",
+   "from": "2026-08-21",
+   "to": "2026-08-24",
+   "NUTX": 0.95,
+   "SPY": -0.29,
+   "NUTX-SPY": 1.24,
+   "XLV": 0.05,
+   "NUTX-XLV": 0.9
+  },
+  {
+   "label": "Day after the 8.01 8-K (25 Aug)",
+   "from": "2026-08-24",
+   "to": "2026-08-25",
+   "NUTX": 0.27,
+   "SPY": 0.32,
+   "NUTX-SPY": -0.05,
+   "XLV": 0.34,
+   "NUTX-XLV": -0.07
+  },
+  {
+   "label": "26 Aug",
+   "from": "2026-08-25",
+   "to": "2026-08-26",
+   "NUTX": 4.16,
+   "SPY": 0.02,
+   "NUTX-SPY": 4.14,
+   "XLV": -1.0,
+   "NUTX-XLV": 5.16
+  },
+  {
+   "label": "1.05 day, filed after the close (31 Aug)",
+   "from": "2026-08-28",
+   "to": "2026-08-31",
+   "NUTX": -0.26,
+   "SPY": -0.3,
+   "NUTX-SPY": 0.04,
+   "XLV": -0.36,
+   "NUTX-XLV": 0.1
+  },
+  {
+   "label": "Day after the 1.05 8-K (1 Sep)",
+   "from": "2026-08-31",
+   "to": "2026-09-01",
+   "NUTX": -0.75,
+   "SPY": -0.69,
+   "NUTX-SPY": -0.06,
+   "XLV": 0.66,
+   "NUTX-XLV": -1.41
+  },
+  {
+   "label": "Data-publication update (10 Sep)",
+   "from": "2026-09-09",
+   "to": "2026-09-10",
+   "NUTX": -1.25,
+   "SPY": -0.6,
+   "NUTX-SPY": -0.65,
+   "XLV": -0.55,
+   "NUTX-XLV": -0.7
+  },
+  {
+   "label": "11 Sep",
+   "from": "2026-09-10",
+   "to": "2026-09-11",
+   "NUTX": 2.58,
+   "SPY": 0.85,
+   "NUTX-SPY": 1.73,
+   "XLV": -0.18,
+   "NUTX-XLV": 2.76
+  },
+  {
+   "label": "Day after Q3 results (6 Nov)",
+   "from": "2026-11-05",
+   "to": "2026-11-06",
+   "NUTX": -6.75,
+   "SPY": 0.31,
+   "NUTX-SPY": -7.06,
+   "XLV": -0.06,
+   "NUTX-XLV": -6.69
+  },
+  {
+   "label": "Special dividend, before the open (17 Nov)",
+   "from": "2026-11-16",
+   "to": "2026-11-17",
+   "NUTX": 2.83,
+   "SPY": -1.01,
+   "NUTX-SPY": 3.84,
+   "XLV": -1.41,
+   "NUTX-XLV": 4.24
+  },
+  {
+   "label": "8.01 to 1.05: close 24 Aug -> close 31 Aug",
+   "from": "2026-08-24",
+   "to": "2026-08-31",
+   "NUTX": 0.62,
+   "SPY": 0.47,
+   "NUTX-SPY": 0.15,
+   "XLV": -2.38,
+   "NUTX-XLV": 3.0
+  },
+  {
+   "label": "Two days after 8.01: close 24 Aug -> close 26 Aug",
+   "from": "2026-08-24",
+   "to": "2026-08-26",
+   "NUTX": 4.43,
+   "SPY": 0.34,
+   "NUTX-SPY": 4.09,
+   "XLV": -0.66,
+   "NUTX-XLV": 5.09
+  },
+  {
+   "label": "Whole window: close 31 Aug -> close 8 Dec",
+   "from": "2026-08-31",
+   "to": "2026-12-08",
+   "NUTX": -18.95,
+   "SPY": -5.33,
+   "NUTX-SPY": -13.62,
+   "XLV": 8.95,
+   "NUTX-XLV": -27.9
+  },
+  {
+   "label": "Top daily move (2026-08-10)",
+   "from": "2026-08-07",
+   "to": "2026-08-10",
+   "NUTX": 21.87,
+   "SPY": -0.03,
+   "NUTX-SPY": 21.9,
+   "XLV": 1.67,
+   "NUTX-XLV": 20.2
+  },
+  {
+   "label": "Top daily move (2026-08-11)",
+   "from": "2026-08-10",
+   "to": "2026-08-11",
+   "NUTX": -15.73,
+   "SPY": -0.32,
+   "NUTX-SPY": -15.41,
+   "XLV": -0.26,
+   "NUTX-XLV": -15.47
+  },
+  {
+   "label": "Top daily move (2026-09-14)",
+   "from": "2026-09-11",
+   "to": "2026-09-14",
+   "NUTX": 8.38,
+   "SPY": -0.45,
+   "NUTX-SPY": 8.83,
+   "XLV": 1.45,
+   "NUTX-XLV": 6.93
+  },
+  {
+   "label": "Top daily move (2026-11-04)",
+   "from": "2026-11-03",
+   "to": "2026-11-04",
+   "NUTX": 14.28,
+   "SPY": 1.65,
+   "NUTX-SPY": 12.63,
+   "XLV": 3.06,
+   "NUTX-XLV": 11.22
+  },
+  {
+   "label": "Top daily move (2026-11-12)",
+   "from": "2026-11-11",
+   "to": "2026-11-12",
+   "NUTX": -9.4,
+   "SPY": -0.35,
+   "NUTX-SPY": -9.05,
+   "XLV": -0.59,
+   "NUTX-XLV": -8.81
+  },
+  {
+   "label": "Top daily move (2026-12-08)",
+   "from": "2026-12-07",
+   "to": "2026-12-08",
+   "NUTX": -8.85,
+   "SPY": 0.45,
+   "NUTX-SPY": -9.3,
+   "XLV": -0.13,
+   "NUTX-XLV": -8.72
+  }
+ ]
+}

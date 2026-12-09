@@ -1,0 +1,172 @@
+{
+ "_about": "Share-price module content for the HPE case page (2026-12-09, batch 4). Merged into web/data/cases/HPE.json by scripts/cases/merge_price.py. Moves computed from Tiingo daily adjusted closes (scripts/cases/price_stats.py -> data/cases/price_stats_HPE.json); filing times from EDGAR acceptance timestamps. Concurrent news is kind=conf and is not attributed to the incident; press figures are quoted only from the linked sources, differences noted.",
+ "src": {
+  "x_jnpr": "https://www.sec.gov/Archives/edgar/data/1645590/000114036124001613/ny20018436x1_8k.htm",
+  "x_msft": "https://www.sec.gov/Archives/edgar/data/789019/000119312524011295/d708866d8k.htm",
+  "e_q1": "https://www.sec.gov/Archives/edgar/data/1645590/000164559024000058/ex-991x2292024x8k.htm",
+  "e_q2": "https://www.sec.gov/Archives/edgar/data/1645590/000164559024000090/ex-991x642024x8k.htm",
+  "c_sec": "https://www.sec.gov/Archives/edgar/data/1645590/000000000024006387/filename1.pdf"
+ },
+ "price": {
+  "win": [
+   "2023-12-08",
+   "2024-07-17"
+  ],
+  "base": "2024-01-24",
+  "peers": [
+   "SPY",
+   "XLK"
+  ],
+  "nodes": [
+   {
+    "d": "2024-01-10",
+    "kind": "conf",
+    "src": "x_jnpr",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Agreement to buy Juniper Networks (8-K before the open)",
+     "zh": "收购 Juniper Networks 协议（开盘前 8-K）"
+    },
+    "note": {
+     "en": "Concurrent news, unrelated to the incident: the deal was reported on 9 January, when HPE fell 8.9% (XLK +0.2%); the 8-K came before the open on 10 January (HPE +1.8%).",
+     "zh": "同期其他消息，与事件无关：交易于 1月9日 见报，当天 HPE 下跌 8.9%（XLK +0.2%）；8-K 于 1月10日 开盘前提交（HPE +1.8%）。"
+    }
+   },
+   {
+    "d": "2024-01-22",
+    "kind": "conf",
+    "src": "x_msft",
+    "by": "SEC 8-K (Microsoft)",
+    "label": {
+     "en": "Microsoft’s Item 1.05 8-K on the same actor (first session after)",
+     "zh": "微软就同一攻击者提交 Item 1.05 8-K（之后首个交易日）"
+    },
+    "note": {
+     "en": "Concurrent news: Microsoft filed an Item 1.05 8-K after the close on Friday 19 January about Midnight Blizzard; HPE later cited it in its reply to the SEC. HPE +0.9% on 22 January (XLK +0.4%).",
+     "zh": "同期其他消息：微软于 1月19日（周五）收盘后就 Midnight Blizzard 提交 Item 1.05 8-K；HPE 后来在回复 SEC 时引用了这份申报。1月22日 HPE 上涨 0.9%（XLK +0.4%）。"
+    }
+   },
+   {
+    "d": "2024-01-24",
+    "kind": "sec",
+    "src": "k8_1",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Item 1.05 8-K (after the close)",
+     "zh": "Item 1.05 8-K（收盘后提交）"
+    },
+    "note": {
+     "en": "Filed after the close, 43 days after notice: a suspected nation-state actor in the cloud email since May 2023; no material impact on operations; financial impact not determined. HPE +1.0% on 25 January (SPY +0.5%, XLK +0.4%).",
+     "zh": "收盘后提交，距接到通知 43 天：疑似国家级攻击者自 2023 年 5 月起进入云邮箱；对运营没有重大影响；财务影响尚未确定。1月25日 HPE 上涨 1.0%（SPY +0.5%，XLK +0.4%）。"
+    }
+   },
+   {
+    "d": "2024-02-29",
+    "kind": "earn",
+    "src": "e_q1",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q1 fiscal 2024 results (after the close)",
+     "zh": "2024 财年一季度业绩（收盘后）"
+    },
+    "note": {
+     "en": "Released after the close; the 10-Q filed on 5 March cites the incident as an example in its risk factors. HPE +2.2% on 1 March (XLK +1.8%).",
+     "zh": "收盘后发布；3月5日 提交的 10-Q 在风险因素中把事件作为例子。3月1日 HPE 上涨 2.2%（XLK +1.8%）。"
+    }
+   },
+   {
+    "d": "2024-06-04",
+    "kind": "earn",
+    "src": "e_q2",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q2 fiscal 2024 results (after the close)",
+     "zh": "2024 财年二季度业绩（收盘后）"
+    },
+    "note": {
+     "en": "Released after the close, the same day the SEC staff asked why HPE had used Item 1.05; the letter was not public until later. HPE +10.7% on 5 June (XLK +2.2%).",
+     "zh": "收盘后发布；同一天 SEC 工作人员来函询问 HPE 为何按 Item 1.05 申报，该函之后才公开。6月5日 HPE 上涨 10.7%（XLK +2.2%）。"
+    },
+    "src2": "c_sec",
+    "by2": "SEC staff letter"
+   }
+  ]
+ },
+ "ex": {
+  "title": {
+   "en": "HPE rose 1.0% the day after the Item 1.05 8-K; its largest fall in the window came two weeks earlier, with the Juniper deal",
+   "zh": "Item 1.05 8-K 次日 HPE 上涨 1.0%；窗口内最大跌幅出现在两周前的 Juniper 收购消息"
+  },
+  "src": {
+   "en": "Prices: Tiingo, daily adjusted close, rebased to 100 at the close on 24 Jan 2024 (the 8-K was filed after that close); SPY = S&amp;P 500 ETF, XLK = technology ETF. Window: 30 trading days before to 120 after. Events: SEC EDGAR; each marker links to its source. Descriptive only; no abnormal returns.",
+   "zh": "股价：Tiingo 日调整收盘价，以 2024年1月24日收盘为 100（8-K 在当日收盘后提交）；SPY 为标普 500 ETF，XLK 为科技 ETF。窗口：前 30 至后 120 个交易日。事件：SEC EDGAR；每个标记都链接到出处。仅作描述，不计算超额收益。"
+  }
+ },
+ "story": {
+  "after": "Outcome",
+  "ex": "price",
+  "nodes": true,
+  "k": {
+   "en": "Share price",
+   "zh": "股价"
+  },
+  "h": {
+   "en": "No visible reaction to the filing",
+   "zh": "申报后没有明显反应"
+  },
+  "ps": [
+   {
+    "en": "HPE was notified on 12 December 2023 and filed the 8-K after the close on 24 January 2024, three trading days after Microsoft’s filing about the same actor. Between notice and filing HPE lost 4.7% while the technology ETF rose 8.2%, but most of that gap came on 9 January (−8.9%), when the Juniper deal was reported. The day after the 8-K HPE rose 1.0%, against +0.4% for XLK. <a data-src='k8_1'></a> <a data-src='x_msft'></a> <a data-src='x_jnpr'></a>",
+    "zh": "HPE 于 2023年12月12日 接到通知，2024年1月24日 收盘后提交 8-K，比微软就同一攻击者的申报晚三个交易日。从接到通知到申报，HPE 下跌 4.7%，科技 ETF 上涨 8.2%，但差距大部分来自 1月9日（−8.9%），即 Juniper 交易见报当天。8-K 次日 HPE 上涨 1.0%，XLK 上涨 0.4%。 <a data-src='k8_1'></a> <a data-src='x_msft'></a> <a data-src='x_jnpr'></a>"
+   },
+   {
+    "en": "The larger later moves were not tied to the incident in any filing: +10.2% on 4 March and +10.7% on 5 June, the day after second-quarter results. From the close on 24 January to 17 July 2024 HPE gained 33.8%, against +15.5% for SPY and +10.8% for XLK. <a data-src='e_q1'></a> <a data-src='e_q2'></a>",
+    "zh": "之后较大的波动在任何申报中都没有与事件挂钩：3月4日 +10.2%，6月5日（二季度业绩次日）+10.7%。从 1月24日收盘到 2024年7月17日，HPE 上涨 33.8%，SPY 上涨 15.5%，XLK 上涨 10.8%。 <a data-src='e_q1'></a> <a data-src='e_q2'></a>"
+   },
+   {
+    "en": "All moves are computed from daily adjusted closes (Tiingo). The 4 March rise came on a day with no HPE filing. Wire reports of the hack found online either give no share-price figure or carry no reporter byline, so none is used.",
+    "zh": "所有涨跌幅均按 Tiingo 的日调整收盘价计算。3月4日 的上涨当天 HPE 没有申报。网上找到的通讯社报道要么没有股价数字，要么没有记者署名，因此都不采用。"
+   }
+  ],
+  "after_ps": [
+   {
+    "en": "Dated events in Exhibit C2 (numbers match the chart; grey rings are concurrent news):",
+    "zh": "图表 C2 中的事件（编号与图中一致；灰色空心圈为同期其他消息）："
+   }
+  ]
+ },
+ "sources": [
+  {
+   "src": "x_msft",
+   "label": {
+    "en": "Microsoft 8-K (Item 1.05) on Midnight Blizzard · 19 Jan 2024",
+    "zh": "微软 8-K（Item 1.05），关于 Midnight Blizzard · 2024年1月19日"
+   }
+  },
+  {
+   "src": "x_jnpr",
+   "label": {
+    "en": "8-K: agreement to acquire Juniper Networks · 10 Jan 2024",
+    "zh": "8-K：收购 Juniper Networks 协议 · 2024年1月10日"
+   }
+  },
+  {
+   "src": "e_q1",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q1 fiscal 2024 results) · 29 Feb 2024",
+    "zh": "8-K 附件 99.1（2024 财年一季度业绩）· 2024年2月29日"
+   }
+  },
+  {
+   "src": "e_q2",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q2 fiscal 2024 results) · 4 Jun 2024",
+    "zh": "8-K 附件 99.1（2024 财年二季度业绩）· 2024年6月4日"
+   }
+  }
+ ],
+ "notes": {
+  "en": "Facts come from the linked filings and dated news reports. Share prices are descriptive context only: no abnormal returns or statistical tests. Filing times are EDGAR acceptance times.",
+  "zh": "事实来自所链接的申报文件和有日期的新闻报道。股价仅作描述性背景，不计算超额收益，不做统计检验。申报时间按 EDGAR 受理时间。"
+ }
+}

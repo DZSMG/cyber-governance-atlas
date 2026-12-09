@@ -1,1 +1,978 @@
-{"id":"WST","ticker":"WST","deep":false,"company":"WEST PHARMACEUTICAL SERVICES INC","cik":"0000105770","short":{"en":"West Pharmaceutical","zh":"West Pharmaceutical"},"sector":"Health Care","sp500":true,"day0":"2026-05-04","day0_is_filing":false,"filed":"2026-05-11","src":{"k8_1":"https://www.sec.gov/Archives/edgar/data/105770/000010577026000068/wst-20260507.htm","k8_2":"https://www.sec.gov/Archives/edgar/data/105770/000010577026000077/wst-20260507.htm","k260217":"https://www.sec.gov/Archives/edgar/data/105770/000010577026000010/wst-20251231.htm","q260723":"https://www.sec.gov/Archives/edgar/data/105770/000010577026000099/wst-20260630.htm","q261029":"https://www.sec.gov/Archives/edgar/data/105770/000010577026000121/wst-20260930.htm","k240220":"https://www.sec.gov/Archives/edgar/data/105770/000010577024000015/wst-20231231.htm","k250218":"https://www.sec.gov/Archives/edgar/data/105770/000010577025000013/wst-20241231.htm"},"eyebrow":{"en":"Case · Item 1.05 incident · Health Care","zh":"案例 · Item 1.05 事件 · 医疗保健"},"h1":{"en":"West Pharmaceutical: a “material cybersecurity attack” that did not move guidance","zh":"West Pharmaceutical：一次“重大网络攻击”，却没有影响业绩指引"},"dek":{"en":"West took systems offline worldwide after an intrusion that encrypted systems and took data. Its 8-K called it a material cybersecurity attack but left the financial effect undetermined; nine days later it said guidance was not affected. The 10-Q later put the revenue hit at about $7 million.","zh":"West 发现入侵后在全球范围内让系统下线；攻击者加密了系统并窃取数据。8-K 称其为一次重大网络攻击，但财务影响尚未确定；九天后公司称业绩指引不受影响。之后的 10-Q 估计收入影响约 700 万美元。"},"ex":{"timeline":{"title":{"en":"2 Item 1.05 filings and the reports that followed","zh":"2 份 Item 1.05 申报及其后的定期报告"}},"matrix":{"title":{"en":"Item 1C across 3 annual reports","zh":"3 份年报中的 Item 1C"}}},"timeline":[{"d":"2026-02-17","lane":1,"src":"k260217","label":{"en":"10-K FY2025","zh":"10-K 2025 财年"},"short":"10-K 2025","desc":{"en":"Last annual report before the incident (Item 1C)","zh":"事发前最后一份年报（Item 1C）"},"mat":false},{"d":"2026-05-11","lane":0,"src":"k8_1","label":"8-K","desc":{"en":"Item 1.05 8-K: “material cybersecurity attack”; financial impact not determined","zh":"Item 1.05 8-K：“重大网络攻击”；财务影响未确定"},"mat":true},{"d":"2026-05-20","lane":0,"src":"k8_2","label":"8-K/A","desc":{"en":"8-K/A: fully operational; not material to guidance","zh":"8-K/A：全面恢复运营；对指引不重大"},"mat":true},{"d":"2026-07-23","lane":1,"src":"q260723","label":{"en":"10-Q Q2 2026","zh":"10-Q 2026 年 Q2"},"short":"10-Q Q2","desc":{"en":"10-Q: ≈ $7M revenue effect; West Vantage profit −27.5%","zh":"10-Q：收入影响约 700 万美元；West Vantage 利润 −27.5%"},"mat":false},{"d":"2026-10-29","lane":1,"src":"q261029","label":{"en":"10-Q Q3 2026","zh":"10-Q 2026 年 Q3"},"short":"10-Q Q3","desc":{"en":"10-Q: West Vantage nine-month profit down; fees bundled","zh":"10-Q：West Vantage 九个月利润下降；费用合并披露"},"mat":false}],"materiality":[{"from":"2026-05-11","to":"2026-05-20","text":{"en":"“Material attack”; financial impact not determined","zh":"“重大攻击”；财务影响未确定"},"tone":"material"},{"from":"2026-05-20","to":"2026-07-23","text":{"en":"Not material to Q2 and full-year guidance","zh":"对 Q2 和全年指引不重大"}}],"item1c":{"years":[{"fy":"2023","filed":"2024-02-20","words":632,"src":"k240220"},{"fy":"2024","filed":"2025-02-18","words":659,"src":"k250218"},{"fy":"2025","filed":"2026-02-17","words":406,"src":"k260217"}],"rows":[{"k":"m_lead","v":["CIO","CIO","CDO"],"how":"rule"},{"k":"m_rep","v":["v_unspec","v_unspec","v_unspec"],"how":"rule"},{"k":"m_ciso","v":[false,false,false],"how":"rule"},{"k":"m_comm","v":[true,true,true],"how":"rule"},{"k":"m_q","v":[true,false,false],"how":"rule"},{"k":"m_nist","v":[true,true,true],"how":"rule"},{"k":"m_assess","v":[true,true,false],"how":"rule"},{"k":"m_pen","v":[false,false,false],"how":"rule"},{"k":"m_table","v":[false,false,false],"how":"rule"},{"k":"m_irp","v":[true,true,true],"how":"rule"},{"k":"m_vendor","v":[true,true,false],"how":"rule"},{"k":"m_train","v":[true,true,false],"how":"rule"},{"k":"m_ins","v":[false,false,false],"how":"rule"},{"k":"m_prior","v":[false,false,false],"how":"rule"},{"k":"m_nomat","v":[false,false,false],"how":"rule"}],"empty":{"en":"No Item 1C in the data for this company.","zh":"数据中没有该公司的 Item 1C。"}},"story":[{"ex":"timeline","k":{"en":"Background","zh":"背景"},"h":{"en":"A maker of injectable drug packaging and delivery components","zh":"注射药物包装与给药组件制造商"},"ps":[{"en":"West Pharmaceutical is in the Health Care sector and in the S&amp;P 500. Its last annual report before the incident, the 10-K filed on 17 Feb 2026, gave Item 1C 406 words; the security lead it named was CDO. <a data-src=\"k260217\"></a>","zh":"West Pharmaceutical 属于医疗保健行业，是标普 500 成分股。事发前最后一份年报（2026年2月17日 提交的 10-K）的 Item 1C 共 406 词，指明的安全负责人为CDO。<a data-src=\"k260217\"></a>"}]},{"ex":"timeline","k":{"en":"What happened","zh":"经过"},"h":{"en":"Systems offline globally, production restarted site by site","zh":"全球系统下线，工厂逐个恢复生产"},"ps":[{"en":"West detected an intrusion on 4 May 2026 and took systems offline globally, notified law enforcement and engaged forensic experts. On 7 May it determined it had experienced a material cybersecurity attack in which data was exfiltrated and systems were encrypted. By the 8-K of 11 May core enterprise systems were restored and shipping, receiving and manufacturing had restarted at some sites. <a data-src='k8_1'></a>","zh":"West 于 2026 年 5 月 4 日发现入侵，随即在全球范围内让系统下线，通知执法部门并聘请取证专家。5 月 7 日，公司认定遭遇了一次重大网络攻击，数据被窃取，部分系统被加密。到 5 月 11 日的 8-K 时，核心企业系统已恢复，部分工厂的发货、收货和生产已重启。<a data-src='k8_1'></a>"},{"en":"By the amendment of 20 May every site had restarted and the company was fully operational; no unauthorized activity had been seen since 5 May. <a data-src='k8_2'></a>","zh":"到 5 月 20 日的修订时，所有工厂均已复产，公司全面恢复运营；自 5 月 5 日以来未再发现未经授权的活动。<a data-src='k8_2'></a>"}]},{"ex":"timeline","focus":"mat","k":{"en":"Materiality wording","zh":"重大性措辞"},"h":{"en":"“Material attack”, undetermined impact, then guidance intact","zh":"“重大攻击”、影响未定，再到指引不变"},"ps":[{"en":"The first 8-K used the word in its determination — a “material cybersecurity attack” — while saying the material impact on financial condition and results, if any, had not been determined. The amendment said the incident had not had, and was not reasonably likely to have, a material impact on second-quarter and full-year 2026 guidance. The pipeline coded both filings as “no statement”.","zh":"首份 8-K 在认定中直接使用了这个词——“重大网络攻击”，同时称对财务状况和经营成果的重大影响（如有）尚未确定。修订称事件没有也不太可能对 2026 年第二季度和全年业绩指引产生重大影响。流水线把两份申报都编码为“无表述”。"}],"quotes":[{"src":"k8_1","text":"On May 7, 2026, West Pharmaceutical Services, Inc. (the “Company”) determined that the Company has experienced a material cybersecurity attack…","gl":{"en":"The determination itself says material.","zh":"认定本身就使用了“重大”。"},"cite":{"en":"8-K · 11 May 2026","zh":"8-K · 2026年5月11日"}},{"src":"k8_2","text":"…the Company believes that the incident has not had, and is not reasonably likely to have, a material impact on the Company’s 2026 second-quarter and full-year financial guidance.","gl":{"en":"Measured against guidance.","zh":"以业绩指引为基准。"},"cite":{"en":"8-K/A · 20 May 2026","zh":"8-K/A · 2026年5月20日"}}],"after":[]},{"ex":"timeline","k":{"en":"Outcome","zh":"结果"},"h":{"en":"About $7 million of revenue and a weaker West Vantage quarter","zh":"约 700 万美元收入影响，West Vantage 分部季度走弱"},"ps":[{"en":"The 10-Q for the second quarter of 2026 says production downtime from the incident reduced revenue growth by about $7 million and cut West Vantage gross margin; that segment’s operating profit fell $4.9 million, or 27.5%, in the quarter, mainly for that reason and plant inflation. Non-recurring professional fees, including for the incident, are reported together with other legal matters. <a data-src='q260723'></a> <a data-src='q261029'></a>","zh":"2026 年第二季度 10-Q 称，事件导致的停产使收入增长减少约 700 万美元，并拉低了 West Vantage 的毛利率；该分部当季营业利润下降 490 万美元（27.5%），主要原因是停产和工厂成本通胀。包括此次事件在内的非经常性专业服务费与其他法律事项合并披露。<a data-src='q260723'></a> <a data-src='q261029'></a>"}]},{"ex":"matrix","k":{"en":"Item 1C before and after","zh":"事发前后的 Item 1C"},"h":{"en":"What the annual report said about governance","zh":"年报里的治理表述"},"ps":[{"en":"No annual report filed after the incident is in the data yet, so the matrix shows only the years before it.","zh":"数据中还没有事发后提交的年报，因此矩阵只显示事发前的年份。"}]}],"rail":[{"h":{"en":"Company","zh":"公司"},"rows":[[{"en":"Ticker","zh":"代码"},"WST"],[{"en":"Name","zh":"名称"},{"en":"West Pharmaceutical","zh":"West Pharmaceutical"}],["CIK","0000105770"],[{"en":"Sector","zh":"行业"},{"en":"Health Care","zh":"医疗保健"}],[{"en":"S&amp;P 500","zh":"标普 500"},{"en":"Yes","zh":"是"}]]},{"h":{"en":"Incident","zh":"事件"},"rows":[[{"en":"Intrusion detected","zh":"发现入侵"},{"en":"4 May 2026","zh":"2026年5月4日"}],[{"en":"First 8-K","zh":"首份 8-K"},{"en":"11 May 2026","zh":"2026年5月11日"}],[{"en":"Days to 8-K","zh":"提交用时（天）"},"7"],[{"en":"8-K/A filed","zh":"8-K/A 份数"},"1"],[{"en":"Materiality (hand-coded)","zh":"重大性（人工编码）"},{"en":"material → not material","zh":"重大 → 不重大"}],[{"en":"Financial effect","zh":"财务影响"},{"en":"not yet determined → not material","zh":"尚未确定 → 不重大"}],[{"en":"Automatic code","zh":"自动编码"},{"en":"no statement","zh":"无表述"}],[{"en":"Flags","zh":"标记"},{"en":"operations disrupted, data taken","zh":"运营中断、数据被窃取"}]]},{"h":{"en":"Key figures","zh":"关键数字"},"rows":[[{"en":"Revenue effect of downtime, Q2 2026 (estimate)","zh":"停产对收入的影响，2026 年 Q2（估计）"},[{"en":"≈ $7 million","zh":"约 700 万美元"},"q260723"]],[{"en":"West Vantage operating profit, Q2 2026","zh":"West Vantage 营业利润，2026 年 Q2"},[{"en":"−$4.9 million (−27.5%)","zh":"−490 万美元（−27.5%）"},"q260723"]]]},{"h":{"en":"Item 1C before the incident","zh":"事发前的 Item 1C"},"rows":[[{"en":"Security lead","zh":"安全负责人"},"CDO"],[{"en":"Reports to","zh":"汇报对象"},{"en":"not stated","zh":"未说明"}],[{"en":"Words","zh":"词数"},"406"]]}],"sources":[{"src":"k240220","label":{"en":"10-K FY2023","zh":"10-K 2023 财年"}},{"src":"k250218","label":{"en":"10-K FY2024","zh":"10-K 2024 财年"}},{"src":"k260217","label":{"en":"10-K FY2025","zh":"10-K 2025 财年"}},{"src":"k8_1","label":{"en":"8-K · 11 May 2026","zh":"8-K · 2026年5月11日"}},{"src":"k8_2","label":{"en":"8-K/A · 20 May 2026","zh":"8-K/A · 2026年5月20日"}},{"src":"q260723","label":{"en":"10-Q Q2 2026","zh":"10-Q 2026 年 Q2"}},{"src":"q261029","label":{"en":"10-Q Q3 2026","zh":"10-Q 2026 年 Q3"}}]}
+{
+ "id": "WST",
+ "ticker": "WST",
+ "deep": true,
+ "company": "WEST PHARMACEUTICAL SERVICES INC",
+ "cik": "0000105770",
+ "short": {
+  "en": "West Pharmaceutical",
+  "zh": "West Pharmaceutical"
+ },
+ "sector": "Health Care",
+ "sp500": true,
+ "day0": "2026-05-04",
+ "day0_is_filing": false,
+ "filed": "2026-05-11",
+ "src": {
+  "k8_1": "https://www.sec.gov/Archives/edgar/data/105770/000010577026000068/wst-20260507.htm",
+  "k8_2": "https://www.sec.gov/Archives/edgar/data/105770/000010577026000077/wst-20260507.htm",
+  "k260217": "https://www.sec.gov/Archives/edgar/data/105770/000010577026000010/wst-20251231.htm",
+  "q260723": "https://www.sec.gov/Archives/edgar/data/105770/000010577026000099/wst-20260630.htm",
+  "q261029": "https://www.sec.gov/Archives/edgar/data/105770/000010577026000121/wst-20260930.htm",
+  "k240220": "https://www.sec.gov/Archives/edgar/data/105770/000010577024000015/wst-20231231.htm",
+  "k250218": "https://www.sec.gov/Archives/edgar/data/105770/000010577025000013/wst-20241231.htm",
+  "e_q1": "https://www.sec.gov/Archives/edgar/data/105770/000010577026000047/exh991q12026earningsrelease.htm",
+  "e_q2": "https://www.sec.gov/Archives/edgar/data/105770/000010577026000097/exh991q22026earningsrelease.htm",
+  "e_q3": "https://www.sec.gov/Archives/edgar/data/105770/000010577026000118/exh991q32026earningsrelease.htm"
+ },
+ "eyebrow": {
+  "en": "Case · Item 1.05 incident · Health Care",
+  "zh": "案例 · Item 1.05 事件 · 医疗保健"
+ },
+ "h1": {
+  "en": "West Pharmaceutical: a “material cybersecurity attack” that did not move guidance",
+  "zh": "West Pharmaceutical：一次“重大网络攻击”，却没有影响业绩指引"
+ },
+ "dek": {
+  "en": "West took systems offline worldwide after an intrusion that encrypted systems and took data. Its 8-K called it a material cybersecurity attack but left the financial effect undetermined; nine days later it said guidance was not affected. The 10-Q later put the revenue hit at about $7 million.",
+  "zh": "West 发现入侵后在全球范围内让系统下线；攻击者加密了系统并窃取数据。8-K 称其为一次重大网络攻击，但财务影响尚未确定；九天后公司称业绩指引不受影响。之后的 10-Q 估计收入影响约 700 万美元。"
+ },
+ "ex": {
+  "timeline": {
+   "title": {
+    "en": "The 8-K called the attack material but left its financial impact undetermined; nine days later the amendment said guidance was not at risk",
+    "zh": "8-K 称攻击重大，但财务影响尚未确定；九天后的修订申报称指引不受影响"
+   },
+   "src": {
+    "en": "Source: SEC EDGAR, West 8-K (Items 1.05 and 7.01) of 11 May 2026, 8-K/A of 20 May 2026, 10-Q filings for Q2 and Q3 2026 and 10-K filings for 2023–2025. No Item 8.01 filing preceded the 8-K. The left panel zooms into late Apr – early Aug 2026.",
+    "zh": "来源：SEC EDGAR，West 2026年5月11日 8-K（Item 1.05 和 7.01）、2026年5月20日 8-K/A、2026 年二、三季度 10-Q、2023 至 2025 年 10-K。8-K 之前没有 Item 8.01 申报。左侧面板放大显示 2026年4月下旬至8月上旬。"
+   }
+  },
+  "matrix": {
+   "title": {
+    "en": "Every Item 1C so far predates the incident: a vice president of Digital &amp; Transformation leads the programme and updates the Audit Committee",
+    "zh": "目前所有 Item 1C 都早于事件：由数字与转型副总裁领导安全项目，并向审计委员会汇报"
+   },
+   "src": {
+    "en": "Source: Item 1C of the 10-K for 2023, 2024 and 2025 (the last filed on 17 Feb 2026). Rows are rule-coded by this project’s pipeline; the pipeline reads the security lead as “CDO”. The first annual report after the incident is due in early 2027.",
+    "zh": "来源：2023、2024、2025 年 10-K 的 Item 1C（最后一份于 2026年2月17日 提交）。各行由本项目的规则编码得出；流水线把安全负责人识别为“CDO”。事件后的第一份年报预计在 2027 年初提交。"
+   }
+  },
+  "price": {
+   "title": {
+    "en": "WST rose 7.2% between detection and the Item 1.05 8-K, then fell 3.2% the day after it; the 8-K/A saying guidance was intact added 3.5%",
+    "zh": "从发现入侵到 Item 1.05 8-K，WST 上涨 7.2%，8-K 次日下跌 3.2%；称指引不受影响的 8-K/A 后上涨 3.5%"
+   },
+   "src": {
+    "en": "Prices: Tiingo, daily adjusted close, rebased to 100 at the close on 11 May 2026 (the 8-K was filed after that close); SPY = S&amp;P 500 ETF, XLV = health-care ETF. Window: 30 trading days before to 120 after. Events: SEC EDGAR; each marker links to its source. Descriptive only; no abnormal returns.",
+    "zh": "股价：Tiingo 日调整收盘价，以 2026年5月11日收盘为 100（8-K 在当日收盘后提交）；SPY 为标普 500 ETF，XLV 为医疗保健 ETF。窗口：前 30 至后 120 个交易日。事件：SEC EDGAR；每个标记都链接到出处。仅作描述，不计算超额收益。"
+   }
+  }
+ },
+ "timeline": [
+  {
+   "d": "2026-02-17",
+   "lane": 1,
+   "src": "k260217",
+   "label": {
+    "en": "10-K FY2025",
+    "zh": "10-K 2025 财年"
+   },
+   "short": "10-K 2025",
+   "desc": {
+    "en": "Last annual report before the incident (Item 1C)",
+    "zh": "事发前最后一份年报（Item 1C）"
+   },
+   "mat": false
+  },
+  {
+   "d": "2026-05-11",
+   "lane": 0,
+   "src": "k8_1",
+   "label": "8-K",
+   "desc": {
+    "en": "Item 1.05 8-K: “material cybersecurity attack”; financial impact not determined",
+    "zh": "Item 1.05 8-K：“重大网络攻击”；财务影响未确定"
+   },
+   "mat": true
+  },
+  {
+   "d": "2026-05-20",
+   "lane": 0,
+   "src": "k8_2",
+   "label": "8-K/A",
+   "desc": {
+    "en": "8-K/A: fully operational; not material to guidance",
+    "zh": "8-K/A：全面恢复运营；对指引不重大"
+   },
+   "mat": true
+  },
+  {
+   "d": "2026-07-23",
+   "lane": 1,
+   "src": "q260723",
+   "label": {
+    "en": "10-Q Q2 2026",
+    "zh": "10-Q 2026 年 Q2"
+   },
+   "short": "10-Q Q2",
+   "desc": {
+    "en": "10-Q: ≈ $7M revenue effect; West Vantage profit −27.5%",
+    "zh": "10-Q：收入影响约 700 万美元；West Vantage 利润 −27.5%"
+   },
+   "mat": false
+  },
+  {
+   "d": "2026-10-29",
+   "lane": 1,
+   "src": "q261029",
+   "label": {
+    "en": "10-Q Q3 2026",
+    "zh": "10-Q 2026 年 Q3"
+   },
+   "short": "10-Q Q3",
+   "desc": {
+    "en": "10-Q: West Vantage nine-month profit down; fees bundled",
+    "zh": "10-Q：West Vantage 九个月利润下降；费用合并披露"
+   },
+   "mat": false
+  }
+ ],
+ "materiality": [
+  {
+   "from": "2026-05-11",
+   "to": "2026-05-20",
+   "text": {
+    "en": "“Material attack”; financial impact not determined",
+    "zh": "“重大攻击”；财务影响未确定"
+   },
+   "tone": "material"
+  },
+  {
+   "from": "2026-05-20",
+   "to": "2026-07-23",
+   "text": {
+    "en": "Not material to Q2 and full-year guidance",
+    "zh": "对 Q2 和全年指引不重大"
+   }
+  }
+ ],
+ "item1c": {
+  "years": [
+   {
+    "fy": "2023",
+    "filed": "2024-02-20",
+    "words": 632,
+    "src": "k240220"
+   },
+   {
+    "fy": "2024",
+    "filed": "2025-02-18",
+    "words": 659,
+    "src": "k250218"
+   },
+   {
+    "fy": "2025",
+    "filed": "2026-02-17",
+    "words": 406,
+    "src": "k260217"
+   }
+  ],
+  "rows": [
+   {
+    "k": "m_lead",
+    "v": [
+     "CIO",
+     "CIO",
+     "CDO"
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_rep",
+    "v": [
+     "v_unspec",
+     "v_unspec",
+     "v_unspec"
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_ciso",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_comm",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_q",
+    "v": [
+     true,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_nist",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_assess",
+    "v": [
+     true,
+     true,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_pen",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_table",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_irp",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_vendor",
+    "v": [
+     true,
+     true,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_train",
+    "v": [
+     true,
+     true,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_ins",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_prior",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_nomat",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   }
+  ],
+  "empty": {
+   "en": "No Item 1C in the data for this company.",
+   "zh": "数据中没有该公司的 Item 1C。"
+  }
+ },
+ "story": [
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "Background",
+    "zh": "背景"
+   },
+   "h": {
+    "en": "A maker of injectable drug packaging and delivery components",
+    "zh": "注射药物包装与给药组件制造商"
+   },
+   "ps": [
+    {
+     "en": "West Pharmaceutical is in the Health Care sector and in the S&amp;P 500. Its last annual report before the incident, the 10-K filed on 17 Feb 2026, gave Item 1C 406 words; the security lead it named was CDO. <a data-src=\"k260217\"></a>",
+     "zh": "West Pharmaceutical 属于医疗保健行业，是标普 500 成分股。事发前最后一份年报（2026年2月17日 提交的 10-K）的 Item 1C 共 406 词，指明的安全负责人为CDO。<a data-src=\"k260217\"></a>"
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "What happened",
+    "zh": "经过"
+   },
+   "h": {
+    "en": "Systems offline globally, production restarted site by site",
+    "zh": "全球系统下线，工厂逐个恢复生产"
+   },
+   "ps": [
+    {
+     "en": "West detected an intrusion on 4 May 2026 and took systems offline globally, notified law enforcement and engaged forensic experts. On 7 May it determined it had experienced a material cybersecurity attack in which data was exfiltrated and systems were encrypted. By the 8-K of 11 May core enterprise systems were restored and shipping, receiving and manufacturing had restarted at some sites. <a data-src='k8_1'></a>",
+     "zh": "West 于 2026 年 5 月 4 日发现入侵，随即在全球范围内让系统下线，通知执法部门并聘请取证专家。5 月 7 日，公司认定遭遇了一次重大网络攻击，数据被窃取，部分系统被加密。到 5 月 11 日的 8-K 时，核心企业系统已恢复，部分工厂的发货、收货和生产已重启。<a data-src='k8_1'></a>"
+    },
+    {
+     "en": "By the amendment of 20 May every site had restarted and the company was fully operational; no unauthorized activity had been seen since 5 May. <a data-src='k8_2'></a>",
+     "zh": "到 5 月 20 日的修订时，所有工厂均已复产，公司全面恢复运营；自 5 月 5 日以来未再发现未经授权的活动。<a data-src='k8_2'></a>"
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "focus": "mat",
+   "k": {
+    "en": "Materiality wording",
+    "zh": "重大性措辞"
+   },
+   "h": {
+    "en": "“Material attack”, undetermined impact, then guidance intact",
+    "zh": "“重大攻击”、影响未定，再到指引不变"
+   },
+   "ps": [
+    {
+     "en": "The first 8-K used the word in its determination — a “material cybersecurity attack” — while saying the material impact on financial condition and results, if any, had not been determined. The amendment said the incident had not had, and was not reasonably likely to have, a material impact on second-quarter and full-year 2026 guidance. The pipeline coded both filings as “no statement”.",
+     "zh": "首份 8-K 在认定中直接使用了这个词——“重大网络攻击”，同时称对财务状况和经营成果的重大影响（如有）尚未确定。修订称事件没有也不太可能对 2026 年第二季度和全年业绩指引产生重大影响。流水线把两份申报都编码为“无表述”。"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "k8_1",
+     "text": "On May 7, 2026, West Pharmaceutical Services, Inc. (the “Company”) determined that the Company has experienced a material cybersecurity attack…",
+     "gl": {
+      "en": "The determination itself says material.",
+      "zh": "认定本身就使用了“重大”。"
+     },
+     "cite": {
+      "en": "8-K · 11 May 2026",
+      "zh": "8-K · 2026年5月11日"
+     }
+    },
+    {
+     "src": "k8_2",
+     "text": "…the Company believes that the incident has not had, and is not reasonably likely to have, a material impact on the Company’s 2026 second-quarter and full-year financial guidance.",
+     "gl": {
+      "en": "Measured against guidance.",
+      "zh": "以业绩指引为基准。"
+     },
+     "cite": {
+      "en": "8-K/A · 20 May 2026",
+      "zh": "8-K/A · 2026年5月20日"
+     }
+    },
+    {
+     "src": "k8_1",
+     "text": "The incident’s material impact on the Company’s financial condition and results of operations, if any, has not been determined at the time of filing.",
+     "gl": {
+      "en": "",
+      "zh": "截至申报时，该事件对公司财务状况和经营成果的重大影响（如有）尚未确定。"
+     },
+     "cite": {
+      "en": "8-K (Item 1.05) · 11 May 2026",
+      "zh": "8-K（Item 1.05）· 2026年5月11日"
+     }
+    }
+   ],
+   "after": []
+  },
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "Outcome",
+    "zh": "结果"
+   },
+   "h": {
+    "en": "About $7 million of revenue and a weaker West Vantage quarter",
+    "zh": "约 700 万美元收入影响，West Vantage 分部季度走弱"
+   },
+   "ps": [
+    {
+     "en": "The 10-Q for the second quarter of 2026 says production downtime from the incident reduced revenue growth by about $7 million and cut West Vantage gross margin; that segment’s operating profit fell $4.9 million, or 27.5%, in the quarter, mainly for that reason and plant inflation. Non-recurring professional fees, including for the incident, are reported together with other legal matters. <a data-src='q260723'></a> <a data-src='q261029'></a>",
+     "zh": "2026 年第二季度 10-Q 称，事件导致的停产使收入增长减少约 700 万美元，并拉低了 West Vantage 的毛利率；该分部当季营业利润下降 490 万美元（27.5%），主要原因是停产和工厂成本通胀。包括此次事件在内的非经常性专业服务费与其他法律事项合并披露。<a data-src='q260723'></a> <a data-src='q261029'></a>"
+    },
+    {
+     "en": "The filings give no incident cost on one basis over two or more periods: the revenue effect (about $7 million) is given for the second quarter only, and the professional fees for the incident are reported together with other legal matters ($6.9 million in the second quarter, $1.8 million in the third), so there is no cost chart.",
+     "zh": "申报没有给出两个及以上期间同一口径的事件成本：营收影响（约 700 万美元）只给了二季度，事件相关的专业费用与其他法律事项合并披露（二季度 690 万美元，三季度 180 万美元），因此不做成本图。"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "q260723",
+     "text": "The increase was driven by sales price increases, partially offset by our revenue growth being negatively impacted by approximately $7 million from production downtime associated with the Company’s May 2026 cyber incident.",
+     "gl": {
+      "en": "",
+      "zh": "增长来自销售价格上涨，部分被与公司 2026 年 5 月网络事件相关的停产所抵消，停产使营收增长减少约 700 万美元。"
+     },
+     "cite": {
+      "en": "10-Q Q2 2026 · MD&amp;A",
+      "zh": "10-Q 2026 年 Q2 · MD&amp;A"
+     }
+    },
+    {
+     "src": "q261029",
+     "text": "…expense of $1.8 million related to nonrecurring professional fees associated with various items including certain legal matters and our cybersecurity incident from May 2026…",
+     "gl": {
+      "en": "",
+      "zh": "……与多项事项（包括某些法律事项和 2026 年 5 月网络安全事件）相关的非经常性专业费用 180 万美元……"
+     },
+     "cite": {
+      "en": "10-Q Q3 2026 · MD&amp;A",
+      "zh": "10-Q 2026 年 Q3 · MD&amp;A"
+     }
+    }
+   ]
+  },
+  {
+   "ex": "price",
+   "nodes": true,
+   "k": {
+    "en": "Share price",
+    "zh": "股价"
+   },
+   "h": {
+    "en": "A small fall on the filing and a rebound on the amendment",
+    "zh": "申报后小幅下跌，修订后反弹"
+   },
+   "ps": [
+    {
+     "en": "West detected the intrusion on Monday 4 May and took systems offline worldwide. Between the close on 1 May and the close on 11 May, before the 8-K was filed, WST rose 7.2% while the health-care ETF fell 1.5%. The 8-K came after the close on 11 May; the next day WST fell 3.2% as XLV rose 2.0%. The 8-K/A of 20 May, filed after the close, said all sites were running and guidance was not at risk; WST rose 3.5% the next day. <a data-src='k8_1'></a> <a data-src='k8_2'></a>",
+     "zh": "West 于 5月4日（周一）发现入侵，并在全球范围内让系统下线。从 5月1日收盘到 5月11日收盘、8-K 提交之前，WST 上涨 7.2%，医疗保健 ETF 下跌 1.5%。8-K 于 5月11日 收盘后提交；次日 WST 下跌 3.2%，XLV 上涨 2.0%。5月20日 收盘后提交的 8-K/A 称所有工厂已恢复运营、指引不受影响；次日 WST 上涨 3.5%。 <a data-src='k8_1'></a> <a data-src='k8_2'></a>"
+    },
+    {
+     "en": "Second-quarter results on 23 July raised full-year guidance; the 10-Q filed that evening put the downtime at about $7 million of revenue and blamed it for a weaker West Vantage quarter. WST fell 0.8% that day and 7.7% on 24 July; the release carried other news, so the fall is not attributed to the incident. From the close on 11 May to 30 October WST gained 28.1%, against +2.7% for SPY and +30.3% for XLV. <a data-src='e_q2'></a> <a data-src='q260723'></a>",
+     "zh": "7月23日 的二季度业绩上调了全年指引；当晚提交的 10-Q 估计停产影响营收约 700 万美元，并把 West Vantage 当季走弱归因于此。WST 当天下跌 0.8%，7月24日 下跌 7.7%；新闻稿包含其他消息，因此不把这一跌幅归因于事件。从 5月11日收盘到 10月30日，WST 上涨 28.1%，SPY 上涨 2.7%，XLV 上涨 30.3%。 <a data-src='e_q2'></a> <a data-src='q260723'></a>"
+    },
+    {
+     "en": "All moves are computed from daily adjusted closes (Tiingo). The press reports of the attack found online either give no share-price figure or could not be checked against a bylined repost from this project’s outlet list, so none is used.",
+     "zh": "所有涨跌幅均按 Tiingo 的日调整收盘价计算。网上找到的事件报道要么没有股价数字，要么无法通过本项目名单内媒体的署名转载核对，因此都不采用。"
+    },
+    {
+     "en": "Dated events in Exhibit C2 (numbers match the chart):",
+     "zh": "图表 C2 中的事件（编号与图中一致）："
+    }
+   ]
+  },
+  {
+   "ex": "matrix",
+   "k": {
+    "en": "Item 1C before and after",
+    "zh": "事发前后的 Item 1C"
+   },
+   "h": {
+    "en": "What the annual report said about governance",
+    "zh": "年报里的治理表述"
+   },
+   "ps": [
+    {
+     "en": "The last Item 1C before the incident, filed on 17 February 2026, puts the programme under a vice president of Digital &amp; Transformation, cybersecurity and infrastructure, who reports periodically to the Audit Committee and at least annually to the board, and follows the NIST framework. It says that in a material incident the Digital &amp; Transformation team, including the Chief Digital Officer, would handle escalation. No annual report has been filed since; the 10-Q risk factors now cite the May attack as an example.",
+     "zh": "事件前最后一份 Item 1C（2026年2月17日 提交）由数字与转型、网络安全和基础设施副总裁领导安全项目，定期向审计委员会、至少每年向董事会汇报，并采用 NIST 框架。其中写明，发生重大事件时由包括首席数字官在内的数字与转型团队按既定程序升级处理。此后还没有提交年报；10-Q 的风险因素已把 5 月的攻击作为例子。"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "k260217",
+     "text": "In a material cybersecurity incident, our D&T team, inclusive of our Chief Digital Officer and our VP of D&T, Cybersecurity and Infrastructure and Site Support, would address the threat via established escalation procedures, roles, responsibilities and communication.",
+     "gl": {
+      "en": "",
+      "zh": "发生重大网络安全事件时，我们的数字与转型团队（包括首席数字官和数字与转型、网络安全与基础设施及站点支持副总裁）将按既定的升级程序、职责分工和沟通机制应对威胁。"
+     },
+     "cite": {
+      "en": "10-K FY2025 · Item 1C",
+      "zh": "10-K 2025 财年 · Item 1C"
+     }
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "focus": "mat",
+   "k": {
+    "en": "Observations",
+    "zh": "观察"
+   },
+   "h": {
+    "en": "What the filings show, without a verdict",
+    "zh": "申报文件呈现了什么（不作评判）"
+   },
+   "list": [
+    {
+     "en": "<strong>Timing.</strong> Detected on 4 May, determined material on 7 May, 8-K after the close on 11 May: four business days after the determination. The 8-K/A followed nine days later, once every site had restarted.",
+     "zh": "<strong>节奏。</strong>5月4日 发现，5月7日 认定重大，5月11日 收盘后提交 8-K：认定后第四个工作日。九天后，在所有工厂恢复后提交 8-K/A。"
+    },
+    {
+     "en": "<strong>Wording.</strong> The 8-K calls the attack itself “material” while leaving the material impact on results “if any” undetermined; the amendment then rules out a material effect on guidance. The pipeline coded both filings “no statement”.",
+     "zh": "<strong>措辞。</strong>8-K 称攻击本身“重大”，但对经营成果的重大影响（“如有”）尚未确定；修订申报随后排除了对指引的重大影响。流水线把两份申报都编码为“无表述”。"
+    },
+    {
+     "en": "<strong>Flags.</strong> The filings say systems were encrypted, without the word “ransomware”, and that external cyber-forensic experts were engaged. The rule-coded ransomware and outside-expert flags are both off. The flag values are kept; see the note beside the flags.",
+     "zh": "<strong>标记。</strong>申报称系统被加密，但没有使用“勒索软件”一词，并称聘请了外部网络取证专家。规则编码的勒索软件和外部专家两个标记都为否。标记取值保留，见标记旁的附注。"
+    },
+    {
+     "en": "<strong>Share price.</strong> WST rose 7.2% between detection and the 8-K, fell 3.2% the day after it and rose 3.5% after the amendment. The window’s largest fall, −7.7% on 24 July, followed results that raised guidance.",
+     "zh": "<strong>股价。</strong>从发现到 8-K，WST 上涨 7.2%；8-K 次日下跌 3.2%，修订后上涨 3.5%。窗口内最大跌幅是 7月24日 的 −7.7%，出现在上调指引的业绩之后。"
+    }
+   ]
+  }
+ ],
+ "rail": [
+  {
+   "h": {
+    "en": "Company",
+    "zh": "公司"
+   },
+   "rows": [
+    [
+     {
+      "en": "Ticker",
+      "zh": "代码"
+     },
+     "WST"
+    ],
+    [
+     {
+      "en": "Name",
+      "zh": "名称"
+     },
+     {
+      "en": "West Pharmaceutical",
+      "zh": "West Pharmaceutical"
+     }
+    ],
+    [
+     "CIK",
+     "0000105770"
+    ],
+    [
+     {
+      "en": "Sector",
+      "zh": "行业"
+     },
+     {
+      "en": "Health Care",
+      "zh": "医疗保健"
+     }
+    ],
+    [
+     {
+      "en": "S&amp;P 500",
+      "zh": "标普 500"
+     },
+     {
+      "en": "Yes",
+      "zh": "是"
+     }
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Incident",
+    "zh": "事件"
+   },
+   "rows": [
+    [
+     {
+      "en": "Intrusion detected",
+      "zh": "发现入侵"
+     },
+     {
+      "en": "4 May 2026",
+      "zh": "2026年5月4日"
+     }
+    ],
+    [
+     {
+      "en": "First 8-K",
+      "zh": "首份 8-K"
+     },
+     {
+      "en": "11 May 2026",
+      "zh": "2026年5月11日"
+     }
+    ],
+    [
+     {
+      "en": "Days to 8-K",
+      "zh": "提交用时（天）"
+     },
+     "7"
+    ],
+    [
+     {
+      "en": "8-K/A filed",
+      "zh": "8-K/A 份数"
+     },
+     "1"
+    ],
+    [
+     {
+      "en": "Materiality (hand-coded)",
+      "zh": "重大性（人工编码）"
+     },
+     {
+      "en": "material → not material",
+      "zh": "重大 → 不重大"
+     }
+    ],
+    [
+     {
+      "en": "Financial effect",
+      "zh": "财务影响"
+     },
+     {
+      "en": "not yet determined → not material",
+      "zh": "尚未确定 → 不重大"
+     }
+    ],
+    [
+     {
+      "en": "Automatic code",
+      "zh": "自动编码"
+     },
+     {
+      "en": "no statement",
+      "zh": "无表述"
+     }
+    ],
+    [
+     {
+      "en": "Flags",
+      "zh": "标记"
+     },
+     {
+      "en": "operations disrupted, data taken",
+      "zh": "运营中断、数据被窃取"
+     }
+    ],
+    [
+     {
+      "en": "SEC letters on the incident",
+      "zh": "SEC 就事件来函"
+     },
+     {
+      "en": "None public on EDGAR (checked 9 Dec 2026)",
+      "zh": "EDGAR 上没有公开函件（2026年12月9日 查询）"
+     }
+    ],
+    [
+     {
+      "en": "Ransomware",
+      "zh": "勒索软件"
+     },
+     {
+      "en": "No*",
+      "zh": "否*"
+     }
+    ],
+    [
+     {
+      "en": "* Note",
+      "zh": "* 注"
+     },
+     [
+      {
+       "en": "The flag is off. The 8-K does not use the word “ransomware”; it says data was exfiltrated and “certain systems were encrypted”.",
+       "zh": "该标记为否。8-K 没有使用“勒索软件”一词；它称数据被窃取，并且“certain systems were encrypted”（部分系统被加密）。"
+      },
+      "k8_1"
+     ]
+    ],
+    [
+     {
+      "en": "Outside experts",
+      "zh": "外部专家"
+     },
+     {
+      "en": "No†",
+      "zh": "否†"
+     }
+    ],
+    [
+     {
+      "en": "† Note",
+      "zh": "† 注"
+     },
+     [
+      {
+       "en": "The flag is off. The 8-K says the company responded by “engaging external cyber-forensic experts”.",
+       "zh": "该标记为否。8-K 称公司在应对中“engaging external cyber-forensic experts”（聘请外部网络取证专家）。"
+      },
+      "k8_1"
+     ]
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Key figures",
+    "zh": "关键数字"
+   },
+   "rows": [
+    [
+     {
+      "en": "Revenue effect of downtime, Q2 2026 (estimate)",
+      "zh": "停产对收入的影响，2026 年 Q2（估计）"
+     },
+     [
+      {
+       "en": "≈ $7 million",
+       "zh": "约 700 万美元"
+      },
+      "q260723"
+     ]
+    ],
+    [
+     {
+      "en": "West Vantage operating profit, Q2 2026",
+      "zh": "West Vantage 营业利润，2026 年 Q2"
+     },
+     [
+      {
+       "en": "−$4.9 million (−27.5%)",
+       "zh": "−490 万美元（−27.5%）"
+      },
+      "q260723"
+     ]
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Item 1C before the incident",
+    "zh": "事发前的 Item 1C"
+   },
+   "rows": [
+    [
+     {
+      "en": "Security lead",
+      "zh": "安全负责人"
+     },
+     "CDO"
+    ],
+    [
+     {
+      "en": "Reports to",
+      "zh": "汇报对象"
+     },
+     {
+      "en": "not stated",
+      "zh": "未说明"
+     }
+    ],
+    [
+     {
+      "en": "Words",
+      "zh": "词数"
+     },
+     "406"
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "src": "k240220",
+   "label": {
+    "en": "10-K FY2023",
+    "zh": "10-K 2023 财年"
+   }
+  },
+  {
+   "src": "k250218",
+   "label": {
+    "en": "10-K FY2024",
+    "zh": "10-K 2024 财年"
+   }
+  },
+  {
+   "src": "k260217",
+   "label": {
+    "en": "10-K FY2025",
+    "zh": "10-K 2025 财年"
+   }
+  },
+  {
+   "src": "k8_1",
+   "label": {
+    "en": "8-K · 11 May 2026",
+    "zh": "8-K · 2026年5月11日"
+   }
+  },
+  {
+   "src": "k8_2",
+   "label": {
+    "en": "8-K/A · 20 May 2026",
+    "zh": "8-K/A · 2026年5月20日"
+   }
+  },
+  {
+   "src": "q260723",
+   "label": {
+    "en": "10-Q Q2 2026",
+    "zh": "10-Q 2026 年 Q2"
+   }
+  },
+  {
+   "src": "q261029",
+   "label": {
+    "en": "10-Q Q3 2026",
+    "zh": "10-Q 2026 年 Q3"
+   }
+  },
+  {
+   "src": "e_q1",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q1 2026 results) · 23 Apr 2026",
+    "zh": "8-K 附件 99.1（2026 年一季度业绩）· 2026年4月23日"
+   }
+  },
+  {
+   "src": "e_q2",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q2 2026 results) · 23 Jul 2026",
+    "zh": "8-K 附件 99.1（2026 年二季度业绩）· 2026年7月23日"
+   }
+  },
+  {
+   "src": "e_q3",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q3 2026 results) · 29 Oct 2026",
+    "zh": "8-K 附件 99.1（2026 年三季度业绩）· 2026年10月29日"
+   }
+  }
+ ],
+ "price": {
+  "win": [
+   "2026-03-27",
+   "2026-10-30"
+  ],
+  "base": "2026-05-11",
+  "peers": [
+   "SPY",
+   "XLV"
+  ],
+  "nodes": [
+   {
+    "d": "2026-04-23",
+    "kind": "earn",
+    "src": "e_q1",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q1 2026 results (before the open)",
+     "zh": "2026 年一季度业绩（开盘前）"
+    },
+    "note": {
+     "en": "Released before the open, eleven days before the intrusion. WST +12.9% that day (SPY −0.4%, XLV −0.1%).",
+     "zh": "开盘前发布，比入侵早十一天。当天 WST 上涨 12.9%（SPY −0.4%，XLV −0.1%）。"
+    }
+   },
+   {
+    "d": "2026-05-11",
+    "kind": "sec",
+    "src": "k8_1",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Item 1.05 8-K (after the close)",
+     "zh": "Item 1.05 8-K（收盘后提交）"
+    },
+    "note": {
+     "en": "Filed after the close, seven days after detection: a “material cybersecurity attack” with data exfiltrated and systems encrypted; operations disrupted globally, restart under way; financial impact not determined. WST −1.1% on 11 May and −3.2% on 12 May (SPY −0.2%, XLV +2.0%).",
+     "zh": "检测到入侵 7 天后、收盘后提交：“重大网络安全攻击”，数据被窃取，系统被加密；全球运营中断，正在恢复；财务影响尚未确定。WST 5月11日 下跌 1.1%，5月12日 下跌 3.2%（SPY −0.2%，XLV +2.0%）。"
+    }
+   },
+   {
+    "d": "2026-05-20",
+    "kind": "sec",
+    "src": "k8_2",
+    "by": "SEC 8-K/A",
+    "label": {
+     "en": "8-K/A (after the close)",
+     "zh": "8-K/A（收盘后提交）"
+    },
+    "note": {
+     "en": "Filed after the close: fully operational at all sites; not reasonably likely to be material to second-quarter and full-year guidance. WST +3.5% on 21 May (SPY +0.2%, XLV +0.7%).",
+     "zh": "收盘后提交：所有工厂全面恢复运营；不太可能对二季度和全年指引产生重大影响。5月21日 WST 上涨 3.5%（SPY +0.2%，XLV +0.7%）。"
+    }
+   },
+   {
+    "d": "2026-07-23",
+    "kind": "earn",
+    "src": "e_q2",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q2 2026 results (before the open)",
+     "zh": "2026 年二季度业绩（开盘前）"
+    },
+    "note": {
+     "en": "Released before the open with full-year guidance raised; the 10-Q filed that evening put the downtime’s revenue effect at about $7 million. WST −0.8% that day and −7.7% on 24 July (XLV +1.3%, +0.7%).",
+     "zh": "开盘前发布，上调全年指引；当晚提交的 10-Q 估计停产影响营收约 700 万美元。当天 WST 下跌 0.8%，7月24日 下跌 7.7%（XLV +1.3%、+0.7%）。"
+    },
+    "src2": "q260723",
+    "by2": "SEC 10-Q"
+   },
+   {
+    "d": "2026-10-29",
+    "kind": "earn",
+    "src": "e_q3",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q3 2026 results (before the open)",
+     "zh": "2026 年三季度业绩（开盘前）"
+    },
+    "note": {
+     "en": "Released before the open. WST +3.2% (SPY −0.4%, XLV +2.4%).",
+     "zh": "开盘前发布。WST 上涨 3.2%（SPY −0.4%，XLV +2.4%）。"
+    }
+   }
+  ]
+ },
+ "notes": {
+  "en": "Facts come from the linked filings and dated news reports. Share prices are descriptive context only: no abnormal returns or statistical tests. Filing times are EDGAR acceptance times.",
+  "zh": "事实来自所链接的申报文件和有日期的新闻报道。股价仅作描述性背景，不计算超额收益，不做统计检验。申报时间按 EDGAR 受理时间。"
+ },
+ "zoom": [
+  "2026-04-20",
+  "2026-08-07"
+ ]
+}

@@ -1,0 +1,179 @@
+{
+ "source": "Tiingo adjClose (cache)",
+ "peers": [
+  "SPY",
+  "XLK"
+ ],
+ "rows": [
+  {
+   "label": "Notified (12 Dec 2023)",
+   "from": "2023-12-11",
+   "to": "2023-12-12",
+   "HPE": -0.96,
+   "SPY": 0.46,
+   "HPE-SPY": -1.42,
+   "XLK": 0.66,
+   "HPE-XLK": -1.62
+  },
+  {
+   "label": "Juniper deal reported (9 Jan)",
+   "from": "2024-01-08",
+   "to": "2024-01-09",
+   "HPE": -8.92,
+   "SPY": -0.15,
+   "HPE-SPY": -8.77,
+   "XLK": 0.16,
+   "HPE-XLK": -9.08
+  },
+  {
+   "label": "Juniper 8-K, before the open (10 Jan)",
+   "from": "2024-01-09",
+   "to": "2024-01-10",
+   "HPE": 1.8,
+   "SPY": 0.57,
+   "HPE-SPY": 1.23,
+   "XLK": 0.85,
+   "HPE-XLK": 0.95
+  },
+  {
+   "label": "Microsoft 8-K on Midnight Blizzard (19 Jan, after the close) -> 22 Jan",
+   "from": "2024-01-19",
+   "to": "2024-01-22",
+   "HPE": 0.85,
+   "SPY": 0.21,
+   "HPE-SPY": 0.64,
+   "XLK": 0.44,
+   "HPE-XLK": 0.41
+  },
+  {
+   "label": "8-K day, filed after the close (24 Jan)",
+   "from": "2024-01-23",
+   "to": "2024-01-24",
+   "HPE": 1.68,
+   "SPY": 0.11,
+   "HPE-SPY": 1.57,
+   "XLK": 0.69,
+   "HPE-XLK": 0.99
+  },
+  {
+   "label": "Day after the 8-K (25 Jan)",
+   "from": "2024-01-24",
+   "to": "2024-01-25",
+   "HPE": 1.02,
+   "SPY": 0.54,
+   "HPE-SPY": 0.48,
+   "XLK": 0.42,
+   "HPE-XLK": 0.6
+  },
+  {
+   "label": "Day after Q1 results (1 Mar)",
+   "from": "2024-02-29",
+   "to": "2024-03-01",
+   "HPE": 2.17,
+   "SPY": 0.94,
+   "HPE-SPY": 1.23,
+   "XLK": 1.83,
+   "HPE-XLK": 0.34
+  },
+  {
+   "label": "Day after Q2 results (5 Jun)",
+   "from": "2024-06-04",
+   "to": "2024-06-05",
+   "HPE": 10.68,
+   "SPY": 1.19,
+   "HPE-SPY": 9.49,
+   "XLK": 2.22,
+   "HPE-XLK": 8.46
+  },
+  {
+   "label": "Notice to eve of 8-K: close 11 Dec -> close 24 Jan",
+   "from": "2023-12-11",
+   "to": "2024-01-24",
+   "HPE": -4.65,
+   "SPY": 5.49,
+   "HPE-SPY": -10.14,
+   "XLK": 8.18,
+   "HPE-XLK": -12.83
+  },
+  {
+   "label": "Two days: close 24 Jan -> close 26 Jan",
+   "from": "2024-01-24",
+   "to": "2024-01-26",
+   "HPE": 0.51,
+   "SPY": 0.42,
+   "HPE-SPY": 0.09,
+   "XLK": -0.74,
+   "HPE-XLK": 1.25
+  },
+  {
+   "label": "Whole window: close 24 Jan -> close 17 Jul",
+   "from": "2024-01-24",
+   "to": "2024-07-17",
+   "HPE": 33.81,
+   "SPY": 15.47,
+   "HPE-SPY": 18.34,
+   "XLK": 10.77,
+   "HPE-XLK": 23.04
+  },
+  {
+   "label": "Top daily move (2024-01-09)",
+   "from": "2024-01-08",
+   "to": "2024-01-09",
+   "HPE": -8.92,
+   "SPY": -0.15,
+   "HPE-SPY": -8.77,
+   "XLK": 0.16,
+   "HPE-XLK": -9.08
+  },
+  {
+   "label": "Top daily move (2024-03-04)",
+   "from": "2024-03-01",
+   "to": "2024-03-04",
+   "HPE": 10.22,
+   "SPY": -0.11,
+   "HPE-SPY": 10.33,
+   "XLK": 0.0,
+   "HPE-XLK": 10.22
+  },
+  {
+   "label": "Top daily move (2024-03-05)",
+   "from": "2024-03-04",
+   "to": "2024-03-05",
+   "HPE": 5.54,
+   "SPY": -1.0,
+   "HPE-SPY": 6.54,
+   "XLK": -2.46,
+   "HPE-XLK": 8.0
+  },
+  {
+   "label": "Top daily move (2024-03-15)",
+   "from": "2024-03-14",
+   "to": "2024-03-15",
+   "HPE": -4.56,
+   "SPY": -0.68,
+   "HPE-SPY": -3.88,
+   "XLK": -1.51,
+   "HPE-XLK": -3.05
+  },
+  {
+   "label": "Top daily move (2024-05-31)",
+   "from": "2024-05-30",
+   "to": "2024-05-31",
+   "HPE": -4.7,
+   "SPY": 0.91,
+   "HPE-SPY": -5.61,
+   "XLK": 0.16,
+   "HPE-XLK": -4.86
+  },
+  {
+   "label": "Top daily move (2024-06-05)",
+   "from": "2024-06-04",
+   "to": "2024-06-05",
+   "HPE": 10.68,
+   "SPY": 1.19,
+   "HPE-SPY": 9.49,
+   "XLK": 2.22,
+   "HPE-XLK": 8.46
+  }
+ ]
+}

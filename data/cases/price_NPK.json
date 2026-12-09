@@ -1,0 +1,117 @@
+{
+ "_about": "Share-price module content for the NPK case page (2026-12-09, batch 5). Merged into web/data/cases/NPK.json by scripts/cases/merge_price.py. Moves computed from Tiingo daily adjusted closes (scripts/cases/price_stats.py -> data/cases/price_stats_NPK.json); filing times from EDGAR acceptance timestamps. Concurrent news is kind=conf and is not attributed to the incident; press figures are quoted only from the linked sources, differences noted.",
+ "src": {
+  "e_q1": "https://www.sec.gov/Archives/edgar/data/80172/000143774925015084/ex_811060.htm"
+ },
+ "price": {
+  "win": [
+   "2025-01-22",
+   "2025-08-27"
+  ],
+  "base": "2025-03-06",
+  "peers": [
+   "SPY",
+   "XLI"
+  ],
+  "nodes": [
+   {
+    "d": "2025-03-06",
+    "kind": "sec",
+    "src": "k8_1",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Item 1.05 8-K (after the close)",
+     "zh": "Item 1.05 8-K（收盘后提交）"
+    },
+    "note": {
+     "en": "Filed after the close, five days after the outage: shipping, receiving and some manufacturing hit; the incident could have a material impact. NPK −3.8% on 7 March (XLI +1.2%).",
+     "zh": "收盘后提交，距停机五天：发货、收货和部分生产受影响；事件可能产生重大影响。3月7日 NPK 下跌 3.8%（XLI +1.2%）。"
+    }
+   },
+   {
+    "d": "2025-03-14",
+    "kind": "sec",
+    "src": "k250314",
+    "by": "SEC 10-K",
+    "label": {
+     "en": "10-K for 2024 (after the close)",
+     "zh": "2024 年 10-K（收盘后）"
+    },
+    "note": {
+     "en": "Repeats that the incident could have a material impact and that the forensic investigation continues. NPK −0.3% on 17 March (XLI +1.4%).",
+     "zh": "重申事件可能产生重大影响，取证调查仍在进行。3月17日 NPK 下跌 0.3%（XLI +1.4%）。"
+    }
+   },
+   {
+    "d": "2025-05-07",
+    "kind": "earn",
+    "src": "e_q1",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q1 2025 results (during trading)",
+     "zh": "2025 年一季度业绩（交易时段内）"
+    },
+    "note": {
+     "en": "Released at about 3 p.m. New York time: sales up 35%; the release and the 10-Q do not mention the incident. NPK −0.2% that day and +2.4% on 8 May (XLI +1.4%).",
+     "zh": "约纽约时间下午 3 点发布：销售额增长 35%；新闻稿和 10-Q 都没有提到事件。当天 NPK 下跌 0.2%，5月8日 上涨 2.4%（XLI +1.4%）。"
+    }
+   }
+  ]
+ },
+ "ex": {
+  "title": {
+   "en": "NPK fell 6.0% over the two days around the after-hours 8-K while XLI rose 0.3%; it recovered with the market over the window",
+   "zh": "收盘后 8-K 前后两天 NPK 下跌 6.0%，XLI 上涨 0.3%；之后随大盘回升"
+  },
+  "src": {
+   "en": "Prices: Tiingo, daily adjusted close, rebased to 100 at the close on 6 Mar 2025 (the 8-K was filed after that close); SPY = S&amp;P 500 ETF, XLI = industrials ETF. Window: 30 trading days before to 120 after. Events: SEC EDGAR; each marker links to its source. Descriptive only; no abnormal returns.",
+   "zh": "股价：Tiingo 日调整收盘价，以 2025年3月6日收盘为 100（8-K 在当日收盘后提交）；SPY 为标普 500 ETF，XLI 为工业 ETF。窗口：前 30 至后 120 个交易日。事件：SEC EDGAR；每个标记都链接到出处。仅作描述，不计算超额收益。"
+  }
+ },
+ "story": {
+  "after": "Outcome",
+  "ex": "price",
+  "nodes": true,
+  "k": {
+   "en": "Share price",
+   "zh": "股价"
+  },
+  "h": {
+   "en": "A fall after the filing, then no gap",
+   "zh": "申报后下跌，之后差距消失"
+  },
+  "ps": [
+   {
+    "en": "National Presto’s systems went down on Saturday 1 March 2025; the 8-K came after the close on 6 March. From the close before the outage to the filing day NPK lost 8.2%, against −2.7% for the industrials ETF, and it fell 3.8% the day after the filing while XLI rose 1.2%. Over the two days around the filing NPK lost 6.0% against +0.3% for XLI. <a data-src='k8_1'></a>",
+    "zh": "National Presto 的系统于 2025年3月1日（周六）停机；8-K 于 3月6日 收盘后提交。从停机前收盘到申报当天，NPK 下跌 8.2%，工业 ETF 下跌 2.7%；申报次日 NPK 再跌 3.8%，XLI 上涨 1.2%。申报前后两天 NPK 下跌 6.0%，XLI 上涨 0.3%。 <a data-src='k8_1'></a>"
+   },
+   {
+    "en": "No later 8-K or 10-Q mentioned the incident, and the 10-K for 2025, filed a year later, said the investigation found no material impact. From the close on 6 March to 27 August 2025 NPK gained 16.0%, in line with XLI (+16.1%; SPY +13.6%). The largest later moves (+7.9% on 9 June, −7.9% on 28 July) came on days with no NPK filing. <a data-src='e_q1'></a> <a data-src='k260313'></a>",
+    "zh": "之后的 8-K 和 10-Q 都没有再提到事件，一年后提交的 2025 年 10-K 称调查未发现重大影响。从 3月6日收盘到 2025年8月27日，NPK 上涨 16.0%，与 XLI（+16.1%）持平（SPY +13.6%）。之后最大的波动（6月9日 +7.9%，7月28日 −7.9%）当天 NPK 都没有申报。 <a data-src='e_q1'></a> <a data-src='k260313'></a>"
+   },
+   {
+    "en": "All moves are computed from daily adjusted closes (Tiingo). No bylined Reuters, AP, WSJ, Bloomberg, CNBC or S&amp;P Global report of the filing was found; the reports found online come from security trade sites, so the chart has no press markers and no press figure to compare with.",
+    "zh": "所有涨跌幅均按 Tiingo 的日调整收盘价计算。没有找到路透社、美联社、华尔街日报、彭博社、CNBC 或标普全球对这份申报的署名报道；网上能找到的报道都来自安全行业网站，因此图中没有媒体标记，也没有可对照的媒体数字。"
+   }
+  ],
+  "after_ps": [
+   {
+    "en": "Dated events in Exhibit C2 (numbers match the chart):",
+    "zh": "图表 C2 中的事件（编号与图中一致）："
+   }
+  ]
+ },
+ "sources": [
+  {
+   "src": "e_q1",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q1 2025 results) · 7 May 2025",
+    "zh": "8-K 附件 99.1（2025 年一季度业绩）· 2025年5月7日"
+   }
+  }
+ ],
+ "notes": {
+  "en": "Facts come from the linked filings and dated news reports. Share prices are descriptive context only: no abnormal returns or statistical tests. Filing times are EDGAR acceptance times.",
+  "zh": "事实来自所链接的申报文件和有日期的新闻报道。股价仅作描述性背景，不计算超额收益，不做统计检验。申报时间按 EDGAR 受理时间。"
+ }
+}

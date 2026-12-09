@@ -1,0 +1,159 @@
+{
+ "source": "Tiingo adjClose (cache)",
+ "peers": [
+  "SPY",
+  "XLV"
+ ],
+ "rows": [
+  {
+   "label": "Identified (8 Jun 2026)",
+   "from": "2026-06-05",
+   "to": "2026-06-08",
+   "IRTC": -0.81,
+   "SPY": 0.23,
+   "IRTC-SPY": -1.04,
+   "XLV": -0.24,
+   "IRTC-XLV": -0.57
+  },
+  {
+   "label": "Extortion message (9 Jun)",
+   "from": "2026-06-08",
+   "to": "2026-06-09",
+   "IRTC": 6.15,
+   "SPY": -0.29,
+   "IRTC-SPY": 6.44,
+   "XLV": 1.26,
+   "IRTC-XLV": 4.89
+  },
+  {
+   "label": "Declared material (10 Jun)",
+   "from": "2026-06-09",
+   "to": "2026-06-10",
+   "IRTC": 0.1,
+   "SPY": -1.58,
+   "IRTC-SPY": 1.68,
+   "XLV": -1.11,
+   "IRTC-XLV": 1.21
+  },
+  {
+   "label": "8-K day, filed after the close (15 Jun)",
+   "from": "2026-06-12",
+   "to": "2026-06-15",
+   "IRTC": 0.1,
+   "SPY": 1.76,
+   "IRTC-SPY": -1.66,
+   "XLV": -0.6,
+   "IRTC-XLV": 0.7
+  },
+  {
+   "label": "Day after the 8-K (16 Jun)",
+   "from": "2026-06-15",
+   "to": "2026-06-16",
+   "IRTC": -4.32,
+   "SPY": -0.6,
+   "IRTC-SPY": -3.72,
+   "XLV": 0.03,
+   "IRTC-XLV": -4.35
+  },
+  {
+   "label": "Day after Q2 results (7 Aug)",
+   "from": "2026-08-06",
+   "to": "2026-08-07",
+   "IRTC": -0.22,
+   "SPY": 0.61,
+   "IRTC-SPY": -0.83,
+   "XLV": 0.75,
+   "IRTC-XLV": -0.97
+  },
+  {
+   "label": "Day after Q3 results (6 Nov)",
+   "from": "2026-11-05",
+   "to": "2026-11-06",
+   "IRTC": -30.7,
+   "SPY": 0.31,
+   "IRTC-SPY": -31.01,
+   "XLV": -0.06,
+   "IRTC-XLV": -30.64
+  },
+  {
+   "label": "Identification to eve of 8-K: close 5 Jun -> close 15 Jun",
+   "from": "2026-06-05",
+   "to": "2026-06-15",
+   "IRTC": 5.23,
+   "SPY": 2.34,
+   "IRTC-SPY": 2.89,
+   "XLV": -0.08,
+   "IRTC-XLV": 5.31
+  },
+  {
+   "label": "Two days: close 12 Jun -> close 16 Jun",
+   "from": "2026-06-12",
+   "to": "2026-06-16",
+   "IRTC": -4.23,
+   "SPY": 1.16,
+   "IRTC-SPY": -5.39,
+   "XLV": -0.57,
+   "IRTC-XLV": -3.66
+  },
+  {
+   "label": "Whole window: close 15 Jun -> close 4 Dec",
+   "from": "2026-06-15",
+   "to": "2026-12-04",
+   "IRTC": -11.22,
+   "SPY": -3.06,
+   "IRTC-SPY": -8.16,
+   "XLV": 22.24,
+   "IRTC-XLV": -33.46
+  },
+  {
+   "label": "Top daily move (2026-06-17)",
+   "from": "2026-06-16",
+   "to": "2026-06-17",
+   "IRTC": -6.48,
+   "SPY": -1.25,
+   "IRTC-SPY": -5.23,
+   "XLV": -1.46,
+   "IRTC-XLV": -5.02
+  },
+  {
+   "label": "Top daily move (2026-08-03)",
+   "from": "2026-07-31",
+   "to": "2026-08-03",
+   "IRTC": 6.39,
+   "SPY": 1.42,
+   "IRTC-SPY": 4.97,
+   "XLV": -0.19,
+   "IRTC-XLV": 6.58
+  },
+  {
+   "label": "Top daily move (2026-08-17)",
+   "from": "2026-08-14",
+   "to": "2026-08-17",
+   "IRTC": -7.53,
+   "SPY": -0.47,
+   "IRTC-SPY": -7.06,
+   "XLV": -0.19,
+   "IRTC-XLV": -7.34
+  },
+  {
+   "label": "Top daily move (2026-08-19)",
+   "from": "2026-08-18",
+   "to": "2026-08-19",
+   "IRTC": 8.25,
+   "SPY": 0.21,
+   "IRTC-SPY": 8.04,
+   "XLV": 3.51,
+   "IRTC-XLV": 4.74
+  },
+  {
+   "label": "Top daily move (2026-11-06)",
+   "from": "2026-11-05",
+   "to": "2026-11-06",
+   "IRTC": -30.7,
+   "SPY": 0.31,
+   "IRTC-SPY": -31.01,
+   "XLV": -0.06,
+   "IRTC-XLV": -30.64
+  }
+ ]
+}

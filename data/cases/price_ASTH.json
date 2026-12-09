@@ -1,0 +1,113 @@
+{
+ "_about": "Share-price module content for the ASTH case page (2026-12-09, batch 6). Merged into web/data/cases/ASTH.json by scripts/cases/merge_price.py. Moves computed from Tiingo daily adjusted closes (scripts/cases/price_stats.py -> data/cases/price_stats_ASTH.json); filing times from EDGAR acceptance timestamps. Concurrent news is kind=conf and is not attributed to the incident; press figures are quoted only from the linked sources, differences noted.",
+ "src": {
+  "s_0923": "https://www.sec.gov/Archives/edgar/data/1083446/000110465926109822/tm2625986d1_ex99-1.htm",
+  "e_q3": "https://www.sec.gov/Archives/edgar/data/1083446/000110465926123331/tm2629047d1_ex99-1.htm"
+ },
+ "price": {
+  "win": [
+   "2026-08-11",
+   "2026-12-08"
+  ],
+  "base": "2026-09-23",
+  "peers": [
+   "SPY",
+   "XLV"
+  ],
+  "nodes": [
+   {
+    "d": "2026-09-23",
+    "kind": "sec",
+    "src": "k8_1",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Item 1.05 8-K (before the open)",
+     "zh": "Item 1.05 8-K（开盘前提交）"
+    },
+    "note": {
+     "en": "Filed before the open, the day after the materiality decision: phone-based social engineering; confidential data accessed or acquired; no material financial effect expected. Updated investor slides followed the same morning. ASTH −2.2% that day (XLV −0.6%) and +0.3% on 24 September.",
+     "zh": "开盘前提交，距认定重大一天：电话社会工程攻击；机密数据被访问或获取；预计没有重大财务影响。当天上午又提交了更新的投资者演示材料。当天 ASTH 下跌 2.2%（XLV −0.6%），9月24日 上涨 0.3%。"
+    }
+   },
+   {
+    "d": "2026-11-05",
+    "kind": "earn",
+    "src": "e_q3",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q3 2026 results; 10-Q reports class actions (after the close)",
+     "zh": "2026 年三季度业绩；10-Q 披露集体诉讼（收盘后）"
+    },
+    "note": {
+     "en": "Released after the close: full-year guidance narrowed; the release does not mention the incident. The 10-Q filed the next morning reports several putative class actions and no loss provision. ASTH −11.6% on 6 November (XLV −0.1%).",
+     "zh": "收盘后发布：收窄全年指引；新闻稿没有提到事件。次日上午提交的 10-Q 披露多起集体诉讼，未计提损失准备。11月6日 ASTH 下跌 11.6%（XLV −0.1%）。"
+    },
+    "src2": "q261106",
+    "by2": "SEC 10-Q"
+   }
+  ]
+ },
+ "ex": {
+  "title": {
+   "en": "ASTH fell 2.2% on the day of the pre-open 8-K; its larger falls came on 17 September and after third-quarter results",
+   "zh": "开盘前 8-K 当天 ASTH 下跌 2.2%；更大的跌幅出现在 9月17日 和三季度业绩之后"
+  },
+  "src": {
+   "en": "Prices: Tiingo, daily adjusted close, rebased to 100 at the close on 23 Sep 2026 (the 8-K was filed before that day’s open); SPY = S&amp;P 500 ETF, XLV = health-care ETF. Window: 30 trading days before to 120 after, but incomplete: data end on 8 Dec 2026, about 53 trading days after. Events: SEC EDGAR; each marker links to its source. Descriptive only; no abnormal returns.",
+   "zh": "股价：Tiingo 日调整收盘价，以 2026年9月23日收盘为 100（8-K 在当日开盘前提交）；SPY 为标普 500 ETF，XLV 为医疗保健 ETF。窗口：前 30 至后 120 个交易日，但未满：数据截至 2026年12月8日，约为之后 53 个交易日。事件：SEC EDGAR；每个标记都链接到出处。仅作描述，不计算超额收益。"
+  }
+ },
+ "story": {
+  "after": "Outcome",
+  "ex": "price",
+  "nodes": true,
+  "k": {
+   "en": "Share price",
+   "zh": "股价"
+  },
+  "h": {
+   "en": "A filing before the open, a small fall",
+   "zh": "开盘前申报，小幅下跌"
+  },
+  "ps": [
+   {
+    "en": "Astrana decided on 22 September 2026 that the incident was material; ASTH rose 4.7% that day. The 8-K came before the open on 23 September, and ASTH fell 2.2% against −0.6% for the health-care ETF; over the two days from the close on 22 September it lost 1.9% while XLV was flat. Because the filing preceded the open, the chart is rebased at the close on 23 September, after the first reaction. <a data-src='k8_1'></a>",
+    "zh": "Astrana 于 2026年9月22日 认定事件重大，当天 ASTH 上涨 4.7%。8-K 于 9月23日 开盘前提交，当天 ASTH 下跌 2.2%，医疗保健 ETF 下跌 0.6%；从 9月22日收盘起两天合计下跌 1.9%，XLV 持平。由于申报在开盘前，图表以 9月23日 收盘为基准，已在第一次反应之后。 <a data-src='k8_1'></a>"
+   },
+   {
+    "en": "The 8-K was the second unusual day that month: ASTH had fallen 9.0% on 17 September, with no Astrana filing. After third-quarter results it fell 11.6%; the release narrowed guidance and does not mention the incident, while the 10-Q filed the next morning reported several class actions over it. From the close on 23 September to 8 December 2026 ASTH lost 12.3%, against −5.7% for SPY and +9.7% for XLV. <a data-src='s_0923'></a> <a data-src='e_q3'></a> <a data-src='q261106'></a>",
+    "zh": "这份 8-K 是当月第二个异常交易日：9月17日 ASTH 已下跌 9.0%，当天 Astrana 没有申报。三季度业绩后下跌 11.6%；新闻稿收窄了指引，没有提到事件，次日上午提交的 10-Q 披露了与事件相关的多起集体诉讼。从 9月23日收盘到 2026年12月8日，ASTH 下跌 12.3%，SPY 下跌 5.7%，XLV 上涨 9.7%。 <a data-src='s_0923'></a> <a data-src='e_q3'></a> <a data-src='q261106'></a>"
+   },
+   {
+    "en": "All moves are computed from daily adjusted closes (Tiingo). No bylined Reuters, AP, WSJ, Bloomberg, CNBC or S&amp;P Global report of the filing was found; the reports found online come from security trade sites, so the chart has no press markers and no press figure to compare with. The window is incomplete: prices end on 8 December 2026, about 53 trading days after the 8-K rather than 120.",
+    "zh": "所有涨跌幅均按 Tiingo 的日调整收盘价计算。没有找到路透社、美联社、华尔街日报、彭博社、CNBC 或标普全球对这份申报的署名报道；网上能找到的报道都来自安全行业网站，因此图中没有媒体标记，也没有可对照的媒体数字。窗口未满：股价数据截至 2026年12月8日，为 8-K 后约 53 个交易日，而不是 120 个。"
+   }
+  ],
+  "after_ps": [
+   {
+    "en": "Dated events in Exhibit C2 (numbers match the chart):",
+    "zh": "图表 C2 中的事件（编号与图中一致）："
+   }
+  ]
+ },
+ "sources": [
+  {
+   "src": "s_0923",
+   "label": {
+    "en": "8-K Ex. 99.1 (investor presentation) · 23 Sep 2026",
+    "zh": "8-K 附件 99.1（投资者演示材料）· 2026年9月23日"
+   }
+  },
+  {
+   "src": "e_q3",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q3 2026 results) · 5 Nov 2026",
+    "zh": "8-K 附件 99.1（2026 年三季度业绩）· 2026年11月5日"
+   }
+  }
+ ],
+ "notes": {
+  "en": "Facts come from the linked filings and dated news reports. Share prices are descriptive context only: no abnormal returns or statistical tests. Filing times are EDGAR acceptance times.",
+  "zh": "事实来自所链接的申报文件和有日期的新闻报道。股价仅作描述性背景，不计算超额收益，不做统计检验。申报时间按 EDGAR 受理时间。"
+ }
+}

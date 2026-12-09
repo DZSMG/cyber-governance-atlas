@@ -1,1 +1,1018 @@
-{"id":"SYK","ticker":"SYK","deep":false,"company":"STRYKER CORP","cik":"0000310764","short":{"en":"Stryker","zh":"史赛克"},"sector":"Health Care","sp500":true,"day0":"2026-03-11","day0_is_filing":false,"filed":"2026-04-09","src":{"k8_1":"https://www.sec.gov/Archives/edgar/data/310764/000119312526149607/d112875d8ka.htm","x8_1":"https://www.sec.gov/Archives/edgar/data/310764/000119312526118634/d94012d8k.htm","x8_2":"https://www.sec.gov/Archives/edgar/data/310764/000119312526104431/d101097d8k.htm","x8_3":"https://www.sec.gov/Archives/edgar/data/310764/000119312526102460/d76279d8k.htm","k260211":"https://www.sec.gov/Archives/edgar/data/310764/000031076426000010/syk-20251231.htm","q260511":"https://www.sec.gov/Archives/edgar/data/310764/000031076426000031/syk-20260331.htm","q260731":"https://www.sec.gov/Archives/edgar/data/310764/000031076426000050/syk-20260630.htm","q261030":"https://www.sec.gov/Archives/edgar/data/310764/000031076426000061/syk-20260930.htm","k240214":"https://www.sec.gov/Archives/edgar/data/310764/000031076424000024/syk-20231231.htm","k250212":"https://www.sec.gov/Archives/edgar/data/310764/000031076425000023/syk-20241231.htm"},"eyebrow":{"en":"Case · Item 1.05 incident · Health Care","zh":"案例 · Item 1.05 事件 · 医疗保健"},"h1":{"en":"Stryker: four filings in a month, ending in “material to the quarter”","zh":"史赛克：一个月四份申报，最终认定“对当季重大”"},"dek":{"en":"An attack on Stryker’s Microsoft environment disrupted ordering, manufacturing and shipping worldwide. Stryker reported it the same day under Item 8.01, posted two updates, and four weeks later amended under Item 1.05: material to operations and first-quarter results, not to full-year guidance.","zh":"针对史赛克微软环境的攻击导致全球订单、生产和发货中断。史赛克当天按 Item 8.01 披露，随后发布两次更新，四周后按 Item 1.05 提交修订：对运营和第一季度业绩重大，但不影响全年指引。"},"ex":{"timeline":{"title":{"en":"1 Item 1.05 filing and the reports that followed","zh":"1 份 Item 1.05 申报及其后的定期报告"}},"matrix":{"title":{"en":"Item 1C across 3 annual reports","zh":"3 份年报中的 Item 1C"}}},"timeline":[{"d":"2026-02-11","lane":1,"src":"k260211","label":{"en":"10-K FY2025","zh":"10-K 2025 财年"},"short":"10-K 2025","desc":{"en":"Last annual report before the incident (Item 1C)","zh":"事发前最后一份年报（Item 1C）"},"mat":false},{"d":"2026-03-11","lane":0,"src":"x8_3","label":"8-K","desc":{"en":"Item 8.01 8-K: global disruption; materiality not determined","zh":"Item 8.01 8-K：全球性中断；重大性尚未确定"}},{"d":"2026-03-12","lane":0,"src":"x8_2","label":"8-K","desc":{"en":"Item 7.01 8-K: ordering, manufacturing and shipping disrupted","zh":"Item 7.01 8-K：订单、生产和发货中断"}},{"d":"2026-03-23","lane":0,"src":"x8_1","label":"8-K","desc":{"en":"Item 7.01 8-K: malicious file found; could not spread","zh":"Item 7.01 8-K：发现恶意文件；无法传播"}},{"d":"2026-04-09","lane":0,"src":"k8_1","label":"8-K/A","desc":{"en":"8-K/A under Item 1.05: material to operations and Q1 2026 results","zh":"按 Item 1.05 提交的 8-K/A：对运营和 2026 年 Q1 业绩重大"},"mat":true},{"d":"2026-05-11","lane":1,"src":"q260511","label":{"en":"10-Q Q1 2026","zh":"10-Q 2026 年 Q1"},"short":"10-Q Q1","desc":{"en":"10-Q: idle production time cut segment margins","zh":"10-Q：停工拉低分部利润率"},"mat":false},{"d":"2026-07-31","lane":1,"src":"q260731","label":{"en":"10-Q Q2 2026","zh":"10-Q 2026 年 Q2"},"short":"10-Q Q2","desc":{"en":"Quarterly report for the period ended 30 Jun 2026","zh":"截至 2026年6月30日 的季度报告"},"mat":false},{"d":"2026-10-30","lane":1,"src":"q261030","label":{"en":"10-Q Q3 2026","zh":"10-Q 2026 年 Q3"},"short":"10-Q Q3","desc":{"en":"Quarterly report for the period ended 30 Sep 2026","zh":"截至 2026年9月30日 的季度报告"},"mat":false}],"materiality":[{"from":"2026-04-09","to":"2026-05-11","text":{"en":"Material to operations and Q1 2026","zh":"对运营和 2026 年 Q1 重大"},"tone":"material"}],"item1c":{"years":[{"fy":"2023","filed":"2024-02-14","words":761,"src":"k240214"},{"fy":"2024","filed":"2025-02-12","words":742,"src":"k250212"},{"fy":"2025","filed":"2026-02-11","words":748,"src":"k260211"}],"rows":[{"k":"m_lead","v":["CISO","CISO","CISO"],"how":"rule"},{"k":"m_rep","v":["v_unspec","v_unspec","v_unspec"],"how":"rule"},{"k":"m_ciso","v":[true,true,true],"how":"rule"},{"k":"m_comm","v":[true,true,true],"how":"rule"},{"k":"m_q","v":[true,true,true],"how":"rule"},{"k":"m_nist","v":[false,false,false],"how":"rule"},{"k":"m_assess","v":[true,true,true],"how":"rule"},{"k":"m_pen","v":[true,true,true],"how":"rule"},{"k":"m_table","v":[true,true,true],"how":"rule"},{"k":"m_irp","v":[true,true,true],"how":"rule"},{"k":"m_vendor","v":[true,true,true],"how":"rule"},{"k":"m_train","v":[true,true,true],"how":"rule"},{"k":"m_ins","v":[false,false,false],"how":"rule"},{"k":"m_prior","v":[false,false,false],"how":"rule"},{"k":"m_nomat","v":[true,true,true],"how":"rule"}],"empty":{"en":"No Item 1C in the data for this company.","zh":"数据中没有该公司的 Item 1C。"}},"story":[{"ex":"timeline","k":{"en":"Background","zh":"背景"},"h":{"en":"A medical technology company with a global manufacturing network","zh":"拥有全球制造网络的医疗科技公司"},"ps":[{"en":"Stryker is in the Health Care sector and in the S&amp;P 500. Its last annual report before the incident, the 10-K filed on 11 Feb 2026, gave Item 1C 748 words; the security lead it named was CISO. <a data-src=\"k260211\"></a>","zh":"史赛克属于医疗保健行业，是标普 500 成分股。事发前最后一份年报（2026年2月11日 提交的 10-K）的 Item 1C 共 748 词，指明的安全负责人为CISO。<a data-src=\"k260211\"></a>"}]},{"ex":"timeline","k":{"en":"What happened","zh":"经过"},"h":{"en":"A global disruption to the Microsoft environment","zh":"微软环境遭遇全球性中断"},"ps":[{"en":"On 11 March 2026 Stryker identified an incident that caused a global disruption to its Microsoft environment, and filed an Item 8.01 8-K the same day saying it had no indication of ransomware or malware. The next day its chief information security officer briefed customers: order processing, manufacturing and shipping were disrupted, while patient services and connected products were not affected. <a data-src='x8_3'></a> <a data-src='x8_2'></a>","zh":"2026 年 3 月 11 日，史赛克发现一起导致其微软环境全球性中断的事件，并于当天提交 Item 8.01 8-K，称没有勒索软件或恶意软件的迹象。次日，首席信息安全官向客户通报：订单处理、生产和发货受到干扰，患者服务和联网产品未受影响。<a data-src='x8_3'></a> <a data-src='x8_2'></a>"},{"en":"An update on 23 March said the investigation with Palo Alto Networks’ Unit 42 had found that the actor used a malicious file to hide its activity, though the file could not spread. By the amendment of 9 April, Stryker was fully operational and ordering and distribution systems were restored. <a data-src='x8_1'></a> <a data-src='k8_1'></a>","zh":"3 月 23 日的更新称，与 Palo Alto Networks Unit 42 的联合调查发现，攻击者使用了一个恶意文件来隐藏活动，但该文件无法传播。到 4 月 9 日的修订时，史赛克已全面恢复运营，订单和分销系统均已恢复。<a data-src='x8_1'></a> <a data-src='k8_1'></a>"}]},{"ex":"timeline","focus":"mat","k":{"en":"Materiality wording","zh":"重大性措辞"},"h":{"en":"Material to operations and the first quarter, not to the year","zh":"对运营和第一季度重大，对全年不重大"},"ps":[{"en":"The first filing said materiality had not yet been determined. The Item 1.05 amendment said that, weighing the scope and duration of the disruption, the systems affected and possible customer and regulatory effects, the incident had a material impact on operations and on first-quarter 2026 results, but not on full-year guidance. The amended 8-K is the only Item 1.05 filing in this case; the original was filed under Item 8.01.","zh":"首份申报称重大性尚未确定。Item 1.05 修订称，综合考虑中断的范围和时长、受影响系统以及可能的客户和监管影响，事件对运营和 2026 年第一季度业绩产生了重大影响，但不影响全年指引。在本案中，修订后的 8-K 是唯一一份 Item 1.05 申报，原始申报是按 Item 8.01 提交的。"}],"quotes":[{"src":"k8_1","text":"…the Company has determined that the incident had a material impact on its operations, with resulting impact to the Company’s financial results for the first quarter of 2026.","gl":{"en":"Material to operations and the quarter’s results.","zh":"对运营和当季业绩重大。"},"cite":{"en":"8-K/A · 9 Apr 2026","zh":"8-K/A · 2026年4月9日"}}],"after":[]},{"ex":"timeline","k":{"en":"Outcome","zh":"结果"},"h":{"en":"Idle production time in the first-quarter margins","zh":"停工成本体现在第一季度利润率中"},"ps":[{"en":"The 10-Q for the first quarter of 2026 attributes lower operating margins in both segments mainly to higher manufacturing and supply chain costs from idle production time related to the incident; in MedSurg and Neurotechnology those costs took 220 basis points off the margin. It describes the incident as one “which we determined to be material”. <a data-src='q260511'></a>","zh":"2026 年第一季度 10-Q 将两个业务分部营业利润率下降主要归因于与事件相关的停工所带来的制造和供应链成本上升；在 MedSurg 和神经科技分部，这些成本使利润率下降 220 个基点。10-Q 把此次事件描述为“我们认定为重大”的事件。<a data-src='q260511'></a>"}]},{"ex":"matrix","k":{"en":"Item 1C before and after","zh":"事发前后的 Item 1C"},"h":{"en":"What the annual report said about governance","zh":"年报里的治理表述"},"ps":[{"en":"No annual report filed after the incident is in the data yet, so the matrix shows only the years before it.","zh":"数据中还没有事发后提交的年报，因此矩阵只显示事发前的年份。"}]}],"rail":[{"h":{"en":"Company","zh":"公司"},"rows":[[{"en":"Ticker","zh":"代码"},"SYK"],[{"en":"Name","zh":"名称"},{"en":"Stryker","zh":"史赛克"}],["CIK","0000310764"],[{"en":"Sector","zh":"行业"},{"en":"Health Care","zh":"医疗保健"}],[{"en":"S&amp;P 500","zh":"标普 500"},{"en":"Yes","zh":"是"}]]},{"h":{"en":"Incident","zh":"事件"},"rows":[[{"en":"Identified","zh":"发现日期"},{"en":"11 Mar 2026","zh":"2026年3月11日"}],[{"en":"First 8-K","zh":"首份 8-K"},{"en":"9 Apr 2026","zh":"2026年4月9日"}],[{"en":"Days to 8-K","zh":"提交用时（天）"},"29"],[{"en":"8-K/A filed","zh":"8-K/A 份数"},"1"],[{"en":"Materiality (hand-coded)","zh":"重大性（人工编码）"},{"en":"material","zh":"重大"}],[{"en":"Financial effect","zh":"财务影响"},{"en":"material","zh":"重大"}],[{"en":"Automatic code","zh":"自动编码"},{"en":"material","zh":"重大"}],[{"en":"Flags","zh":"标记"},{"en":"operations disrupted","zh":"运营中断"}]]},{"h":{"en":"Key figures","zh":"关键数字"},"rows":[[{"en":"MedSurg & Neurotech margin: manufacturing and supply chain costs, Q1 2026","zh":"MedSurg 与神经科技分部：2026 年 Q1 制造与供应链成本影响"},[{"en":"−220 bps","zh":"−220 个基点"},"q260511"]],[{"en":"Filings in the first month","zh":"首月申报份数"},[{"en":"4 (8.01, 7.01, 7.01, 1.05)","zh":"4 份（8.01、7.01、7.01、1.05）"},"k8_1"]]]},{"h":{"en":"Item 1C before the incident","zh":"事发前的 Item 1C"},"rows":[[{"en":"Security lead","zh":"安全负责人"},"CISO"],[{"en":"Reports to","zh":"汇报对象"},{"en":"not stated","zh":"未说明"}],[{"en":"Words","zh":"词数"},"748"]]}],"sources":[{"src":"k240214","label":{"en":"10-K FY2023","zh":"10-K 2023 财年"}},{"src":"k250212","label":{"en":"10-K FY2024","zh":"10-K 2024 财年"}},{"src":"k260211","label":{"en":"10-K FY2025","zh":"10-K 2025 财年"}},{"src":"x8_3","label":{"en":"8-K (Item 8.01) · 11 Mar 2026","zh":"8-K（Item 8.01）· 2026年3月11日"}},{"src":"x8_2","label":{"en":"8-K (Item 7.01) · 12 Mar 2026","zh":"8-K（Item 7.01）· 2026年3月12日"}},{"src":"x8_1","label":{"en":"8-K (Item 7.01) · 23 Mar 2026","zh":"8-K（Item 7.01）· 2026年3月23日"}},{"src":"k8_1","label":{"en":"8-K/A · 9 Apr 2026","zh":"8-K/A · 2026年4月9日"}},{"src":"q260511","label":{"en":"10-Q Q1 2026","zh":"10-Q 2026 年 Q1"}},{"src":"q260731","label":{"en":"10-Q Q2 2026","zh":"10-Q 2026 年 Q2"}},{"src":"q261030","label":{"en":"10-Q Q3 2026","zh":"10-Q 2026 年 Q3"}}]}
+{
+ "id": "SYK",
+ "ticker": "SYK",
+ "deep": true,
+ "company": "STRYKER CORP",
+ "cik": "0000310764",
+ "short": {
+  "en": "Stryker",
+  "zh": "史赛克"
+ },
+ "sector": "Health Care",
+ "sp500": true,
+ "day0": "2026-03-11",
+ "day0_is_filing": false,
+ "filed": "2026-04-09",
+ "src": {
+  "k8_1": "https://www.sec.gov/Archives/edgar/data/310764/000119312526149607/d112875d8ka.htm",
+  "x8_1": "https://www.sec.gov/Archives/edgar/data/310764/000119312526118634/d94012d8k.htm",
+  "x8_2": "https://www.sec.gov/Archives/edgar/data/310764/000119312526104431/d101097d8k.htm",
+  "x8_3": "https://www.sec.gov/Archives/edgar/data/310764/000119312526102460/d76279d8k.htm",
+  "k260211": "https://www.sec.gov/Archives/edgar/data/310764/000031076426000010/syk-20251231.htm",
+  "q260511": "https://www.sec.gov/Archives/edgar/data/310764/000031076426000031/syk-20260331.htm",
+  "q260731": "https://www.sec.gov/Archives/edgar/data/310764/000031076426000050/syk-20260630.htm",
+  "q261030": "https://www.sec.gov/Archives/edgar/data/310764/000031076426000061/syk-20260930.htm",
+  "k240214": "https://www.sec.gov/Archives/edgar/data/310764/000031076424000024/syk-20231231.htm",
+  "k250212": "https://www.sec.gov/Archives/edgar/data/310764/000031076425000023/syk-20241231.htm",
+  "e_q1": "https://www.sec.gov/Archives/edgar/data/310764/000031076426000025/sykex991earningsq12026.htm",
+  "e_q2": "https://www.sec.gov/Archives/edgar/data/310764/000031076426000048/sykex991earningsq22026.htm",
+  "bb_syk": "https://www.insurancejournal.com/news/national/2026/03/12/861563.htm",
+  "bb_bsx": "https://news.bgov.com/health-law-and-business/boston-scientific-unlikely-to-meet-forecasts-after-cyber-attack"
+ },
+ "eyebrow": {
+  "en": "Case · Item 1.05 incident · Health Care",
+  "zh": "案例 · Item 1.05 事件 · 医疗保健"
+ },
+ "h1": {
+  "en": "Stryker: four filings in a month, ending in “material to the quarter”",
+  "zh": "史赛克：一个月四份申报，最终认定“对当季重大”"
+ },
+ "dek": {
+  "en": "An attack on Stryker’s Microsoft environment disrupted ordering, manufacturing and shipping worldwide. Stryker reported it the same day under Item 8.01, posted two updates, and four weeks later amended under Item 1.05: material to operations and first-quarter results, not to full-year guidance.",
+  "zh": "针对史赛克微软环境的攻击导致全球订单、生产和发货中断。史赛克当天按 Item 8.01 披露，随后发布两次更新，四周后按 Item 1.05 提交修订：对运营和第一季度业绩重大，但不影响全年指引。"
+ },
+ "ex": {
+  "timeline": {
+   "title": {
+    "en": "An Item 8.01 filing on the day of the attack said materiality was not yet known; 29 days later an amendment under Item 1.05 called the impact on operations and the quarter material",
+    "zh": "遭攻击当天的 Item 8.01 申报称重大性尚未确定；29 天后按 Item 1.05 提交的修订申报认定对运营和当季业绩的影响重大"
+   },
+   "src": {
+    "en": "Source: SEC EDGAR, Stryker 8-K (Item 8.01) of 11 Mar 2026, 8-K (Item 7.01) of 12 and 23 Mar 2026, 8-K/A (Items 1.05 and 7.01) of 9 Apr 2026, 10-Q filings for Q1–Q3 2026 and 10-K filings for 2023–2025. The original 8-K was filed under Item 8.01, so the amendment is the only Item 1.05 filing. The left panel zooms into Mar – mid-May 2026.",
+    "zh": "来源：SEC EDGAR，Stryker 2026年3月11日 8-K（Item 8.01）、3月12日和3月23日 8-K（Item 7.01）、2026年4月9日 8-K/A（Item 1.05 和 7.01）、2026 年一至三季度 10-Q、2023 至 2025 年 10-K。原 8-K 按 Item 8.01 提交，因此修订申报是唯一一份 Item 1.05 申报。左侧面板放大显示 2026年3月至5月中旬。"
+   }
+  },
+  "matrix": {
+   "title": {
+    "en": "Every Item 1C so far predates the incident: a CISO reporting to the Audit Committee at least three times a year",
+    "zh": "目前所有 Item 1C 都早于事件：CISO 每年至少三次向审计委员会汇报"
+   },
+   "src": {
+    "en": "Source: Item 1C of the 10-K for 2023, 2024 and 2025 (the last filed on 11 Feb 2026, a month before the incident). Rows are rule-coded by this project’s pipeline. The first annual report after the incident is due in early 2027.",
+    "zh": "来源：2023、2024、2025 年 10-K 的 Item 1C（最后一份于 2026年2月11日 提交，比事件早一个月）。各行由本项目的规则编码得出。事件后的第一份年报预计在 2027 年初提交。"
+   }
+  },
+  "price": {
+   "title": {
+    "en": "SYK fell 3.6% the day the disruption became public and 2.5% the next; the Item 1.05 amendment left it flat, and the larger falls came with results",
+    "zh": "中断公开当天 SYK 下跌 3.6%，次日下跌 2.5%；Item 1.05 修订申报后股价持平，更大的跌幅出现在业绩日"
+   },
+   "src": {
+    "en": "Prices: Tiingo, daily adjusted close, rebased to 100 at the close on 9 Apr 2026 (the 8-K was filed after that close); SPY = S&amp;P 500 ETF, XLV = health-care ETF. Window: 30 trading days before to 120 after. Events: SEC EDGAR, Bloomberg; each marker links to its source. Descriptive only; no abnormal returns.",
+    "zh": "股价：Tiingo 日调整收盘价，以 2026年4月9日收盘为 100（8-K 在当日收盘后提交）；SPY 为标普 500 ETF，XLV 为医疗保健 ETF。窗口：前 30 至后 120 个交易日。事件：SEC EDGAR、彭博社；每个标记都链接到出处。仅作描述，不计算超额收益。"
+   }
+  }
+ },
+ "timeline": [
+  {
+   "d": "2026-02-11",
+   "lane": 1,
+   "src": "k260211",
+   "label": {
+    "en": "10-K FY2025",
+    "zh": "10-K 2025 财年"
+   },
+   "short": "10-K 2025",
+   "desc": {
+    "en": "Last annual report before the incident (Item 1C)",
+    "zh": "事发前最后一份年报（Item 1C）"
+   },
+   "mat": false
+  },
+  {
+   "d": "2026-03-11",
+   "lane": 0,
+   "src": "x8_3",
+   "label": "8-K",
+   "desc": {
+    "en": "Item 8.01 8-K: global disruption; materiality not determined",
+    "zh": "Item 8.01 8-K：全球性中断；重大性尚未确定"
+   }
+  },
+  {
+   "d": "2026-03-12",
+   "lane": 0,
+   "src": "x8_2",
+   "label": "8-K",
+   "desc": {
+    "en": "Item 7.01 8-K: ordering, manufacturing and shipping disrupted",
+    "zh": "Item 7.01 8-K：订单、生产和发货中断"
+   }
+  },
+  {
+   "d": "2026-03-23",
+   "lane": 0,
+   "src": "x8_1",
+   "label": "8-K",
+   "desc": {
+    "en": "Item 7.01 8-K: malicious file found; could not spread",
+    "zh": "Item 7.01 8-K：发现恶意文件；无法传播"
+   }
+  },
+  {
+   "d": "2026-04-09",
+   "lane": 0,
+   "src": "k8_1",
+   "label": "8-K/A",
+   "desc": {
+    "en": "8-K/A under Item 1.05: material to operations and Q1 2026 results",
+    "zh": "按 Item 1.05 提交的 8-K/A：对运营和 2026 年 Q1 业绩重大"
+   },
+   "mat": true
+  },
+  {
+   "d": "2026-05-11",
+   "lane": 1,
+   "src": "q260511",
+   "label": {
+    "en": "10-Q Q1 2026",
+    "zh": "10-Q 2026 年 Q1"
+   },
+   "short": "10-Q Q1",
+   "desc": {
+    "en": "10-Q: idle production time cut segment margins",
+    "zh": "10-Q：停工拉低分部利润率"
+   },
+   "mat": false
+  },
+  {
+   "d": "2026-07-31",
+   "lane": 1,
+   "src": "q260731",
+   "label": {
+    "en": "10-Q Q2 2026",
+    "zh": "10-Q 2026 年 Q2"
+   },
+   "short": "10-Q Q2",
+   "desc": {
+    "en": "Quarterly report for the period ended 30 Jun 2026",
+    "zh": "截至 2026年6月30日 的季度报告"
+   },
+   "mat": false
+  },
+  {
+   "d": "2026-10-30",
+   "lane": 1,
+   "src": "q261030",
+   "label": {
+    "en": "10-Q Q3 2026",
+    "zh": "10-Q 2026 年 Q3"
+   },
+   "short": "10-Q Q3",
+   "desc": {
+    "en": "Quarterly report for the period ended 30 Sep 2026",
+    "zh": "截至 2026年9月30日 的季度报告"
+   },
+   "mat": false
+  }
+ ],
+ "materiality": [
+  {
+   "from": "2026-03-11",
+   "to": "2026-04-09",
+   "text": {
+    "en": "Not yet determined (Item 8.01)",
+    "zh": "尚未确定（Item 8.01）"
+   }
+  },
+  {
+   "from": "2026-04-09",
+   "to": "2026-05-11",
+   "text": {
+    "en": "Material to operations and Q1 2026",
+    "zh": "对运营和 2026 年 Q1 重大"
+   },
+   "tone": "material"
+  },
+  {
+   "from": "2026-05-11",
+   "to": "2026-10-30",
+   "text": {
+    "en": "10-Q: determined to be material",
+    "zh": "10-Q：已认定为重大"
+   },
+   "tone": "material"
+  }
+ ],
+ "item1c": {
+  "years": [
+   {
+    "fy": "2023",
+    "filed": "2024-02-14",
+    "words": 761,
+    "src": "k240214"
+   },
+   {
+    "fy": "2024",
+    "filed": "2025-02-12",
+    "words": 742,
+    "src": "k250212"
+   },
+   {
+    "fy": "2025",
+    "filed": "2026-02-11",
+    "words": 748,
+    "src": "k260211"
+   }
+  ],
+  "rows": [
+   {
+    "k": "m_lead",
+    "v": [
+     "CISO",
+     "CISO",
+     "CISO"
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_rep",
+    "v": [
+     "v_unspec",
+     "v_unspec",
+     "v_unspec"
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_ciso",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_comm",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_q",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_nist",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_assess",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_pen",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_table",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_irp",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_vendor",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_train",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_ins",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_prior",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_nomat",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   }
+  ],
+  "empty": {
+   "en": "No Item 1C in the data for this company.",
+   "zh": "数据中没有该公司的 Item 1C。"
+  }
+ },
+ "story": [
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "Background",
+    "zh": "背景"
+   },
+   "h": {
+    "en": "A medical technology company with a global manufacturing network",
+    "zh": "拥有全球制造网络的医疗科技公司"
+   },
+   "ps": [
+    {
+     "en": "Stryker is in the Health Care sector and in the S&amp;P 500. Its last annual report before the incident, the 10-K filed on 11 Feb 2026, gave Item 1C 748 words; the security lead it named was CISO. <a data-src=\"k260211\"></a>",
+     "zh": "史赛克属于医疗保健行业，是标普 500 成分股。事发前最后一份年报（2026年2月11日 提交的 10-K）的 Item 1C 共 748 词，指明的安全负责人为CISO。<a data-src=\"k260211\"></a>"
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "What happened",
+    "zh": "经过"
+   },
+   "h": {
+    "en": "A global disruption to the Microsoft environment",
+    "zh": "微软环境遭遇全球性中断"
+   },
+   "ps": [
+    {
+     "en": "On 11 March 2026 Stryker identified an incident that caused a global disruption to its Microsoft environment, and filed an Item 8.01 8-K the same day saying it had no indication of ransomware or malware. The next day its chief information security officer briefed customers: order processing, manufacturing and shipping were disrupted, while patient services and connected products were not affected. <a data-src='x8_3'></a> <a data-src='x8_2'></a>",
+     "zh": "2026 年 3 月 11 日，史赛克发现一起导致其微软环境全球性中断的事件，并于当天提交 Item 8.01 8-K，称没有勒索软件或恶意软件的迹象。次日，首席信息安全官向客户通报：订单处理、生产和发货受到干扰，患者服务和联网产品未受影响。<a data-src='x8_3'></a> <a data-src='x8_2'></a>"
+    },
+    {
+     "en": "An update on 23 March said the investigation with Palo Alto Networks’ Unit 42 had found that the actor used a malicious file to hide its activity, though the file could not spread. By the amendment of 9 April, Stryker was fully operational and ordering and distribution systems were restored. <a data-src='x8_1'></a> <a data-src='k8_1'></a>",
+     "zh": "3 月 23 日的更新称，与 Palo Alto Networks Unit 42 的联合调查发现，攻击者使用了一个恶意文件来隐藏活动，但该文件无法传播。到 4 月 9 日的修订时，史赛克已全面恢复运营，订单和分销系统均已恢复。<a data-src='x8_1'></a> <a data-src='k8_1'></a>"
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "focus": "mat",
+   "k": {
+    "en": "Materiality wording",
+    "zh": "重大性措辞"
+   },
+   "h": {
+    "en": "Material to operations and the first quarter, not to the year",
+    "zh": "对运营和第一季度重大，对全年不重大"
+   },
+   "ps": [
+    {
+     "en": "The first filing said materiality had not yet been determined. The Item 1.05 amendment said that, weighing the scope and duration of the disruption, the systems affected and possible customer and regulatory effects, the incident had a material impact on operations and on first-quarter 2026 results, but not on full-year guidance. The amended 8-K is the only Item 1.05 filing in this case; the original was filed under Item 8.01.",
+     "zh": "首份申报称重大性尚未确定。Item 1.05 修订称，综合考虑中断的范围和时长、受影响系统以及可能的客户和监管影响，事件对运营和 2026 年第一季度业绩产生了重大影响，但不影响全年指引。在本案中，修订后的 8-K 是唯一一份 Item 1.05 申报，原始申报是按 Item 8.01 提交的。"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "k8_1",
+     "text": "…the Company has determined that the incident had a material impact on its operations, with resulting impact to the Company’s financial results for the first quarter of 2026.",
+     "gl": {
+      "en": "Material to operations and the quarter’s results.",
+      "zh": "对运营和当季业绩重大。"
+     },
+     "cite": {
+      "en": "8-K/A · 9 Apr 2026",
+      "zh": "8-K/A · 2026年4月9日"
+     }
+    },
+    {
+     "src": "x8_3",
+     "text": "Accordingly, the Company has not yet determined whether the incident is reasonably likely to have a material impact on the Company.",
+     "gl": {
+      "en": "",
+      "zh": "因此，公司尚未确定该事件是否很可能对公司产生重大影响。"
+     },
+     "cite": {
+      "en": "8-K (Item 8.01) · 11 Mar 2026",
+      "zh": "8-K（Item 8.01）· 2026年3月11日"
+     }
+    },
+    {
+     "src": "k8_1",
+     "text": "The Company believes that the incident has not had, and is not reasonably likely to have, a material impact on the Company’s 2026 full-year guidance.",
+     "gl": {
+      "en": "",
+      "zh": "公司认为，该事件没有也不太可能对公司 2026 年全年指引产生重大影响。"
+     },
+     "cite": {
+      "en": "8-K/A (Item 1.05) · 9 Apr 2026",
+      "zh": "8-K/A（Item 1.05）· 2026年4月9日"
+     }
+    }
+   ],
+   "after": []
+  },
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "Outcome",
+    "zh": "结果"
+   },
+   "h": {
+    "en": "Idle production time in the first-quarter margins",
+    "zh": "停工成本体现在第一季度利润率中"
+   },
+   "ps": [
+    {
+     "en": "The 10-Q for the first quarter of 2026 attributes lower operating margins in both segments mainly to higher manufacturing and supply chain costs from idle production time related to the incident; in MedSurg and Neurotechnology those costs took 220 basis points off the margin. It describes the incident as one “which we determined to be material”. <a data-src='q260511'></a>",
+     "zh": "2026 年第一季度 10-Q 将两个业务分部营业利润率下降主要归因于与事件相关的停工所带来的制造和供应链成本上升；在 MedSurg 和神经科技分部，这些成本使利润率下降 220 个基点。10-Q 把此次事件描述为“我们认定为重大”的事件。<a data-src='q260511'></a>"
+    },
+    {
+     "en": "No filing gives a dollar cost for the incident. The effect appears only in margins: in the first quarter, manufacturing and supply chain costs, mainly idle production time, took 200 basis points off gross margin; the second- and third-quarter 10-Q filings cite the same cause only in year-to-date margins, mixed with tariff and inventory effects. There is no second period on the same basis, so there is no cost chart.",
+     "zh": "没有任何申报给出事件的金额成本。影响只体现在利润率上：一季度主要来自停产时间的制造和供应链成本使毛利率下降 200 个基点；二、三季度 10-Q 只在年初至今利润率中提到同一原因，并与关税和存货因素混在一起。没有同口径的第二个期间，因此不做成本图。"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "q260511",
+     "text": "Gross profit as a percentage of net sales in the three months 2026 decreased to 63.3% from 63.8% in 2025 driven by higher manufacturing and supply chain costs primarily due to idle production time related to the cybersecurity incident.",
+     "gl": {
+      "en": "",
+      "zh": "2026 年前三个月毛利率从 2025 年的 63.8% 降至 63.3%，原因是制造和供应链成本上升，主要来自与网络安全事件相关的停产时间。"
+     },
+     "cite": {
+      "en": "10-Q Q1 2026 · MD&amp;A",
+      "zh": "10-Q 2026 年 Q1 · MD&amp;A"
+     }
+    }
+   ]
+  },
+  {
+   "ex": "price",
+   "nodes": true,
+   "k": {
+    "en": "Share price",
+    "zh": "股价"
+   },
+   "h": {
+    "en": "The market reacted to the outage, not to the materiality filing",
+    "zh": "市场对停运作出反应，而不是对重大性申报"
+   },
+   "ps": [
+    {
+     "en": "The disruption began early on Wednesday 11 March and was reported during the day; Bloomberg (Patrick Howell O’Neill and Ryan Gallagher) said the shares fell 3.6% to $345.78. SYK closed 3.6% lower while SPY and the health-care ETF were nearly flat; the Item 8.01 8-K came after the close, and the shares lost another 2.5% on 12 March (XLV −1.8%). <a data-src='bb_syk'></a> <a data-src='x8_3'></a>",
+     "zh": "中断于 3月11日（周三）凌晨开始，并在白天被报道；彭博社（Patrick Howell O’Neill、Ryan Gallagher）报道股价下跌 3.6%，至 345.78 美元。SYK 收盘下跌 3.6%，SPY 和医疗保健 ETF 基本持平；Item 8.01 8-K 在收盘后提交，3月12日 再跌 2.5%（XLV −1.8%）。 <a data-src='bb_syk'></a> <a data-src='x8_3'></a>"
+    },
+    {
+     "en": "Over the outage weeks, from the close on 11 March to the close on 9 April, SYK lost 1.7% against −1.9% for XLV. The 8-K/A that called the incident material came after the close on 9 April; SYK was unchanged the next day while XLV fell 1.4%. The largest falls in the window came after results: −6.5% on 1 May, when first-quarter margins showed the idle production time, and −6.4% on 31 July, after a stronger second quarter. Both releases carried other news, so these falls are not attributed to the incident. From the close on 9 April to 30 September SYK lost 18.3%, against +12.7% for SPY and +13.7% for XLV. <a data-src='k8_1'></a> <a data-src='e_q1'></a> <a data-src='e_q2'></a>",
+     "zh": "在停运几周内（3月11日收盘至 4月9日收盘），SYK 下跌 1.7%，XLV 下跌 1.9%。认定事件重大的 8-K/A 于 4月9日 收盘后提交；次日 SYK 持平，XLV 下跌 1.4%。窗口内最大的跌幅出现在业绩之后：5月1日 −6.5%，一季度利润率反映了停产时间；7月31日 −6.4%，此时二季度业绩已经好转。两份新闻稿都包含其他消息，因此不把这些跌幅归因于事件。从 4月9日收盘到 9月30日，SYK 下跌 18.3%，SPY 上涨 12.7%，XLV 上涨 13.7%。 <a data-src='k8_1'></a> <a data-src='e_q1'></a> <a data-src='e_q2'></a>"
+    },
+    {
+     "en": "All moves are computed from daily adjusted closes (Tiingo). Bloomberg’s 3.6% for 11 March matches the close (−3.6%). The window’s single largest fall, −8.8% on 8 September, came on a day with no Stryker filing: that morning Boston Scientific said its own cyberattack would cost it its guidance, and Bloomberg (Anna Edney) reported that Stryker’s restoration of manufacturing was taking longer than expected; XLV fell 2.5%. <a data-src='bb_bsx'></a>",
+     "zh": "所有涨跌幅均按 Tiingo 的日调整收盘价计算。彭博社报道的 3月11日 下跌 3.6% 与收盘（−3.6%）一致。窗口内单日最大跌幅是 9月8日 的 −8.8%，当天 Stryker 没有任何申报：当天上午 Boston Scientific 称自身遭受的网络攻击将使其无法达到指引，彭博社（Anna Edney）报道 Stryker 恢复生产所需时间比预期更长；XLV 下跌 2.5%。 <a data-src='bb_bsx'></a>"
+    },
+    {
+     "en": "Dated events in Exhibit C2 (numbers match the chart):",
+     "zh": "图表 C2 中的事件（编号与图中一致）："
+    }
+   ]
+  },
+  {
+   "ex": "matrix",
+   "k": {
+    "en": "Item 1C before and after",
+    "zh": "事发前后的 Item 1C"
+   },
+   "h": {
+    "en": "What the annual report said about governance",
+    "zh": "年报里的治理表述"
+   },
+   "ps": [
+    {
+     "en": "The last Item 1C before the incident, in the 10-K filed on 11 February 2026, puts primary responsibility on a CISO with over 30 years of experience, who updates the Audit Committee at least three times a year, and says cyber risks have not materially affected the company to date. One month later the incident came. No annual report has been filed since, so the matrix shows only the years before it; the 10-Q for the first quarter already cites the incident as an example in its risk factors.",
+     "zh": "事件前最后一份 Item 1C 在 2026年2月11日 提交的 10-K 中，由拥有 30 多年经验的 CISO 承担主要责任，每年至少三次向审计委员会汇报，并称网络风险迄今未对公司产生重大影响。一个月后事件发生。此后还没有提交年报，所以矩阵只显示事件前的年份；一季度 10-Q 的风险因素已把事件作为例子。"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "k260211",
+     "text": "Although cybersecurity risks have not materially affected us, including our business strategy, results of operations or financial condition, to date, we face numerous and evolving cybersecurity threats in our business.",
+     "gl": {
+      "en": "",
+      "zh": "尽管网络安全风险迄今未对我们（包括业务战略、经营成果或财务状况）产生重大影响，但我们的业务面临大量且不断演变的网络安全威胁。"
+     },
+     "cite": {
+      "en": "10-K FY2025 · Item 1C (filed 11 Feb 2026)",
+      "zh": "10-K 2025 财年 · Item 1C（2026年2月11日 提交）"
+     }
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "focus": "mat",
+   "k": {
+    "en": "Observations",
+    "zh": "观察"
+   },
+   "h": {
+    "en": "What the filings show, without a verdict",
+    "zh": "申报文件呈现了什么（不作评判）"
+   },
+   "list": [
+    {
+     "en": "<strong>Timing.</strong> The Item 8.01 8-K came after the close on the day of the attack, with materiality not yet determined. Two Item 7.01 updates followed; the Item 1.05 determination came 29 days later as an amendment, once operations were fully restored.",
+     "zh": "<strong>节奏。</strong>Item 8.01 8-K 在遭攻击当天收盘后提交，重大性尚未确定。之后有两份 Item 7.01 更新；29 天后，在运营全面恢复后，才以修订申报的形式按 Item 1.05 作出认定。"
+    },
+    {
+     "en": "<strong>Wording.</strong> Material to operations and to one quarter’s results, explicitly not to full-year guidance. The amendment lists the factors weighed: scope and duration of the disruption, systems affected, and possible customer and regulatory effects.",
+     "zh": "<strong>措辞。</strong>对运营和一个季度的业绩重大，明确对全年指引不重大。修订申报列出了考量因素：中断的范围和持续时间、受影响的系统，以及可能的客户和监管影响。"
+    },
+    {
+     "en": "<strong>Cost channel.</strong> No dollar cost is disclosed. The 10-Q gives the effect only in margins: manufacturing and supply chain costs, mainly idle production time, took 200 bps off gross margin and 220 bps off the MedSurg and Neurotechnology operating margin. Later 10-Qs cite the same cause only in year-to-date margins, so there is no second period on the same basis and no cost chart.",
+     "zh": "<strong>成本渠道。</strong>没有披露金额。10-Q 只给出对利润率的影响：主要来自停产时间的制造和供应链成本使毛利率下降 200 个基点、MedSurg 与神经科技分部营业利润率下降 220 个基点。之后的 10-Q 只在年初至今利润率中提到同一原因，因此没有同口径的第二个期间，不做成本图。"
+    },
+    {
+     "en": "<strong>Share price.</strong> The fall came when the outage became public: −3.6% on 11 March and −2.5% the next day. The Item 1.05 amendment left the shares flat; the larger falls came after results on 1 May and 31 July (−6.5% and −6.4%).",
+     "zh": "<strong>股价。</strong>跌幅出现在停运公开时：3月11日 −3.6%，次日 −2.5%。Item 1.05 修订申报后股价持平；更大的跌幅出现在 5月1日 和 7月31日 业绩之后（−6.5% 和 −6.4%）。"
+    }
+   ]
+  }
+ ],
+ "rail": [
+  {
+   "h": {
+    "en": "Company",
+    "zh": "公司"
+   },
+   "rows": [
+    [
+     {
+      "en": "Ticker",
+      "zh": "代码"
+     },
+     "SYK"
+    ],
+    [
+     {
+      "en": "Name",
+      "zh": "名称"
+     },
+     {
+      "en": "Stryker",
+      "zh": "史赛克"
+     }
+    ],
+    [
+     "CIK",
+     "0000310764"
+    ],
+    [
+     {
+      "en": "Sector",
+      "zh": "行业"
+     },
+     {
+      "en": "Health Care",
+      "zh": "医疗保健"
+     }
+    ],
+    [
+     {
+      "en": "S&amp;P 500",
+      "zh": "标普 500"
+     },
+     {
+      "en": "Yes",
+      "zh": "是"
+     }
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Incident",
+    "zh": "事件"
+   },
+   "rows": [
+    [
+     {
+      "en": "Identified",
+      "zh": "发现日期"
+     },
+     {
+      "en": "11 Mar 2026",
+      "zh": "2026年3月11日"
+     }
+    ],
+    [
+     {
+      "en": "First Item 1.05 8-K",
+      "zh": "首份 Item 1.05 8-K"
+     },
+     {
+      "en": "9 Apr 2026",
+      "zh": "2026年4月9日"
+     }
+    ],
+    [
+     {
+      "en": "Days to Item 1.05 8-K",
+      "zh": "距 Item 1.05 8-K 天数"
+     },
+     "29"
+    ],
+    [
+     {
+      "en": "8-K/A filed",
+      "zh": "8-K/A 份数"
+     },
+     "1"
+    ],
+    [
+     {
+      "en": "Materiality (hand-coded)",
+      "zh": "重大性（人工编码）"
+     },
+     {
+      "en": "material",
+      "zh": "重大"
+     }
+    ],
+    [
+     {
+      "en": "Financial effect",
+      "zh": "财务影响"
+     },
+     {
+      "en": "material",
+      "zh": "重大"
+     }
+    ],
+    [
+     {
+      "en": "Automatic code",
+      "zh": "自动编码"
+     },
+     {
+      "en": "material",
+      "zh": "重大"
+     }
+    ],
+    [
+     {
+      "en": "Flags",
+      "zh": "标记"
+     },
+     {
+      "en": "operations disrupted",
+      "zh": "运营中断"
+     }
+    ],
+    [
+     {
+      "en": "SEC letters on the incident",
+      "zh": "SEC 就事件来函"
+     },
+     {
+      "en": "None public on EDGAR (checked 9 Dec 2026)",
+      "zh": "EDGAR 上没有公开函件（2026年12月9日 查询）"
+     }
+    ],
+    [
+     {
+      "en": "First 8-K (Item 8.01)",
+      "zh": "首份 8-K（Item 8.01）"
+     },
+     {
+      "en": "11 Mar 2026, after the close",
+      "zh": "2026年3月11日 收盘后"
+     }
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Key figures",
+    "zh": "关键数字"
+   },
+   "rows": [
+    [
+     {
+      "en": "MedSurg & Neurotech margin: manufacturing and supply chain costs, Q1 2026",
+      "zh": "MedSurg 与神经科技分部：2026 年 Q1 制造与供应链成本影响"
+     },
+     [
+      {
+       "en": "−220 bps",
+       "zh": "−220 个基点"
+      },
+      "q260511"
+     ]
+    ],
+    [
+     {
+      "en": "Filings in the first month",
+      "zh": "首月申报份数"
+     },
+     [
+      {
+       "en": "4 (8.01, 7.01, 7.01, 1.05)",
+       "zh": "4 份（8.01、7.01、7.01、1.05）"
+      },
+      "k8_1"
+     ]
+    ],
+    [
+     {
+      "en": "Gross margin: manufacturing and supply chain costs, Q1 2026",
+      "zh": "毛利率：2026 年 Q1 制造与供应链成本影响"
+     },
+     [
+      {
+       "en": "−200 bps",
+       "zh": "−200 个基点"
+      },
+      "q260511"
+     ]
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Item 1C before the incident",
+    "zh": "事发前的 Item 1C"
+   },
+   "rows": [
+    [
+     {
+      "en": "Security lead",
+      "zh": "安全负责人"
+     },
+     "CISO"
+    ],
+    [
+     {
+      "en": "Reports to",
+      "zh": "汇报对象"
+     },
+     {
+      "en": "not stated",
+      "zh": "未说明"
+     }
+    ],
+    [
+     {
+      "en": "Words",
+      "zh": "词数"
+     },
+     "748"
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "src": "k240214",
+   "label": {
+    "en": "10-K FY2023",
+    "zh": "10-K 2023 财年"
+   }
+  },
+  {
+   "src": "k250212",
+   "label": {
+    "en": "10-K FY2024",
+    "zh": "10-K 2024 财年"
+   }
+  },
+  {
+   "src": "k260211",
+   "label": {
+    "en": "10-K FY2025",
+    "zh": "10-K 2025 财年"
+   }
+  },
+  {
+   "src": "x8_3",
+   "label": {
+    "en": "8-K (Item 8.01) · 11 Mar 2026",
+    "zh": "8-K（Item 8.01）· 2026年3月11日"
+   }
+  },
+  {
+   "src": "x8_2",
+   "label": {
+    "en": "8-K (Item 7.01) · 12 Mar 2026",
+    "zh": "8-K（Item 7.01）· 2026年3月12日"
+   }
+  },
+  {
+   "src": "x8_1",
+   "label": {
+    "en": "8-K (Item 7.01) · 23 Mar 2026",
+    "zh": "8-K（Item 7.01）· 2026年3月23日"
+   }
+  },
+  {
+   "src": "k8_1",
+   "label": {
+    "en": "8-K/A · 9 Apr 2026",
+    "zh": "8-K/A · 2026年4月9日"
+   }
+  },
+  {
+   "src": "q260511",
+   "label": {
+    "en": "10-Q Q1 2026",
+    "zh": "10-Q 2026 年 Q1"
+   }
+  },
+  {
+   "src": "q260731",
+   "label": {
+    "en": "10-Q Q2 2026",
+    "zh": "10-Q 2026 年 Q2"
+   }
+  },
+  {
+   "src": "q261030",
+   "label": {
+    "en": "10-Q Q3 2026",
+    "zh": "10-Q 2026 年 Q3"
+   }
+  },
+  {
+   "src": "bb_syk",
+   "label": {
+    "en": "Bloomberg (Patrick Howell O’Neill, Ryan Gallagher), repost by Insurance Journal · 12 Mar 2026",
+    "zh": "彭博社（Patrick Howell O’Neill、Ryan Gallagher），Insurance Journal 转载 · 2026年3月12日"
+   }
+  },
+  {
+   "src": "e_q1",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q1 2026 results) · 30 Apr 2026",
+    "zh": "8-K 附件 99.1（2026 年一季度业绩）· 2026年4月30日"
+   }
+  },
+  {
+   "src": "e_q2",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q2 2026 results) · 30 Jul 2026",
+    "zh": "8-K 附件 99.1（2026 年二季度业绩）· 2026年7月30日"
+   }
+  },
+  {
+   "src": "bb_bsx",
+   "label": {
+    "en": "Bloomberg (Anna Edney), Bloomberg Government · 8 Sep 2026",
+    "zh": "彭博社（Anna Edney），Bloomberg Government · 2026年9月8日"
+   }
+  }
+ ],
+ "price": {
+  "win": [
+   "2026-02-25",
+   "2026-09-30"
+  ],
+  "base": "2026-04-09",
+  "peers": [
+   "SPY",
+   "XLV"
+  ],
+  "nodes": [
+   {
+    "d": "2026-03-11",
+    "kind": "sec",
+    "src": "x8_3",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Item 8.01 8-K (after the close)",
+     "zh": "Item 8.01 8-K（收盘后提交）"
+    },
+    "note": {
+     "en": "The disruption was public during the day; the Item 8.01 8-K followed after the close: a global disruption to the Microsoft environment, no indication of ransomware or malware, materiality not yet determined. Bloomberg reported the shares down 3.6% that day; SYK closed −3.6% (SPY −0.1%, XLV −0.2%) and fell 2.5% on 12 March (XLV −1.8%).",
+     "zh": "中断在白天已经公开；收盘后提交 Item 8.01 8-K：微软环境全球性中断，没有勒索软件或恶意软件迹象，重大性尚未确定。彭博社报道当天股价下跌 3.6%；SYK 收盘下跌 3.6%（SPY −0.1%，XLV −0.2%），3月12日 再跌 2.5%（XLV −1.8%）。"
+    },
+    "src2": "bb_syk",
+    "by2": "Bloomberg"
+   },
+   {
+    "d": "2026-03-23",
+    "kind": "sec",
+    "src": "x8_1",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Item 7.01 update (before the open)",
+     "zh": "Item 7.01 更新（开盘前）"
+    },
+    "note": {
+     "en": "Furnished before the open: investigation with Palo Alto Networks’ Unit 42; the actor used a malicious file that could not spread; no malicious activity towards customers found. SYK −0.9% (SPY +1.1%, XLV flat).",
+     "zh": "开盘前提供：与 Palo Alto Networks Unit 42 共同调查；攻击者使用了无法扩散的恶意文件；未发现针对客户的恶意活动。SYK 下跌 0.9%（SPY +1.1%，XLV 持平）。"
+    }
+   },
+   {
+    "d": "2026-04-09",
+    "kind": "sec",
+    "src": "k8_1",
+    "by": "SEC 8-K/A",
+    "label": {
+     "en": "8-K/A under Item 1.05 (after the close)",
+     "zh": "按 Item 1.05 提交的 8-K/A（收盘后）"
+    },
+    "note": {
+     "en": "Filed after the close, 29 days after the incident: material impact on operations and first-quarter 2026 results, not on full-year guidance; fully operational again. SYK flat on 10 April (SPY −0.1%, XLV −1.4%).",
+     "zh": "收盘后提交，距事件 29 天：对运营和 2026 年一季度业绩有重大影响，对全年指引没有；已全面恢复运营。4月10日 SYK 持平（SPY −0.1%，XLV −1.4%）。"
+    }
+   },
+   {
+    "d": "2026-04-30",
+    "kind": "earn",
+    "src": "e_q1",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q1 2026 results (after the close)",
+     "zh": "2026 年一季度业绩（收盘后）"
+    },
+    "note": {
+     "en": "Released after the close: organic sales +2.4%, adjusted operating margin down 180 bps, adjusted EPS −8.5%; full-year guidance kept; the chief executive spoke of recovering from the cyber incident. SYK −6.5% on 1 May (SPY +0.3%, XLV −0.6%).",
+     "zh": "收盘后发布：内生销售增长 2.4%，调整后营业利润率下降 180 个基点，调整后每股收益下降 8.5%；维持全年指引；首席执行官提到从网络事件中恢复。5月1日 SYK 下跌 6.5%（SPY +0.3%，XLV −0.6%）。"
+    }
+   },
+   {
+    "d": "2026-07-30",
+    "kind": "earn",
+    "src": "e_q2",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q2 2026 results (after the close)",
+     "zh": "2026 年二季度业绩（收盘后）"
+    },
+    "note": {
+     "en": "Released after the close: organic sales +9.0%, adjusted EPS +17.9%, guidance narrowed. SYK −6.4% on 31 July (SPY +0.7%, XLV −0.6%).",
+     "zh": "收盘后发布：内生销售增长 9.0%，调整后每股收益增长 17.9%，收窄全年指引。7月31日 SYK 下跌 6.4%（SPY +0.7%，XLV −0.6%）。"
+    }
+   }
+  ]
+ },
+ "notes": {
+  "en": "Facts come from the linked filings and dated news reports. Share prices are descriptive context only: no abnormal returns or statistical tests. Filing times are EDGAR acceptance times.",
+  "zh": "事实来自所链接的申报文件和有日期的新闻报道。股价仅作描述性背景，不计算超额收益，不做统计检验。申报时间按 EDGAR 受理时间。"
+ },
+ "zoom": [
+  "2026-03-02",
+  "2026-05-15"
+ ]
+}

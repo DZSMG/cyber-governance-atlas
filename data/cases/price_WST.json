@@ -1,0 +1,163 @@
+{
+ "_about": "Share-price module content for the WST case page (2026-12-09, batch 4). Merged into web/data/cases/WST.json by scripts/cases/merge_price.py. Moves computed from Tiingo daily adjusted closes (scripts/cases/price_stats.py -> data/cases/price_stats_WST.json); filing times from EDGAR acceptance timestamps. Concurrent news is kind=conf and is not attributed to the incident; press figures are quoted only from the linked sources, differences noted.",
+ "src": {
+  "e_q1": "https://www.sec.gov/Archives/edgar/data/105770/000010577026000047/exh991q12026earningsrelease.htm",
+  "e_q2": "https://www.sec.gov/Archives/edgar/data/105770/000010577026000097/exh991q22026earningsrelease.htm",
+  "e_q3": "https://www.sec.gov/Archives/edgar/data/105770/000010577026000118/exh991q32026earningsrelease.htm"
+ },
+ "price": {
+  "win": [
+   "2026-03-27",
+   "2026-10-30"
+  ],
+  "base": "2026-05-11",
+  "peers": [
+   "SPY",
+   "XLV"
+  ],
+  "nodes": [
+   {
+    "d": "2026-04-23",
+    "kind": "earn",
+    "src": "e_q1",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q1 2026 results (before the open)",
+     "zh": "2026 年一季度业绩（开盘前）"
+    },
+    "note": {
+     "en": "Released before the open, eleven days before the intrusion. WST +12.9% that day (SPY −0.4%, XLV −0.1%).",
+     "zh": "开盘前发布，比入侵早十一天。当天 WST 上涨 12.9%（SPY −0.4%，XLV −0.1%）。"
+    }
+   },
+   {
+    "d": "2026-05-11",
+    "kind": "sec",
+    "src": "k8_1",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Item 1.05 8-K (after the close)",
+     "zh": "Item 1.05 8-K（收盘后提交）"
+    },
+    "note": {
+     "en": "Filed after the close, seven days after detection: a “material cybersecurity attack” with data exfiltrated and systems encrypted; operations disrupted globally, restart under way; financial impact not determined. WST −1.1% on 11 May and −3.2% on 12 May (SPY −0.2%, XLV +2.0%).",
+     "zh": "检测到入侵 7 天后、收盘后提交：“重大网络安全攻击”，数据被窃取，系统被加密；全球运营中断，正在恢复；财务影响尚未确定。WST 5月11日 下跌 1.1%，5月12日 下跌 3.2%（SPY −0.2%，XLV +2.0%）。"
+    }
+   },
+   {
+    "d": "2026-05-20",
+    "kind": "sec",
+    "src": "k8_2",
+    "by": "SEC 8-K/A",
+    "label": {
+     "en": "8-K/A (after the close)",
+     "zh": "8-K/A（收盘后提交）"
+    },
+    "note": {
+     "en": "Filed after the close: fully operational at all sites; not reasonably likely to be material to second-quarter and full-year guidance. WST +3.5% on 21 May (SPY +0.2%, XLV +0.7%).",
+     "zh": "收盘后提交：所有工厂全面恢复运营；不太可能对二季度和全年指引产生重大影响。5月21日 WST 上涨 3.5%（SPY +0.2%，XLV +0.7%）。"
+    }
+   },
+   {
+    "d": "2026-07-23",
+    "kind": "earn",
+    "src": "e_q2",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q2 2026 results (before the open)",
+     "zh": "2026 年二季度业绩（开盘前）"
+    },
+    "note": {
+     "en": "Released before the open with full-year guidance raised; the 10-Q filed that evening put the downtime’s revenue effect at about $7 million. WST −0.8% that day and −7.7% on 24 July (XLV +1.3%, +0.7%).",
+     "zh": "开盘前发布，上调全年指引；当晚提交的 10-Q 估计停产影响营收约 700 万美元。当天 WST 下跌 0.8%，7月24日 下跌 7.7%（XLV +1.3%、+0.7%）。"
+    },
+    "src2": "q260723",
+    "by2": "SEC 10-Q"
+   },
+   {
+    "d": "2026-10-29",
+    "kind": "earn",
+    "src": "e_q3",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q3 2026 results (before the open)",
+     "zh": "2026 年三季度业绩（开盘前）"
+    },
+    "note": {
+     "en": "Released before the open. WST +3.2% (SPY −0.4%, XLV +2.4%).",
+     "zh": "开盘前发布。WST 上涨 3.2%（SPY −0.4%，XLV +2.4%）。"
+    }
+   }
+  ]
+ },
+ "ex": {
+  "title": {
+   "en": "WST rose 7.2% between detection and the Item 1.05 8-K, then fell 3.2% the day after it; the 8-K/A saying guidance was intact added 3.5%",
+   "zh": "从发现入侵到 Item 1.05 8-K，WST 上涨 7.2%，8-K 次日下跌 3.2%；称指引不受影响的 8-K/A 后上涨 3.5%"
+  },
+  "src": {
+   "en": "Prices: Tiingo, daily adjusted close, rebased to 100 at the close on 11 May 2026 (the 8-K was filed after that close); SPY = S&amp;P 500 ETF, XLV = health-care ETF. Window: 30 trading days before to 120 after. Events: SEC EDGAR; each marker links to its source. Descriptive only; no abnormal returns.",
+   "zh": "股价：Tiingo 日调整收盘价，以 2026年5月11日收盘为 100（8-K 在当日收盘后提交）；SPY 为标普 500 ETF，XLV 为医疗保健 ETF。窗口：前 30 至后 120 个交易日。事件：SEC EDGAR；每个标记都链接到出处。仅作描述，不计算超额收益。"
+  }
+ },
+ "story": {
+  "after": "Outcome",
+  "ex": "price",
+  "nodes": true,
+  "k": {
+   "en": "Share price",
+   "zh": "股价"
+  },
+  "h": {
+   "en": "A small fall on the filing and a rebound on the amendment",
+   "zh": "申报后小幅下跌，修订后反弹"
+  },
+  "ps": [
+   {
+    "en": "West detected the intrusion on Monday 4 May and took systems offline worldwide. Between the close on 1 May and the close on 11 May, before the 8-K was filed, WST rose 7.2% while the health-care ETF fell 1.5%. The 8-K came after the close on 11 May; the next day WST fell 3.2% as XLV rose 2.0%. The 8-K/A of 20 May, filed after the close, said all sites were running and guidance was not at risk; WST rose 3.5% the next day. <a data-src='k8_1'></a> <a data-src='k8_2'></a>",
+    "zh": "West 于 5月4日（周一）发现入侵，并在全球范围内让系统下线。从 5月1日收盘到 5月11日收盘、8-K 提交之前，WST 上涨 7.2%，医疗保健 ETF 下跌 1.5%。8-K 于 5月11日 收盘后提交；次日 WST 下跌 3.2%，XLV 上涨 2.0%。5月20日 收盘后提交的 8-K/A 称所有工厂已恢复运营、指引不受影响；次日 WST 上涨 3.5%。 <a data-src='k8_1'></a> <a data-src='k8_2'></a>"
+   },
+   {
+    "en": "Second-quarter results on 23 July raised full-year guidance; the 10-Q filed that evening put the downtime at about $7 million of revenue and blamed it for a weaker West Vantage quarter. WST fell 0.8% that day and 7.7% on 24 July; the release carried other news, so the fall is not attributed to the incident. From the close on 11 May to 30 October WST gained 28.1%, against +2.7% for SPY and +30.3% for XLV. <a data-src='e_q2'></a> <a data-src='q260723'></a>",
+    "zh": "7月23日 的二季度业绩上调了全年指引；当晚提交的 10-Q 估计停产影响营收约 700 万美元，并把 West Vantage 当季走弱归因于此。WST 当天下跌 0.8%，7月24日 下跌 7.7%；新闻稿包含其他消息，因此不把这一跌幅归因于事件。从 5月11日收盘到 10月30日，WST 上涨 28.1%，SPY 上涨 2.7%，XLV 上涨 30.3%。 <a data-src='e_q2'></a> <a data-src='q260723'></a>"
+   },
+   {
+    "en": "All moves are computed from daily adjusted closes (Tiingo). The press reports of the attack found online either give no share-price figure or could not be checked against a bylined repost from this project’s outlet list, so none is used.",
+    "zh": "所有涨跌幅均按 Tiingo 的日调整收盘价计算。网上找到的事件报道要么没有股价数字，要么无法通过本项目名单内媒体的署名转载核对，因此都不采用。"
+   }
+  ],
+  "after_ps": [
+   {
+    "en": "Dated events in Exhibit C2 (numbers match the chart):",
+    "zh": "图表 C2 中的事件（编号与图中一致）："
+   }
+  ]
+ },
+ "sources": [
+  {
+   "src": "e_q1",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q1 2026 results) · 23 Apr 2026",
+    "zh": "8-K 附件 99.1（2026 年一季度业绩）· 2026年4月23日"
+   }
+  },
+  {
+   "src": "e_q2",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q2 2026 results) · 23 Jul 2026",
+    "zh": "8-K 附件 99.1（2026 年二季度业绩）· 2026年7月23日"
+   }
+  },
+  {
+   "src": "e_q3",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q3 2026 results) · 29 Oct 2026",
+    "zh": "8-K 附件 99.1（2026 年三季度业绩）· 2026年10月29日"
+   }
+  }
+ ],
+ "notes": {
+  "en": "Facts come from the linked filings and dated news reports. Share prices are descriptive context only: no abnormal returns or statistical tests. Filing times are EDGAR acceptance times.",
+  "zh": "事实来自所链接的申报文件和有日期的新闻报道。股价仅作描述性背景，不计算超额收益，不做统计检验。申报时间按 EDGAR 受理时间。"
+ }
+}

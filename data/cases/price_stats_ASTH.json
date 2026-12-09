@@ -1,0 +1,109 @@
+{
+ "source": "Tiingo adjClose (cache)",
+ "peers": [
+  "SPY",
+  "XLV"
+ ],
+ "rows": [
+  {
+   "label": "Investor slides (15 Sep 2026)",
+   "from": "2026-09-14",
+   "to": "2026-09-15",
+   "ASTH": -3.16,
+   "SPY": -0.46,
+   "ASTH-SPY": -2.7,
+   "XLV": -0.05,
+   "ASTH-XLV": -3.11
+  },
+  {
+   "label": "Declared material (22 Sep)",
+   "from": "2026-09-21",
+   "to": "2026-09-22",
+   "ASTH": 4.65,
+   "SPY": -0.02,
+   "ASTH-SPY": 4.67,
+   "XLV": 0.52,
+   "ASTH-XLV": 4.13
+  },
+  {
+   "label": "8-K day, filed before the open (23 Sep)",
+   "from": "2026-09-22",
+   "to": "2026-09-23",
+   "ASTH": -2.19,
+   "SPY": -0.72,
+   "ASTH-SPY": -1.47,
+   "XLV": -0.64,
+   "ASTH-XLV": -1.55
+  },
+  {
+   "label": "Day after the 8-K (24 Sep)",
+   "from": "2026-09-23",
+   "to": "2026-09-24",
+   "ASTH": 0.29,
+   "SPY": -0.08,
+   "ASTH-SPY": 0.37,
+   "XLV": 0.63,
+   "ASTH-XLV": -0.34
+  },
+  {
+   "label": "Day after Q2 results (7 Aug)",
+   "from": "2026-08-06",
+   "to": "2026-08-07",
+   "ASTH": 4.78,
+   "SPY": 0.61,
+   "ASTH-SPY": 4.17,
+   "XLV": 0.75,
+   "ASTH-XLV": 4.03
+  },
+  {
+   "label": "Day after Q3 results (6 Nov)",
+   "from": "2026-11-05",
+   "to": "2026-11-06",
+   "ASTH": -11.56,
+   "SPY": 0.31,
+   "ASTH-SPY": -11.87,
+   "XLV": -0.06,
+   "ASTH-XLV": -11.5
+  },
+  {
+   "label": "Two days: close 22 Sep -> close 24 Sep",
+   "from": "2026-09-22",
+   "to": "2026-09-24",
+   "ASTH": -1.91,
+   "SPY": -0.8,
+   "ASTH-SPY": -1.11,
+   "XLV": -0.01,
+   "ASTH-XLV": -1.9
+  },
+  {
+   "label": "Whole window: close 22 Sep -> close 8 Dec",
+   "from": "2026-09-22",
+   "to": "2026-12-08",
+   "ASTH": -14.21,
+   "SPY": -6.34,
+   "ASTH-SPY": -7.87,
+   "XLV": 8.95,
+   "ASTH-XLV": -23.16
+  },
+  {
+   "label": "Whole window from chart base: close 23 Sep -> close 8 Dec",
+   "from": "2026-09-23",
+   "to": "2026-12-08",
+   "ASTH": -12.29,
+   "SPY": -5.66,
+   "ASTH-SPY": -6.63,
+   "XLV": 9.66,
+   "ASTH-XLV": -21.95
+  },
+  {
+   "label": "Day before slides: 16 -> 17 Sep",
+   "from": "2026-09-16",
+   "to": "2026-09-17",
+   "ASTH": -9.02,
+   "SPY": 1.13,
+   "ASTH-SPY": -10.15,
+   "XLV": 0.62,
+   "ASTH-XLV": -9.64
+  }
+ ]
+}

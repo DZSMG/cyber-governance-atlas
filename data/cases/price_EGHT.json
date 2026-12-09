@@ -1,0 +1,125 @@
+{
+ "_about": "Share-price module content for the EGHT case page (2026-12-09, batch 5). Merged into web/data/cases/EGHT.json by scripts/cases/merge_price.py. Moves computed from Tiingo daily adjusted closes (scripts/cases/price_stats.py -> data/cases/price_stats_EGHT.json); filing times from EDGAR acceptance timestamps. Concurrent news is kind=conf and is not attributed to the incident; press figures are quoted only from the linked sources, differences noted.",
+ "src": {
+  "e_q1": "https://www.sec.gov/Archives/edgar/data/1023731/000102373126000107/fy27_q1x8-kexhibitx991.htm",
+  "e_q2": "https://www.sec.gov/Archives/edgar/data/1023731/000102373126000166/q2278-kexhibit991.htm"
+ },
+ "price": {
+  "win": [
+   "2026-05-08",
+   "2026-12-08"
+  ],
+  "base": "2026-06-23",
+  "peers": [
+   "SPY",
+   "XLK"
+  ],
+  "nodes": [
+   {
+    "d": "2026-06-23",
+    "kind": "sec",
+    "src": "k8_1",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Item 1.05 8-K (after the close)",
+     "zh": "Item 1.05 8-K（收盘后提交）"
+    },
+    "note": {
+     "en": "Filed after the close, ten days after notice: data taken from Salesforce through the Klue integration; reportable because of the information, not expected to be material. EGHT +3.6% on 24 June (XLK −0.6%).",
+     "zh": "收盘后提交，距接到通知十天：数据经 Klue 集成从 Salesforce 被窃取；因信息性质而申报，预计不会产生重大影响。6月24日 EGHT 上涨 3.6%（XLK −0.6%）。"
+    }
+   },
+   {
+    "d": "2026-08-04",
+    "kind": "earn",
+    "src": "e_q1",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q1 fiscal 2027 results (after the close)",
+     "zh": "2027 财年一季度业绩（收盘后）"
+    },
+    "note": {
+     "en": "Released after the close; neither the release nor the 10-Q mentions the incident. EGHT +3.1% on 5 August (XLK −0.5%).",
+     "zh": "收盘后发布；新闻稿和 10-Q 都没有提到事件。8月5日 EGHT 上涨 3.1%（XLK −0.5%）。"
+    }
+   },
+   {
+    "d": "2026-11-04",
+    "kind": "earn",
+    "src": "e_q2",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q2 fiscal 2027 results (after the close)",
+     "zh": "2027 财年二季度业绩（收盘后）"
+    },
+    "note": {
+     "en": "Released after the close. EGHT −0.4% on 5 November, a day when XLK fell 8.0%.",
+     "zh": "收盘后发布。11月5日 EGHT 下跌 0.4%，当天 XLK 下跌 8.0%。"
+    }
+   }
+  ]
+ },
+ "ex": {
+  "title": {
+   "en": "EGHT rose 3.6% the day after the 8-K; it had fallen 6.7% between notice and filing",
+   "zh": "8-K 次日 EGHT 上涨 3.6%；从接到通知到申报下跌 6.7%"
+  },
+  "src": {
+   "en": "Prices: Tiingo, daily adjusted close, rebased to 100 at the close on 23 Jun 2026 (the 8-K was filed after that close); SPY = S&amp;P 500 ETF, XLK = technology ETF. Window: 30 trading days before to 120 after, but incomplete: data end on 8 Dec 2026, about 117 trading days after. Events: SEC EDGAR; each marker links to its source. Descriptive only; no abnormal returns.",
+   "zh": "股价：Tiingo 日调整收盘价，以 2026年6月23日收盘为 100（8-K 在当日收盘后提交）；SPY 为标普 500 ETF，XLK 为科技 ETF。窗口：前 30 至后 120 个交易日，但未满：数据截至 2026年12月8日，约为之后 117 个交易日。事件：SEC EDGAR；每个标记都链接到出处。仅作描述，不计算超额收益。"
+  }
+ },
+ "story": {
+  "after": "Outcome",
+  "ex": "price",
+  "nodes": true,
+  "k": {
+   "en": "Share price",
+   "zh": "股价"
+  },
+  "h": {
+   "en": "A rise after the filing",
+   "zh": "申报后上涨"
+  },
+  "ps": [
+   {
+    "en": "8x8 was told of the intrusion on Saturday 13 June 2026 and filed the 8-K after the close on 23 June. Between notice and filing EGHT lost 6.7% while the technology ETF was flat (−0.2%), including −3.5% on the filing day. The next day EGHT rose 3.6% against −0.6% for XLK, so the two days around the filing were flat for EGHT (0.0%) against −4.7% for XLK. <a data-src='k8_1'></a>",
+    "zh": "8x8 于 2026年6月13日（周六）获知入侵，6月23日 收盘后提交 8-K。从接到通知到申报，EGHT 下跌 6.7%，科技 ETF 基本持平（−0.2%），其中申报当天下跌 3.5%。次日 EGHT 上涨 3.6%，XLK 下跌 0.6%，因此申报前后两天 EGHT 持平（0.0%），XLK 下跌 4.7%。 <a data-src='k8_1'></a>"
+   },
+   {
+    "en": "Neither later 10-Q mentions the incident. The largest later moves came on days with no 8x8 filing (−9.2% on 15 July, −9.8% on 22 July, +15.1% on 23 September). From the close on 23 June to 8 December 2026 EGHT gained 24.1%, against −1.0% for SPY and −13.3% for XLK. <a data-src='e_q1'></a> <a data-src='e_q2'></a>",
+    "zh": "之后的两份 10-Q 都没有提到事件。之后最大的波动当天 8x8 都没有申报（7月15日 −9.2%，7月22日 −9.8%，9月23日 +15.1%）。从 6月23日收盘到 2026年12月8日，EGHT 上涨 24.1%，SPY 下跌 1.0%，XLK 下跌 13.3%。 <a data-src='e_q1'></a> <a data-src='e_q2'></a>"
+   },
+   {
+    "en": "All moves are computed from daily adjusted closes (Tiingo). No bylined Reuters, AP, WSJ, Bloomberg, CNBC or S&amp;P Global report of the filing was found; the reports found online come from security trade sites, so the chart has no press markers and no press figure to compare with. The window is incomplete: prices end on 8 December 2026, about 117 trading days after the 8-K rather than 120.",
+    "zh": "所有涨跌幅均按 Tiingo 的日调整收盘价计算。没有找到路透社、美联社、华尔街日报、彭博社、CNBC 或标普全球对这份申报的署名报道；网上能找到的报道都来自安全行业网站，因此图中没有媒体标记，也没有可对照的媒体数字。窗口未满：股价数据截至 2026年12月8日，为 8-K 后约 117 个交易日，而不是 120 个。"
+   }
+  ],
+  "after_ps": [
+   {
+    "en": "Dated events in Exhibit C2 (numbers match the chart):",
+    "zh": "图表 C2 中的事件（编号与图中一致）："
+   }
+  ]
+ },
+ "sources": [
+  {
+   "src": "e_q1",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q1 fiscal 2027 results) · 4 Aug 2026",
+    "zh": "8-K 附件 99.1（2027 财年一季度业绩）· 2026年8月4日"
+   }
+  },
+  {
+   "src": "e_q2",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q2 fiscal 2027 results) · 4 Nov 2026",
+    "zh": "8-K 附件 99.1（2027 财年二季度业绩）· 2026年11月4日"
+   }
+  }
+ ],
+ "notes": {
+  "en": "Facts come from the linked filings and dated news reports. Share prices are descriptive context only: no abnormal returns or statistical tests. Filing times are EDGAR acceptance times.",
+  "zh": "事实来自所链接的申报文件和有日期的新闻报道。股价仅作描述性背景，不计算超额收益，不做统计检验。申报时间按 EDGAR 受理时间。"
+ }
+}

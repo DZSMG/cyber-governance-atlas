@@ -1,1 +1,842 @@
-{"id":"OSUR","ticker":"OSUR","deep":false,"company":"ORASURE TECHNOLOGIES INC","cik":"0001116463","short":{"en":"OraSure Technologies","zh":"OraSure Technologies"},"sector":"Health Care","sp500":false,"day0":"2024-03-27","day0_is_filing":false,"filed":"2024-04-12","src":{"k8_1":"https://www.sec.gov/Archives/edgar/data/1116463/000119312524094797/d825009d8k.htm","k240311":"https://www.sec.gov/Archives/edgar/data/1116463/000111646324000012/osur-20231231.htm","q240509":"https://www.sec.gov/Archives/edgar/data/1116463/000162828024022250/osur-20240331.htm","k250307":"https://www.sec.gov/Archives/edgar/data/1116463/000111646325000010/osur-20241231.htm","k260309":"https://www.sec.gov/Archives/edgar/data/1116463/000111646326000016/osur-20251231.htm"},"eyebrow":{"en":"Case · Item 1.05 incident · Health Care","zh":"案例 · Item 1.05 事件 · 医疗保健"},"h1":{"en":"OraSure: files taken, guidance reaffirmed in the same 8-K","zh":"OraSure：文件被窃，同一份 8-K 重申业绩指引"},"dek":{"en":"OraSure found that files had been taken from some systems and filed about two weeks later. In the same 8-K it reaffirmed its first-quarter revenue guidance and said it did not expect a material impact.","zh":"OraSure 发现部分系统中的文件被窃取，约两周后提交 8-K。在同一份 8-K 中，公司重申第一季度收入指引，并表示预计不会产生重大影响。"},"ex":{"timeline":{"title":{"en":"1 Item 1.05 filing and the reports that followed","zh":"1 份 Item 1.05 申报及其后的定期报告"}},"matrix":{"title":{"en":"Item 1C across 2 annual reports","zh":"2 份年报中的 Item 1C"}}},"timeline":[{"d":"2024-03-11","lane":1,"src":"k240311","label":{"en":"10-K FY2023","zh":"10-K 2023 财年"},"short":"10-K 2023","desc":{"en":"Last annual report before the incident (Item 1C)","zh":"事发前最后一份年报（Item 1C）"},"mat":false},{"d":"2024-04-12","lane":0,"src":"k8_1","label":"8-K","desc":{"en":"Item 1.05 8-K: files exfiltrated; no material impact expected; guidance reaffirmed","zh":"Item 1.05 8-K：文件被窃；预计无重大影响；重申指引"},"mat":true},{"d":"2024-05-09","lane":1,"src":"q240509","label":{"en":"10-Q Q1 2024","zh":"10-Q 2024 年 Q1"},"short":"10-Q Q1","desc":{"en":"10-Q: no mention of the incident","zh":"10-Q：未提及该事件"},"mat":false},{"d":"2025-03-07","lane":1,"src":"k250307","label":{"en":"10-K FY2024","zh":"10-K 2024 财年"},"short":"10-K 2024","desc":{"en":"10-K: “has in the past … experience[d] cybersecurity incidents”","zh":"10-K：称公司过去曾经历网络安全事件"},"mat":false}],"materiality":[{"from":"2024-04-12","to":"2024-05-09","text":{"en":"Not material; not expected to be","zh":"不重大；预计也不会重大"}}],"item1c":{"years":[{"fy":"2024","filed":"2025-03-07","words":793,"src":"k250307"},{"fy":"2025","filed":"2026-03-09","words":795,"src":"k260309"}],"rows":[{"k":"m_lead","v":["v_itvp","v_itvp"],"how":"rule"},{"k":"m_rep","v":["v_unspec","v_unspec"],"how":"rule"},{"k":"m_ciso","v":[false,false],"how":"rule"},{"k":"m_comm","v":[true,true],"how":"rule"},{"k":"m_q","v":[false,false],"how":"rule"},{"k":"m_nist","v":[true,true],"how":"rule"},{"k":"m_assess","v":[true,true],"how":"rule"},{"k":"m_pen","v":[true,true],"how":"rule"},{"k":"m_table","v":[false,false],"how":"rule"},{"k":"m_irp","v":[true,true],"how":"rule"},{"k":"m_vendor","v":[true,true],"how":"rule"},{"k":"m_train","v":[true,true],"how":"rule"},{"k":"m_ins","v":[false,false],"how":"rule"},{"k":"m_prior","v":[false,false],"how":"rule"},{"k":"m_nomat","v":[false,false],"how":"rule"}],"empty":{"en":"No Item 1C in the data for this company.","zh":"数据中没有该公司的 Item 1C。"}},"story":[{"ex":"timeline","k":{"en":"Background","zh":"背景"},"h":{"en":"A diagnostics company","zh":"一家诊断检测公司"},"ps":[{"en":"OraSure Technologies is in the Health Care sector. This project’s data holds no Item 1C from an annual report filed before the incident.","zh":"OraSure Technologies 属于医疗保健行业。本项目的数据中没有事发前年报的 Item 1C。"}]},{"ex":"timeline","k":{"en":"What happened","zh":"经过"},"h":{"en":"Data taken; core systems intact","zh":"数据被窃；核心系统完好"},"ps":[{"en":"On or about 27 March 2024 OraSure became aware that an unauthorised third party had gained access to company data in some information systems. It contained the incident, notified law enforcement and believed the integrity of its core financial and operational systems was preserved. Some files had been exfiltrated, and it was still checking whether they held personal information. <a data-src='k8_1'></a>","zh":"2024 年 3 月 27 日前后，OraSure 得知未经授权的第三方进入了部分信息系统中的公司数据。公司遏制了事件并通知执法部门，认为核心财务和运营系统的完整性未受影响。部分文件已被窃取，公司仍在核查其中是否含有个人信息。<a data-src='k8_1'></a>"}]},{"ex":"timeline","focus":"mat","k":{"en":"Materiality wording","zh":"重大性措辞"},"h":{"en":"Not material so far, not expected to be","zh":"目前不重大，预计也不会重大"},"ps":[{"en":"The 8-K said the incident had not had a material impact on operations, financial systems or financial condition, and that OraSure did not anticipate a material impact going forward. Under Item 7.01 the same filing reaffirmed first-quarter revenue guidance.","zh":"8-K 称事件没有对运营、财务系统或财务状况产生重大影响，OraSure 预计今后也不会产生重大影响。同一份申报还在 Item 7.01 下重申了第一季度收入指引。"}],"quotes":[{"src":"k8_1","text":"The Company’s information systems are operational, and it does not anticipate that this incident will have a material impact on its financial condition and results of operations moving forward.","gl":{"en":"No material impact expected.","zh":"预计不会产生重大影响。"},"cite":{"en":"8-K · 12 Apr 2024","zh":"8-K · 2024年4月12日"}}],"after":[]},{"ex":"timeline","k":{"en":"Outcome","zh":"结果"},"h":{"en":"No amendment and no follow-up detail","zh":"没有修订，也没有后续细节"},"ps":[{"en":"No 8-K/A was filed and the 10-Q filings for 2024 do not mention the incident. The 10-K for 2024 says only that the company has experienced cybersecurity incidents in the past. <a data-src='q240509'></a> <a data-src='k250307'></a>","zh":"OraSure 没有提交 8-K/A，2024 年的 10-Q 也没有提及此次事件。2024 财年 10-K 只说公司过去曾经历网络安全事件。<a data-src='q240509'></a> <a data-src='k250307'></a>"}]},{"ex":"matrix","k":{"en":"Item 1C before and after","zh":"事发前后的 Item 1C"},"h":{"en":"What the annual report said about governance","zh":"年报里的治理表述"},"ps":[{"en":"Only annual reports filed after the incident are in the data, so there is no before-and-after comparison.","zh":"数据中只有事发后的年报，因此无法做事发前后对比。"}]}],"rail":[{"h":{"en":"Company","zh":"公司"},"rows":[[{"en":"Ticker","zh":"代码"},"OSUR"],[{"en":"Name","zh":"名称"},{"en":"OraSure Technologies","zh":"OraSure Technologies"}],["CIK","0001116463"],[{"en":"Sector","zh":"行业"},{"en":"Health Care","zh":"医疗保健"}],[{"en":"S&amp;P 500","zh":"标普 500"},{"en":"No","zh":"否"}]]},{"h":{"en":"Incident","zh":"事件"},"rows":[[{"en":"Became aware","zh":"获悉日期"},{"en":"27 Mar 2024","zh":"2024年3月27日"}],[{"en":"First 8-K","zh":"首份 8-K"},{"en":"12 Apr 2024","zh":"2024年4月12日"}],[{"en":"Days to 8-K","zh":"提交用时（天）"},"16"],[{"en":"8-K/A filed","zh":"8-K/A 份数"},"0"],[{"en":"Materiality (hand-coded)","zh":"重大性（人工编码）"},{"en":"not material","zh":"不重大"}],[{"en":"Financial effect","zh":"财务影响"},{"en":"not material","zh":"不重大"}],[{"en":"Automatic code","zh":"自动编码"},{"en":"not material","zh":"不重大"}],[{"en":"Flags","zh":"标记"},{"en":"data taken","zh":"数据被窃取"}]]}],"sources":[{"src":"k240311","label":{"en":"10-K FY2023","zh":"10-K 2023 财年"}},{"src":"k8_1","label":{"en":"8-K · 12 Apr 2024","zh":"8-K · 2024年4月12日"}},{"src":"q240509","label":{"en":"10-Q Q1 2024","zh":"10-Q 2024 年 Q1"}},{"src":"k250307","label":{"en":"10-K FY2024","zh":"10-K 2024 财年"}},{"src":"k260309","label":{"en":"10-K FY2025","zh":"10-K 2025 财年"}}]}
+{
+ "id": "OSUR",
+ "ticker": "OSUR",
+ "deep": true,
+ "company": "ORASURE TECHNOLOGIES INC",
+ "cik": "0001116463",
+ "short": {
+  "en": "OraSure Technologies",
+  "zh": "OraSure Technologies"
+ },
+ "sector": "Health Care",
+ "sp500": false,
+ "day0": "2024-03-27",
+ "day0_is_filing": false,
+ "filed": "2024-04-12",
+ "src": {
+  "k8_1": "https://www.sec.gov/Archives/edgar/data/1116463/000119312524094797/d825009d8k.htm",
+  "k240311": "https://www.sec.gov/Archives/edgar/data/1116463/000111646324000012/osur-20231231.htm",
+  "q240509": "https://www.sec.gov/Archives/edgar/data/1116463/000162828024022250/osur-20240331.htm",
+  "k250307": "https://www.sec.gov/Archives/edgar/data/1116463/000111646325000010/osur-20241231.htm",
+  "k260309": "https://www.sec.gov/Archives/edgar/data/1116463/000111646326000016/osur-20251231.htm",
+  "e_q1": "https://www.sec.gov/Archives/edgar/data/1116463/000162828024021671/pressreleaseq12024.htm",
+  "e_q2": "https://www.sec.gov/Archives/edgar/data/1116463/000111646324000034/pressreleaseq22024.htm",
+  "c_sec1": "https://www.sec.gov/Archives/edgar/data/1116463/000000000024006063/filename1.pdf",
+  "c_reply1": "https://www.sec.gov/Archives/edgar/data/1116463/000119312524158340/filename1.htm",
+  "c_sec2": "https://www.sec.gov/Archives/edgar/data/1116463/000000000024011676/filename1.pdf",
+  "c_reply2": "https://www.sec.gov/Archives/edgar/data/1116463/000119312524248650/filename1.htm",
+  "c_end": "https://www.sec.gov/Archives/edgar/data/1116463/000000000024013356/filename1.pdf"
+ },
+ "eyebrow": {
+  "en": "Case · Item 1.05 incident · Health Care",
+  "zh": "案例 · Item 1.05 事件 · 医疗保健"
+ },
+ "h1": {
+  "en": "OraSure: files taken, guidance reaffirmed in the same 8-K",
+  "zh": "OraSure：文件被窃，同一份 8-K 重申业绩指引"
+ },
+ "dek": {
+  "en": "OraSure found that files had been taken from some systems and filed about two weeks later. In the same 8-K it reaffirmed its first-quarter revenue guidance and said it did not expect a material impact.",
+  "zh": "OraSure 发现部分系统中的文件被窃取，约两周后提交 8-K。在同一份 8-K 中，公司重申第一季度收入指引，并表示预计不会产生重大影响。"
+ },
+ "ex": {
+  "timeline": {
+   "title": {
+    "en": "The 8-K said the incident was not material; asked by the SEC staff why it used Item 1.05, OraSure answered that it had judged the incident material on qualitative grounds, and declined to amend",
+    "zh": "8-K 称事件不重大；SEC 工作人员问为何使用 Item 1.05 时，OraSure 答复称已基于定性因素认定事件重大，并拒绝修订申报"
+   },
+   "src": {
+    "en": "Source: SEC EDGAR, OraSure 8-K (Items 1.05 and 7.01) of 12 Apr 2024, SEC staff letters of 24 May, 17 Oct and 4 Dec 2024, OraSure replies of 10 Jun and 31 Oct 2024, 10-Q filings for 2024 and 10-K filings for 2023–2025. No 8-K/A was filed. The left panel zooms into mid-Mar – Jun 2024.",
+    "zh": "来源：SEC EDGAR，OraSure 2024年4月12日 8-K（Item 1.05 和 7.01）、SEC 工作人员 2024年5月24日、10月17日 和 12月4日 函件、OraSure 2024年6月10日 和 10月31日 回复、2024 年各季 10-Q、2023 至 2025 年 10-K。没有提交 8-K/A。左侧面板放大显示 2024年3月中旬至6月。"
+   }
+  },
+  "matrix": {
+   "title": {
+    "en": "After the incident Item 1C gained a sentence that no cyber risk, including previous incidents, has materially affected operations or finances",
+    "zh": "事件之后，Item 1C 新增一句：包括以往事件在内的网络风险都没有对运营或财务产生重大影响"
+   },
+   "src": {
+    "en": "Source: Item 1C of the 10-K for 2023 (filed on 11 Mar 2024, before the incident), 2024 and 2025. Rows are rule-coded by this project’s pipeline; the incident sentences were read by hand (see the text).",
+    "zh": "来源：2023 年（2024年3月11日 提交，早于事件）、2024 年、2025 年 10-K 的 Item 1C。各行由本项目的规则编码得出；涉及事件的句子为人工阅读原文（见正文）。"
+   }
+  },
+  "price": {
+   "title": {
+    "en": "OSUR fell 6.2% over the two days around the after-hours 8-K, against −1.7% for XLV, and lost 26% over the window",
+    "zh": "收盘后 8-K 前后两天 OSUR 下跌 6.2%（XLV −1.7%），整个窗口下跌 26%"
+   },
+   "src": {
+    "en": "Prices: Tiingo, daily adjusted close, rebased to 100 at the close on 12 Apr 2024 (the 8-K was filed after that close); SPY = S&amp;P 500 ETF, XLV = health-care ETF. Window: 30 trading days before to 120 after. Events: SEC EDGAR; each marker links to its source. Descriptive only; no abnormal returns.",
+    "zh": "股价：Tiingo 日调整收盘价，以 2024年4月12日收盘为 100（8-K 在当日收盘后提交）；SPY 为标普 500 ETF，XLV 为医疗保健 ETF。窗口：前 30 至后 120 个交易日。事件：SEC EDGAR；每个标记都链接到出处。仅作描述，不计算超额收益。"
+   }
+  }
+ },
+ "timeline": [
+  {
+   "d": "2024-03-11",
+   "lane": 1,
+   "src": "k240311",
+   "label": {
+    "en": "10-K FY2023",
+    "zh": "10-K 2023 财年"
+   },
+   "short": "10-K 2023",
+   "desc": {
+    "en": "Last annual report before the incident (Item 1C)",
+    "zh": "事发前最后一份年报（Item 1C）"
+   },
+   "mat": false
+  },
+  {
+   "d": "2024-04-12",
+   "lane": 0,
+   "src": "k8_1",
+   "label": "8-K",
+   "desc": {
+    "en": "Item 1.05 8-K: files exfiltrated; no material impact expected; guidance reaffirmed",
+    "zh": "Item 1.05 8-K：文件被窃；预计无重大影响；重申指引"
+   },
+   "mat": true
+  },
+  {
+   "d": "2024-05-09",
+   "lane": 1,
+   "src": "q240509",
+   "label": {
+    "en": "10-Q Q1 2024",
+    "zh": "10-Q 2024 年 Q1"
+   },
+   "short": "10-Q Q1",
+   "desc": {
+    "en": "10-Q: no mention of the incident",
+    "zh": "10-Q：未提及该事件"
+   },
+   "mat": false
+  },
+  {
+   "d": "2025-03-07",
+   "lane": 1,
+   "src": "k250307",
+   "label": {
+    "en": "10-K FY2024",
+    "zh": "10-K 2024 财年"
+   },
+   "short": "10-K 2024",
+   "desc": {
+    "en": "10-K: “has in the past … experience[d] cybersecurity incidents”",
+    "zh": "10-K：称公司过去曾经历网络安全事件"
+   },
+   "mat": false
+  }
+ ],
+ "materiality": [
+  {
+   "from": "2024-04-12",
+   "to": "2024-06-10",
+   "text": {
+    "en": "Not material; not expected to be (8-K)",
+    "zh": "不重大，预计也不会（8-K）"
+   }
+  },
+  {
+   "from": "2024-06-10",
+   "to": "2024-12-04",
+   "text": {
+    "en": "To the SEC staff: material on qualitative grounds; no amendment",
+    "zh": "对 SEC 工作人员：基于定性因素重大；不修订"
+   }
+  }
+ ],
+ "item1c": {
+  "years": [
+   {
+    "fy": "2024",
+    "filed": "2025-03-07",
+    "words": 793,
+    "src": "k250307"
+   },
+   {
+    "fy": "2025",
+    "filed": "2026-03-09",
+    "words": 795,
+    "src": "k260309"
+   }
+  ],
+  "rows": [
+   {
+    "k": "m_lead",
+    "v": [
+     "v_itvp",
+     "v_itvp"
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_rep",
+    "v": [
+     "v_unspec",
+     "v_unspec"
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_ciso",
+    "v": [
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_comm",
+    "v": [
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_q",
+    "v": [
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_nist",
+    "v": [
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_assess",
+    "v": [
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_pen",
+    "v": [
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_table",
+    "v": [
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_irp",
+    "v": [
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_vendor",
+    "v": [
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_train",
+    "v": [
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_ins",
+    "v": [
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_prior",
+    "v": [
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_nomat",
+    "v": [
+     false,
+     false
+    ],
+    "how": "rule"
+   }
+  ],
+  "empty": {
+   "en": "No Item 1C in the data for this company.",
+   "zh": "数据中没有该公司的 Item 1C。"
+  }
+ },
+ "story": [
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "Background",
+    "zh": "背景"
+   },
+   "h": {
+    "en": "A diagnostics company",
+    "zh": "一家诊断检测公司"
+   },
+   "ps": [
+    {
+     "en": "OraSure Technologies is in the Health Care sector. This project’s data holds no Item 1C from an annual report filed before the incident.",
+     "zh": "OraSure Technologies 属于医疗保健行业。本项目的数据中没有事发前年报的 Item 1C。"
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "What happened",
+    "zh": "经过"
+   },
+   "h": {
+    "en": "Data taken; core systems intact",
+    "zh": "数据被窃；核心系统完好"
+   },
+   "ps": [
+    {
+     "en": "On or about 27 March 2024 OraSure became aware that an unauthorised third party had gained access to company data in some information systems. It contained the incident, notified law enforcement and believed the integrity of its core financial and operational systems was preserved. Some files had been exfiltrated, and it was still checking whether they held personal information. <a data-src='k8_1'></a>",
+     "zh": "2024 年 3 月 27 日前后，OraSure 得知未经授权的第三方进入了部分信息系统中的公司数据。公司遏制了事件并通知执法部门，认为核心财务和运营系统的完整性未受影响。部分文件已被窃取，公司仍在核查其中是否含有个人信息。<a data-src='k8_1'></a>"
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "focus": "mat",
+   "k": {
+    "en": "Materiality wording",
+    "zh": "重大性措辞"
+   },
+   "h": {
+    "en": "Not material so far, not expected to be",
+    "zh": "目前不重大，预计也不会重大"
+   },
+   "ps": [
+    {
+     "en": "The 8-K said the incident had not had a material impact on operations, financial systems or financial condition, and that OraSure did not anticipate a material impact going forward. Under Item 7.01 the same filing reaffirmed first-quarter revenue guidance.",
+     "zh": "8-K 称事件没有对运营、财务系统或财务状况产生重大影响，OraSure 预计今后也不会产生重大影响。同一份申报还在 Item 7.01 下重申了第一季度收入指引。"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "k8_1",
+     "text": "As of the date hereof, the incident has not had a material impact on the Company’s operations, financial systems, or its financial condition.",
+     "gl": {
+      "en": "",
+      "zh": "截至本报告日，该事件未对公司运营、财务系统或财务状况产生重大影响。"
+     },
+     "cite": {
+      "en": "8-K (Item 1.05) · 12 Apr 2024",
+      "zh": "8-K（Item 1.05）· 2024年4月12日"
+     }
+    },
+    {
+     "src": "k8_1",
+     "text": "The Company’s information systems are operational, and it does not anticipate that this incident will have a material impact on its financial condition and results of operations moving forward.",
+     "gl": {
+      "en": "No material impact expected.",
+      "zh": "预计不会产生重大影响。"
+     },
+     "cite": {
+      "en": "8-K · 12 Apr 2024",
+      "zh": "8-K · 2024年4月12日"
+     }
+    },
+    {
+     "src": "c_reply1",
+     "text": "Please advise us as to why you determined to file under Item 1.05 of Form 8-K given the statement that the incident has not had a material impact on your operations, financial systems or financial condition, and you do not anticipate that the incident will have a material impact on your financial condition and results of operations moving forward.",
+     "gl": {
+      "en": "",
+      "zh": "鉴于贵公司称该事件未对运营、财务系统或财务状况产生重大影响，且预计今后也不会对财务状况和经营成果产生重大影响，请说明贵公司为何决定按 8-K 的 Item 1.05 申报。"
+     },
+     "cite": {
+      "en": "SEC staff comment of 24 May 2024, as set out in OraSure’s reply (CORRESP) · 10 Jun 2024",
+      "zh": "SEC 工作人员 2024年5月24日 意见，引自 OraSure 回复（CORRESP）· 2024年6月10日"
+     }
+    }
+   ],
+   "after": []
+  },
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "Outcome",
+    "zh": "结果"
+   },
+   "h": {
+    "en": "No amendment and no follow-up detail",
+    "zh": "没有修订，也没有后续细节"
+   },
+   "ps": [
+    {
+     "en": "No 8-K/A was filed and the 10-Q filings for 2024 do not mention the incident. The 10-K for 2024 says only that the company has experienced cybersecurity incidents in the past. <a data-src='q240509'></a> <a data-src='k250307'></a>",
+     "zh": "OraSure 没有提交 8-K/A，2024 年的 10-Q 也没有提及此次事件。2024 财年 10-K 只说公司过去曾经历网络安全事件。<a data-src='q240509'></a> <a data-src='k250307'></a>"
+    },
+    {
+     "en": "No filing gives a cost for the incident, and the 2024 10-Q filings do not mention it, so there is no cost chart. The SEC staff asked twice about the 8-K. In June OraSure replied that it had found no material financial impact but had judged the incident material on qualitative grounds (reputation, customer and vendor relationships, possible litigation). In October the staff asked whether it would amend the 8-K; OraSure said the investigation was substantially complete and nothing material had changed. The review closed on 4 December 2024.",
+     "zh": "没有任何申报给出事件成本，2024 年的 10-Q 也没有提到事件，因此不做成本图。SEC 工作人员就 8-K 两次提问。6 月 OraSure 答复称，财务上未发现重大影响，但基于定性因素（声誉、客户和供应商关系、可能的诉讼）认定事件重大。10 月工作人员询问是否会修订 8-K；OraSure 表示调查已基本完成，没有出现重大新情况。审阅于 2024年12月4日 结束。"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "c_reply1",
+     "text": "…the Company determined that the Incident was material based on qualitative considerations.",
+     "gl": {
+      "en": "",
+      "zh": "……公司基于定性因素认定该事件重大。"
+     },
+     "cite": {
+      "en": "OraSure reply to SEC staff (CORRESP) · 10 Jun 2024",
+      "zh": "OraSure 回复 SEC 工作人员（CORRESP）· 2024年6月10日"
+     }
+    },
+    {
+     "src": "c_reply2",
+     "text": "Upon review of Instruction 2 to Item 1.05 of Form 8-K, the Company does not intend to file an amended Form 8-K at this time.",
+     "gl": {
+      "en": "",
+      "zh": "经审阅 8-K 表格 Item 1.05 的说明 2，公司目前不打算提交修订后的 8-K。"
+     },
+     "cite": {
+      "en": "OraSure second reply (CORRESP) · 31 Oct 2024",
+      "zh": "OraSure 第二次回复（CORRESP）· 2024年10月31日"
+     }
+    }
+   ]
+  },
+  {
+   "ex": "price",
+   "nodes": true,
+   "k": {
+    "en": "Share price",
+    "zh": "股价"
+   },
+   "h": {
+    "en": "A fall on the filing day, before the filing",
+    "zh": "申报当天的下跌发生在申报之前"
+   },
+   "ps": [
+    {
+     "en": "OraSure filed its 8-K after the close on 12 April 2024. The shares had already fallen 4.3% that day, with the health-care ETF down 1.5%, and fell another 2.0% on 15 April. Over the two days OSUR lost 6.2% against −1.7% for XLV. Between awareness on 27 March and the filing it lost 9.2%. <a data-src='k8_1'></a>",
+     "zh": "OraSure 于 2024年4月12日 收盘后提交 8-K。当天股价已下跌 4.3%，医疗保健 ETF 下跌 1.5%；4月15日 再跌 2.0%。两天合计 OSUR 下跌 6.2%，XLV 下跌 1.7%。从 3月27日 发现事件到申报，OSUR 下跌 9.2%。 <a data-src='k8_1'></a>"
+    },
+    {
+     "en": "The later fall was larger than the filing-day move and came without any further incident disclosure: −5.0% after first-quarter results and −8.1% on both 9 August and 6 September. From the close on 12 April to 3 October 2024 OSUR lost 26.1%, against +11.9% for SPY and +9.9% for XLV. The SEC staff letters about the 8-K (May–December 2024) were not public during the window. <a data-src='e_q1'></a> <a data-src='e_q2'></a>",
+     "zh": "之后的跌幅大于申报日，而且期间没有再披露事件信息：一季度业绩后下跌 5.0%，8月9日 和 9月6日 各下跌 8.1%。从 4月12日收盘到 2024年10月3日，OSUR 下跌 26.1%，SPY 上涨 11.9%，XLV 上涨 9.9%。SEC 工作人员就 8-K 的函件（2024 年 5 至 12 月）在窗口内尚未公开。 <a data-src='e_q1'></a> <a data-src='e_q2'></a>"
+    },
+    {
+     "en": "All moves are computed from daily adjusted closes (Tiingo). No bylined Reuters, AP, WSJ, Bloomberg, CNBC or S&amp;P Global report of the filing was found; the reports found online come from security trade sites, so the chart has no press markers and no press figure to compare with.",
+     "zh": "所有涨跌幅均按 Tiingo 的日调整收盘价计算。没有找到路透社、美联社、华尔街日报、彭博社、CNBC 或标普全球对这份申报的署名报道；网上能找到的报道都来自安全行业网站，因此图中没有媒体标记，也没有可对照的媒体数字。"
+    },
+    {
+     "en": "Dated events in Exhibit C2 (numbers match the chart):",
+     "zh": "图表 C2 中的事件（编号与图中一致）："
+    }
+   ]
+  },
+  {
+   "ex": "matrix",
+   "k": {
+    "en": "Item 1C before and after",
+    "zh": "事发前后的 Item 1C"
+   },
+   "h": {
+    "en": "What the annual report said about governance",
+    "zh": "年报里的治理表述"
+   },
+   "ps": [
+    {
+     "en": "The 2023 Item 1C was filed on 11 March 2024, about two weeks before the incident, with a vice-president of IT leading security and annual updates to the Audit Committee. The 2024 version, filed in March 2025, adds that no cyber risk, including any previous incident, has materially affected operations, financial systems or financial condition. That is consistent with the 8-K, but it leaves out the qualitative materiality OraSure described to the SEC staff.",
+     "zh": "2023 年 Item 1C 于 2024年3月11日、事件前约两周提交，由 IT 副总裁负责安全，每年向审计委员会汇报一次。2025 年 3 月提交的 2024 年版本新增一句：包括以往事件在内的网络风险都没有对运营、财务系统或财务状况产生重大影响。这与 8-K 一致，但没有提到 OraSure 向 SEC 工作人员说明的定性重大性。"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "k250307",
+     "text": "We do not believe that risks from cybersecurity threats, including as a result of any previous cybersecurity incidents have materially affected our operations, financial systems, or financial condition.",
+     "gl": {
+      "en": "",
+      "zh": "我们认为，网络安全威胁带来的风险（包括以往网络安全事件造成的风险）没有对我们的运营、财务系统或财务状况产生重大影响。"
+     },
+     "cite": {
+      "en": "10-K 2024 · Item 1C",
+      "zh": "10-K 2024 年 · Item 1C"
+     }
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "focus": "mat",
+   "k": {
+    "en": "Observations",
+    "zh": "观察"
+   },
+   "h": {
+    "en": "What the filings show, without a verdict",
+    "zh": "申报文件呈现了什么（不作评判）"
+   },
+   "list": [
+    {
+     "en": "<strong>Timing.</strong> Aware on 27 March 2024; the 8-K came 16 days later, after the close on 12 April, under Items 1.05 and 7.01. No amendment followed, although the SEC staff asked about one.",
+     "zh": "<strong>节奏。</strong>2024年3月27日 发现；16 天后、4月12日 收盘后按 Item 1.05 和 7.01 提交 8-K。尽管 SEC 工作人员问及修订，之后也没有修订。"
+    },
+    {
+     "en": "<strong>Wording.</strong> The 8-K said the incident was not material and was not expected to be. Only the reply to the SEC staff, made public later, says the company had judged it material on qualitative grounds.",
+     "zh": "<strong>措辞。</strong>8-K 称事件不重大，预计也不会重大。只有之后公开的、给 SEC 工作人员的回复才说明，公司已基于定性因素认定事件重大。"
+    },
+    {
+     "en": "<strong>SEC review.</strong> Two rounds of comments on the 8-K: why Item 1.05 (24 May 2024) and whether to amend (17 Oct). The review closed on 4 December without an amendment. Earlier 2024 letters concerned the 10-K and non-GAAP figures, not the incident.",
+     "zh": "<strong>SEC 审阅。</strong>SEC 就 8-K 两轮提问：为何使用 Item 1.05（2024年5月24日），以及是否修订（10月17日）。12月4日 审阅结束，没有修订。2024 年较早的函件涉及 10-K 和非 GAAP 数字，与事件无关。"
+    },
+    {
+     "en": "<strong>Coding.</strong> This project hand-codes the 8-K as “not material”, which matches the 8-K text; the qualitative determination appears only in the SEC correspondence. Both are shown here; the coding is left unchanged.",
+     "zh": "<strong>编码。</strong>本项目把 8-K 人工编码为“不重大”，与 8-K 原文一致；定性重大的认定只出现在与 SEC 的往来函件中。本页同时列出两者，编码未改。"
+    },
+    {
+     "en": "<strong>Share price.</strong> OSUR fell 4.3% on the filing day, before the after-hours filing, and 2.0% the next day; over the window it lost 26%, mostly after later results.",
+     "zh": "<strong>股价。</strong>申报当天（盘后申报之前）OSUR 下跌 4.3%，次日再跌 2.0%；整个窗口下跌 26%，主要发生在之后的业绩期。"
+    }
+   ]
+  }
+ ],
+ "rail": [
+  {
+   "h": {
+    "en": "Company",
+    "zh": "公司"
+   },
+   "rows": [
+    [
+     {
+      "en": "Ticker",
+      "zh": "代码"
+     },
+     "OSUR"
+    ],
+    [
+     {
+      "en": "Name",
+      "zh": "名称"
+     },
+     {
+      "en": "OraSure Technologies",
+      "zh": "OraSure Technologies"
+     }
+    ],
+    [
+     "CIK",
+     "0001116463"
+    ],
+    [
+     {
+      "en": "Sector",
+      "zh": "行业"
+     },
+     {
+      "en": "Health Care",
+      "zh": "医疗保健"
+     }
+    ],
+    [
+     {
+      "en": "S&amp;P 500",
+      "zh": "标普 500"
+     },
+     {
+      "en": "No",
+      "zh": "否"
+     }
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Incident",
+    "zh": "事件"
+   },
+   "rows": [
+    [
+     {
+      "en": "Became aware",
+      "zh": "获悉日期"
+     },
+     {
+      "en": "27 Mar 2024",
+      "zh": "2024年3月27日"
+     }
+    ],
+    [
+     {
+      "en": "First 8-K",
+      "zh": "首份 8-K"
+     },
+     {
+      "en": "12 Apr 2024",
+      "zh": "2024年4月12日"
+     }
+    ],
+    [
+     {
+      "en": "Days to 8-K",
+      "zh": "提交用时（天）"
+     },
+     "16"
+    ],
+    [
+     {
+      "en": "8-K/A filed",
+      "zh": "8-K/A 份数"
+     },
+     "0"
+    ],
+    [
+     {
+      "en": "Materiality (hand-coded)",
+      "zh": "重大性（人工编码）"
+     },
+     {
+      "en": "not material*",
+      "zh": "不重大*"
+     }
+    ],
+    [
+     {
+      "en": "Financial effect",
+      "zh": "财务影响"
+     },
+     {
+      "en": "not material",
+      "zh": "不重大"
+     }
+    ],
+    [
+     {
+      "en": "Automatic code",
+      "zh": "自动编码"
+     },
+     {
+      "en": "not material",
+      "zh": "不重大"
+     }
+    ],
+    [
+     {
+      "en": "Flags",
+      "zh": "标记"
+     },
+     {
+      "en": "data taken",
+      "zh": "数据被窃取"
+     }
+    ],
+    [
+     {
+      "en": "SEC letters on the incident",
+      "zh": "SEC 就事件来函"
+     },
+     {
+      "en": "Comments 24 May and 17 Oct 2024; replies 10 Jun and 31 Oct; review closed 4 Dec 2024",
+      "zh": "2024年5月24日 和 10月17日 意见；6月10日 和 10月31日 答复；12月4日 结束审阅"
+     }
+    ],
+    [
+     {
+      "en": "Told the SEC staff",
+      "zh": "对 SEC 工作人员的说法"
+     },
+     {
+      "en": "Material on qualitative grounds (10 Jun 2024)",
+      "zh": "基于定性因素认定重大（2024年6月10日）"
+     }
+    ],
+    [
+     {
+      "en": "* Note",
+      "zh": "* 注"
+     },
+     [
+      {
+       "en": "Coded from the 8-K, which says the incident “has not had a material impact” on operations, financial systems or financial condition. In its reply to the SEC staff of 10 June 2024 the company wrote that it “determined that the Incident was material based on qualitative considerations”.",
+       "zh": "依据 8-K 编码：8-K 称事件“has not had a material impact”（未产生重大影响）于运营、财务系统或财务状况。公司 2024年6月10日 回复 SEC 工作人员时写道，公司“determined that the Incident was material based on qualitative considerations”（基于定性因素认定事件重大）。"
+      },
+      "c_reply1"
+     ]
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "src": "k240311",
+   "label": {
+    "en": "10-K FY2023",
+    "zh": "10-K 2023 财年"
+   }
+  },
+  {
+   "src": "k8_1",
+   "label": {
+    "en": "8-K · 12 Apr 2024",
+    "zh": "8-K · 2024年4月12日"
+   }
+  },
+  {
+   "src": "q240509",
+   "label": {
+    "en": "10-Q Q1 2024",
+    "zh": "10-Q 2024 年 Q1"
+   }
+  },
+  {
+   "src": "k250307",
+   "label": {
+    "en": "10-K FY2024",
+    "zh": "10-K 2024 财年"
+   }
+  },
+  {
+   "src": "k260309",
+   "label": {
+    "en": "10-K FY2025",
+    "zh": "10-K 2025 财年"
+   }
+  },
+  {
+   "src": "e_q1",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q1 2024 results) · 8 May 2024",
+    "zh": "8-K 附件 99.1（2024 年一季度业绩）· 2024年5月8日"
+   }
+  },
+  {
+   "src": "e_q2",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q2 2024 results) · 6 Aug 2024",
+    "zh": "8-K 附件 99.1（2024 年二季度业绩）· 2024年8月6日"
+   }
+  },
+  {
+   "src": "c_sec1",
+   "label": {
+    "en": "SEC staff comment letter on the Item 1.05 8-K (UPLOAD) · 24 May 2024",
+    "zh": "SEC 工作人员就 Item 1.05 8-K 的意见函（UPLOAD）· 2024年5月24日"
+   }
+  },
+  {
+   "src": "c_reply1",
+   "label": {
+    "en": "OraSure reply to SEC staff (CORRESP) · 10 Jun 2024",
+    "zh": "OraSure 回复 SEC 工作人员（CORRESP）· 2024年6月10日"
+   }
+  },
+  {
+   "src": "c_sec2",
+   "label": {
+    "en": "Second SEC staff comment letter (UPLOAD) · 17 Oct 2024",
+    "zh": "SEC 工作人员第二封意见函（UPLOAD）· 2024年10月17日"
+   }
+  },
+  {
+   "src": "c_reply2",
+   "label": {
+    "en": "OraSure second reply (CORRESP) · 31 Oct 2024",
+    "zh": "OraSure 第二次回复（CORRESP）· 2024年10月31日"
+   }
+  },
+  {
+   "src": "c_end",
+   "label": {
+    "en": "SEC staff letter closing the review (UPLOAD) · 4 Dec 2024",
+    "zh": "SEC 工作人员结束审阅的函件（UPLOAD）· 2024年12月4日"
+   }
+  }
+ ],
+ "price": {
+  "win": [
+   "2024-02-29",
+   "2024-10-03"
+  ],
+  "base": "2024-04-12",
+  "peers": [
+   "SPY",
+   "XLV"
+  ],
+  "nodes": [
+   {
+    "d": "2024-04-12",
+    "kind": "sec",
+    "src": "k8_1",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Item 1.05 8-K (after the close)",
+     "zh": "Item 1.05 8-K（收盘后提交）"
+    },
+    "note": {
+     "en": "Filed after the close, 16 days after the company became aware: files exfiltrated; systems operational; no material impact expected. OSUR had fallen 4.3% during the day (XLV −1.5%) and fell 2.0% on 15 April (XLV −0.2%).",
+     "zh": "收盘后提交，距发现 16 天：文件被窃取；系统正常运行；预计没有重大影响。OSUR 当天盘中已下跌 4.3%（XLV −1.5%），4月15日 再跌 2.0%（XLV −0.2%）。"
+    }
+   },
+   {
+    "d": "2024-05-08",
+    "kind": "earn",
+    "src": "e_q1",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q1 2024 results (after the close)",
+     "zh": "2024 年一季度业绩（收盘后）"
+    },
+    "note": {
+     "en": "Released after the close; the release and the 10-Q filed the next day do not mention the incident. OSUR −5.0% on 9 May (XLV +0.9%).",
+     "zh": "收盘后发布；新闻稿和次日提交的 10-Q 都没有提到事件。5月9日 OSUR 下跌 5.0%（XLV +0.9%）。"
+    }
+   },
+   {
+    "d": "2024-08-06",
+    "kind": "earn",
+    "src": "e_q2",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q2 2024 results (after the close)",
+     "zh": "2024 年二季度业绩（收盘后）"
+    },
+    "note": {
+     "en": "Released after the close. OSUR +0.5% on 7 August (XLV −1.0%).",
+     "zh": "收盘后发布。8月7日 OSUR 上涨 0.5%（XLV −1.0%）。"
+    }
+   }
+  ]
+ },
+ "notes": {
+  "en": "Facts come from the linked filings and dated news reports. Share prices are descriptive context only: no abnormal returns or statistical tests. Filing times are EDGAR acceptance times.",
+  "zh": "事实来自所链接的申报文件和有日期的新闻报道。股价仅作描述性背景，不计算超额收益，不做统计检验。申报时间按 EDGAR 受理时间。"
+ },
+ "zoom": [
+  "2024-03-11",
+  "2024-06-21"
+ ]
+}

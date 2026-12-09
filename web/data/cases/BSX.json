@@ -1,1 +1,909 @@
-{"id":"BSX","ticker":"BSX","deep":false,"company":"BOSTON SCIENTIFIC CORP","cik":"0000885725","short":{"en":"Boston Scientific","zh":"波士顿科学"},"sector":"Health Care","sp500":true,"day0":"2026-08-25","day0_is_filing":false,"filed":"2026-09-08","src":{"k8_1":"https://www.sec.gov/Archives/edgar/data/885725/000088572526000059/bsx-20260907.htm","x8_1":"https://www.sec.gov/Archives/edgar/data/885725/000088572526000056/bsx-20260826.htm","k260217":"https://www.sec.gov/Archives/edgar/data/885725/000088572526000010/bsx-20251231.htm","q261102":"https://www.sec.gov/Archives/edgar/data/885725/000088572526000070/bsx-20260930.htm","k240220":"https://www.sec.gov/Archives/edgar/data/885725/000088572524000017/bsx-20231231.htm","k250218":"https://www.sec.gov/Archives/edgar/data/885725/000088572525000011/bsx-20241231.htm"},"eyebrow":{"en":"Case · Item 1.05 incident · Health Care","zh":"案例 · Item 1.05 事件 · 医疗保健"},"h1":{"en":"Boston Scientific: a global outage that hit the quarter’s results","zh":"波士顿科学：全球停摆冲击当季业绩"},"dek":{"en":"A network outage stopped manufacturing and order shipping worldwide. The day after, an Item 8.01 8-K said materiality was not yet determined; two weeks later the Item 1.05 8-K said the incident was likely to have a material impact on third-quarter and full-year 2026 results.","zh":"网络中断导致全球生产和订单发货停摆。次日的 Item 8.01 8-K 称重大性尚未确定；两周后的 Item 1.05 8-K 表示事件很可能对 2026 年第三季度和全年业绩产生重大影响。"},"ex":{"timeline":{"title":{"en":"1 Item 1.05 filing and the reports that followed","zh":"1 份 Item 1.05 申报及其后的定期报告"}},"matrix":{"title":{"en":"Item 1C across 3 annual reports","zh":"3 份年报中的 Item 1C"}}},"timeline":[{"d":"2026-02-17","lane":1,"src":"k260217","label":{"en":"10-K FY2025","zh":"10-K 2025 财年"},"short":"10-K 2025","desc":{"en":"Last annual report before the incident (Item 1C)","zh":"事发前最后一份年报（Item 1C）"},"mat":false},{"d":"2026-08-26","lane":0,"src":"x8_1","label":"8-K","desc":{"en":"Item 8.01 8-K: global disruption; materiality not yet determined","zh":"Item 8.01 8-K：全球运营中断；重大性尚未确定"}},{"d":"2026-09-08","lane":0,"src":"k8_1","label":"8-K","desc":{"en":"Item 1.05 8-K: likely material impact on Q3 and full-year 2026 results","zh":"Item 1.05 8-K：很可能对 2026 年 Q3 和全年业绩产生重大影响"},"mat":true},{"d":"2026-11-02","lane":1,"src":"q261102","label":{"en":"10-Q Q3 2026","zh":"10-Q 2026 年 Q3"},"short":"10-Q Q3","desc":{"en":"10-Q: gross margin cut by 1.7 points from abnormal production variances","zh":"10-Q：异常生产差异使毛利率下降 1.7 个百分点"},"mat":false}],"materiality":[{"from":"2026-09-08","to":"2026-11-02","text":{"en":"Likely material to Q3 and FY2026 results","zh":"很可能对 2026 年 Q3 和全年业绩重大"},"tone":"material"}],"item1c":{"years":[{"fy":"2023","filed":"2024-02-20","words":1184,"src":"k240220"},{"fy":"2024","filed":"2025-02-18","words":1230,"src":"k250218"},{"fy":"2025","filed":"2026-02-17","words":991,"src":"k260217"}],"rows":[{"k":"m_lead","v":["CISO","CISO","CISO"],"how":"rule"},{"k":"m_rep","v":["CIO","CIO","v_unspec"],"how":"rule"},{"k":"m_ciso","v":[true,true,true],"how":"rule"},{"k":"m_comm","v":[true,true,false],"how":"rule"},{"k":"m_q","v":[false,false,false],"how":"rule"},{"k":"m_nist","v":[true,true,true],"how":"rule"},{"k":"m_assess","v":[true,true,true],"how":"rule"},{"k":"m_pen","v":[true,true,true],"how":"rule"},{"k":"m_table","v":[false,false,false],"how":"rule"},{"k":"m_irp","v":[true,true,true],"how":"rule"},{"k":"m_vendor","v":[true,true,true],"how":"rule"},{"k":"m_train","v":[true,true,true],"how":"rule"},{"k":"m_ins","v":[false,false,false],"how":"rule"},{"k":"m_prior","v":[false,false,false],"how":"rule"},{"k":"m_nomat","v":[false,false,false],"how":"rule"}],"empty":{"en":"No Item 1C in the data for this company.","zh":"数据中没有该公司的 Item 1C。"}},"story":[{"ex":"timeline","k":{"en":"Background","zh":"背景"},"h":{"en":"A medical device maker with global manufacturing and distribution","zh":"拥有全球生产和分销网络的医疗器械公司"},"ps":[{"en":"Boston Scientific is in the Health Care sector and in the S&amp;P 500. Its last annual report before the incident, the 10-K filed on 17 Feb 2026, gave Item 1C 991 words; the security lead it named was CISO. <a data-src=\"k260217\"></a>","zh":"波士顿科学属于医疗保健行业，是标普 500 成分股。事发前最后一份年报（2026年2月17日 提交的 10-K）的 Item 1C 共 991 词，指明的安全负责人为CISO。<a data-src=\"k260217\"></a>"}]},{"ex":"timeline","k":{"en":"What happened","zh":"经过"},"h":{"en":"Outage, restoration and a guidance warning","zh":"停摆、恢复与业绩指引预警"},"ps":[{"en":"On 25 August 2026 Boston Scientific identified a cybersecurity incident that caused a global disruption to its operations. It filed an Item 8.01 8-K the next day saying the scope and impact were not yet known. <a data-src='x8_1'></a>","zh":"2026 年 8 月 25 日，波士顿科学发现一起导致全球运营中断的网络安全事件，次日提交 Item 8.01 8-K，称事件范围和影响尚不清楚。<a data-src='x8_1'></a>"},{"en":"The Item 1.05 8-K of 8 September said unauthorised activity had caused a network outage that affected manufacturing and the processing and shipping of orders. By then major distribution centres were shipping at or above normal levels, sterilisation facilities were running and manufacturing had resumed at most sites. <a data-src='k8_1'></a>","zh":"9 月 8 日的 Item 1.05 8-K 称，未经授权的活动造成网络中断，影响了生产以及订单处理和发货。截至申报时，主要配送中心的发货已达到或超过正常水平，灭菌设施恢复运转，大部分工厂已复产。<a data-src='k8_1'></a>"}]},{"ex":"timeline","focus":"mat","k":{"en":"Materiality wording","zh":"重大性措辞"},"h":{"en":"From “not yet determined” to “likely material” for the year","zh":"从“尚未确定”到“对全年很可能重大”"},"ps":[{"en":"The Item 8.01 filing left materiality open. The Item 1.05 filing said the incident was likely to have a material impact on results for the third quarter and full year 2026, and that the company was unlikely to meet the sales and EPS guidance it gave on 29 July. It did not expect a material impact on long-term financial condition. The pipeline coded this filing as “no statement”; the text reads as “material”.","zh":"Item 8.01 申报对重大性未作结论。Item 1.05 申报称事件很可能对 2026 年第三季度和全年业绩产生重大影响，公司不太可能实现 7 月 29 日给出的销售额和每股收益指引，但预计不会对长期财务状况产生重大影响。流水线把这份申报编码为“无表述”，但原文应读作“重大”。"}],"quotes":[{"src":"k8_1","text":"…the Company has determined that the incident is likely to have a material impact on the Company’s results of operations for the third quarter and full year 2026.","gl":{"en":"A material impact on 2026 results was expected.","zh":"预计对 2026 年业绩产生重大影响。"},"cite":{"en":"8-K · 8 Sep 2026","zh":"8-K · 2026年9月8日"}}],"after":[]},{"ex":"timeline","k":{"en":"Outcome","zh":"结果"},"h":{"en":"Gross margin down 1.7 points in the quarter from the incident","zh":"当季毛利率因事件下降 1.7 个百分点"},"ps":[{"en":"The 10-Q for the third quarter of 2026 attributed the fall in net income partly to disrupted manufacturing and order fulfilment and to idle production time. In its gross margin bridge, abnormal production variances from the incident cut the quarter’s margin by 1.7 points, from 69.9% a year earlier to 66.7% overall. <a data-src='q261102'></a>","zh":"2026 年第三季度 10-Q 将净利润下降部分归因于生产和订单履约受阻以及停工造成的成本。在毛利率变动分析中，事件导致的异常生产差异使当季毛利率下降 1.7 个百分点（整体从上年同期的 69.9% 降至 66.7%）。<a data-src='q261102'></a>"}]},{"ex":"matrix","k":{"en":"Item 1C before and after","zh":"事发前后的 Item 1C"},"h":{"en":"What the annual report said about governance","zh":"年报里的治理表述"},"ps":[{"en":"No annual report filed after the incident is in the data yet, so the matrix shows only the years before it.","zh":"数据中还没有事发后提交的年报，因此矩阵只显示事发前的年份。"}]}],"rail":[{"h":{"en":"Company","zh":"公司"},"rows":[[{"en":"Ticker","zh":"代码"},"BSX"],[{"en":"Name","zh":"名称"},{"en":"Boston Scientific","zh":"波士顿科学"}],["CIK","0000885725"],[{"en":"Sector","zh":"行业"},{"en":"Health Care","zh":"医疗保健"}],[{"en":"S&amp;P 500","zh":"标普 500"},{"en":"Yes","zh":"是"}]]},{"h":{"en":"Incident","zh":"事件"},"rows":[[{"en":"Detected","zh":"发现日期"},{"en":"25 Aug 2026","zh":"2026年8月25日"}],[{"en":"First 8-K","zh":"首份 8-K"},{"en":"8 Sep 2026","zh":"2026年9月8日"}],[{"en":"Days to 8-K","zh":"提交用时（天）"},"14"],[{"en":"8-K/A filed","zh":"8-K/A 份数"},"0"],[{"en":"Materiality (hand-coded)","zh":"重大性（人工编码）"},{"en":"material","zh":"重大"}],[{"en":"Financial effect","zh":"财务影响"},{"en":"material","zh":"重大"}],[{"en":"Automatic code","zh":"自动编码"},{"en":"no statement","zh":"无表述"}],[{"en":"Flags","zh":"标记"},{"en":"operations disrupted","zh":"运营中断"}]]},{"h":{"en":"Key figures","zh":"关键数字"},"rows":[[{"en":"Gross margin effect, Q3 2026","zh":"2026 年 Q3 毛利率影响"},[{"en":"−1.7 points","zh":"−1.7 个百分点"},"q261102"]]]},{"h":{"en":"Item 1C before the incident","zh":"事发前的 Item 1C"},"rows":[[{"en":"Security lead","zh":"安全负责人"},"CISO"],[{"en":"Reports to","zh":"汇报对象"},{"en":"not stated","zh":"未说明"}],[{"en":"Words","zh":"词数"},"991"]]}],"sources":[{"src":"k240220","label":{"en":"10-K FY2023","zh":"10-K 2023 财年"}},{"src":"k250218","label":{"en":"10-K FY2024","zh":"10-K 2024 财年"}},{"src":"k260217","label":{"en":"10-K FY2025","zh":"10-K 2025 财年"}},{"src":"x8_1","label":{"en":"8-K (Item 8.01) · 26 Aug 2026","zh":"8-K（Item 8.01）· 2026年8月26日"}},{"src":"k8_1","label":{"en":"8-K · 8 Sep 2026","zh":"8-K · 2026年9月8日"}},{"src":"q261102","label":{"en":"10-Q Q3 2026","zh":"10-Q 2026 年 Q3"}}]}
+{
+ "id": "BSX",
+ "ticker": "BSX",
+ "deep": true,
+ "company": "BOSTON SCIENTIFIC CORP",
+ "cik": "0000885725",
+ "short": {
+  "en": "Boston Scientific",
+  "zh": "波士顿科学"
+ },
+ "sector": "Health Care",
+ "sp500": true,
+ "day0": "2026-08-25",
+ "day0_is_filing": false,
+ "filed": "2026-09-08",
+ "src": {
+  "k8_1": "https://www.sec.gov/Archives/edgar/data/885725/000088572526000059/bsx-20260907.htm",
+  "x8_1": "https://www.sec.gov/Archives/edgar/data/885725/000088572526000056/bsx-20260826.htm",
+  "k260217": "https://www.sec.gov/Archives/edgar/data/885725/000088572526000010/bsx-20251231.htm",
+  "q261102": "https://www.sec.gov/Archives/edgar/data/885725/000088572526000070/bsx-20260930.htm",
+  "k240220": "https://www.sec.gov/Archives/edgar/data/885725/000088572524000017/bsx-20231231.htm",
+  "k250218": "https://www.sec.gov/Archives/edgar/data/885725/000088572525000011/bsx-20241231.htm",
+  "e_q2": "https://www.sec.gov/Archives/edgar/data/885725/000088572526000051/q22026earningsrelease.htm",
+  "e_q3": "https://www.sec.gov/Archives/edgar/data/885725/000088572526000066/earningsrelease_live.htm",
+  "rt_bsx": "https://www.insurancejournal.com/news/east/2026/09/08/884346.htm",
+  "bb_bsx": "https://news.bgov.com/health-law-and-business/boston-scientific-unlikely-to-meet-forecasts-after-cyber-attack"
+ },
+ "eyebrow": {
+  "en": "Case · Item 1.05 incident · Health Care",
+  "zh": "案例 · Item 1.05 事件 · 医疗保健"
+ },
+ "h1": {
+  "en": "Boston Scientific: a global outage that hit the quarter’s results",
+  "zh": "波士顿科学：全球停摆冲击当季业绩"
+ },
+ "dek": {
+  "en": "A network outage stopped manufacturing and order shipping worldwide. The day after, an Item 8.01 8-K said materiality was not yet determined; two weeks later the Item 1.05 8-K said the incident was likely to have a material impact on third-quarter and full-year 2026 results.",
+  "zh": "网络中断导致全球生产和订单发货停摆。次日的 Item 8.01 8-K 称重大性尚未确定；两周后的 Item 1.05 8-K 表示事件很可能对 2026 年第三季度和全年业绩产生重大影响。"
+ },
+ "ex": {
+  "timeline": {
+   "title": {
+    "en": "An Item 8.01 filing the day after the incident left materiality open; 14 days later the Item 1.05 8-K said the quarter and the year would likely be hit materially and guidance missed",
+    "zh": "事件次日的 Item 8.01 申报未确定重大性；14 天后的 Item 1.05 8-K 称当季和全年很可能受到重大影响、无法达到指引"
+   },
+   "src": {
+    "en": "Source: SEC EDGAR, Boston Scientific 8-K (Item 8.01) of 26 Aug 2026, 8-K (Item 1.05) of 8 Sep 2026, 10-Q for Q3 2026 and 10-K filings for 2023–2025. No 8-K/A was filed. The left panel zooms into late Jul – early Nov 2026. The case window is incomplete (data to 8 Dec 2026).",
+    "zh": "来源：SEC EDGAR，Boston Scientific 2026年8月26日 8-K（Item 8.01）、2026年9月8日 8-K（Item 1.05）、2026 年三季度 10-Q、2023 至 2025 年 10-K。没有提交 8-K/A。左侧面板放大显示 2026年7月下旬至11月上旬。案例窗口未满（数据截至 2026年12月8日）。"
+   }
+  },
+  "matrix": {
+   "title": {
+    "en": "Every Item 1C so far predates the incident: a CISO under the chief information and digital officer",
+    "zh": "目前所有 Item 1C 都早于事件：CISO 隶属于首席信息与数字官"
+   },
+   "src": {
+    "en": "Source: Item 1C of the 10-K for 2023, 2024 and 2025 (the last filed on 17 Feb 2026). Rows are rule-coded by this project’s pipeline. The first annual report after the incident is due in early 2027.",
+    "zh": "来源：2023、2024、2025 年 10-K 的 Item 1C（最后一份于 2026年2月17日 提交）。各行由本项目的规则编码得出。事件后的第一份年报预计在 2027 年初提交。"
+   }
+  },
+  "price": {
+   "title": {
+    "en": "BSX fell 3.4% on the Item 8.01 filing and 5.9% on the Item 1.05 8-K that withdrew its guidance; the health-care ETF fell 2.5% the same day",
+    "zh": "Item 8.01 申报当天 BSX 下跌 3.4%，撤回指引的 Item 1.05 8-K 当天下跌 5.9%；同日医疗保健 ETF 下跌 2.5%"
+   },
+   "src": {
+    "en": "Prices: Tiingo, daily adjusted close, rebased to 100 at the close on 8 Sep 2026; SPY = S&amp;P 500 ETF, XLV = health-care ETF. Window: 30 trading days before to 120 after, but incomplete: data end on 8 Dec 2026, about 64 trading days after. Events: SEC EDGAR, Reuters, Bloomberg; each marker links to its source. Descriptive only; no abnormal returns.",
+    "zh": "股价：Tiingo 日调整收盘价，以 2026年9月8日收盘为 100；SPY 为标普 500 ETF，XLV 为医疗保健 ETF。窗口：前 30 至后 120 个交易日，但未满：数据截至 2026年12月8日，约为之后 64 个交易日。事件：SEC EDGAR、路透社、彭博社；每个标记都链接到出处。仅作描述，不计算超额收益。"
+   }
+  }
+ },
+ "timeline": [
+  {
+   "d": "2026-02-17",
+   "lane": 1,
+   "src": "k260217",
+   "label": {
+    "en": "10-K FY2025",
+    "zh": "10-K 2025 财年"
+   },
+   "short": "10-K 2025",
+   "desc": {
+    "en": "Last annual report before the incident (Item 1C)",
+    "zh": "事发前最后一份年报（Item 1C）"
+   },
+   "mat": false
+  },
+  {
+   "d": "2026-08-26",
+   "lane": 0,
+   "src": "x8_1",
+   "label": "8-K",
+   "desc": {
+    "en": "Item 8.01 8-K: global disruption; materiality not yet determined",
+    "zh": "Item 8.01 8-K：全球运营中断；重大性尚未确定"
+   }
+  },
+  {
+   "d": "2026-09-08",
+   "lane": 0,
+   "src": "k8_1",
+   "label": "8-K",
+   "desc": {
+    "en": "Item 1.05 8-K: likely material impact on Q3 and full-year 2026 results",
+    "zh": "Item 1.05 8-K：很可能对 2026 年 Q3 和全年业绩产生重大影响"
+   },
+   "mat": true
+  },
+  {
+   "d": "2026-11-02",
+   "lane": 1,
+   "src": "q261102",
+   "label": {
+    "en": "10-Q Q3 2026",
+    "zh": "10-Q 2026 年 Q3"
+   },
+   "short": "10-Q Q3",
+   "desc": {
+    "en": "10-Q: gross margin cut by 1.7 points from abnormal production variances",
+    "zh": "10-Q：异常生产差异使毛利率下降 1.7 个百分点"
+   },
+   "mat": false
+  }
+ ],
+ "materiality": [
+  {
+   "from": "2026-08-26",
+   "to": "2026-09-08",
+   "text": {
+    "en": "Not yet determined (Item 8.01)",
+    "zh": "尚未确定（Item 8.01）"
+   }
+  },
+  {
+   "from": "2026-09-08",
+   "to": "2026-11-02",
+   "text": {
+    "en": "Likely material to Q3 and FY2026 results",
+    "zh": "很可能对 2026 年 Q3 和全年业绩重大"
+   },
+   "tone": "material"
+  },
+  {
+   "from": "2026-11-02",
+   "to": "2026-12-08",
+   "text": {
+    "en": "10-Q: materially impacted Q3",
+    "zh": "10-Q：对三季度造成重大影响"
+   },
+   "tone": "material"
+  }
+ ],
+ "item1c": {
+  "years": [
+   {
+    "fy": "2023",
+    "filed": "2024-02-20",
+    "words": 1184,
+    "src": "k240220"
+   },
+   {
+    "fy": "2024",
+    "filed": "2025-02-18",
+    "words": 1230,
+    "src": "k250218"
+   },
+   {
+    "fy": "2025",
+    "filed": "2026-02-17",
+    "words": 991,
+    "src": "k260217"
+   }
+  ],
+  "rows": [
+   {
+    "k": "m_lead",
+    "v": [
+     "CISO",
+     "CISO",
+     "CISO"
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_rep",
+    "v": [
+     "CIO",
+     "CIO",
+     "v_unspec"
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_ciso",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_comm",
+    "v": [
+     true,
+     true,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_q",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_nist",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_assess",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_pen",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_table",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_irp",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_vendor",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_train",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_ins",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_prior",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_nomat",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   }
+  ],
+  "empty": {
+   "en": "No Item 1C in the data for this company.",
+   "zh": "数据中没有该公司的 Item 1C。"
+  }
+ },
+ "story": [
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "Background",
+    "zh": "背景"
+   },
+   "h": {
+    "en": "A medical device maker with global manufacturing and distribution",
+    "zh": "拥有全球生产和分销网络的医疗器械公司"
+   },
+   "ps": [
+    {
+     "en": "Boston Scientific is in the Health Care sector and in the S&amp;P 500. Its last annual report before the incident, the 10-K filed on 17 Feb 2026, gave Item 1C 991 words; the security lead it named was CISO. <a data-src=\"k260217\"></a>",
+     "zh": "波士顿科学属于医疗保健行业，是标普 500 成分股。事发前最后一份年报（2026年2月17日 提交的 10-K）的 Item 1C 共 991 词，指明的安全负责人为CISO。<a data-src=\"k260217\"></a>"
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "What happened",
+    "zh": "经过"
+   },
+   "h": {
+    "en": "Outage, restoration and a guidance warning",
+    "zh": "停摆、恢复与业绩指引预警"
+   },
+   "ps": [
+    {
+     "en": "On 25 August 2026 Boston Scientific identified a cybersecurity incident that caused a global disruption to its operations. It filed an Item 8.01 8-K the next day saying the scope and impact were not yet known. <a data-src='x8_1'></a>",
+     "zh": "2026 年 8 月 25 日，波士顿科学发现一起导致全球运营中断的网络安全事件，次日提交 Item 8.01 8-K，称事件范围和影响尚不清楚。<a data-src='x8_1'></a>"
+    },
+    {
+     "en": "The Item 1.05 8-K of 8 September said unauthorised activity had caused a network outage that affected manufacturing and the processing and shipping of orders. By then major distribution centres were shipping at or above normal levels, sterilisation facilities were running and manufacturing had resumed at most sites. <a data-src='k8_1'></a>",
+     "zh": "9 月 8 日的 Item 1.05 8-K 称，未经授权的活动造成网络中断，影响了生产以及订单处理和发货。截至申报时，主要配送中心的发货已达到或超过正常水平，灭菌设施恢复运转，大部分工厂已复产。<a data-src='k8_1'></a>"
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "focus": "mat",
+   "k": {
+    "en": "Materiality wording",
+    "zh": "重大性措辞"
+   },
+   "h": {
+    "en": "From “not yet determined” to “likely material” for the year",
+    "zh": "从“尚未确定”到“对全年很可能重大”"
+   },
+   "ps": [
+    {
+     "en": "The Item 8.01 filing left materiality open. The Item 1.05 filing said the incident was likely to have a material impact on results for the third quarter and full year 2026, and that the company was unlikely to meet the sales and EPS guidance it gave on 29 July. It did not expect a material impact on long-term financial condition. The pipeline coded this filing as “no statement”; the text reads as “material”.",
+     "zh": "Item 8.01 申报对重大性未作结论。Item 1.05 申报称事件很可能对 2026 年第三季度和全年业绩产生重大影响，公司不太可能实现 7 月 29 日给出的销售额和每股收益指引，但预计不会对长期财务状况产生重大影响。流水线把这份申报编码为“无表述”，但原文应读作“重大”。"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "k8_1",
+     "text": "…the Company has determined that the incident is likely to have a material impact on the Company’s results of operations for the third quarter and full year 2026.",
+     "gl": {
+      "en": "A material impact on 2026 results was expected.",
+      "zh": "预计对 2026 年业绩产生重大影响。"
+     },
+     "cite": {
+      "en": "8-K · 8 Sep 2026",
+      "zh": "8-K · 2026年9月8日"
+     }
+    },
+    {
+     "src": "x8_1",
+     "text": "Accordingly, the Company has not yet determined whether the incident is reasonably likely to have a material impact on the Company.",
+     "gl": {
+      "en": "",
+      "zh": "因此，公司尚未确定该事件是否很可能对公司产生重大影响。"
+     },
+     "cite": {
+      "en": "8-K (Item 8.01) · 26 Aug 2026",
+      "zh": "8-K（Item 8.01）· 2026年8月26日"
+     }
+    },
+    {
+     "src": "k8_1",
+     "text": "As of the date of this Current Report on Form 8-K, the Company does not expect the incident will have a material impact on its long-term financial condition.",
+     "gl": {
+      "en": "",
+      "zh": "截至本报告日，公司预计该事件不会对其长期财务状况产生重大影响。"
+     },
+     "cite": {
+      "en": "8-K (Item 1.05) · 8 Sep 2026",
+      "zh": "8-K（Item 1.05）· 2026年9月8日"
+     }
+    }
+   ],
+   "after": []
+  },
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "Outcome",
+    "zh": "结果"
+   },
+   "h": {
+    "en": "Gross margin down 1.7 points in the quarter from the incident",
+    "zh": "当季毛利率因事件下降 1.7 个百分点"
+   },
+   "ps": [
+    {
+     "en": "The 10-Q for the third quarter of 2026 attributed the fall in net income partly to disrupted manufacturing and order fulfilment and to idle production time. In its gross margin bridge, abnormal production variances from the incident cut the quarter’s margin by 1.7 points, from 69.9% a year earlier to 66.7% overall. <a data-src='q261102'></a>",
+     "zh": "2026 年第三季度 10-Q 将净利润下降部分归因于生产和订单履约受阻以及停工造成的成本。在毛利率变动分析中，事件导致的异常生产差异使当季毛利率下降 1.7 个百分点（整体从上年同期的 69.9% 降至 66.7%）。<a data-src='q261102'></a>"
+    },
+    {
+     "en": "No filing gives a dollar cost for the incident. The third-quarter 10-Q gives one figure, 1.7 points of gross margin from abnormal production variances, for the one quarter affected so far, and describes incremental expenses without an amount; with one period only, there is no cost chart.",
+     "zh": "没有任何申报给出事件的金额成本。三季度 10-Q 给出一个数字：异常生产差异使当季毛利率下降 1.7 个百分点，这是目前唯一受影响的季度；增量费用只有描述没有金额。只有一个期间，因此不做成本图。"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "q261102",
+     "text": "The cybersecurity incident caused significant disruption to our business operations and materially impacted our third quarter financial results.",
+     "gl": {
+      "en": "",
+      "zh": "网络安全事件严重扰乱了我们的业务运营，并对第三季度财务业绩造成重大影响。"
+     },
+     "cite": {
+      "en": "10-Q Q3 2026 · MD&amp;A",
+      "zh": "10-Q 2026 年 Q3 · MD&amp;A"
+     }
+    }
+   ]
+  },
+  {
+   "ex": "price",
+   "nodes": true,
+   "k": {
+    "en": "Share price",
+    "zh": "股价"
+   },
+   "h": {
+    "en": "Two filings, two falls, and a sector that fell with it",
+    "zh": "两份申报、两次下跌，行业同日走弱"
+   },
+   "ps": [
+    {
+     "en": "Boston Scientific identified the incident on 25 August and filed an Item 8.01 8-K before the open the next day; BSX fell 3.4% that day and 3.1% on 27 August, against −1.0% and −1.1% for the health-care ETF. The Item 1.05 8-K came before the open on Tuesday 8 September, after the Labor Day weekend, and said the July guidance would probably be missed. Reuters (Siddhi Mahatole) reported the shares down 2.1% before the bell; BSX closed 5.9% lower. <a data-src='x8_1'></a> <a data-src='k8_1'></a> <a data-src='rt_bsx'></a>",
+     "zh": "Boston Scientific 于 8月25日 发现事件，次日开盘前提交 Item 8.01 8-K；当天 BSX 下跌 3.4%，8月27日 再跌 3.1%，医疗保健 ETF 分别下跌 1.0% 和 1.1%。Item 1.05 8-K 于劳动节长周末后的 9月8日（周二）开盘前提交，称 7 月的指引很可能无法达到。路透社（Siddhi Mahatole）报道盘前下跌 2.1%；BSX 收盘下跌 5.9%。 <a data-src='x8_1'></a> <a data-src='k8_1'></a> <a data-src='rt_bsx'></a>"
+    },
+    {
+     "en": "The sector fell too: XLV lost 2.5% that day, and Bloomberg (Anna Edney) reported that both Boston Scientific and Stryker fell as each dealt with the fallout of separate cyberattacks. Third-quarter results on 28 October cut the full-year outlook and BSX fell another 5.8%. From the close on 8 September to 8 December BSX lost 2.0%, against −5.2% for SPY and +11.2% for XLV; from the 8.01 filing (close on 25 August) it lost 11.6%. <a data-src='bb_bsx'></a> <a data-src='e_q3'></a>",
+     "zh": "行业同日走弱：当天 XLV 下跌 2.5%，彭博社（Anna Edney）报道 Boston Scientific 和 Stryker 都因各自遭遇的网络攻击后果而下跌。10月28日 的三季度业绩下调了全年展望，BSX 再跌 5.8%。从 9月8日收盘到 12月8日，BSX 下跌 2.0%，SPY 下跌 5.2%，XLV 上涨 11.2%；从 8.01 申报算起（8月25日收盘）累计下跌 11.6%。 <a data-src='bb_bsx'></a> <a data-src='e_q3'></a>"
+    },
+    {
+     "en": "All moves are computed from daily adjusted closes (Tiingo). Reuters’ 2.1% for 8 September is premarket; the close was −5.9%. The window is incomplete: the chart ends on 8 December 2026, about 64 trading days after the 8-K rather than 120.",
+     "zh": "所有涨跌幅均按 Tiingo 的日调整收盘价计算。路透社报道的 9月8日 2.1% 是盘前数，收盘为 −5.9%。窗口未满：图截至 2026年12月8日，为 8-K 后约 64 个交易日，而不是 120 个。"
+    },
+    {
+     "en": "Dated events in Exhibit C2 (numbers match the chart):",
+     "zh": "图表 C2 中的事件（编号与图中一致）："
+    }
+   ]
+  },
+  {
+   "ex": "matrix",
+   "k": {
+    "en": "Item 1C before and after",
+    "zh": "事发前后的 Item 1C"
+   },
+   "h": {
+    "en": "What the annual report said about governance",
+    "zh": "年报里的治理表述"
+   },
+   "ps": [
+    {
+     "en": "The last Item 1C before the incident, filed on 17 February 2026, places a CISO under the chief information and digital officer and says the company is not aware of cyber risks, including from previous incidents, that have materially affected it. Six months later the incident disrupted manufacturing and shipping worldwide. No annual report has been filed since; the 10-Q risk factors now say cyber incidents have adversely affected the business.",
+     "zh": "事件前最后一份 Item 1C（2026年2月17日 提交）把 CISO 置于首席信息与数字官之下，并称公司不知道有任何网络风险（包括以往事件）对其产生重大影响。六个月后事件扰乱了全球生产和发货。此后还没有提交年报；10-Q 风险因素已改称网络事件对业务造成了不利影响。"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "k260217",
+     "text": "Based on the information available as of the date of this Annual Report on Form 10-K, we are not aware of any risks from cybersecurity threats, including as a result of any previous cybersecurity incidents, that have materially affected or are reasonably likely to materially affect us, including our business strategy, results of operations, or financial condition.",
+     "gl": {
+      "en": "",
+      "zh": "根据本 10-K 年报日可获得的信息，我们不知道有任何网络安全威胁风险（包括以往网络安全事件造成的风险）已经或很可能对我们（包括业务战略、经营成果或财务状况）产生重大影响。"
+     },
+     "cite": {
+      "en": "10-K FY2025 · Item 1C",
+      "zh": "10-K 2025 财年 · Item 1C"
+     }
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "focus": "mat",
+   "k": {
+    "en": "Observations",
+    "zh": "观察"
+   },
+   "h": {
+    "en": "What the filings show, without a verdict",
+    "zh": "申报文件呈现了什么（不作评判）"
+   },
+   "list": [
+    {
+     "en": "<strong>Timing.</strong> Identified on 25 August; an Item 8.01 8-K before the open the next day, with materiality not yet determined; the Item 1.05 8-K came 14 days after identification, before the open after the Labor Day weekend, once distribution was largely restored.",
+     "zh": "<strong>节奏。</strong>8月25日 发现；次日开盘前提交 Item 8.01 8-K，重大性尚未确定；发现后 14 天、劳动节长周末后开盘前、分销基本恢复时提交 Item 1.05 8-K。"
+    },
+    {
+     "en": "<strong>Wording.</strong> Material in plain terms: likely material to one quarter and the full year, with guidance unlikely to be met, but not to long-term financial condition. The pipeline coded the filing “no statement”; the hand code is “material”.",
+     "zh": "<strong>措辞。</strong>措辞直接：很可能对一个季度和全年重大，指引很可能无法达到，但对长期财务状况不重大。流水线把申报编码为“无表述”；人工编码为“重大”。"
+    },
+    {
+     "en": "<strong>Flags.</strong> Both filings say third-party cybersecurity experts were engaged, matching the outside-expert flag; neither mentions law enforcement, ransomware or data taken, and those flags are off. No dispute.",
+     "zh": "<strong>标记。</strong>两份申报都称聘请了第三方网络安全专家，与外部专家标记一致；都没有提到执法部门、勒索软件或数据被窃取，这些标记都为否。没有争议。"
+    },
+    {
+     "en": "<strong>Share price.</strong> BSX fell 3.4% on the Item 8.01 filing and 5.9% on the Item 1.05 8-K, a day XLV fell 2.5% and Stryker 8.8%; it fell another 5.8% when results cut the outlook. The window ends on 8 December 2026, short of 120 trading days.",
+     "zh": "<strong>股价。</strong>Item 8.01 申报当天 BSX 下跌 3.4%，Item 1.05 8-K 当天下跌 5.9%，同日 XLV 下跌 2.5%、Stryker 下跌 8.8%；业绩下调展望时再跌 5.8%。窗口截至 2026年12月8日，不足 120 个交易日。"
+    }
+   ]
+  }
+ ],
+ "rail": [
+  {
+   "h": {
+    "en": "Company",
+    "zh": "公司"
+   },
+   "rows": [
+    [
+     {
+      "en": "Ticker",
+      "zh": "代码"
+     },
+     "BSX"
+    ],
+    [
+     {
+      "en": "Name",
+      "zh": "名称"
+     },
+     {
+      "en": "Boston Scientific",
+      "zh": "波士顿科学"
+     }
+    ],
+    [
+     "CIK",
+     "0000885725"
+    ],
+    [
+     {
+      "en": "Sector",
+      "zh": "行业"
+     },
+     {
+      "en": "Health Care",
+      "zh": "医疗保健"
+     }
+    ],
+    [
+     {
+      "en": "S&amp;P 500",
+      "zh": "标普 500"
+     },
+     {
+      "en": "Yes",
+      "zh": "是"
+     }
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Incident",
+    "zh": "事件"
+   },
+   "rows": [
+    [
+     {
+      "en": "Detected",
+      "zh": "发现日期"
+     },
+     {
+      "en": "25 Aug 2026",
+      "zh": "2026年8月25日"
+     }
+    ],
+    [
+     {
+      "en": "First Item 1.05 8-K",
+      "zh": "首份 Item 1.05 8-K"
+     },
+     {
+      "en": "8 Sep 2026",
+      "zh": "2026年9月8日"
+     }
+    ],
+    [
+     {
+      "en": "Days to Item 1.05 8-K",
+      "zh": "距 Item 1.05 8-K 天数"
+     },
+     "14"
+    ],
+    [
+     {
+      "en": "8-K/A filed",
+      "zh": "8-K/A 份数"
+     },
+     "0"
+    ],
+    [
+     {
+      "en": "Materiality (hand-coded)",
+      "zh": "重大性（人工编码）"
+     },
+     {
+      "en": "material",
+      "zh": "重大"
+     }
+    ],
+    [
+     {
+      "en": "Financial effect",
+      "zh": "财务影响"
+     },
+     {
+      "en": "material",
+      "zh": "重大"
+     }
+    ],
+    [
+     {
+      "en": "Automatic code",
+      "zh": "自动编码"
+     },
+     {
+      "en": "no statement",
+      "zh": "无表述"
+     }
+    ],
+    [
+     {
+      "en": "Flags",
+      "zh": "标记"
+     },
+     {
+      "en": "operations disrupted",
+      "zh": "运营中断"
+     }
+    ],
+    [
+     {
+      "en": "SEC letters on the incident",
+      "zh": "SEC 就事件来函"
+     },
+     {
+      "en": "None public on EDGAR (checked 9 Dec 2026)",
+      "zh": "EDGAR 上没有公开函件（2026年12月9日 查询）"
+     }
+    ],
+    [
+     {
+      "en": "First 8-K (Item 8.01)",
+      "zh": "首份 8-K（Item 8.01）"
+     },
+     {
+      "en": "26 Aug 2026, before the open",
+      "zh": "2026年8月26日 开盘前"
+     }
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Key figures",
+    "zh": "关键数字"
+   },
+   "rows": [
+    [
+     {
+      "en": "Gross margin effect, Q3 2026",
+      "zh": "2026 年 Q3 毛利率影响"
+     },
+     [
+      {
+       "en": "−1.7 points",
+       "zh": "−1.7 个百分点"
+      },
+      "q261102"
+     ]
+    ],
+    [
+     {
+      "en": "Guidance after the incident (Q3 release)",
+      "zh": "事件后指引（三季度新闻稿）"
+     },
+     [
+      {
+       "en": "FY2026 organic growth ≈ 3.75%",
+       "zh": "2026 年内生增长约 3.75%"
+      },
+      "e_q3"
+     ]
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Item 1C before the incident",
+    "zh": "事发前的 Item 1C"
+   },
+   "rows": [
+    [
+     {
+      "en": "Security lead",
+      "zh": "安全负责人"
+     },
+     "CISO"
+    ],
+    [
+     {
+      "en": "Reports to",
+      "zh": "汇报对象"
+     },
+     {
+      "en": "not stated",
+      "zh": "未说明"
+     }
+    ],
+    [
+     {
+      "en": "Words",
+      "zh": "词数"
+     },
+     "991"
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "src": "k240220",
+   "label": {
+    "en": "10-K FY2023",
+    "zh": "10-K 2023 财年"
+   }
+  },
+  {
+   "src": "k250218",
+   "label": {
+    "en": "10-K FY2024",
+    "zh": "10-K 2024 财年"
+   }
+  },
+  {
+   "src": "k260217",
+   "label": {
+    "en": "10-K FY2025",
+    "zh": "10-K 2025 财年"
+   }
+  },
+  {
+   "src": "x8_1",
+   "label": {
+    "en": "8-K (Item 8.01) · 26 Aug 2026",
+    "zh": "8-K（Item 8.01）· 2026年8月26日"
+   }
+  },
+  {
+   "src": "k8_1",
+   "label": {
+    "en": "8-K · 8 Sep 2026",
+    "zh": "8-K · 2026年9月8日"
+   }
+  },
+  {
+   "src": "q261102",
+   "label": {
+    "en": "10-Q Q3 2026",
+    "zh": "10-Q 2026 年 Q3"
+   }
+  },
+  {
+   "src": "rt_bsx",
+   "label": {
+    "en": "Reuters (Siddhi Mahatole), repost by Insurance Journal · 8 Sep 2026",
+    "zh": "路透社（Siddhi Mahatole），Insurance Journal 转载 · 2026年9月8日"
+   }
+  },
+  {
+   "src": "bb_bsx",
+   "label": {
+    "en": "Bloomberg (Anna Edney), Bloomberg Government · 8 Sep 2026",
+    "zh": "彭博社（Anna Edney），Bloomberg Government · 2026年9月8日"
+   }
+  },
+  {
+   "src": "e_q2",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q2 2026 results) · 29 Jul 2026",
+    "zh": "8-K 附件 99.1（2026 年二季度业绩）· 2026年7月29日"
+   }
+  },
+  {
+   "src": "e_q3",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q3 2026 results) · 28 Oct 2026",
+    "zh": "8-K 附件 99.1（2026 年三季度业绩）· 2026年10月28日"
+   }
+  }
+ ],
+ "price": {
+  "win": [
+   "2026-07-27",
+   "2026-12-08"
+  ],
+  "base": "2026-09-08",
+  "peers": [
+   "SPY",
+   "XLV"
+  ],
+  "nodes": [
+   {
+    "d": "2026-07-29",
+    "kind": "earn",
+    "src": "e_q2",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q2 2026 results and guidance (before the open)",
+     "zh": "2026 年二季度业绩及指引（开盘前）"
+    },
+    "note": {
+     "en": "Released before the open, four weeks before the incident; the third-quarter and full-year guidance that the Item 1.05 8-K later said would be missed. BSX flat that day (SPY −1.5%, XLV −0.6%).",
+     "zh": "开盘前发布，比事件早四周；Item 1.05 8-K 后来称无法达到的正是这次给出的三季度和全年指引。当天 BSX 持平（SPY −1.5%，XLV −0.6%）。"
+    }
+   },
+   {
+    "d": "2026-08-26",
+    "kind": "sec",
+    "src": "x8_1",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Item 8.01 8-K (before the open)",
+     "zh": "Item 8.01 8-K（开盘前提交）"
+    },
+    "note": {
+     "en": "Filed before the open, the day after the incident was identified: a global disruption to operations, including order processing and shipping; materiality not yet determined. BSX −3.4% that day and −3.1% on 27 August (XLV −1.0%, −1.1%).",
+     "zh": "发现事件次日开盘前提交：全球运营中断，包括订单处理和发货；重大性尚未确定。当天 BSX 下跌 3.4%，8月27日 再跌 3.1%（XLV −1.0%、−1.1%）。"
+    }
+   },
+   {
+    "d": "2026-09-08",
+    "kind": "sec",
+    "src": "k8_1",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Item 1.05 8-K (before the open, after Labor Day)",
+     "zh": "Item 1.05 8-K（劳动节后开盘前提交）"
+    },
+    "note": {
+     "en": "Filed before the open: likely material to third-quarter and full-year 2026 results; the July guidance unlikely to be met; not material to long-term financial condition. Reuters reported the shares down 2.1% before the bell; BSX closed −5.9% (SPY −0.6%, XLV −2.5%).",
+     "zh": "开盘前提交：很可能对 2026 年三季度和全年业绩重大；7 月的指引很可能无法达到；对长期财务状况不重大。路透社报道盘前下跌 2.1%；BSX 收盘下跌 5.9%（SPY −0.6%，XLV −2.5%）。"
+    },
+    "src2": "rt_bsx",
+    "by2": "Reuters"
+   },
+   {
+    "d": "2026-10-28",
+    "kind": "earn",
+    "src": "e_q3",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q3 2026 results and lower guidance (before the open)",
+     "zh": "2026 年三季度业绩及下调指引（开盘前）"
+    },
+    "note": {
+     "en": "Released before the open: full-year organic growth now about 3.75%, fourth-quarter sales expected to decline; the chief executive cited the response to the incident. BSX −5.8% (SPY +0.3%, XLV +0.3%).",
+     "zh": "开盘前发布：全年内生增长下调至约 3.75%，预计四季度销售下降；首席执行官提到对事件的应对。BSX 下跌 5.8%（SPY +0.3%，XLV +0.3%）。"
+    }
+   }
+  ]
+ },
+ "notes": {
+  "en": "Facts come from the linked filings and dated news reports. Share prices are descriptive context only: no abnormal returns or statistical tests. Filing times are EDGAR acceptance times.",
+  "zh": "事实来自所链接的申报文件和有日期的新闻报道。股价仅作描述性背景，不计算超额收益，不做统计检验。申报时间按 EDGAR 受理时间。"
+ },
+ "zoom": [
+  "2026-07-27",
+  "2026-11-06"
+ ]
+}

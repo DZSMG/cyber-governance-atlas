@@ -1,0 +1,129 @@
+{
+ "_about": "Share-price module content for the IRTC case page (2026-12-09, batch 5). Merged into web/data/cases/IRTC.json by scripts/cases/merge_price.py. Moves computed from Tiingo daily adjusted closes (scripts/cases/price_stats.py -> data/cases/price_stats_IRTC.json); filing times from EDGAR acceptance timestamps. Concurrent news is kind=conf and is not attributed to the incident; press figures are quoted only from the linked sources, differences noted.",
+ "src": {
+  "e_q2": "https://www.sec.gov/Archives/edgar/data/1388658/000138865826000070/irtcq22026ex991pressrelease.htm",
+  "e_q3": "https://www.sec.gov/Archives/edgar/data/1388658/000138865826000093/irtcq32026ex991pressrelease.htm"
+ },
+ "price": {
+  "win": [
+   "2026-05-01",
+   "2026-12-04"
+  ],
+  "base": "2026-06-15",
+  "peers": [
+   "SPY",
+   "XLV"
+  ],
+  "nodes": [
+   {
+    "d": "2026-06-15",
+    "kind": "sec",
+    "src": "k8_1",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Item 1.05 8-K (after the close)",
+     "zh": "Item 1.05 8-K（收盘后提交）"
+    },
+    "note": {
+     "en": "Filed after the close, seven days after the activity was identified: an extortion demand, patient data taken, the incident declared material on 10 June because of the volume of data. IRTC −4.3% on 16 June (XLV 0.0%) and −6.5% on 17 June (XLV −1.5%).",
+     "zh": "收盘后提交，距发现七天：攻击者勒索，患者数据被窃取，公司于 6月10日 因数据量认定事件重大。6月16日 IRTC 下跌 4.3%（XLV 持平），6月17日 再跌 6.5%（XLV −1.5%）。"
+    }
+   },
+   {
+    "d": "2026-08-06",
+    "kind": "earn",
+    "src": "e_q2",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q2 2026 results (after the close)",
+     "zh": "2026 年二季度业绩（收盘后）"
+    },
+    "note": {
+     "en": "Released after the close; the 10-Q reports $0.7 million of incident costs and three class actions. IRTC −0.2% on 7 August (XLV +0.8%).",
+     "zh": "收盘后发布；10-Q 披露事件成本 70 万美元和三起集体诉讼。8月7日 IRTC 下跌 0.2%（XLV +0.8%）。"
+    },
+    "src2": "q260806",
+    "by2": "SEC 10-Q"
+   },
+   {
+    "d": "2026-11-05",
+    "kind": "earn",
+    "src": "e_q3",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q3 2026 results (after the close)",
+     "zh": "2026 年三季度业绩（收盘后）"
+    },
+    "note": {
+     "en": "Released after the close: guidance raised; $49.8 million of litigation settlements in the quarter; incident costs $0.1 million. IRTC −30.7% on 6 November (XLV −0.1%).",
+     "zh": "收盘后发布：上调全年指引；当季诉讼和解费用 4,980 万美元；事件成本 10 万美元。11月6日 IRTC 下跌 30.7%（XLV −0.1%）。"
+    },
+    "src2": "q261105",
+    "by2": "SEC 10-Q"
+   }
+  ]
+ },
+ "ex": {
+  "title": {
+   "en": "IRTC fell 4.3% the day after the 8-K and 6.5% the day after that; its largest fall came five months later, with third-quarter results",
+   "zh": "8-K 次日 IRTC 下跌 4.3%，再下一日下跌 6.5%；最大跌幅出现在五个月后的三季度业绩"
+  },
+  "src": {
+   "en": "Prices: Tiingo, daily adjusted close, rebased to 100 at the close on 15 Jun 2026 (the 8-K was filed after that close); SPY = S&amp;P 500 ETF, XLV = health-care ETF. Window: 30 trading days before to 120 after. Events: SEC EDGAR; each marker links to its source. Descriptive only; no abnormal returns.",
+   "zh": "股价：Tiingo 日调整收盘价，以 2026年6月15日收盘为 100（8-K 在当日收盘后提交）；SPY 为标普 500 ETF，XLV 为医疗保健 ETF。窗口：前 30 至后 120 个交易日。事件：SEC EDGAR；每个标记都链接到出处。仅作描述，不计算超额收益。"
+  }
+ },
+ "story": {
+  "after": "Outcome",
+  "ex": "price",
+  "nodes": true,
+  "k": {
+   "en": "Share price",
+   "zh": "股价"
+  },
+  "h": {
+   "en": "A fall after the filing, not before it",
+   "zh": "下跌在申报之后，而不是之前"
+  },
+  "ps": [
+   {
+    "en": "iRhythm identified the activity on 8 June 2026, received an extortion message on 9 June and decided on 10 June that the incident was material; the 8-K came after the close on 15 June. Before the filing IRTC rose 5.2% (XLV −0.1%), including +6.1% on 9 June. After it, IRTC fell 4.3% on 16 June and 6.5% on 17 June; over the two days around the filing it lost 4.2% against −0.6% for XLV. <a data-src='k8_1'></a>",
+    "zh": "iRhythm 于 2026年6月8日 发现异常活动，6月9日 收到勒索信息，6月10日 认定事件重大；8-K 于 6月15日 收盘后提交。申报前 IRTC 上涨 5.2%（XLV −0.1%），其中 6月9日 上涨 6.1%。申报后 6月16日 下跌 4.3%，6月17日 下跌 6.5%；申报前后两天下跌 4.2%，XLV 下跌 0.6%。 <a data-src='k8_1'></a>"
+   },
+   {
+    "en": "The largest move in the window came after third-quarter results on 5 November: −30.7%, although the release raised guidance and gave only $0.1 million of incident costs for the quarter; the quarter also carried $49.8 million of litigation settlements. No filing links that fall to the incident. From the close on 15 June to 4 December 2026 IRTC lost 11.2%, against −3.1% for SPY and +22.2% for XLV. <a data-src='e_q2'></a> <a data-src='e_q3'></a>",
+    "zh": "窗口内最大的波动出现在 11月5日 三季度业绩之后：−30.7%，尽管新闻稿上调了指引，当季事件成本只有 10 万美元；当季还有 4,980 万美元的诉讼和解费用。没有任何申报把这次下跌与事件联系起来。从 6月15日收盘到 2026年12月4日，IRTC 下跌 11.2%，SPY 下跌 3.1%，XLV 上涨 22.2%。 <a data-src='e_q2'></a> <a data-src='e_q3'></a>"
+   },
+   {
+    "en": "All moves are computed from daily adjusted closes (Tiingo). No bylined Reuters, AP, WSJ, Bloomberg, CNBC or S&amp;P Global report of the filing was found; the reports found online come from security trade sites, so the chart has no press markers and no press figure to compare with.",
+    "zh": "所有涨跌幅均按 Tiingo 的日调整收盘价计算。没有找到路透社、美联社、华尔街日报、彭博社、CNBC 或标普全球对这份申报的署名报道；网上能找到的报道都来自安全行业网站，因此图中没有媒体标记，也没有可对照的媒体数字。"
+   }
+  ],
+  "after_ps": [
+   {
+    "en": "Dated events in Exhibit C3 (numbers match the chart):",
+    "zh": "图表 C3 中的事件（编号与图中一致）："
+   }
+  ]
+ },
+ "sources": [
+  {
+   "src": "e_q2",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q2 2026 results) · 6 Aug 2026",
+    "zh": "8-K 附件 99.1（2026 年二季度业绩）· 2026年8月6日"
+   }
+  },
+  {
+   "src": "e_q3",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q3 2026 results) · 5 Nov 2026",
+    "zh": "8-K 附件 99.1（2026 年三季度业绩）· 2026年11月5日"
+   }
+  }
+ ],
+ "notes": {
+  "en": "Facts come from the linked filings and dated news reports. Share prices are descriptive context only: no abnormal returns or statistical tests. Filing times are EDGAR acceptance times.",
+  "zh": "事实来自所链接的申报文件和有日期的新闻报道。股价仅作描述性背景，不计算超额收益，不做统计检验。申报时间按 EDGAR 受理时间。"
+ }
+}

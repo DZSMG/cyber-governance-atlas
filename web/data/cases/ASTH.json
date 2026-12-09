@@ -1,1 +1,816 @@
-{"id":"ASTH","ticker":"ASTH","deep":false,"company":"Astrana Health, Inc.","cik":"0001083446","short":{"en":"Astrana Health","zh":"Astrana Health"},"sector":"Health Care","sp500":false,"day0":"2026-09-23","day0_is_filing":true,"filed":"2026-09-23","src":{"k8_1":"https://www.sec.gov/Archives/edgar/data/1083446/000110465926109813/asth-20260922x8k.htm","k260312":"https://www.sec.gov/Archives/edgar/data/1083446/000119312526103128/asth-20251231.htm","q261106":"https://www.sec.gov/Archives/edgar/data/1083446/000119312526450556/asth-20260930.htm","k240229":"https://www.sec.gov/Archives/edgar/data/1083446/000162828024008024/asth-20231231.htm","k250314":"https://www.sec.gov/Archives/edgar/data/1083446/000095017025039122/asth-20241231.htm"},"eyebrow":{"en":"Case · Item 1.05 incident · Health Care","zh":"案例 · Item 1.05 事件 · 医疗保健"},"h1":{"en":"Astrana Health: phone impersonation, then class actions","zh":"Astrana Health：冒充电话入侵，随后遭集体诉讼"},"dek":{"en":"Callers spoofing the company’s main phone number tried to talk employees into giving access. Astrana Health called the incident material because of the data involved; within weeks it faced several class actions.","zh":"有人冒用公司总机号码致电员工，试图骗取系统访问权限。Astrana Health 因涉及数据的敏感性认定事件重大，几周内便面临多起集体诉讼。"},"ex":{"timeline":{"title":{"en":"1 Item 1.05 filing and the reports that followed","zh":"1 份 Item 1.05 申报及其后的定期报告"}},"matrix":{"title":{"en":"Item 1C across 3 annual reports","zh":"3 份年报中的 Item 1C"}}},"timeline":[{"d":"2026-03-12","lane":1,"src":"k260312","label":{"en":"10-K FY2025","zh":"10-K 2025 财年"},"short":"10-K 2025","desc":{"en":"Last annual report before the incident (Item 1C)","zh":"事发前最后一份年报（Item 1C）"},"mat":false},{"d":"2026-09-23","lane":0,"src":"k8_1","label":"8-K","desc":{"en":"Item 1.05 8-K: incident material as of 22 September because of the data","zh":"Item 1.05 8-K：因数据于 9 月 22 日认定重大"},"mat":true},{"d":"2026-11-06","lane":1,"src":"q261106","label":{"en":"10-Q Q3 2026","zh":"10-Q 2026 年 Q3"},"short":"10-Q Q3","desc":{"en":"10-Q: class actions filed; no loss provision; insurance expected to cover part","zh":"10-Q：遭集体诉讼；未计提准备；保险预计覆盖部分"},"mat":false}],"materiality":[{"from":"2026-09-23","to":"2026-11-06","text":{"en":"Material (data); no material financial effect expected","zh":"重大（数据）；预计无重大财务影响"},"tone":"material"}],"item1c":{"years":[{"fy":"2023","filed":"2024-02-29","words":431,"src":"k240229"},{"fy":"2024","filed":"2025-03-14","words":1748,"src":"k250314"},{"fy":"2025","filed":"2026-03-12","words":1871,"src":"k260312"}],"rows":[{"k":"m_lead","v":["CISO","CISO","CISO"],"how":"rule"},{"k":"m_rep","v":["v_unspec","v_unspec","v_unspec"],"how":"rule"},{"k":"m_ciso","v":[true,true,true],"how":"rule"},{"k":"m_comm","v":[true,true,true],"how":"rule"},{"k":"m_q","v":[false,true,true],"how":"rule"},{"k":"m_nist","v":[false,true,true],"how":"rule"},{"k":"m_assess","v":[false,false,true],"how":"rule"},{"k":"m_pen","v":[false,true,true],"how":"rule"},{"k":"m_table","v":[false,true,true],"how":"rule"},{"k":"m_irp","v":[false,true,true],"how":"rule"},{"k":"m_vendor","v":[true,true,true],"how":"rule"},{"k":"m_train","v":[false,true,true],"how":"rule"},{"k":"m_ins","v":[false,false,false],"how":"rule"},{"k":"m_prior","v":[false,false,false],"how":"rule"},{"k":"m_nomat","v":[false,false,false],"how":"rule"}],"empty":{"en":"No Item 1C in the data for this company.","zh":"数据中没有该公司的 Item 1C。"}},"story":[{"ex":"timeline","k":{"en":"Background","zh":"背景"},"h":{"en":"A health-care company and its management services subsidiary","zh":"医疗保健公司及其管理服务子公司"},"ps":[{"en":"Astrana Health is in the Health Care sector. Its last annual report before the incident, the 10-K filed on 12 Mar 2026, gave Item 1C 1,871 words; the security lead it named was CISO. <a data-src=\"k260312\"></a>","zh":"Astrana Health 属于医疗保健行业。事发前最后一份年报（2026年3月12日 提交的 10-K）的 Item 1C 共 1,871 词，指明的安全负责人为CISO。<a data-src=\"k260312\"></a>"}]},{"ex":"timeline","k":{"en":"What happened","zh":"经过"},"h":{"en":"Social engineering by phone","zh":"通过电话实施的社会工程攻击"},"ps":[{"en":"Astrana’s subsidiary Astrana Health Management detected unusual activity. Threat actors impersonating staff and spoofing the main corporate phone number had called employees to get access to systems. The company reset credentials, restricted remote-access tools, restored some systems from clean backups and notified law enforcement and regulators. <a data-src='k8_1'></a>","zh":"Astrana 的子公司 Astrana Health Management 发现异常活动：攻击者冒充公司员工、伪造公司总机号码致电员工，试图获取系统访问权限。公司重置了凭证、限制远程访问工具、用干净备份恢复了部分系统，并通知了执法部门和监管机构。<a data-src='k8_1'></a>"},{"en":"The 8-K said private or confidential information on company servers had been accessed or acquired, and that it was still assessing whether patient, employee, provider, business and financial data were affected. <a data-src='k8_1'></a>","zh":"8-K 称公司服务器上的部分私密或机密信息已被访问或获取，公司仍在评估患者、员工、签约医生、业务和财务数据是否受到影响。<a data-src='k8_1'></a>"}]},{"ex":"timeline","focus":"mat","k":{"en":"Materiality wording","zh":"重大性措辞"},"h":{"en":"Material as of 22 September, financial effect not expected to be material","zh":"9 月 22 日认定重大，预计财务影响不重大"},"ps":[{"en":"Astrana determined the incident was material as of 22 September 2026 because of the confidential and sensitive data involved, and filed the 8-K the next day. It also said it did not currently expect a material effect on its financial condition. The pipeline coded the filing as “not yet determined”; the text reads as “material”.","zh":"Astrana 因涉及机密和敏感数据，于 2026 年 9 月 22 日认定事件重大，次日提交 8-K。公司同时表示目前预计不会对财务状况产生重大影响。流水线把这份申报编码为“尚未确定”，但原文应读作“重大”。"}],"quotes":[{"src":"k8_1","text":"…the Company has determined that the incident is material as of September 22, 2026 , due to the potential confidential and sensitive nature of the data that is involved.","gl":{"en":"The company called the incident material because of the data involved.","zh":"公司因涉及的数据而认定事件重大。"},"cite":{"en":"8-K · 23 Sep 2026","zh":"8-K · 2026年9月23日"}}],"after":[]},{"ex":"timeline","k":{"en":"Outcome","zh":"结果"},"h":{"en":"Class actions, no provision recorded, insurance expected to cover part","zh":"集体诉讼、未计提准备、保险预计覆盖部分损失"},"ps":[{"en":"The 10-Q for the third quarter of 2026 says the company was served with several putative class actions in Los Angeles Superior Court and the federal court for the Central District of California. It recorded no provision for losses at 30 September 2026 and said its cyber insurance should offset part of the costs, though perhaps not all. <a data-src='q261106'></a>","zh":"2026 年第三季度 10-Q 称，公司在洛杉矶高等法院和加州中区联邦法院被提起多起拟议集体诉讼。截至 2026 年 9 月 30 日未计提损失准备，并表示网络安全保险预计可抵消部分成本，但可能无法覆盖全部。<a data-src='q261106'></a>"}]},{"ex":"matrix","k":{"en":"Item 1C before and after","zh":"事发前后的 Item 1C"},"h":{"en":"What the annual report said about governance","zh":"年报里的治理表述"},"ps":[{"en":"No annual report filed after the incident is in the data yet, so the matrix shows only the years before it.","zh":"数据中还没有事发后提交的年报，因此矩阵只显示事发前的年份。"}]}],"rail":[{"h":{"en":"Company","zh":"公司"},"rows":[[{"en":"Ticker","zh":"代码"},"ASTH"],[{"en":"Name","zh":"名称"},{"en":"Astrana Health","zh":"Astrana Health"}],["CIK","0001083446"],[{"en":"Sector","zh":"行业"},{"en":"Health Care","zh":"医疗保健"}],[{"en":"S&amp;P 500","zh":"标普 500"},{"en":"No","zh":"否"}]]},{"h":{"en":"Incident","zh":"事件"},"rows":[[{"en":"First 8-K","zh":"首份 8-K"},{"en":"23 Sep 2026","zh":"2026年9月23日"}],[{"en":"8-K/A filed","zh":"8-K/A 份数"},"0"],[{"en":"Materiality (hand-coded)","zh":"重大性（人工编码）"},{"en":"material","zh":"重大"}],[{"en":"Financial effect","zh":"财务影响"},{"en":"not material","zh":"不重大"}],[{"en":"Automatic code","zh":"自动编码"},{"en":"not yet determined","zh":"尚未确定"}],[{"en":"Flags","zh":"标记"},{"en":"data taken","zh":"数据被窃取"}]]},{"h":{"en":"Key figures","zh":"关键数字"},"rows":[[{"en":"Declared material","zh":"认定重大"},[{"en":"22 Sep 2026","zh":"2026年9月22日"},"k8_1"]],[{"en":"Loss provision at 30 Sep 2026","zh":"截至 2026年9月30日的损失准备"},[{"en":"None recorded","zh":"未计提"},"q261106"]]]},{"h":{"en":"Item 1C before the incident","zh":"事发前的 Item 1C"},"rows":[[{"en":"Security lead","zh":"安全负责人"},"CISO"],[{"en":"Reports to","zh":"汇报对象"},{"en":"not stated","zh":"未说明"}],[{"en":"Words","zh":"词数"},"1,871"]]}],"sources":[{"src":"k240229","label":{"en":"10-K FY2023","zh":"10-K 2023 财年"}},{"src":"k250314","label":{"en":"10-K FY2024","zh":"10-K 2024 财年"}},{"src":"k260312","label":{"en":"10-K FY2025","zh":"10-K 2025 财年"}},{"src":"k8_1","label":{"en":"8-K · 23 Sep 2026","zh":"8-K · 2026年9月23日"}},{"src":"q261106","label":{"en":"10-Q Q3 2026","zh":"10-Q 2026 年 Q3"}}]}
+{
+ "id": "ASTH",
+ "ticker": "ASTH",
+ "deep": true,
+ "company": "Astrana Health, Inc.",
+ "cik": "0001083446",
+ "short": {
+  "en": "Astrana Health",
+  "zh": "Astrana Health"
+ },
+ "sector": "Health Care",
+ "sp500": false,
+ "day0": "2026-09-23",
+ "day0_is_filing": true,
+ "filed": "2026-09-23",
+ "src": {
+  "k8_1": "https://www.sec.gov/Archives/edgar/data/1083446/000110465926109813/asth-20260922x8k.htm",
+  "k260312": "https://www.sec.gov/Archives/edgar/data/1083446/000119312526103128/asth-20251231.htm",
+  "q261106": "https://www.sec.gov/Archives/edgar/data/1083446/000119312526450556/asth-20260930.htm",
+  "k240229": "https://www.sec.gov/Archives/edgar/data/1083446/000162828024008024/asth-20231231.htm",
+  "k250314": "https://www.sec.gov/Archives/edgar/data/1083446/000095017025039122/asth-20241231.htm",
+  "s_0923": "https://www.sec.gov/Archives/edgar/data/1083446/000110465926109822/tm2625986d1_ex99-1.htm",
+  "e_q3": "https://www.sec.gov/Archives/edgar/data/1083446/000110465926123331/tm2629047d1_ex99-1.htm"
+ },
+ "eyebrow": {
+  "en": "Case · Item 1.05 incident · Health Care",
+  "zh": "案例 · Item 1.05 事件 · 医疗保健"
+ },
+ "h1": {
+  "en": "Astrana Health: phone impersonation, then class actions",
+  "zh": "Astrana Health：冒充电话入侵，随后遭集体诉讼"
+ },
+ "dek": {
+  "en": "Callers spoofing the company’s main phone number tried to talk employees into giving access. Astrana Health called the incident material because of the data involved; within weeks it faced several class actions.",
+  "zh": "有人冒用公司总机号码致电员工，试图骗取系统访问权限。Astrana Health 因涉及数据的敏感性认定事件重大，几周内便面临多起集体诉讼。"
+ },
+ "ex": {
+  "timeline": {
+   "title": {
+    "en": "Material as of 22 September because of the data, filed before the open the next day; the next 10-Q reported several class actions and no loss provision",
+    "zh": "9月22日 因数据认定重大，次日开盘前申报；下一份 10-Q 披露多起集体诉讼，未计提损失准备"
+   },
+   "src": {
+    "en": "Source: SEC EDGAR, Astrana 8-K (Item 1.05) of 23 Sep 2026, 10-Q for Q3 2026 and 10-K filings for 2023–2025. No 8-K/A was filed. The left panel zooms into mid-Sep – mid-Nov 2026. The price window is incomplete (about 53 trading days after the 8-K).",
+    "zh": "来源：SEC EDGAR，Astrana 2026年9月23日 8-K（Item 1.05）、2026 年三季度 10-Q、2023 至 2025 年 10-K。没有提交 8-K/A。左侧面板放大显示 2026年9月中旬至11月中旬。股价窗口未满（8-K 后约 53 个交易日）。"
+   }
+  },
+  "matrix": {
+   "title": {
+    "en": "Every Item 1C so far predates the incident: a CISO leads the programme and reports to the Audit Committee",
+    "zh": "目前所有 Item 1C 都早于事件：CISO 负责安全项目，并向审计委员会汇报"
+   },
+   "src": {
+    "en": "Source: Item 1C of the 10-K for 2023, 2024 and 2025 (the last filed on 12 Mar 2026, six months before the incident). Rows are rule-coded by this project’s pipeline. The first annual report after the incident is due in early 2027.",
+    "zh": "来源：2023、2024、2025 年 10-K 的 Item 1C（最后一份于 2026年3月12日 提交，比事件早六个月）。各行由本项目的规则编码得出。事件后的第一份年报预计在 2027 年初提交。"
+   }
+  },
+  "price": {
+   "title": {
+    "en": "ASTH fell 2.2% on the day of the pre-open 8-K; its larger falls came on 17 September and after third-quarter results",
+    "zh": "开盘前 8-K 当天 ASTH 下跌 2.2%；更大的跌幅出现在 9月17日 和三季度业绩之后"
+   },
+   "src": {
+    "en": "Prices: Tiingo, daily adjusted close, rebased to 100 at the close on 23 Sep 2026 (the 8-K was filed before that day’s open); SPY = S&amp;P 500 ETF, XLV = health-care ETF. Window: 30 trading days before to 120 after, but incomplete: data end on 8 Dec 2026, about 53 trading days after. Events: SEC EDGAR; each marker links to its source. Descriptive only; no abnormal returns.",
+    "zh": "股价：Tiingo 日调整收盘价，以 2026年9月23日收盘为 100（8-K 在当日开盘前提交）；SPY 为标普 500 ETF，XLV 为医疗保健 ETF。窗口：前 30 至后 120 个交易日，但未满：数据截至 2026年12月8日，约为之后 53 个交易日。事件：SEC EDGAR；每个标记都链接到出处。仅作描述，不计算超额收益。"
+   }
+  }
+ },
+ "timeline": [
+  {
+   "d": "2026-03-12",
+   "lane": 1,
+   "src": "k260312",
+   "label": {
+    "en": "10-K FY2025",
+    "zh": "10-K 2025 财年"
+   },
+   "short": "10-K 2025",
+   "desc": {
+    "en": "Last annual report before the incident (Item 1C)",
+    "zh": "事发前最后一份年报（Item 1C）"
+   },
+   "mat": false
+  },
+  {
+   "d": "2026-09-23",
+   "lane": 0,
+   "src": "k8_1",
+   "label": "8-K",
+   "desc": {
+    "en": "Item 1.05 8-K: incident material as of 22 September because of the data",
+    "zh": "Item 1.05 8-K：因数据于 9 月 22 日认定重大"
+   },
+   "mat": true
+  },
+  {
+   "d": "2026-11-06",
+   "lane": 1,
+   "src": "q261106",
+   "label": {
+    "en": "10-Q Q3 2026",
+    "zh": "10-Q 2026 年 Q3"
+   },
+   "short": "10-Q Q3",
+   "desc": {
+    "en": "10-Q: class actions filed; no loss provision; insurance expected to cover part",
+    "zh": "10-Q：遭集体诉讼；未计提准备；保险预计覆盖部分"
+   },
+   "mat": false
+  }
+ ],
+ "materiality": [
+  {
+   "from": "2026-09-23",
+   "to": "2026-11-06",
+   "text": {
+    "en": "Material (data); no material financial effect expected",
+    "zh": "重大（数据）；预计无重大财务影响"
+   },
+   "tone": "material"
+  }
+ ],
+ "item1c": {
+  "years": [
+   {
+    "fy": "2023",
+    "filed": "2024-02-29",
+    "words": 431,
+    "src": "k240229"
+   },
+   {
+    "fy": "2024",
+    "filed": "2025-03-14",
+    "words": 1748,
+    "src": "k250314"
+   },
+   {
+    "fy": "2025",
+    "filed": "2026-03-12",
+    "words": 1871,
+    "src": "k260312"
+   }
+  ],
+  "rows": [
+   {
+    "k": "m_lead",
+    "v": [
+     "CISO",
+     "CISO",
+     "CISO"
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_rep",
+    "v": [
+     "v_unspec",
+     "v_unspec",
+     "v_unspec"
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_ciso",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_comm",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_q",
+    "v": [
+     false,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_nist",
+    "v": [
+     false,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_assess",
+    "v": [
+     false,
+     false,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_pen",
+    "v": [
+     false,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_table",
+    "v": [
+     false,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_irp",
+    "v": [
+     false,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_vendor",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_train",
+    "v": [
+     false,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_ins",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_prior",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_nomat",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   }
+  ],
+  "empty": {
+   "en": "No Item 1C in the data for this company.",
+   "zh": "数据中没有该公司的 Item 1C。"
+  }
+ },
+ "story": [
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "Background",
+    "zh": "背景"
+   },
+   "h": {
+    "en": "A health-care company and its management services subsidiary",
+    "zh": "医疗保健公司及其管理服务子公司"
+   },
+   "ps": [
+    {
+     "en": "Astrana Health is in the Health Care sector. Its last annual report before the incident, the 10-K filed on 12 Mar 2026, gave Item 1C 1,871 words; the security lead it named was CISO. <a data-src=\"k260312\"></a>",
+     "zh": "Astrana Health 属于医疗保健行业。事发前最后一份年报（2026年3月12日 提交的 10-K）的 Item 1C 共 1,871 词，指明的安全负责人为CISO。<a data-src=\"k260312\"></a>"
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "What happened",
+    "zh": "经过"
+   },
+   "h": {
+    "en": "Social engineering by phone",
+    "zh": "通过电话实施的社会工程攻击"
+   },
+   "ps": [
+    {
+     "en": "Astrana’s subsidiary Astrana Health Management detected unusual activity. Threat actors impersonating staff and spoofing the main corporate phone number had called employees to get access to systems. The company reset credentials, restricted remote-access tools, restored some systems from clean backups and notified law enforcement and regulators. <a data-src='k8_1'></a>",
+     "zh": "Astrana 的子公司 Astrana Health Management 发现异常活动：攻击者冒充公司员工、伪造公司总机号码致电员工，试图获取系统访问权限。公司重置了凭证、限制远程访问工具、用干净备份恢复了部分系统，并通知了执法部门和监管机构。<a data-src='k8_1'></a>"
+    },
+    {
+     "en": "The 8-K said private or confidential information on company servers had been accessed or acquired, and that it was still assessing whether patient, employee, provider, business and financial data were affected. <a data-src='k8_1'></a>",
+     "zh": "8-K 称公司服务器上的部分私密或机密信息已被访问或获取，公司仍在评估患者、员工、签约医生、业务和财务数据是否受到影响。<a data-src='k8_1'></a>"
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "focus": "mat",
+   "k": {
+    "en": "Materiality wording",
+    "zh": "重大性措辞"
+   },
+   "h": {
+    "en": "Material as of 22 September, financial effect not expected to be material",
+    "zh": "9 月 22 日认定重大，预计财务影响不重大"
+   },
+   "ps": [
+    {
+     "en": "Astrana determined the incident was material as of 22 September 2026 because of the confidential and sensitive data involved, and filed the 8-K the next day. It also said it did not currently expect a material effect on its financial condition. The pipeline coded the filing as “not yet determined”, but the text reads as “material” (see the note beside the code).",
+     "zh": "Astrana 因涉及机密和敏感数据，于 2026 年 9 月 22 日认定事件重大，次日提交 8-K。公司同时表示目前预计不会对财务状况产生重大影响。流水线把这份申报编码为“尚未确定”，但原文应读作“重大”；见编码旁的附注。"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "k8_1",
+     "text": "…the Company has determined that the incident is material as of September 22, 2026 , due to the potential confidential and sensitive nature of the data that is involved.",
+     "gl": {
+      "en": "The company called the incident material because of the data involved.",
+      "zh": "公司因涉及的数据而认定事件重大。"
+     },
+     "cite": {
+      "en": "8-K · 23 Sep 2026",
+      "zh": "8-K · 2026年9月23日"
+     }
+    },
+    {
+     "src": "k8_1",
+     "text": "Although the Company is unable to predict the full impact of this incident, the Company currently does not expect that it will have a material effect on the Company’s financial condition and results of operations.",
+     "gl": {
+      "en": "",
+      "zh": "尽管公司无法预测该事件的全部影响，但公司目前预计它不会对公司的财务状况和经营成果产生重大影响。"
+     },
+     "cite": {
+      "en": "8-K (Item 1.05) · 23 Sep 2026",
+      "zh": "8-K（Item 1.05）· 2026年9月23日"
+     }
+    }
+   ],
+   "after": []
+  },
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "Outcome",
+    "zh": "结果"
+   },
+   "h": {
+    "en": "Class actions, no provision recorded, insurance expected to cover part",
+    "zh": "集体诉讼、未计提准备、保险预计覆盖部分损失"
+   },
+   "ps": [
+    {
+     "en": "The 10-Q for the third quarter of 2026 says the company was served with several putative class actions in Los Angeles Superior Court and the federal court for the Central District of California. It recorded no provision for losses at 30 September 2026 and said its cyber insurance should offset part of the costs, though perhaps not all. <a data-src='q261106'></a>",
+     "zh": "2026 年第三季度 10-Q 称，公司在洛杉矶高等法院和加州中区联邦法院被提起多起拟议集体诉讼。截至 2026 年 9 月 30 日未计提损失准备，并表示网络安全保险预计可抵消部分成本，但可能无法覆盖全部。<a data-src='q261106'></a>"
+    },
+    {
+     "en": "No filing gives a cost for the incident, so there is no cost chart. The 10-Q says Astrana expects further costs for experts, remediation, litigation and notifications, and that insurance should offset a portion; the third-quarter results release does not mention the incident. <a data-src='q261106'></a> <a data-src='e_q3'></a>",
+     "zh": "没有任何申报给出事件成本，因此不做成本图。10-Q 称 Astrana 预计还会发生专家、修复、诉讼和通知方面的费用，保险应能抵消一部分；三季度业绩新闻稿没有提到事件。<a data-src='q261106'></a> <a data-src='e_q3'></a>"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "q261106",
+     "text": "Accordingly, the Company has not recorded a provision for any estimated losses in respect of the litigation relating to the Cybersecurity Incident as of September 30, 2026.",
+     "gl": {
+      "en": "",
+      "zh": "因此，截至 2026年9月30日，公司没有就与网络安全事件相关的诉讼计提任何估计损失准备。"
+     },
+     "cite": {
+      "en": "10-Q Q3 2026 · Note 11",
+      "zh": "10-Q 2026 年 Q3 · 附注 11"
+     }
+    },
+    {
+     "src": "q261106",
+     "text": "We expect to continue to incur costs related to the incident, for ongoing fees to cybersecurity experts and other advisors, as well as additional remediation, litigation, and notification-related expenses and costs.",
+     "gl": {
+      "en": "",
+      "zh": "我们预计将继续发生与事件相关的费用，包括持续支付给网络安全专家和其他顾问的费用，以及额外的修复、诉讼和通知相关费用和成本。"
+     },
+     "cite": {
+      "en": "10-Q Q3 2026 · MD&amp;A",
+      "zh": "10-Q 2026 年 Q3 · MD&amp;A"
+     }
+    }
+   ]
+  },
+  {
+   "ex": "price",
+   "nodes": true,
+   "k": {
+    "en": "Share price",
+    "zh": "股价"
+   },
+   "h": {
+    "en": "A filing before the open, a small fall",
+    "zh": "开盘前申报，小幅下跌"
+   },
+   "ps": [
+    {
+     "en": "Astrana decided on 22 September 2026 that the incident was material; ASTH rose 4.7% that day. The 8-K came before the open on 23 September, and ASTH fell 2.2% against −0.6% for the health-care ETF; over the two days from the close on 22 September it lost 1.9% while XLV was flat. Because the filing preceded the open, the chart is rebased at the close on 23 September, after the first reaction. <a data-src='k8_1'></a>",
+     "zh": "Astrana 于 2026年9月22日 认定事件重大，当天 ASTH 上涨 4.7%。8-K 于 9月23日 开盘前提交，当天 ASTH 下跌 2.2%，医疗保健 ETF 下跌 0.6%；从 9月22日收盘起两天合计下跌 1.9%，XLV 持平。由于申报在开盘前，图表以 9月23日 收盘为基准，已在第一次反应之后。 <a data-src='k8_1'></a>"
+    },
+    {
+     "en": "The 8-K was the second unusual day that month: ASTH had fallen 9.0% on 17 September, with no Astrana filing. After third-quarter results it fell 11.6%; the release narrowed guidance and does not mention the incident, while the 10-Q filed the next morning reported several class actions over it. From the close on 23 September to 8 December 2026 ASTH lost 12.3%, against −5.7% for SPY and +9.7% for XLV. <a data-src='s_0923'></a> <a data-src='e_q3'></a> <a data-src='q261106'></a>",
+     "zh": "这份 8-K 是当月第二个异常交易日：9月17日 ASTH 已下跌 9.0%，当天 Astrana 没有申报。三季度业绩后下跌 11.6%；新闻稿收窄了指引，没有提到事件，次日上午提交的 10-Q 披露了与事件相关的多起集体诉讼。从 9月23日收盘到 2026年12月8日，ASTH 下跌 12.3%，SPY 下跌 5.7%，XLV 上涨 9.7%。 <a data-src='s_0923'></a> <a data-src='e_q3'></a> <a data-src='q261106'></a>"
+    },
+    {
+     "en": "All moves are computed from daily adjusted closes (Tiingo). No bylined Reuters, AP, WSJ, Bloomberg, CNBC or S&amp;P Global report of the filing was found; the reports found online come from security trade sites, so the chart has no press markers and no press figure to compare with. The window is incomplete: prices end on 8 December 2026, about 53 trading days after the 8-K rather than 120.",
+     "zh": "所有涨跌幅均按 Tiingo 的日调整收盘价计算。没有找到路透社、美联社、华尔街日报、彭博社、CNBC 或标普全球对这份申报的署名报道；网上能找到的报道都来自安全行业网站，因此图中没有媒体标记，也没有可对照的媒体数字。窗口未满：股价数据截至 2026年12月8日，为 8-K 后约 53 个交易日，而不是 120 个。"
+    },
+    {
+     "en": "Dated events in Exhibit C2 (numbers match the chart):",
+     "zh": "图表 C2 中的事件（编号与图中一致）："
+    }
+   ]
+  },
+  {
+   "ex": "matrix",
+   "k": {
+    "en": "Item 1C before and after",
+    "zh": "事发前后的 Item 1C"
+   },
+   "h": {
+    "en": "What the annual report said about governance",
+    "zh": "年报里的治理表述"
+   },
+   "ps": [
+    {
+     "en": "The 2025 Item 1C, filed on 12 March 2026, puts a CISO in charge of security and broader IT governance, reporting regularly to the Audit Committee. It notes that Astrana has experienced cyber incidents before, and says none of those it knows of is reasonably likely to materially affect the company. The first annual report after the incident is not yet filed.",
+     "zh": "2026年3月12日 提交的 2025 年 Item 1C 由 CISO 负责安全和更广泛的 IT 治理，定期向审计委员会汇报。它提到 Astrana 以前经历过网络事件，并称已知的以往事件都不太可能对公司产生重大影响。事件后的第一份年报尚未提交。"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "k260312",
+     "text": "We do not believe that cybersecurity threats resulting from any previous cybersecurity incidents of which we are aware are reasonably likely to materially affect the Company.",
+     "gl": {
+      "en": "",
+      "zh": "我们认为，我们所知的以往网络安全事件带来的网络安全威胁都不太可能对公司产生重大影响。"
+     },
+     "cite": {
+      "en": "10-K 2025 · Item 1C",
+      "zh": "10-K 2025 年 · Item 1C"
+     }
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "focus": "mat",
+   "k": {
+    "en": "Observations",
+    "zh": "观察"
+   },
+   "h": {
+    "en": "What the filings show, without a verdict",
+    "zh": "申报文件呈现了什么（不作评判）"
+   },
+   "list": [
+    {
+     "en": "<strong>Timing.</strong> The 8-K gives no date for detection; it says Astrana “recently became aware” of the activity, decided on 22 September 2026 that the incident was material and filed before the open the next day. No amendment followed.",
+     "zh": "<strong>节奏。</strong>8-K 没有给出发现日期，只说 Astrana“最近获悉”异常活动；2026年9月22日 认定重大，次日开盘前申报。之后没有修订。"
+    },
+    {
+     "en": "<strong>Wording.</strong> Material “due to the potential confidential and sensitive nature of the data”, while the company did not expect a material effect on its finances. The automatic code reads “not yet determined”; see the note beside the code.",
+     "zh": "<strong>措辞。</strong>因“数据可能具有的机密和敏感性质”认定重大，同时公司预计不会对财务产生重大影响。自动编码为“尚未确定”；见编码旁的附注。"
+    },
+    {
+     "en": "<strong>Litigation.</strong> Within six weeks of the 8-K the company had been served with several putative class actions in state and federal courts in California; it recorded no provision at 30 September 2026.",
+     "zh": "<strong>诉讼。</strong>8-K 后六周内，公司已在加州州法院和联邦法院收到多起集体诉讼；截至 2026年9月30日 没有计提准备。"
+    },
+    {
+     "en": "<strong>Share price.</strong> ASTH fell 2.2% on the day of the pre-open 8-K; the larger falls came on 17 September (−9.0%, no filing) and after third-quarter results (−11.6%). The window ends about 53 trading days after the 8-K.",
+     "zh": "<strong>股价。</strong>开盘前 8-K 当天 ASTH 下跌 2.2%；更大的跌幅出现在 9月17日（−9.0%，没有申报）和三季度业绩后（−11.6%）。窗口截至 8-K 后约 53 个交易日。"
+    }
+   ]
+  }
+ ],
+ "rail": [
+  {
+   "h": {
+    "en": "Company",
+    "zh": "公司"
+   },
+   "rows": [
+    [
+     {
+      "en": "Ticker",
+      "zh": "代码"
+     },
+     "ASTH"
+    ],
+    [
+     {
+      "en": "Name",
+      "zh": "名称"
+     },
+     {
+      "en": "Astrana Health",
+      "zh": "Astrana Health"
+     }
+    ],
+    [
+     "CIK",
+     "0001083446"
+    ],
+    [
+     {
+      "en": "Sector",
+      "zh": "行业"
+     },
+     {
+      "en": "Health Care",
+      "zh": "医疗保健"
+     }
+    ],
+    [
+     {
+      "en": "S&amp;P 500",
+      "zh": "标普 500"
+     },
+     {
+      "en": "No",
+      "zh": "否"
+     }
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Incident",
+    "zh": "事件"
+   },
+   "rows": [
+    [
+     {
+      "en": "First 8-K",
+      "zh": "首份 8-K"
+     },
+     {
+      "en": "23 Sep 2026",
+      "zh": "2026年9月23日"
+     }
+    ],
+    [
+     {
+      "en": "8-K/A filed",
+      "zh": "8-K/A 份数"
+     },
+     "0"
+    ],
+    [
+     {
+      "en": "Materiality (hand-coded)",
+      "zh": "重大性（人工编码）"
+     },
+     {
+      "en": "material",
+      "zh": "重大"
+     }
+    ],
+    [
+     {
+      "en": "Financial effect",
+      "zh": "财务影响"
+     },
+     {
+      "en": "not material",
+      "zh": "不重大"
+     }
+    ],
+    [
+     {
+      "en": "Automatic code",
+      "zh": "自动编码"
+     },
+     {
+      "en": "not yet determined*",
+      "zh": "尚未确定*"
+     }
+    ],
+    [
+     {
+      "en": "Flags",
+      "zh": "标记"
+     },
+     {
+      "en": "data taken",
+      "zh": "数据被窃取"
+     }
+    ],
+    [
+     {
+      "en": "SEC letters on the incident",
+      "zh": "SEC 就事件来函"
+     },
+     {
+      "en": "None public on EDGAR (checked 9 Dec 2026)",
+      "zh": "EDGAR 上没有公开函件（2026年12月9日 查询）"
+     }
+    ],
+    [
+     {
+      "en": "* Note",
+      "zh": "* 注"
+     },
+     [
+      {
+       "en": "The automatic code reads “not yet determined”. The 8-K says “the Company has determined that the incident is material as of September 22, 2026”; the hand-coded value is “material”.",
+       "zh": "自动编码为“尚未确定”。8-K 称“the Company has determined that the incident is material as of September 22, 2026”（公司已于 2026年9月22日 认定事件重大）；人工编码为“重大”。"
+      },
+      "k8_1"
+     ]
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Key figures",
+    "zh": "关键数字"
+   },
+   "rows": [
+    [
+     {
+      "en": "Declared material",
+      "zh": "认定重大"
+     },
+     [
+      {
+       "en": "22 Sep 2026",
+       "zh": "2026年9月22日"
+      },
+      "k8_1"
+     ]
+    ],
+    [
+     {
+      "en": "Loss provision at 30 Sep 2026",
+      "zh": "截至 2026年9月30日的损失准备"
+     },
+     [
+      {
+       "en": "None recorded",
+       "zh": "未计提"
+      },
+      "q261106"
+     ]
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Item 1C before the incident",
+    "zh": "事发前的 Item 1C"
+   },
+   "rows": [
+    [
+     {
+      "en": "Security lead",
+      "zh": "安全负责人"
+     },
+     "CISO"
+    ],
+    [
+     {
+      "en": "Reports to",
+      "zh": "汇报对象"
+     },
+     {
+      "en": "not stated",
+      "zh": "未说明"
+     }
+    ],
+    [
+     {
+      "en": "Words",
+      "zh": "词数"
+     },
+     "1,871"
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "src": "k240229",
+   "label": {
+    "en": "10-K FY2023",
+    "zh": "10-K 2023 财年"
+   }
+  },
+  {
+   "src": "k250314",
+   "label": {
+    "en": "10-K FY2024",
+    "zh": "10-K 2024 财年"
+   }
+  },
+  {
+   "src": "k260312",
+   "label": {
+    "en": "10-K FY2025",
+    "zh": "10-K 2025 财年"
+   }
+  },
+  {
+   "src": "k8_1",
+   "label": {
+    "en": "8-K · 23 Sep 2026",
+    "zh": "8-K · 2026年9月23日"
+   }
+  },
+  {
+   "src": "q261106",
+   "label": {
+    "en": "10-Q Q3 2026",
+    "zh": "10-Q 2026 年 Q3"
+   }
+  },
+  {
+   "src": "s_0923",
+   "label": {
+    "en": "8-K Ex. 99.1 (investor presentation) · 23 Sep 2026",
+    "zh": "8-K 附件 99.1（投资者演示材料）· 2026年9月23日"
+   }
+  },
+  {
+   "src": "e_q3",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q3 2026 results) · 5 Nov 2026",
+    "zh": "8-K 附件 99.1（2026 年三季度业绩）· 2026年11月5日"
+   }
+  }
+ ],
+ "price": {
+  "win": [
+   "2026-08-11",
+   "2026-12-08"
+  ],
+  "base": "2026-09-23",
+  "peers": [
+   "SPY",
+   "XLV"
+  ],
+  "nodes": [
+   {
+    "d": "2026-09-23",
+    "kind": "sec",
+    "src": "k8_1",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Item 1.05 8-K (before the open)",
+     "zh": "Item 1.05 8-K（开盘前提交）"
+    },
+    "note": {
+     "en": "Filed before the open, the day after the materiality decision: phone-based social engineering; confidential data accessed or acquired; no material financial effect expected. Updated investor slides followed the same morning. ASTH −2.2% that day (XLV −0.6%) and +0.3% on 24 September.",
+     "zh": "开盘前提交，距认定重大一天：电话社会工程攻击；机密数据被访问或获取；预计没有重大财务影响。当天上午又提交了更新的投资者演示材料。当天 ASTH 下跌 2.2%（XLV −0.6%），9月24日 上涨 0.3%。"
+    }
+   },
+   {
+    "d": "2026-11-05",
+    "kind": "earn",
+    "src": "e_q3",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q3 2026 results; 10-Q reports class actions (after the close)",
+     "zh": "2026 年三季度业绩；10-Q 披露集体诉讼（收盘后）"
+    },
+    "note": {
+     "en": "Released after the close: full-year guidance narrowed; the release does not mention the incident. The 10-Q filed the next morning reports several putative class actions and no loss provision. ASTH −11.6% on 6 November (XLV −0.1%).",
+     "zh": "收盘后发布：收窄全年指引；新闻稿没有提到事件。次日上午提交的 10-Q 披露多起集体诉讼，未计提损失准备。11月6日 ASTH 下跌 11.6%（XLV −0.1%）。"
+    },
+    "src2": "q261106",
+    "by2": "SEC 10-Q"
+   }
+  ]
+ },
+ "notes": {
+  "en": "Facts come from the linked filings and dated news reports. Share prices are descriptive context only: no abnormal returns or statistical tests. Filing times are EDGAR acceptance times.",
+  "zh": "事实来自所链接的申报文件和有日期的新闻报道。股价仅作描述性背景，不计算超额收益，不做统计检验。申报时间按 EDGAR 受理时间。"
+ },
+ "zoom": [
+  "2026-09-08",
+  "2026-11-13"
+ ]
+}

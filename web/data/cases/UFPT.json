@@ -1,1 +1,866 @@
-{"id":"UFPT","ticker":"UFPT","deep":false,"company":"UFP TECHNOLOGIES INC","cik":"0000914156","short":{"en":"UFP Technologies","zh":"UFP Technologies"},"sector":"Health Care","sp500":false,"day0":"2026-02-14","day0_is_filing":false,"filed":"2026-02-24","src":{"k8_1":"https://www.sec.gov/Archives/edgar/data/914156/000162828026011152/ufpt-20260219.htm","k250303":"https://www.sec.gov/Archives/edgar/data/914156/000117184325001192/ufpt20241231_10k.htm","k260227":"https://www.sec.gov/Archives/edgar/data/914156/000162828026012816/ufpt-20251231.htm","q260508":"https://www.sec.gov/Archives/edgar/data/914156/000162828026032825/ufpt-20260331.htm","k240229":"https://www.sec.gov/Archives/edgar/data/914156/000117184324001078/ufpt20231231_10k.htm"},"eyebrow":{"en":"Case · Item 1.05 incident · Health Care","zh":"案例 · Item 1.05 事件 · 医疗保健"},"h1":{"en":"UFP Technologies: “not material” in the 8-K, “a material IT systems incident” in the 10-K","zh":"UFP Technologies：8-K 称“不重大”，10-K 称“重大 IT 系统事件”"},"dek":{"en":"A medical device component maker detected intruders in many of its IT systems; billing and shipping labels were affected and data was stolen or destroyed. The 8-K said it was not reasonably likely to be material. Three days later, the 10-K’s risk factors called it a material IT systems incident.","zh":"这家医疗器械零部件制造商发现入侵者进入了其多数 IT 系统；开票和发货标签功能受到影响，部分数据被窃取或毁坏。8-K 称事件不太可能重大。三天后，10-K 的风险因素却把它称为一起重大 IT 系统事件。"},"ex":{"timeline":{"title":{"en":"1 Item 1.05 filing and the reports that followed","zh":"1 份 Item 1.05 申报及其后的定期报告"}},"matrix":{"title":{"en":"Item 1C across 3 annual reports","zh":"3 份年报中的 Item 1C"}}},"timeline":[{"d":"2025-03-03","lane":1,"src":"k250303","label":{"en":"10-K FY2024","zh":"10-K 2024 财年"},"short":"10-K 2024","desc":{"en":"Last annual report before the incident (Item 1C)","zh":"事发前最后一份年报（Item 1C）"},"mat":false},{"d":"2026-02-24","lane":0,"src":"k8_1","label":"8-K","desc":{"en":"Item 1.05 8-K: data stolen; not reasonably likely to be material","zh":"Item 1.05 8-K：数据遭窃；不太可能重大"},"mat":true},{"d":"2026-02-27","lane":1,"src":"k260227","label":{"en":"10-K FY2025","zh":"10-K 2025 财年"},"short":"10-K 2025","desc":{"en":"10-K: risk factor calls it “a material IT systems incident”","zh":"10-K：风险因素称其为“重大 IT 系统事件”"},"mat":false},{"d":"2026-05-08","lane":1,"src":"q260508","label":{"en":"10-Q Q1 2026","zh":"10-Q 2026 年 Q1"},"short":"10-Q Q1","desc":{"en":"10-Q: refers back to the incident; no cost figure","zh":"10-Q：回溯提及事件；无成本数字"},"mat":false}],"materiality":[{"from":"2026-02-24","to":"2026-02-27","text":{"en":"Not reasonably likely to be material","zh":"不太可能重大"}}],"item1c":{"years":[{"fy":"2023","filed":"2024-02-29","words":515,"src":"k240229"},{"fy":"2024","filed":"2025-03-03","words":512,"src":"k250303"},{"fy":"2025","filed":"2026-02-27","words":979,"src":"k260227"}],"rows":[{"k":"m_lead","v":["v_itvp","v_itvp","v_itvp"],"how":"rule"},{"k":"m_rep","v":["v_unspec","v_unspec","v_unspec"],"how":"rule"},{"k":"m_ciso","v":[false,false,false],"how":"rule"},{"k":"m_comm","v":[true,true,true],"how":"rule"},{"k":"m_q","v":[false,false,false],"how":"rule"},{"k":"m_nist","v":[false,false,false],"how":"rule"},{"k":"m_assess","v":[true,true,true],"how":"rule"},{"k":"m_pen","v":[true,true,true],"how":"rule"},{"k":"m_table","v":[false,true,true],"how":"rule"},{"k":"m_irp","v":[false,false,false],"how":"rule"},{"k":"m_vendor","v":[true,true,true],"how":"rule"},{"k":"m_train","v":[false,true,true],"how":"rule"},{"k":"m_ins","v":[false,false,false],"how":"rule"},{"k":"m_prior","v":[false,false,true],"how":"rule"},{"k":"m_nomat","v":[false,false,false],"how":"rule"}],"empty":{"en":"No Item 1C in the data for this company.","zh":"数据中没有该公司的 Item 1C。"}},"story":[{"ex":"timeline","k":{"en":"Background","zh":"背景"},"h":{"en":"A small-cap maker of medical device components","zh":"小盘医疗器械零部件制造商"},"ps":[{"en":"UFP Technologies is in the Health Care sector. Its last annual report before the incident, the 10-K filed on 3 Mar 2025, gave Item 1C 512 words; the security lead it named was an IT vice-president or director. <a data-src=\"k250303\"></a>","zh":"UFP Technologies 属于医疗保健行业。事发前最后一份年报（2025年3月3日 提交的 10-K）的 Item 1C 共 512 词，指明的安全负责人为IT 副总裁或总监。<a data-src=\"k250303\"></a>"}]},{"ex":"timeline","k":{"en":"What happened","zh":"经过"},"h":{"en":"Many systems hit, operations kept going","zh":"多数系统受影响，运营仍在继续"},"ps":[{"en":"On or about 14 February 2026 UFP Technologies detected suspicious activity in its IT systems. It isolated affected systems and investigated with outside advisors. The incident affected many but not all systems, including billing and label making for customer deliveries, and some data appeared to have been stolen or destroyed. Contingency plans and backups kept operations going in all material respects. <a data-src='k8_1'></a>","zh":"2026 年 2 月 14 日前后，UFP Technologies 发现其 IT 系统存在可疑活动。公司隔离了受影响系统，并与外部顾问一起开展调查。事件影响了多数（但非全部）系统，包括开票和客户发货标签制作；部分数据似乎遭窃取或毁坏。凭借应急预案和数据备份，运营在所有重大方面得以继续。<a data-src='k8_1'></a>"},{"en":"The company said the intruder had been removed, that files had been exfiltrated and that it was still checking whether personal information was among them. It expected insurance to reimburse a significant portion of direct costs. <a data-src='k8_1'></a>","zh":"公司称入侵者已被清除，确有文件被窃取，仍在核查其中是否包含个人信息。公司预计保险将覆盖相当大部分的直接成本。<a data-src='k8_1'></a>"}]},{"ex":"timeline","focus":"mat","k":{"en":"Materiality wording","zh":"重大性措辞"},"h":{"en":"Two words for the same incident","zh":"同一事件的两种说法"},"ps":[{"en":"The 8-K of 24 February said the incident had not had a material impact and was not reasonably likely to materially affect financial condition or results. The 10-K filed on 27 February repeated that statement but added a risk factor headed “We experienced a material information technology (‘IT’) systems incident in February 2026”. The first-quarter 10-Q refers back to the same heading.","zh":"2 月 24 日的 8-K 称事件没有产生重大影响，也不太可能对财务状况或经营成果产生重大影响。2 月 27 日提交的 10-K 重复了这一表述，却新增了一条风险因素，标题为“我们于 2026 年 2 月经历了一起重大信息技术（IT）系统事件”。第一季度 10-Q 也引用了同一标题。"}],"quotes":[{"src":"k260227","text":"We experienced a material information technology (“IT”) systems incident in February 2026, which could result in a number of potentially unknown outcomes…","gl":{"en":"The risk factor calls it material.","zh":"风险因素称其为“重大”。"},"cite":{"en":"10-K FY2025","zh":"10-K 2025 财年"}}],"after":[]},{"ex":"timeline","k":{"en":"Outcome","zh":"结果"},"h":{"en":"Item 1C nearly doubles; no cost figure yet","zh":"Item 1C 篇幅几乎翻倍；尚无成本数字"},"ps":[{"en":"The 10-K for 2025 defines the “Cyber Incident” in Item 1C, which grew from 512 to 979 words, and repeats the insurance expectation. The 10-Q for the first quarter of 2026 refers back to it and warns there is no assurance of no future material impact; no cost figure was found in the 10-Q filings for 2026. <a data-src='k260227'></a> <a data-src='q260508'></a>","zh":"2025 财年 10-K 在 Item 1C 中定义了“网络事件”（Item 1C 从 512 词增至 979 词），并重申了保险覆盖的预期。2026 年第一季度 10-Q 引用了这一定义，并提示无法保证未来不会产生重大影响；在 2026 年的 10-Q 中没有找到成本数字。<a data-src='k260227'></a> <a data-src='q260508'></a>"}]},{"ex":"matrix","k":{"en":"Item 1C before and after","zh":"事发前后的 Item 1C"},"h":{"en":"What the annual report said about governance","zh":"年报里的治理表述"},"ps":[{"en":"Between the 10-K filed on 3 Mar 2025 and the one filed on 27 Feb 2026, Item 1C went from 512 to 979 words. The rule coding finds new mentions of a past incident. The later Item 1C mentions a past incident.","zh":"从 2025年3月3日 提交的 10-K 到 2026年2月27日 提交的 10-K，Item 1C 从 512 词变为 979 词。规则编码显示新增提及：过往事件。后一份 Item 1C 提到了过往事件。"}]}],"rail":[{"h":{"en":"Company","zh":"公司"},"rows":[[{"en":"Ticker","zh":"代码"},"UFPT"],[{"en":"Name","zh":"名称"},{"en":"UFP Technologies","zh":"UFP Technologies"}],["CIK","0000914156"],[{"en":"Sector","zh":"行业"},{"en":"Health Care","zh":"医疗保健"}],[{"en":"S&amp;P 500","zh":"标普 500"},{"en":"No","zh":"否"}]]},{"h":{"en":"Incident","zh":"事件"},"rows":[[{"en":"Detected","zh":"发现日期"},{"en":"14 Feb 2026","zh":"2026年2月14日"}],[{"en":"First 8-K","zh":"首份 8-K"},{"en":"24 Feb 2026","zh":"2026年2月24日"}],[{"en":"Days to 8-K","zh":"提交用时（天）"},"10"],[{"en":"8-K/A filed","zh":"8-K/A 份数"},"0"],[{"en":"Materiality (hand-coded)","zh":"重大性（人工编码）"},{"en":"not material","zh":"不重大"}],[{"en":"Financial effect","zh":"财务影响"},{"en":"not material","zh":"不重大"}],[{"en":"Automatic code","zh":"自动编码"},{"en":"not material","zh":"不重大"}],[{"en":"Flags","zh":"标记"},{"en":"data taken","zh":"数据被窃取"}]]},{"h":{"en":"Key figures","zh":"关键数字"},"rows":[[{"en":"Item 1C length, FY2024 → FY2025","zh":"Item 1C 篇幅（2024 → 2025 财年）"},[{"en":"512 → 979 words","zh":"512 → 979 词"},"k260227"]]]},{"h":{"en":"Item 1C before the incident","zh":"事发前的 Item 1C"},"rows":[[{"en":"Security lead","zh":"安全负责人"},{"en":"an IT vice-president or director","zh":"IT 副总裁或总监"}],[{"en":"Reports to","zh":"汇报对象"},{"en":"not stated","zh":"未说明"}],[{"en":"Words","zh":"词数"},"512"]]}],"sources":[{"src":"k240229","label":{"en":"10-K FY2023","zh":"10-K 2023 财年"}},{"src":"k250303","label":{"en":"10-K FY2024","zh":"10-K 2024 财年"}},{"src":"k8_1","label":{"en":"8-K · 24 Feb 2026","zh":"8-K · 2026年2月24日"}},{"src":"k260227","label":{"en":"10-K FY2025","zh":"10-K 2025 财年"}},{"src":"q260508","label":{"en":"10-Q Q1 2026","zh":"10-Q 2026 年 Q1"}}]}
+{
+ "id": "UFPT",
+ "ticker": "UFPT",
+ "deep": true,
+ "company": "UFP TECHNOLOGIES INC",
+ "cik": "0000914156",
+ "short": {
+  "en": "UFP Technologies",
+  "zh": "UFP Technologies"
+ },
+ "sector": "Health Care",
+ "sp500": false,
+ "day0": "2026-02-14",
+ "day0_is_filing": false,
+ "filed": "2026-02-24",
+ "src": {
+  "k8_1": "https://www.sec.gov/Archives/edgar/data/914156/000162828026011152/ufpt-20260219.htm",
+  "k250303": "https://www.sec.gov/Archives/edgar/data/914156/000117184325001192/ufpt20241231_10k.htm",
+  "k260227": "https://www.sec.gov/Archives/edgar/data/914156/000162828026012816/ufpt-20251231.htm",
+  "q260508": "https://www.sec.gov/Archives/edgar/data/914156/000162828026032825/ufpt-20260331.htm",
+  "k240229": "https://www.sec.gov/Archives/edgar/data/914156/000117184324001078/ufpt20231231_10k.htm",
+  "e_q4": "https://www.sec.gov/Archives/edgar/data/914156/000162828026011150/ufpt-20260224x8kxexx991.htm",
+  "e_q1": "https://www.sec.gov/Archives/edgar/data/914156/000162828026029906/ufpt-20260504x8kxexx991.htm",
+  "e_q2": "https://www.sec.gov/Archives/edgar/data/914156/000162828026051846/ufpt-20260803x8kxexx991.htm",
+  "q260806": "https://www.sec.gov/Archives/edgar/data/914156/000162828026054428/ufpt-20260630.htm",
+  "q261106": "https://www.sec.gov/Archives/edgar/data/914156/000162828026071504/ufpt-20260930.htm"
+ },
+ "eyebrow": {
+  "en": "Case · Item 1.05 incident · Health Care",
+  "zh": "案例 · Item 1.05 事件 · 医疗保健"
+ },
+ "h1": {
+  "en": "UFP Technologies: “not material” in the 8-K, “a material IT systems incident” in the 10-K",
+  "zh": "UFP Technologies：8-K 称“不重大”，10-K 称“重大 IT 系统事件”"
+ },
+ "dek": {
+  "en": "A medical device component maker detected intruders in many of its IT systems; billing and shipping labels were affected and data was stolen or destroyed. The 8-K said it was not reasonably likely to be material. Three days later, the 10-K’s risk factors called it a material IT systems incident.",
+  "zh": "这家医疗器械零部件制造商发现入侵者进入了其多数 IT 系统；开票和发货标签功能受到影响，部分数据被窃取或毁坏。8-K 称事件不太可能重大。三天后，10-K 的风险因素却把它称为一起重大 IT 系统事件。"
+ },
+ "ex": {
+  "timeline": {
+   "title": {
+    "en": "The 8-K came a minute after the fourth-quarter results and called the incident not reasonably likely to be material; the 10-K’s risk factor calls it a “material” IT incident",
+    "zh": "8-K 比四季度业绩晚一分钟提交，称事件不太可能重大；10-K 的风险因素却称之为“重大”IT 事件"
+   },
+   "src": {
+    "en": "Source: SEC EDGAR, UFP Technologies 8-K (Item 1.05) and results 8-K of 24 Feb 2026, 10-K filings for 2023–2025 and 10-Q filings for Q1–Q3 2026. No 8-K/A was filed. The left panel zooms into Feb – mid-May 2026.",
+    "zh": "来源：SEC EDGAR，UFP Technologies 2026年2月24日 8-K（Item 1.05）和业绩 8-K、2023 至 2025 年 10-K、2026 年一至三季度 10-Q。没有提交 8-K/A。左侧面板放大显示 2026年2月至5月中旬。"
+   }
+  },
+  "matrix": {
+   "title": {
+    "en": "The 2025 Item 1C, filed three days after the 8-K, nearly doubled in length and describes the incident",
+    "zh": "8-K 后三天提交的 2025 年 Item 1C 篇幅几乎翻倍，并描述了事件"
+   },
+   "src": {
+    "en": "Source: Item 1C of the 10-K for 2023, 2024 and 2025 (filed on 27 Feb 2026). Rows are rule-coded by this project’s pipeline; the incident sentences were read by hand (see the text).",
+    "zh": "来源：2023、2024、2025 年（2026年2月27日 提交）10-K 的 Item 1C。各行由本项目的规则编码得出；涉及事件的句子为人工阅读原文（见正文）。"
+   }
+  },
+  "price": {
+   "title": {
+    "en": "The 8-K came with fourth-quarter results and left UFPT almost flat; the larger falls came on days with no filing",
+    "zh": "8-K 与四季度业绩同时发布，UFPT 几乎没动；更大的跌幅出现在没有申报的日子"
+   },
+   "src": {
+    "en": "Prices: Tiingo, daily adjusted close, rebased to 100 at the close on 24 Feb 2026 (the 8-K was filed after that close); SPY = S&amp;P 500 ETF, XLV = health-care ETF. Window: 30 trading days before to 120 after. Events: SEC EDGAR; each marker links to its source. Descriptive only; no abnormal returns.",
+    "zh": "股价：Tiingo 日调整收盘价，以 2026年2月24日收盘为 100（8-K 在当日收盘后提交）；SPY 为标普 500 ETF，XLV 为医疗保健 ETF。窗口：前 30 至后 120 个交易日。事件：SEC EDGAR；每个标记都链接到出处。仅作描述，不计算超额收益。"
+   }
+  }
+ },
+ "timeline": [
+  {
+   "d": "2025-03-03",
+   "lane": 1,
+   "src": "k250303",
+   "label": {
+    "en": "10-K FY2024",
+    "zh": "10-K 2024 财年"
+   },
+   "short": "10-K 2024",
+   "desc": {
+    "en": "Last annual report before the incident (Item 1C)",
+    "zh": "事发前最后一份年报（Item 1C）"
+   },
+   "mat": false
+  },
+  {
+   "d": "2026-02-24",
+   "lane": 0,
+   "src": "k8_1",
+   "label": "8-K",
+   "desc": {
+    "en": "Item 1.05 8-K: data stolen; not reasonably likely to be material",
+    "zh": "Item 1.05 8-K：数据遭窃；不太可能重大"
+   },
+   "mat": true
+  },
+  {
+   "d": "2026-02-27",
+   "lane": 1,
+   "src": "k260227",
+   "label": {
+    "en": "10-K FY2025",
+    "zh": "10-K 2025 财年"
+   },
+   "short": "10-K 2025",
+   "desc": {
+    "en": "10-K: risk factor calls it “a material IT systems incident”",
+    "zh": "10-K：风险因素称其为“重大 IT 系统事件”"
+   },
+   "mat": false
+  },
+  {
+   "d": "2026-05-08",
+   "lane": 1,
+   "src": "q260508",
+   "label": {
+    "en": "10-Q Q1 2026",
+    "zh": "10-Q 2026 年 Q1"
+   },
+   "short": "10-Q Q1",
+   "desc": {
+    "en": "10-Q: refers back to the incident; no cost figure",
+    "zh": "10-Q：回溯提及事件；无成本数字"
+   },
+   "mat": false
+  }
+ ],
+ "materiality": [
+  {
+   "from": "2026-02-24",
+   "to": "2026-11-06",
+   "text": {
+    "en": "Not material; not reasonably likely to be",
+    "zh": "不重大，也不太可能重大"
+   }
+  },
+  {
+   "from": "2026-11-06",
+   "to": "2026-12-08",
+   "text": {
+    "en": "Has not materially affected results",
+    "zh": "没有对业绩产生重大影响"
+   }
+  }
+ ],
+ "item1c": {
+  "years": [
+   {
+    "fy": "2023",
+    "filed": "2024-02-29",
+    "words": 515,
+    "src": "k240229"
+   },
+   {
+    "fy": "2024",
+    "filed": "2025-03-03",
+    "words": 512,
+    "src": "k250303"
+   },
+   {
+    "fy": "2025",
+    "filed": "2026-02-27",
+    "words": 979,
+    "src": "k260227"
+   }
+  ],
+  "rows": [
+   {
+    "k": "m_lead",
+    "v": [
+     "v_itvp",
+     "v_itvp",
+     "v_itvp"
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_rep",
+    "v": [
+     "v_unspec",
+     "v_unspec",
+     "v_unspec"
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_ciso",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_comm",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_q",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_nist",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_assess",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_pen",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_table",
+    "v": [
+     false,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_irp",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_vendor",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_train",
+    "v": [
+     false,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_ins",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_prior",
+    "v": [
+     false,
+     false,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_nomat",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   }
+  ],
+  "empty": {
+   "en": "No Item 1C in the data for this company.",
+   "zh": "数据中没有该公司的 Item 1C。"
+  }
+ },
+ "story": [
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "Background",
+    "zh": "背景"
+   },
+   "h": {
+    "en": "A small-cap maker of medical device components",
+    "zh": "小盘医疗器械零部件制造商"
+   },
+   "ps": [
+    {
+     "en": "UFP Technologies is in the Health Care sector. Its last annual report before the incident, the 10-K filed on 3 Mar 2025, gave Item 1C 512 words; the security lead it named was an IT vice-president or director. <a data-src=\"k250303\"></a>",
+     "zh": "UFP Technologies 属于医疗保健行业。事发前最后一份年报（2025年3月3日 提交的 10-K）的 Item 1C 共 512 词，指明的安全负责人为IT 副总裁或总监。<a data-src=\"k250303\"></a>"
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "What happened",
+    "zh": "经过"
+   },
+   "h": {
+    "en": "Many systems hit, operations kept going",
+    "zh": "多数系统受影响，运营仍在继续"
+   },
+   "ps": [
+    {
+     "en": "On or about 14 February 2026 UFP Technologies detected suspicious activity in its IT systems. It isolated affected systems and investigated with outside advisors. The incident affected many but not all systems, including billing and label making for customer deliveries, and some data appeared to have been stolen or destroyed. Contingency plans and backups kept operations going in all material respects. <a data-src='k8_1'></a>",
+     "zh": "2026 年 2 月 14 日前后，UFP Technologies 发现其 IT 系统存在可疑活动。公司隔离了受影响系统，并与外部顾问一起开展调查。事件影响了多数（但非全部）系统，包括开票和客户发货标签制作；部分数据似乎遭窃取或毁坏。凭借应急预案和数据备份，运营在所有重大方面得以继续。<a data-src='k8_1'></a>"
+    },
+    {
+     "en": "The company said the intruder had been removed, that files had been exfiltrated and that it was still checking whether personal information was among them. It expected insurance to reimburse a significant portion of direct costs. <a data-src='k8_1'></a>",
+     "zh": "公司称入侵者已被清除，确有文件被窃取，仍在核查其中是否包含个人信息。公司预计保险将覆盖相当大部分的直接成本。<a data-src='k8_1'></a>"
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "focus": "mat",
+   "k": {
+    "en": "Materiality wording",
+    "zh": "重大性措辞"
+   },
+   "h": {
+    "en": "Two words for the same incident",
+    "zh": "同一事件的两种说法"
+   },
+   "ps": [
+    {
+     "en": "The 8-K of 24 February said the incident had not had a material impact and was not reasonably likely to materially affect financial condition or results. The 10-K filed on 27 February repeated that statement but added a risk factor headed “We experienced a material information technology (‘IT’) systems incident in February 2026”. The first-quarter 10-Q refers back to the same heading.",
+     "zh": "2 月 24 日的 8-K 称事件没有产生重大影响，也不太可能对财务状况或经营成果产生重大影响。2 月 27 日提交的 10-K 重复了这一表述，却新增了一条风险因素，标题为“我们于 2026 年 2 月经历了一起重大信息技术（IT）系统事件”。第一季度 10-Q 也引用了同一标题。"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "k8_1",
+     "text": "As of the date hereof, the incident has not had a material impact on the Company’s financial systems, operations or financial condition.",
+     "gl": {
+      "en": "",
+      "zh": "截至本报告日，该事件未对公司的财务系统、运营或财务状况产生重大影响。"
+     },
+     "cite": {
+      "en": "8-K (Item 1.05) · 24 Feb 2026",
+      "zh": "8-K（Item 1.05）· 2026年2月24日"
+     }
+    },
+    {
+     "src": "k260227",
+     "text": "We experienced a material information technology (“IT”) systems incident in February 2026, which could result in a number of potentially unknown outcomes…",
+     "gl": {
+      "en": "The risk factor calls it material.",
+      "zh": "风险因素称其为“重大”。"
+     },
+     "cite": {
+      "en": "10-K FY2025",
+      "zh": "10-K 2025 财年"
+     }
+    }
+   ],
+   "after": []
+  },
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "Outcome",
+    "zh": "结果"
+   },
+   "h": {
+    "en": "Item 1C nearly doubles; no cost figure yet",
+    "zh": "Item 1C 篇幅几乎翻倍；尚无成本数字"
+   },
+   "ps": [
+    {
+     "en": "The 10-K for 2025 defines the “Cyber Incident” in Item 1C, which grew from 512 to 979 words, and repeats the insurance expectation. The 10-Q for the first quarter of 2026 refers back to it and warns there is no assurance of no future material impact; no cost figure was found in the 10-Q filings for 2026. <a data-src='k260227'></a> <a data-src='q260508'></a>",
+     "zh": "2025 财年 10-K 在 Item 1C 中定义了“网络事件”（Item 1C 从 512 词增至 979 词），并重申了保险覆盖的预期。2026 年第一季度 10-Q 引用了这一定义，并提示无法保证未来不会产生重大影响；在 2026 年的 10-Q 中没有找到成本数字。<a data-src='k260227'></a> <a data-src='q260508'></a>"
+    },
+    {
+     "en": "No filing gives a cost for the incident; the 8-K says a significant portion of the direct costs should be covered by insurance, so there is no cost chart. The 10-Q filings for the first two quarters repeat that the incident is not reasonably likely to be material; the third-quarter 10-Q says it has not materially affected results.",
+     "zh": "没有任何申报给出事件成本；8-K 称大部分直接成本预计由保险赔付，因此不做成本图。前两个季度的 10-Q 重申事件不太可能重大；三季度 10-Q 称事件没有对业绩产生重大影响。"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "k8_1",
+     "text": "The Company currently expects that a significant portion of its direct costs incurred relating to containing, investigating and remediating the cybersecurity incident will be reimbursed through insurance recoveries.",
+     "gl": {
+      "en": "",
+      "zh": "公司目前预计，与遏制、调查和修复该网络安全事件相关的直接成本中，相当大一部分将通过保险赔付得到补偿。"
+     },
+     "cite": {
+      "en": "8-K (Item 1.05) · 24 Feb 2026",
+      "zh": "8-K（Item 1.05）· 2026年2月24日"
+     }
+    },
+    {
+     "src": "q261106",
+     "text": "…our IT systems are operational in all material respects and the incident has not materially impacted our financial systems, results of operations, or financial condition.",
+     "gl": {
+      "en": "",
+      "zh": "……我们的 IT 系统在所有重大方面均正常运行，该事件没有对我们的财务系统、经营成果或财务状况产生重大影响。"
+     },
+     "cite": {
+      "en": "10-Q Q3 2026 · MD&amp;A",
+      "zh": "10-Q 2026 年 Q3 · MD&amp;A"
+     }
+    }
+   ]
+  },
+  {
+   "ex": "price",
+   "nodes": true,
+   "k": {
+    "en": "Share price",
+    "zh": "股价"
+   },
+   "h": {
+    "en": "Filed with the results",
+    "zh": "与业绩一起提交"
+   },
+   "ps": [
+    {
+     "en": "UFP Technologies detected the intrusion on Saturday 14 February 2026 and filed the 8-K after the close on 24 February, a minute after its fourth-quarter results, so the next day’s move mixes both. UFPT fell 0.2% on 25 February, with XLV flat; over the two days it lost 0.7% against −0.4% for XLV. <a data-src='k8_1'></a> <a data-src='e_q4'></a>",
+     "zh": "UFP Technologies 于 2026年2月14日（周六）发现入侵，2月24日 收盘后提交 8-K，比四季度业绩晚一分钟，所以次日的波动同时反映了两者。2月25日 UFPT 下跌 0.2%，XLV 持平；两天合计下跌 0.7%，XLV 下跌 0.4%。 <a data-src='k8_1'></a> <a data-src='e_q4'></a>"
+    },
+    {
+     "en": "The two largest falls around the filing came on days with no UFPT filing: −9.4% on 19 February, before the 8-K, and −10.2% on 26 February. Later results drove large rises (+10.3% on 5 May, +25.2% on 4 August). From the close on 24 February to 17 August 2026 UFPT gained 33.6%, against +13.0% for SPY and +6.7% for XLV. <a data-src='e_q1'></a> <a data-src='e_q2'></a>",
+     "zh": "申报前后两次最大的跌幅当天 UFPT 都没有申报：8-K 之前的 2月19日 −9.4%，以及 2月26日 −10.2%。之后的业绩带来大幅上涨（5月5日 +10.3%，8月4日 +25.2%）。从 2月24日收盘到 2026年8月17日，UFPT 上涨 33.6%，SPY 上涨 13.0%，XLV 上涨 6.7%。 <a data-src='e_q1'></a> <a data-src='e_q2'></a>"
+    },
+    {
+     "en": "All moves are computed from daily adjusted closes (Tiingo). No bylined Reuters, AP, WSJ, Bloomberg, CNBC or S&amp;P Global report of the filing was found; the reports found online come from security trade sites, so the chart has no press markers and no press figure to compare with.",
+     "zh": "所有涨跌幅均按 Tiingo 的日调整收盘价计算。没有找到路透社、美联社、华尔街日报、彭博社、CNBC 或标普全球对这份申报的署名报道；网上能找到的报道都来自安全行业网站，因此图中没有媒体标记，也没有可对照的媒体数字。"
+    },
+    {
+     "en": "Dated events in Exhibit C2 (numbers match the chart):",
+     "zh": "图表 C2 中的事件（编号与图中一致）："
+    }
+   ]
+  },
+  {
+   "ex": "matrix",
+   "k": {
+    "en": "Item 1C before and after",
+    "zh": "事发前后的 Item 1C"
+   },
+   "h": {
+    "en": "What the annual report said about governance",
+    "zh": "年报里的治理表述"
+   },
+   "ps": [
+    {
+     "en": "The 2024 Item 1C (512 words) put an IT vice-president or director in charge. The 2025 version, filed on 27 February 2026, three days after the 8-K, runs to 979 words and describes the incident. It says no cyber risk, the incident included, has materially affected the company, while a risk factor in the same report is headed “We experienced a material information technology (“IT”) systems incident”.",
+     "zh": "2024 年 Item 1C（512 词）由 IT 副总裁或总监负责。2026年2月27日、8-K 后三天提交的 2025 年版本扩展到 979 词，并描述了事件。它称包括这次事件在内的网络风险都没有对公司产生重大影响，而同一份年报中一条风险因素的标题却是“我们经历了一起重大信息技术（IT）系统事件”。"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "k260227",
+     "text": "The Company does not believe that any risks from cybersecurity threats such as the Cyber Incident have materially affected or are reasonably likely to affect our business strategy, results of operations, or financial condition.",
+     "gl": {
+      "en": "",
+      "zh": "公司认为，网络安全威胁（如本次网络事件）带来的任何风险都没有对我们的业务战略、经营成果或财务状况产生重大影响，也不太可能产生影响。"
+     },
+     "cite": {
+      "en": "10-K 2025 · Item 1C",
+      "zh": "10-K 2025 年 · Item 1C"
+     }
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "focus": "mat",
+   "k": {
+    "en": "Observations",
+    "zh": "观察"
+   },
+   "h": {
+    "en": "What the filings show, without a verdict",
+    "zh": "申报文件呈现了什么（不作评判）"
+   },
+   "list": [
+    {
+     "en": "<strong>Timing.</strong> Detected on Saturday 14 February 2026; the 8-K came ten days later, after the close on 24 February, a minute after the fourth-quarter results, and the 10-K followed three days later.",
+     "zh": "<strong>节奏。</strong>2026年2月14日（周六）发现；十天后、2月24日 收盘后提交 8-K，比四季度业绩晚一分钟，三天后提交 10-K。"
+    },
+    {
+     "en": "<strong>Wording.</strong> Every filing says the incident is not reasonably likely to be material, yet the 10-K risk factor, repeated in each 10-Q, calls it a “material” IT systems incident. The word appears to describe the event, not its financial effect.",
+     "zh": "<strong>措辞。</strong>每份申报都称事件不太可能重大，但 10-K 的风险因素（每份 10-Q 都重复引用）称之为“重大”IT 系统事件。这里的“重大”似乎是在描述事件本身，而不是财务影响。"
+    },
+    {
+     "en": "<strong>Flags.</strong> Data taken matches the 8-K (“stolen or destroyed”). Operations disrupted is off: billing and label printing were hit, but operations continued in all material respects. No dispute.",
+     "zh": "<strong>标记。</strong>数据被窃取与 8-K 一致（“被窃取或销毁”）。运营中断为否：开票和标签打印受影响，但运营在所有重大方面持续进行。没有争议。"
+    },
+    {
+     "en": "<strong>Share price.</strong> UFPT was almost flat the day after the combined release; its −9.4% and −10.2% days in February came with no filing, and results later drove it 34% higher.",
+     "zh": "<strong>股价。</strong>合并发布后次日 UFPT 几乎没动；2 月份 −9.4% 和 −10.2% 的两天都没有申报，之后业绩推动其上涨 34%。"
+    }
+   ]
+  }
+ ],
+ "rail": [
+  {
+   "h": {
+    "en": "Company",
+    "zh": "公司"
+   },
+   "rows": [
+    [
+     {
+      "en": "Ticker",
+      "zh": "代码"
+     },
+     "UFPT"
+    ],
+    [
+     {
+      "en": "Name",
+      "zh": "名称"
+     },
+     {
+      "en": "UFP Technologies",
+      "zh": "UFP Technologies"
+     }
+    ],
+    [
+     "CIK",
+     "0000914156"
+    ],
+    [
+     {
+      "en": "Sector",
+      "zh": "行业"
+     },
+     {
+      "en": "Health Care",
+      "zh": "医疗保健"
+     }
+    ],
+    [
+     {
+      "en": "S&amp;P 500",
+      "zh": "标普 500"
+     },
+     {
+      "en": "No",
+      "zh": "否"
+     }
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Incident",
+    "zh": "事件"
+   },
+   "rows": [
+    [
+     {
+      "en": "Detected",
+      "zh": "发现日期"
+     },
+     {
+      "en": "14 Feb 2026",
+      "zh": "2026年2月14日"
+     }
+    ],
+    [
+     {
+      "en": "First 8-K",
+      "zh": "首份 8-K"
+     },
+     {
+      "en": "24 Feb 2026",
+      "zh": "2026年2月24日"
+     }
+    ],
+    [
+     {
+      "en": "Days to 8-K",
+      "zh": "提交用时（天）"
+     },
+     "10"
+    ],
+    [
+     {
+      "en": "8-K/A filed",
+      "zh": "8-K/A 份数"
+     },
+     "0"
+    ],
+    [
+     {
+      "en": "Materiality (hand-coded)",
+      "zh": "重大性（人工编码）"
+     },
+     {
+      "en": "not material",
+      "zh": "不重大"
+     }
+    ],
+    [
+     {
+      "en": "Financial effect",
+      "zh": "财务影响"
+     },
+     {
+      "en": "not material",
+      "zh": "不重大"
+     }
+    ],
+    [
+     {
+      "en": "Automatic code",
+      "zh": "自动编码"
+     },
+     {
+      "en": "not material",
+      "zh": "不重大"
+     }
+    ],
+    [
+     {
+      "en": "Flags",
+      "zh": "标记"
+     },
+     {
+      "en": "data taken",
+      "zh": "数据被窃取"
+     }
+    ],
+    [
+     {
+      "en": "SEC letters on the incident",
+      "zh": "SEC 就事件来函"
+     },
+     {
+      "en": "None public on EDGAR (checked 9 Dec 2026)",
+      "zh": "EDGAR 上没有公开函件（2026年12月9日 查询）"
+     }
+    ],
+    [
+     {
+      "en": "Filed with",
+      "zh": "同时提交"
+     },
+     {
+      "en": "Q4 2025 results, one minute earlier",
+      "zh": "2025 年四季度业绩（早一分钟）"
+     }
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Key figures",
+    "zh": "关键数字"
+   },
+   "rows": [
+    [
+     {
+      "en": "Item 1C length, FY2024 → FY2025",
+      "zh": "Item 1C 篇幅（2024 → 2025 财年）"
+     },
+     [
+      {
+       "en": "512 → 979 words",
+       "zh": "512 → 979 词"
+      },
+      "k260227"
+     ]
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Item 1C before the incident",
+    "zh": "事发前的 Item 1C"
+   },
+   "rows": [
+    [
+     {
+      "en": "Security lead",
+      "zh": "安全负责人"
+     },
+     {
+      "en": "an IT vice-president or director",
+      "zh": "IT 副总裁或总监"
+     }
+    ],
+    [
+     {
+      "en": "Reports to",
+      "zh": "汇报对象"
+     },
+     {
+      "en": "not stated",
+      "zh": "未说明"
+     }
+    ],
+    [
+     {
+      "en": "Words",
+      "zh": "词数"
+     },
+     "512"
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "src": "k240229",
+   "label": {
+    "en": "10-K FY2023",
+    "zh": "10-K 2023 财年"
+   }
+  },
+  {
+   "src": "k250303",
+   "label": {
+    "en": "10-K FY2024",
+    "zh": "10-K 2024 财年"
+   }
+  },
+  {
+   "src": "k8_1",
+   "label": {
+    "en": "8-K · 24 Feb 2026",
+    "zh": "8-K · 2026年2月24日"
+   }
+  },
+  {
+   "src": "k260227",
+   "label": {
+    "en": "10-K FY2025",
+    "zh": "10-K 2025 财年"
+   }
+  },
+  {
+   "src": "q260508",
+   "label": {
+    "en": "10-Q Q1 2026",
+    "zh": "10-Q 2026 年 Q1"
+   }
+  },
+  {
+   "src": "e_q4",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q4 2025 results) · 24 Feb 2026",
+    "zh": "8-K 附件 99.1（2025 年四季度业绩）· 2026年2月24日"
+   }
+  },
+  {
+   "src": "e_q1",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q1 2026 results) · 4 May 2026",
+    "zh": "8-K 附件 99.1（2026 年一季度业绩）· 2026年5月4日"
+   }
+  },
+  {
+   "src": "e_q2",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q2 2026 results) · 3 Aug 2026",
+    "zh": "8-K 附件 99.1（2026 年二季度业绩）· 2026年8月3日"
+   }
+  }
+ ],
+ "price": {
+  "win": [
+   "2026-01-09",
+   "2026-08-17"
+  ],
+  "base": "2026-02-24",
+  "peers": [
+   "SPY",
+   "XLV"
+  ],
+  "nodes": [
+   {
+    "d": "2026-02-24",
+    "kind": "sec",
+    "src": "k8_1",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Item 1.05 8-K with Q4 results (after the close)",
+     "zh": "Item 1.05 8-K 与四季度业绩同时提交（收盘后）"
+    },
+    "note": {
+     "en": "Filed after the close, one minute after the fourth-quarter results, ten days after detection: data stolen or destroyed; operations continued; costs largely insured. UFPT −0.2% on 25 February (XLV 0.0%) and −10.2% on 26 February, with no UFPT filing that day.",
+     "zh": "收盘后提交，比四季度业绩晚一分钟，距发现十天：数据被窃取或销毁；运营持续；成本大部分有保险。2月25日 UFPT 下跌 0.2%（XLV 持平），2月26日 下跌 10.2%，当天 UFPT 没有申报。"
+    },
+    "src2": "e_q4",
+    "by2": "SEC 8-K Ex. 99.1"
+   },
+   {
+    "d": "2026-05-04",
+    "kind": "earn",
+    "src": "e_q1",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q1 2026 results (after the close)",
+     "zh": "2026 年一季度业绩（收盘后）"
+    },
+    "note": {
+     "en": "Released after the close; the 10-Q repeats that the incident is not reasonably likely to be material. UFPT +10.3% on 5 May (XLV +0.4%).",
+     "zh": "收盘后发布；10-Q 重申事件不太可能产生重大影响。5月5日 UFPT 上涨 10.3%（XLV +0.4%）。"
+    }
+   },
+   {
+    "d": "2026-08-03",
+    "kind": "earn",
+    "src": "e_q2",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q2 2026 results (after the close)",
+     "zh": "2026 年二季度业绩（收盘后）"
+    },
+    "note": {
+     "en": "Released after the close: sales up 15%. UFPT +25.2% on 4 August (XLV −0.1%).",
+     "zh": "收盘后发布：销售额增长 15%。8月4日 UFPT 上涨 25.2%（XLV −0.1%）。"
+    }
+   }
+  ]
+ },
+ "notes": {
+  "en": "Facts come from the linked filings and dated news reports. Share prices are descriptive context only: no abnormal returns or statistical tests. Filing times are EDGAR acceptance times.",
+  "zh": "事实来自所链接的申报文件和有日期的新闻报道。股价仅作描述性背景，不计算超额收益，不做统计检验。申报时间按 EDGAR 受理时间。"
+ },
+ "zoom": [
+  "2026-02-02",
+  "2026-05-15"
+ ]
+}

@@ -1,0 +1,179 @@
+{
+ "source": "Tiingo adjClose (cache)",
+ "peers": [
+  "SPY",
+  "XLV"
+ ],
+ "rows": [
+  {
+   "label": "Q2 results before the open (29 Jul)",
+   "from": "2026-07-28",
+   "to": "2026-07-29",
+   "BSX": -0.04,
+   "SPY": -1.54,
+   "BSX-SPY": 1.5,
+   "XLV": -0.61,
+   "BSX-XLV": 0.57
+  },
+  {
+   "label": "Incident identified (Tue 25 Aug)",
+   "from": "2026-08-24",
+   "to": "2026-08-25",
+   "BSX": 1.73,
+   "SPY": 0.32,
+   "BSX-SPY": 1.41,
+   "XLV": 0.34,
+   "BSX-XLV": 1.39
+  },
+  {
+   "label": "8.01 8-K before the open (26 Aug)",
+   "from": "2026-08-25",
+   "to": "2026-08-26",
+   "BSX": -3.39,
+   "SPY": 0.02,
+   "BSX-SPY": -3.41,
+   "XLV": -1.0,
+   "BSX-XLV": -2.39
+  },
+  {
+   "label": "27 Aug",
+   "from": "2026-08-26",
+   "to": "2026-08-27",
+   "BSX": -3.11,
+   "SPY": 0.66,
+   "BSX-SPY": -3.77,
+   "XLV": -1.13,
+   "BSX-XLV": -1.98
+  },
+  {
+   "label": "1.05 8-K before the open (Tue 8 Sep)",
+   "from": "2026-09-04",
+   "to": "2026-09-08",
+   "BSX": -5.9,
+   "SPY": -0.55,
+   "BSX-SPY": -5.35,
+   "XLV": -2.52,
+   "BSX-XLV": -3.38
+  },
+  {
+   "label": "9 Sep",
+   "from": "2026-09-08",
+   "to": "2026-09-09",
+   "BSX": -0.04,
+   "SPY": -0.46,
+   "BSX-SPY": 0.42,
+   "XLV": -0.33,
+   "BSX-XLV": 0.29
+  },
+  {
+   "label": "Q3 results before the open (28 Oct)",
+   "from": "2026-10-27",
+   "to": "2026-10-28",
+   "BSX": -5.84,
+   "SPY": 0.34,
+   "BSX-SPY": -6.18,
+   "XLV": 0.3,
+   "BSX-XLV": -6.14
+  },
+  {
+   "label": "Outage weeks: close 24 Aug -> close 4 Sep",
+   "from": "2026-08-24",
+   "to": "2026-09-04",
+   "BSX": -2.47,
+   "SPY": 0.88,
+   "BSX-SPY": -3.35,
+   "XLV": -1.86,
+   "BSX-XLV": -0.61
+  },
+  {
+   "label": "8.01 to eve of 1.05: close 25 Aug -> close 4 Sep",
+   "from": "2026-08-25",
+   "to": "2026-09-04",
+   "BSX": -4.13,
+   "SPY": 0.56,
+   "BSX-SPY": -4.69,
+   "XLV": -2.19,
+   "BSX-XLV": -1.94
+  },
+  {
+   "label": "Whole window: close 8 Sep -> close 8 Dec",
+   "from": "2026-09-08",
+   "to": "2026-12-08",
+   "BSX": -2.02,
+   "SPY": -5.2,
+   "BSX-SPY": 3.18,
+   "XLV": 11.17,
+   "BSX-XLV": -13.19
+  },
+  {
+   "label": "From the 8.01: close 25 Aug -> close 8 Dec",
+   "from": "2026-08-25",
+   "to": "2026-12-08",
+   "BSX": -11.61,
+   "SPY": -5.19,
+   "BSX-SPY": -6.42,
+   "XLV": 6.0,
+   "BSX-XLV": -17.61
+  },
+  {
+   "label": "Top daily move (2026-08-20)",
+   "from": "2026-08-19",
+   "to": "2026-08-20",
+   "BSX": -5.08,
+   "SPY": -0.84,
+   "BSX-SPY": -4.24,
+   "XLV": -1.87,
+   "BSX-XLV": -3.21
+  },
+  {
+   "label": "Top daily move (2026-09-08)",
+   "from": "2026-09-04",
+   "to": "2026-09-08",
+   "BSX": -5.9,
+   "SPY": -0.55,
+   "BSX-SPY": -5.35,
+   "XLV": -2.52,
+   "BSX-XLV": -3.38
+  },
+  {
+   "label": "Top daily move (2026-09-14)",
+   "from": "2026-09-11",
+   "to": "2026-09-14",
+   "BSX": 4.82,
+   "SPY": -0.45,
+   "BSX-SPY": 5.27,
+   "XLV": 1.45,
+   "BSX-XLV": 3.37
+  },
+  {
+   "label": "Top daily move (2026-10-28)",
+   "from": "2026-10-27",
+   "to": "2026-10-28",
+   "BSX": -5.84,
+   "SPY": 0.34,
+   "BSX-SPY": -6.18,
+   "XLV": 0.3,
+   "BSX-XLV": -6.14
+  },
+  {
+   "label": "Top daily move (2026-11-02)",
+   "from": "2026-10-30",
+   "to": "2026-11-02",
+   "BSX": 5.57,
+   "SPY": -0.48,
+   "BSX-SPY": 6.05,
+   "XLV": -0.15,
+   "BSX-XLV": 5.72
+  },
+  {
+   "label": "Top daily move (2026-11-04)",
+   "from": "2026-11-03",
+   "to": "2026-11-04",
+   "BSX": 5.33,
+   "SPY": 1.65,
+   "BSX-SPY": 3.68,
+   "XLV": 3.06,
+   "BSX-XLV": 2.27
+  }
+ ]
+}

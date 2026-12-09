@@ -1,1 +1,931 @@
-{"id":"NUTX","ticker":"NUTX","deep":false,"company":"Nutex Health Inc.","cik":"0001479681","short":{"en":"Nutex Health","zh":"Nutex Health"},"sector":"Health Care","sp500":false,"day0":"2026-08-31","day0_is_filing":true,"filed":"2026-08-31","src":{"k8_1":"https://www.sec.gov/Archives/edgar/data/1479681/000162828026059602/nutx-20260831.htm","x8_1":"https://www.sec.gov/Archives/edgar/data/1479681/000162828026058606/nutx-20260824.htm","k260305":"https://www.sec.gov/Archives/edgar/data/1479681/000162828026015168/nutx-20251231.htm","q261105":"https://www.sec.gov/Archives/edgar/data/1479681/000162828026070993/nutx-20260930.htm","k240329":"https://www.sec.gov/Archives/edgar/data/1479681/000155837024004287/nutx-20231231x10k.htm","k250331":"https://www.sec.gov/Archives/edgar/data/1479681/000147968125000006/nutx-20241231x10k.htm"},"eyebrow":{"en":"Case · Item 1.05 incident · Health Care","zh":"案例 · Item 1.05 事件 · 医疗保健"},"h1":{"en":"Nutex Health: a class action three days after the first notice","zh":"Nutex Health：首次公告三天后即遭集体诉讼"},"dek":{"en":"Nutex first disclosed the intrusion under Item 8.01, then filed under Item 1.05 a week later. By then the intruder had threatened to post patient and employee data, and a class action had already been filed in Houston.","zh":"Nutex 先按 Item 8.01 披露入侵，一周后再按 Item 1.05 申报。此时入侵者已威胁公开患者和员工数据，休斯顿已有一起集体诉讼。"},"ex":{"timeline":{"title":{"en":"1 Item 1.05 filing and the reports that followed","zh":"1 份 Item 1.05 申报及其后的定期报告"}},"matrix":{"title":{"en":"Item 1C across 3 annual reports","zh":"3 份年报中的 Item 1C"}}},"timeline":[{"d":"2026-03-05","lane":1,"src":"k260305","label":{"en":"10-K FY2025","zh":"10-K 2025 财年"},"short":"10-K 2025","desc":{"en":"Last annual report before the incident (Item 1C)","zh":"事发前最后一份年报（Item 1C）"},"mat":false},{"d":"2026-08-24","lane":0,"src":"x8_1","label":"8-K","desc":{"en":"Item 8.01 8-K: unauthorised activity on the network","zh":"Item 8.01 8-K：网络中的未经授权活动"}},{"d":"2026-08-31","lane":0,"src":"k8_1","label":"8-K","desc":{"en":"Item 1.05 8-K: data exfiltrated; publication threatened; class action filed","zh":"Item 1.05 8-K：数据被窃；威胁公开；已遭集体诉讼"},"mat":true},{"d":"2026-11-05","lane":1,"src":"q261105","label":{"en":"10-Q Q3 2026","zh":"10-Q 2026 年 Q3"},"short":"10-Q Q3","desc":{"en":"10-Q: purported class actions related to the incident","zh":"10-Q：与事件相关的拟议集体诉讼"},"mat":false}],"materiality":[{"from":"2026-08-31","to":"2026-11-05","text":{"en":"No material operational impact found; impact cannot be estimated","zh":"未发现重大运营影响；影响无法估计"}}],"item1c":{"years":[{"fy":"2023","filed":"2024-03-29","words":663,"src":"k240329"},{"fy":"2024","filed":"2025-03-31","words":706,"src":"k250331"},{"fy":"2025","filed":"2026-03-05","words":703,"src":"k260305"}],"rows":[{"k":"m_lead","v":["v_unspec","v_itvp","v_itvp"],"how":"rule"},{"k":"m_rep","v":["v_unspec","v_unspec","v_unspec"],"how":"rule"},{"k":"m_ciso","v":[false,false,false],"how":"rule"},{"k":"m_comm","v":[true,true,true],"how":"rule"},{"k":"m_q","v":[false,false,false],"how":"rule"},{"k":"m_nist","v":[false,false,false],"how":"rule"},{"k":"m_assess","v":[true,true,true],"how":"rule"},{"k":"m_pen","v":[true,true,true],"how":"rule"},{"k":"m_table","v":[false,false,false],"how":"rule"},{"k":"m_irp","v":[true,true,true],"how":"rule"},{"k":"m_vendor","v":[true,true,true],"how":"rule"},{"k":"m_train","v":[false,false,false],"how":"rule"},{"k":"m_ins","v":[false,false,false],"how":"rule"},{"k":"m_prior","v":[false,false,false],"how":"rule"},{"k":"m_nomat","v":[true,true,true],"how":"rule"}],"empty":{"en":"No Item 1C in the data for this company.","zh":"数据中没有该公司的 Item 1C。"}},"story":[{"ex":"timeline","k":{"en":"Background","zh":"背景"},"h":{"en":"A health-care company holding patient and provider data","zh":"掌握患者和签约医生数据的医疗保健公司"},"ps":[{"en":"Nutex Health is in the Health Care sector. Its last annual report before the incident, the 10-K filed on 5 Mar 2026, gave Item 1C 703 words; the security lead it named was an IT vice-president or director. <a data-src=\"k260305\"></a>","zh":"Nutex Health 属于医疗保健行业。事发前最后一份年报（2026年3月5日 提交的 10-K）的 Item 1C 共 703 词，指明的安全负责人为IT 副总裁或总监。<a data-src=\"k260305\"></a>"}]},{"ex":"timeline","k":{"en":"What happened","zh":"经过"},"h":{"en":"Data taken and a threat to publish it","zh":"数据被窃，并被威胁公开"},"ps":[{"en":"Nutex recently learned of unauthorised activity involving data on its network, its Item 8.01 8-K of 24 August 2026 said. It engaged an outside response team, contained the activity and notified law enforcement. <a data-src='x8_1'></a>","zh":"2026 年 8 月 24 日的 Item 8.01 8-K 称，Nutex 近期发现其网络中的数据存在未经授权的活动。公司聘请外部响应团队、采取遏制措施并通知了执法部门。<a data-src='x8_1'></a>"},{"en":"The Item 1.05 8-K of 31 August said patient, employee, provider, business and financial information had been accessed and exfiltrated, and that the third party had threatened to post it. <a data-src='k8_1'></a>","zh":"8 月 31 日的 Item 1.05 8-K 称，患者、员工、签约医生、业务和财务信息已被访问和窃取，第三方威胁将其公开。<a data-src='k8_1'></a>"}]},{"ex":"timeline","focus":"mat","k":{"en":"Materiality wording","zh":"重大性措辞"},"h":{"en":"No material operational impact found; the rest cannot be estimated","zh":"未发现重大运营影响；其余影响无法估计"},"ps":[{"en":"The Item 1.05 filing said no material impact on operations or financial reporting systems had been found, and that the company could not yet estimate the incident’s effect on strategy, operations, financial condition or results. The pipeline coded it “not material”; the financial question is actually open.","zh":"Item 1.05 申报称尚未发现对运营或财务报告系统的重大影响，公司尚无法估计事件对战略、运营、财务状况或经营成果的影响。流水线编码为“不重大”，但财务问题实际上没有结论。"}],"quotes":[{"src":"k8_1","text":"At this stage, the Company is unable to predict the outcome of the litigation or estimate the potential impact of the incident on the Company’s business strategy, operations, financial condition, results of operations or the trading price of the Company’s common stock.","gl":{"en":"The impact could not yet be estimated.","zh":"影响尚无法估计。"},"cite":{"en":"8-K · 31 Aug 2026","zh":"8-K · 2026年8月31日"}}],"after":[]},{"ex":"timeline","k":{"en":"Outcome","zh":"结果"},"h":{"en":"Class actions in federal court in Texas","zh":"德州联邦法院的集体诉讼"},"ps":[{"en":"A putative class action, Haley v. Nutex Health, was filed on 27 August 2026 in the Southern District of Texas, claiming negligence and seeking damages and credit monitoring. The 10-Q for the third quarter of 2026 describes purported class actions related to the incident and refers to an update issued in September 2026. <a data-src='k8_1'></a> <a data-src='q261105'></a>","zh":"2026 年 8 月 27 日，一起拟议集体诉讼 Haley v. Nutex Health 在德州南区联邦法院提起，指控公司存在过失，要求赔偿和信用监控。2026 年第三季度 10-Q 描述了与事件相关的多起拟议集体诉讼，并提到 2026 年 9 月发布的一次更新。<a data-src='k8_1'></a> <a data-src='q261105'></a>"}]},{"ex":"matrix","k":{"en":"Item 1C before and after","zh":"事发前后的 Item 1C"},"h":{"en":"What the annual report said about governance","zh":"年报里的治理表述"},"ps":[{"en":"No annual report filed after the incident is in the data yet, so the matrix shows only the years before it.","zh":"数据中还没有事发后提交的年报，因此矩阵只显示事发前的年份。"}]}],"rail":[{"h":{"en":"Company","zh":"公司"},"rows":[[{"en":"Ticker","zh":"代码"},"NUTX"],[{"en":"Name","zh":"名称"},{"en":"Nutex Health","zh":"Nutex Health"}],["CIK","0001479681"],[{"en":"Sector","zh":"行业"},{"en":"Health Care","zh":"医疗保健"}],[{"en":"S&amp;P 500","zh":"标普 500"},{"en":"No","zh":"否"}]]},{"h":{"en":"Incident","zh":"事件"},"rows":[[{"en":"First 8-K","zh":"首份 8-K"},{"en":"31 Aug 2026","zh":"2026年8月31日"}],[{"en":"8-K/A filed","zh":"8-K/A 份数"},"0"],[{"en":"Materiality (hand-coded)","zh":"重大性（人工编码）"},{"en":"not yet determined","zh":"尚未确定"}],[{"en":"Financial effect","zh":"财务影响"},{"en":"not yet determined","zh":"尚未确定"}],[{"en":"Automatic code","zh":"自动编码"},{"en":"not material","zh":"不重大"}],[{"en":"Flags","zh":"标记"},{"en":"data taken","zh":"数据被窃取"}]]},{"h":{"en":"Key figures","zh":"关键数字"},"rows":[[{"en":"Class action filed","zh":"集体诉讼提起"},[{"en":"27 Aug 2026","zh":"2026年8月27日"},"k8_1"]]]},{"h":{"en":"Item 1C before the incident","zh":"事发前的 Item 1C"},"rows":[[{"en":"Security lead","zh":"安全负责人"},{"en":"an IT vice-president or director","zh":"IT 副总裁或总监"}],[{"en":"Reports to","zh":"汇报对象"},{"en":"not stated","zh":"未说明"}],[{"en":"Words","zh":"词数"},"703"]]}],"sources":[{"src":"k240329","label":{"en":"10-K FY2023","zh":"10-K 2023 财年"}},{"src":"k250331","label":{"en":"10-K FY2024","zh":"10-K 2024 财年"}},{"src":"k260305","label":{"en":"10-K FY2025","zh":"10-K 2025 财年"}},{"src":"x8_1","label":{"en":"8-K (Item 8.01) · 24 Aug 2026","zh":"8-K（Item 8.01）· 2026年8月24日"}},{"src":"k8_1","label":{"en":"8-K · 31 Aug 2026","zh":"8-K · 2026年8月31日"}},{"src":"q261105","label":{"en":"10-Q Q3 2026","zh":"10-Q 2026 年 Q3"}}]}
+{
+ "id": "NUTX",
+ "ticker": "NUTX",
+ "deep": true,
+ "company": "Nutex Health Inc.",
+ "cik": "0001479681",
+ "short": {
+  "en": "Nutex Health",
+  "zh": "Nutex Health"
+ },
+ "sector": "Health Care",
+ "sp500": false,
+ "day0": "2026-08-31",
+ "day0_is_filing": true,
+ "filed": "2026-08-31",
+ "src": {
+  "k8_1": "https://www.sec.gov/Archives/edgar/data/1479681/000162828026059602/nutx-20260831.htm",
+  "x8_1": "https://www.sec.gov/Archives/edgar/data/1479681/000162828026058606/nutx-20260824.htm",
+  "k260305": "https://www.sec.gov/Archives/edgar/data/1479681/000162828026015168/nutx-20251231.htm",
+  "q261105": "https://www.sec.gov/Archives/edgar/data/1479681/000162828026070993/nutx-20260930.htm",
+  "k240329": "https://www.sec.gov/Archives/edgar/data/1479681/000155837024004287/nutx-20231231x10k.htm",
+  "k250331": "https://www.sec.gov/Archives/edgar/data/1479681/000147968125000006/nutx-20241231x10k.htm",
+  "e_q2": "https://www.sec.gov/Archives/edgar/data/1479681/000162828026054274/nutx-20260630xexx99.htm",
+  "e_q3": "https://www.sec.gov/Archives/edgar/data/1479681/000162828026071003/nutx-20260930xexx99.htm",
+  "x_nsa": "https://www.sec.gov/Archives/edgar/data/1479681/000162828026056696/nutx-20260811.htm",
+  "x_upd": "https://www.sec.gov/Archives/edgar/data/1479681/000162828026061432/materiality_assessmentxupd.htm"
+ },
+ "eyebrow": {
+  "en": "Case · Item 1.05 incident · Health Care",
+  "zh": "案例 · Item 1.05 事件 · 医疗保健"
+ },
+ "h1": {
+  "en": "Nutex Health: a class action three days after the first notice",
+  "zh": "Nutex Health：首次公告三天后即遭集体诉讼"
+ },
+ "dek": {
+  "en": "Nutex first disclosed the intrusion under Item 8.01, then filed under Item 1.05 a week later. By then the intruder had threatened to post patient and employee data, and a class action had already been filed in Houston.",
+  "zh": "Nutex 先按 Item 8.01 披露入侵，一周后再按 Item 1.05 申报。此时入侵者已威胁公开患者和员工数据，休斯顿已有一起集体诉讼。"
+ },
+ "ex": {
+  "timeline": {
+   "title": {
+    "en": "An Item 8.01 filing said a material impact was not reasonably likely; a week later the Item 1.05 8-K said the impact could not yet be estimated",
+    "zh": "Item 8.01 申报称不太可能产生重大影响；一周后的 Item 1.05 8-K 称影响尚无法估计"
+   },
+   "src": {
+    "en": "Source: SEC EDGAR, Nutex 8-K (Item 8.01) of 24 Aug 2026, 8-K (Item 1.05) of 31 Aug 2026, 8-K (Item 8.01) with the update of 10 Sep 2026, 10-Q for Q3 2026 and 10-K filings for 2023–2025. No 8-K/A was filed. The left panel zooms into Aug – Sep 2026. The case window is incomplete (data to 8 Dec 2026).",
+    "zh": "来源：SEC EDGAR，Nutex 2026年8月24日 8-K（Item 8.01）、2026年8月31日 8-K（Item 1.05）、附 2026年9月10日 更新的 8-K（Item 8.01）、2026 年三季度 10-Q、2023 至 2025 年 10-K。没有提交 8-K/A。左侧面板放大显示 2026年8月至9月。案例窗口未满（数据截至 2026年12月8日）。"
+   }
+  },
+  "matrix": {
+   "title": {
+    "en": "Every Item 1C so far predates the incident: a director of IT and the chief operating officer run the programme, overseen by the Audit Committee",
+    "zh": "目前所有 Item 1C 都早于事件：由 IT 总监和首席运营官负责安全项目，审计委员会监督"
+   },
+   "src": {
+    "en": "Source: Item 1C of the 10-K for 2023, 2024 and 2025 (the last filed on 5 Mar 2026). Rows are rule-coded by this project’s pipeline. The first annual report after the incident is due in early 2027.",
+    "zh": "来源：2023、2024、2025 年 10-K 的 Item 1C（最后一份于 2026年3月5日 提交）。各行由本项目的规则编码得出。事件后的第一份年报预计在 2027 年初提交。"
+   }
+  },
+  "price": {
+   "title": {
+    "en": "NUTX barely moved on either cyber filing (+0.3% and −0.8% the next day); its large moves in the window came with a court ruling and results",
+    "zh": "两份网络事件申报后的次日 NUTX 几乎没有波动（+0.3% 和 −0.8%）；窗口内的大幅波动来自法院裁决和业绩"
+   },
+   "src": {
+    "en": "Prices: Tiingo, daily adjusted close, rebased to 100 at the close on 31 Aug 2026 (the 8-K was filed after that close); SPY = S&amp;P 500 ETF, XLV = health-care ETF. Window: 30 trading days before to 120 after, but incomplete: data end on 8 Dec 2026, about 69 trading days after. Events: SEC EDGAR; each marker links to its source. Descriptive only; no abnormal returns.",
+    "zh": "股价：Tiingo 日调整收盘价，以 2026年8月31日收盘为 100（8-K 在当日收盘后提交）；SPY 为标普 500 ETF，XLV 为医疗保健 ETF。窗口：前 30 至后 120 个交易日，但未满：数据截至 2026年12月8日，约为之后 69 个交易日。事件：SEC EDGAR；每个标记都链接到出处。仅作描述，不计算超额收益。"
+   }
+  }
+ },
+ "timeline": [
+  {
+   "d": "2026-03-05",
+   "lane": 1,
+   "src": "k260305",
+   "label": {
+    "en": "10-K FY2025",
+    "zh": "10-K 2025 财年"
+   },
+   "short": "10-K 2025",
+   "desc": {
+    "en": "Last annual report before the incident (Item 1C)",
+    "zh": "事发前最后一份年报（Item 1C）"
+   },
+   "mat": false
+  },
+  {
+   "d": "2026-08-24",
+   "lane": 0,
+   "src": "x8_1",
+   "label": "8-K",
+   "desc": {
+    "en": "Item 8.01 8-K: unauthorised activity on the network",
+    "zh": "Item 8.01 8-K：网络中的未经授权活动"
+   }
+  },
+  {
+   "d": "2026-08-31",
+   "lane": 0,
+   "src": "k8_1",
+   "label": "8-K",
+   "desc": {
+    "en": "Item 1.05 8-K: data exfiltrated; publication threatened; class action filed",
+    "zh": "Item 1.05 8-K：数据被窃；威胁公开；已遭集体诉讼"
+   },
+   "mat": true
+  },
+  {
+   "d": "2026-09-10",
+   "lane": 0,
+   "src": "x_upd",
+   "label": {
+    "en": "8-K (Item 8.01) update",
+    "zh": "8-K（Item 8.01）更新"
+   },
+   "short": "8.01",
+   "desc": {
+    "en": "Press release: the intruder has published the data; materiality assessment unchanged",
+    "zh": "新闻稿：入侵者已公开数据；重大性评估不变"
+   },
+   "mat": false
+  },
+  {
+   "d": "2026-11-05",
+   "lane": 1,
+   "src": "q261105",
+   "label": {
+    "en": "10-Q Q3 2026",
+    "zh": "10-Q 2026 年 Q3"
+   },
+   "short": "10-Q Q3",
+   "desc": {
+    "en": "10-Q: purported class actions related to the incident",
+    "zh": "10-Q：与事件相关的拟议集体诉讼"
+   },
+   "mat": false
+  }
+ ],
+ "materiality": [
+  {
+   "from": "2026-08-24",
+   "to": "2026-08-31",
+   "text": {
+    "en": "Not reasonably likely material (Item 8.01)",
+    "zh": "不太可能重大（Item 8.01）"
+   }
+  },
+  {
+   "from": "2026-08-31",
+   "to": "2026-12-08",
+   "text": {
+    "en": "No material operational impact found; impact cannot be estimated",
+    "zh": "未发现重大运营影响；影响无法估计"
+   }
+  }
+ ],
+ "item1c": {
+  "years": [
+   {
+    "fy": "2023",
+    "filed": "2024-03-29",
+    "words": 663,
+    "src": "k240329"
+   },
+   {
+    "fy": "2024",
+    "filed": "2025-03-31",
+    "words": 706,
+    "src": "k250331"
+   },
+   {
+    "fy": "2025",
+    "filed": "2026-03-05",
+    "words": 703,
+    "src": "k260305"
+   }
+  ],
+  "rows": [
+   {
+    "k": "m_lead",
+    "v": [
+     "v_unspec",
+     "v_itvp",
+     "v_itvp"
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_rep",
+    "v": [
+     "v_unspec",
+     "v_unspec",
+     "v_unspec"
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_ciso",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_comm",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_q",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_nist",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_assess",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_pen",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_table",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_irp",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_vendor",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_train",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_ins",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_prior",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_nomat",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   }
+  ],
+  "empty": {
+   "en": "No Item 1C in the data for this company.",
+   "zh": "数据中没有该公司的 Item 1C。"
+  }
+ },
+ "story": [
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "Background",
+    "zh": "背景"
+   },
+   "h": {
+    "en": "A health-care company holding patient and provider data",
+    "zh": "掌握患者和签约医生数据的医疗保健公司"
+   },
+   "ps": [
+    {
+     "en": "Nutex Health is in the Health Care sector. Its last annual report before the incident, the 10-K filed on 5 Mar 2026, gave Item 1C 703 words; the security lead it named was an IT vice-president or director. <a data-src=\"k260305\"></a>",
+     "zh": "Nutex Health 属于医疗保健行业。事发前最后一份年报（2026年3月5日 提交的 10-K）的 Item 1C 共 703 词，指明的安全负责人为IT 副总裁或总监。<a data-src=\"k260305\"></a>"
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "What happened",
+    "zh": "经过"
+   },
+   "h": {
+    "en": "Data taken and a threat to publish it",
+    "zh": "数据被窃，并被威胁公开"
+   },
+   "ps": [
+    {
+     "en": "Nutex recently learned of unauthorised activity involving data on its network, its Item 8.01 8-K of 24 August 2026 said. It engaged an outside response team, contained the activity and notified law enforcement. <a data-src='x8_1'></a>",
+     "zh": "2026 年 8 月 24 日的 Item 8.01 8-K 称，Nutex 近期发现其网络中的数据存在未经授权的活动。公司聘请外部响应团队、采取遏制措施并通知了执法部门。<a data-src='x8_1'></a>"
+    },
+    {
+     "en": "The Item 1.05 8-K of 31 August said patient, employee, provider, business and financial information had been accessed and exfiltrated, and that the third party had threatened to post it. <a data-src='k8_1'></a>",
+     "zh": "8 月 31 日的 Item 1.05 8-K 称，患者、员工、签约医生、业务和财务信息已被访问和窃取，第三方威胁将其公开。<a data-src='k8_1'></a>"
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "focus": "mat",
+   "k": {
+    "en": "Materiality wording",
+    "zh": "重大性措辞"
+   },
+   "h": {
+    "en": "No material operational impact found; the rest cannot be estimated",
+    "zh": "未发现重大运营影响；其余影响无法估计"
+   },
+   "ps": [
+    {
+     "en": "The Item 1.05 filing said no material impact on operations or financial reporting systems had been found, and that the company could not yet estimate the incident’s effect on strategy, operations, financial condition or results. The pipeline coded it “not material”; the financial question is actually open.",
+     "zh": "Item 1.05 申报称尚未发现对运营或财务报告系统的重大影响，公司尚无法估计事件对战略、运营、财务状况或经营成果的影响。流水线编码为“不重大”，但财务问题实际上没有结论。"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "k8_1",
+     "text": "At this stage, the Company is unable to predict the outcome of the litigation or estimate the potential impact of the incident on the Company’s business strategy, operations, financial condition, results of operations or the trading price of the Company’s common stock.",
+     "gl": {
+      "en": "The impact could not yet be estimated.",
+      "zh": "影响尚无法估计。"
+     },
+     "cite": {
+      "en": "8-K · 31 Aug 2026",
+      "zh": "8-K · 2026年8月31日"
+     }
+    },
+    {
+     "src": "x8_1",
+     "text": "As of the date of this Current Report on Form 8-K, the Company does not believe that the unauthorized access has had, or is reasonably likely to have, a material impact on the Company’s business strategy, operations, financial condition or results of operations.",
+     "gl": {
+      "en": "",
+      "zh": "截至本报告日，公司认为该未授权访问没有也不太可能对公司业务战略、运营、财务状况或经营成果产生重大影响。"
+     },
+     "cite": {
+      "en": "8-K (Item 8.01) · 24 Aug 2026",
+      "zh": "8-K（Item 8.01）· 2026年8月24日"
+     }
+    }
+   ],
+   "after": []
+  },
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "Outcome",
+    "zh": "结果"
+   },
+   "h": {
+    "en": "Class actions in federal court in Texas",
+    "zh": "德州联邦法院的集体诉讼"
+   },
+   "ps": [
+    {
+     "en": "A putative class action, Haley v. Nutex Health, was filed on 27 August 2026 in the Southern District of Texas, claiming negligence and seeking damages and credit monitoring. The 10-Q for the third quarter of 2026 describes purported class actions related to the incident and refers to an update issued in September 2026. <a data-src='k8_1'></a> <a data-src='q261105'></a>",
+     "zh": "2026 年 8 月 27 日，一起拟议集体诉讼 Haley v. Nutex Health 在德州南区联邦法院提起，指控公司存在过失，要求赔偿和信用监控。2026 年第三季度 10-Q 描述了与事件相关的多起拟议集体诉讼，并提到 2026 年 9 月发布的一次更新。<a data-src='k8_1'></a> <a data-src='q261105'></a>"
+    },
+    {
+     "en": "No filing gives a cost for the incident: the 10-Q for the third quarter says costs of investigation, remediation, notification and litigation may follow but gives no figure, so there is no cost chart.",
+     "zh": "没有任何申报给出事件成本：三季度 10-Q 称之后可能产生调查、修复、通知和诉讼费用，但没有给出数字，因此不做成本图。"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "q261105",
+     "text": "We may incur additional costs and expenses in connection with the Cybersecurity Incident, including costs related to investigation, remediation, notification, litigation, and potential regulatory inquiries, which may not be fully covered by insurance.",
+     "gl": {
+      "en": "",
+      "zh": "我们可能因网络安全事件产生额外的成本和费用，包括与调查、修复、通知、诉讼及可能的监管问询相关的费用，这些费用可能无法由保险全额覆盖。"
+     },
+     "cite": {
+      "en": "10-Q Q3 2026 · MD&amp;A",
+      "zh": "10-Q 2026 年 Q3 · MD&amp;A"
+     }
+    },
+    {
+     "src": "x_upd",
+     "text": "The Company is providing this update to inform stakeholders that it has learned that the unauthorized third party has published on its website the data that was allegedly obtained in connection with the previously disclosed cyber security event.",
+     "gl": {
+      "en": "",
+      "zh": "公司发布此更新，告知相关方：公司获悉，未经授权的第三方已在其网站上公开了据称在此前披露的网络安全事件中获取的数据。"
+     },
+     "cite": {
+      "en": "8-K Ex. 99.1 · 10 Sep 2026",
+      "zh": "8-K 附件 99.1 · 2026年9月10日"
+     }
+    }
+   ]
+  },
+  {
+   "ex": "price",
+   "nodes": true,
+   "k": {
+    "en": "Share price",
+    "zh": "股价"
+   },
+   "h": {
+    "en": "Two filings a week apart, little movement",
+    "zh": "相隔一周的两份申报，股价变化不大"
+   },
+   "ps": [
+    {
+     "en": "Nutex filed an Item 8.01 8-K after the close on 24 August, saying data had been taken but that a material impact was not reasonably likely. NUTX rose 0.3% the next day and 4.2% the day after. The Item 1.05 8-K followed after the close on 31 August, adding a threat to publish the data and a class action; NUTX fell 0.8% on 1 September, close to SPY’s −0.7%, while the health-care ETF rose 0.7%. On 10 September the company said the data had been published; NUTX fell 1.3% that day. <a data-src='x8_1'></a> <a data-src='k8_1'></a> <a data-src='x_upd'></a>",
+     "zh": "Nutex 于 8月24日 收盘后提交 Item 8.01 8-K，称数据被窃取，但不太可能产生重大影响。次日 NUTX 上涨 0.3%，再下一个交易日上涨 4.2%。Item 1.05 8-K 于 8月31日 收盘后提交，补充了入侵者威胁公开数据和一起集体诉讼；9月1日 NUTX 下跌 0.8%，与 SPY 的 −0.7% 接近，医疗保健 ETF 上涨 0.7%。9月10日 公司称数据已被公开；当天 NUTX 下跌 1.3%。 <a data-src='x8_1'></a> <a data-src='k8_1'></a> <a data-src='x_upd'></a>"
+    },
+    {
+     "en": "The larger moves were elsewhere: +21.9% on 10 August and −15.7% on 11 August, around a Fifth Circuit ruling on No Surprises Act payment rates that the company reported in its own 8-K, and −6.8% after third-quarter results on 6 November. From the close on 31 August to 8 December NUTX lost 19.0%, against −5.3% for SPY and +9.0% for XLV. <a data-src='x_nsa'></a> <a data-src='e_q3'></a>",
+     "zh": "更大的波动来自别处：8月10日 +21.9%、8月11日 −15.7%，前后是公司自己用 8-K 报告的第五巡回法院关于《无意外账单法》支付费率的裁决；11月6日 三季度业绩后下跌 6.8%。从 8月31日收盘到 12月8日，NUTX 下跌 19.0%，SPY 下跌 5.3%，XLV 上涨 9.0%。 <a data-src='x_nsa'></a> <a data-src='e_q3'></a>"
+    },
+    {
+     "en": "All moves are computed from daily adjusted closes (Tiingo). The window is incomplete: the chart ends on 8 December 2026, about 70 trading days after the 8-K rather than 120. No report from this project’s outlet list was found; a ransomware group’s claim reported by security sites is not in the company’s filings and is not used.",
+     "zh": "所有涨跌幅均按 Tiingo 的日调整收盘价计算。窗口未满：图截至 2026年12月8日，为 8-K 后约 70 个交易日，而不是 120 个。未找到本项目名单内媒体的报道；安全网站报道的勒索团伙声明不在公司申报中，不予采用。"
+    },
+    {
+     "en": "Dated events in Exhibit C2 (numbers match the chart; grey rings are concurrent news):",
+     "zh": "图表 C2 中的事件（编号与图中一致；灰色空心圈为同期其他消息）："
+    }
+   ]
+  },
+  {
+   "ex": "matrix",
+   "k": {
+    "en": "Item 1C before and after",
+    "zh": "事发前后的 Item 1C"
+   },
+   "h": {
+    "en": "What the annual report said about governance",
+    "zh": "年报里的治理表述"
+   },
+   "ps": [
+    {
+     "en": "The last Item 1C before the incident, filed on 5 March 2026, gives the programme to the director of information technology and the chief operating officer, who report to the Audit Committee; incidents are escalated to the committee and to authorities as appropriate. No annual report has been filed since.",
+     "zh": "事件前最后一份 Item 1C（2026年3月5日 提交）由 IT 总监和首席运营官负责安全项目，并向审计委员会汇报；事件视情况上报审计委员会和有关部门。此后还没有提交年报。"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "k260305",
+     "text": "Our cybersecurity program is managed by our Director of Information Technology and Chief Operating Officer.",
+     "gl": {
+      "en": "",
+      "zh": "我们的网络安全项目由 IT 总监和首席运营官管理。"
+     },
+     "cite": {
+      "en": "10-K FY2025 · Item 1C",
+      "zh": "10-K 2025 财年 · Item 1C"
+     }
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "focus": "mat",
+   "k": {
+    "en": "Observations",
+    "zh": "观察"
+   },
+   "h": {
+    "en": "What the filings show, without a verdict",
+    "zh": "申报文件呈现了什么（不作评判）"
+   },
+   "list": [
+    {
+     "en": "<strong>Timing.</strong> The company did not give a discovery date (“recently learned”). The Item 8.01 8-K came on 24 August and the Item 1.05 8-K seven days later, after a class action had been filed; a third filing on 10 September said the data had been published.",
+     "zh": "<strong>节奏。</strong>公司没有给出发现日期（只说“最近获悉”）。Item 8.01 8-K 于 8月24日 提交，Item 1.05 8-K 在七天后、集体诉讼提起后提交；9月10日 的第三份申报称数据已被公开。"
+    },
+    {
+     "en": "<strong>Wording.</strong> The order is unusual: the Item 8.01 filing said a material impact was not reasonably likely; the Item 1.05 filing dropped that sentence and said the impact could not be estimated. The pipeline, reading only Item 1.05, coded it “not material”.",
+     "zh": "<strong>措辞。</strong>顺序不寻常：Item 8.01 申报称不太可能产生重大影响；Item 1.05 申报删去了这句话，改称影响无法估计。只读取 Item 1.05 的流水线却编码为“不重大”。"
+    },
+    {
+     "en": "<strong>Flags.</strong> The filings say the company engaged an independent cybersecurity response team and forensic experts; the rule-coded outside-expert flag is off. The word “ransomware” appears only in security-site reports, not in the filings, so the ransomware flag stays off. The flag values are kept; see the note beside the flags.",
+     "zh": "<strong>标记。</strong>申报称公司聘请了独立的网络安全响应团队和取证专家；规则编码的外部专家标记为否。“勒索软件”一词只出现在安全网站的报道中，不在申报中，因此勒索软件标记保持为否。标记取值保留，见标记旁的附注。"
+    },
+    {
+     "en": "<strong>Share price.</strong> The day after each cyber filing NUTX moved less than 1%; the window’s large moves came around a court ruling on No Surprises Act rates (+21.9%, −15.7%) and third-quarter results (−6.8%). The window ends on 8 December 2026, short of 120 trading days.",
+     "zh": "<strong>股价。</strong>两份网络事件申报的次日 NUTX 波动都不到 1%；窗口内的大幅波动出现在《无意外账单法》费率裁决前后（+21.9%、−15.7%）和三季度业绩后（−6.8%）。窗口截至 2026年12月8日，不足 120 个交易日。"
+    }
+   ]
+  }
+ ],
+ "rail": [
+  {
+   "h": {
+    "en": "Company",
+    "zh": "公司"
+   },
+   "rows": [
+    [
+     {
+      "en": "Ticker",
+      "zh": "代码"
+     },
+     "NUTX"
+    ],
+    [
+     {
+      "en": "Name",
+      "zh": "名称"
+     },
+     {
+      "en": "Nutex Health",
+      "zh": "Nutex Health"
+     }
+    ],
+    [
+     "CIK",
+     "0001479681"
+    ],
+    [
+     {
+      "en": "Sector",
+      "zh": "行业"
+     },
+     {
+      "en": "Health Care",
+      "zh": "医疗保健"
+     }
+    ],
+    [
+     {
+      "en": "S&amp;P 500",
+      "zh": "标普 500"
+     },
+     {
+      "en": "No",
+      "zh": "否"
+     }
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Incident",
+    "zh": "事件"
+   },
+   "rows": [
+    [
+     {
+      "en": "First Item 1.05 8-K",
+      "zh": "首份 Item 1.05 8-K"
+     },
+     {
+      "en": "31 Aug 2026",
+      "zh": "2026年8月31日"
+     }
+    ],
+    [
+     {
+      "en": "Days from Item 8.01 to Item 1.05 8-K",
+      "zh": "Item 8.01 至 Item 1.05 8-K 天数"
+     },
+     "7"
+    ],
+    [
+     {
+      "en": "8-K/A filed",
+      "zh": "8-K/A 份数"
+     },
+     "0"
+    ],
+    [
+     {
+      "en": "Materiality (hand-coded)",
+      "zh": "重大性（人工编码）"
+     },
+     {
+      "en": "not yet determined",
+      "zh": "尚未确定"
+     }
+    ],
+    [
+     {
+      "en": "Financial effect",
+      "zh": "财务影响"
+     },
+     {
+      "en": "not yet determined",
+      "zh": "尚未确定"
+     }
+    ],
+    [
+     {
+      "en": "Automatic code",
+      "zh": "自动编码"
+     },
+     {
+      "en": "not material",
+      "zh": "不重大"
+     }
+    ],
+    [
+     {
+      "en": "Flags",
+      "zh": "标记"
+     },
+     {
+      "en": "data taken",
+      "zh": "数据被窃取"
+     }
+    ],
+    [
+     {
+      "en": "SEC letters on the incident",
+      "zh": "SEC 就事件来函"
+     },
+     {
+      "en": "None public on EDGAR (checked 9 Dec 2026)",
+      "zh": "EDGAR 上没有公开函件（2026年12月9日 查询）"
+     }
+    ],
+    [
+     {
+      "en": "First 8-K (Item 8.01)",
+      "zh": "首份 8-K（Item 8.01）"
+     },
+     {
+      "en": "24 Aug 2026, after the close",
+      "zh": "2026年8月24日 收盘后"
+     }
+    ],
+    [
+     {
+      "en": "Outside experts",
+      "zh": "外部专家"
+     },
+     {
+      "en": "No*",
+      "zh": "否*"
+     }
+    ],
+    [
+     {
+      "en": "* Note",
+      "zh": "* 注"
+     },
+     [
+      {
+       "en": "The flag is off. The 8-K says the company “engaged an independent third-party cybersecurity response team and forensic experts”.",
+       "zh": "该标记为否。8-K 称公司“engaged an independent third-party cybersecurity response team and forensic experts”（聘请了独立的第三方网络安全响应团队和取证专家）。"
+      },
+      "k8_1"
+     ]
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Key figures",
+    "zh": "关键数字"
+   },
+   "rows": [
+    [
+     {
+      "en": "Class action filed",
+      "zh": "集体诉讼提起"
+     },
+     [
+      {
+       "en": "27 Aug 2026",
+       "zh": "2026年8月27日"
+      },
+      "k8_1"
+     ]
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Item 1C before the incident",
+    "zh": "事发前的 Item 1C"
+   },
+   "rows": [
+    [
+     {
+      "en": "Security lead",
+      "zh": "安全负责人"
+     },
+     {
+      "en": "an IT vice-president or director",
+      "zh": "IT 副总裁或总监"
+     }
+    ],
+    [
+     {
+      "en": "Reports to",
+      "zh": "汇报对象"
+     },
+     {
+      "en": "not stated",
+      "zh": "未说明"
+     }
+    ],
+    [
+     {
+      "en": "Words",
+      "zh": "词数"
+     },
+     "703"
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "src": "k240329",
+   "label": {
+    "en": "10-K FY2023",
+    "zh": "10-K 2023 财年"
+   }
+  },
+  {
+   "src": "k250331",
+   "label": {
+    "en": "10-K FY2024",
+    "zh": "10-K 2024 财年"
+   }
+  },
+  {
+   "src": "k260305",
+   "label": {
+    "en": "10-K FY2025",
+    "zh": "10-K 2025 财年"
+   }
+  },
+  {
+   "src": "x8_1",
+   "label": {
+    "en": "8-K (Item 8.01) · 24 Aug 2026",
+    "zh": "8-K（Item 8.01）· 2026年8月24日"
+   }
+  },
+  {
+   "src": "k8_1",
+   "label": {
+    "en": "8-K · 31 Aug 2026",
+    "zh": "8-K · 2026年8月31日"
+   }
+  },
+  {
+   "src": "q261105",
+   "label": {
+    "en": "10-Q Q3 2026",
+    "zh": "10-Q 2026 年 Q3"
+   }
+  },
+  {
+   "src": "x_nsa",
+   "label": {
+    "en": "8-K (Item 8.01): Fifth Circuit decision in Texas Medical Association v. HHS · 13 Aug 2026",
+    "zh": "8-K（Item 8.01）：第五巡回法院 Texas Medical Association v. HHS 案裁决 · 2026年8月13日"
+   }
+  },
+  {
+   "src": "x_upd",
+   "label": {
+    "en": "8-K Ex. 99.1: update on the cybersecurity event · 10 Sep 2026 (filed 11 Sep)",
+    "zh": "8-K 附件 99.1：网络安全事件更新 · 2026年9月10日（9月11日 提交）"
+   }
+  },
+  {
+   "src": "e_q2",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q2 2026 results) · 6 Aug 2026",
+    "zh": "8-K 附件 99.1（2026 年二季度业绩）· 2026年8月6日"
+   }
+  },
+  {
+   "src": "e_q3",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q3 2026 results) · 5 Nov 2026",
+    "zh": "8-K 附件 99.1（2026 年三季度业绩）· 2026年11月5日"
+   }
+  }
+ ],
+ "price": {
+  "win": [
+   "2026-07-20",
+   "2026-12-08"
+  ],
+  "base": "2026-08-31",
+  "peers": [
+   "SPY",
+   "XLV"
+  ],
+  "nodes": [
+   {
+    "d": "2026-08-11",
+    "kind": "conf",
+    "src": "x_nsa",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Appeals-court ruling on No Surprises Act rates",
+     "zh": "上诉法院就《无意外账单法》费率作出裁决"
+    },
+    "note": {
+     "en": "Concurrent news: the company reported a Fifth Circuit en banc decision on how insurers calculate the payment benchmark used in its arbitration claims. NUTX −15.7% that day, after +21.9% on 10 August (XLV −0.3%).",
+     "zh": "同期其他消息：公司报告第五巡回上诉法院全院庭就保险公司计算其仲裁所用支付基准作出的裁决。当天 NUTX 下跌 15.7%，前一交易日 8月10日 上涨 21.9%（XLV −0.3%）。"
+    }
+   },
+   {
+    "d": "2026-08-24",
+    "kind": "sec",
+    "src": "x8_1",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Item 8.01 8-K (after the close)",
+     "zh": "Item 8.01 8-K（收盘后提交）"
+    },
+    "note": {
+     "en": "Filed after the close: unauthorized activity on the network; some data accessed and exfiltrated; not reasonably likely to be material. NUTX +0.3% on 25 August and +4.2% on 26 August (XLV +0.3%, −1.0%).",
+     "zh": "收盘后提交：网络上的未授权活动；部分数据被访问并窃取；不太可能重大。8月25日 NUTX 上涨 0.3%，8月26日 上涨 4.2%（XLV +0.3%、−1.0%）。"
+    }
+   },
+   {
+    "d": "2026-08-31",
+    "kind": "sec",
+    "src": "k8_1",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Item 1.05 8-K (after the close)",
+     "zh": "Item 1.05 8-K（收盘后提交）"
+    },
+    "note": {
+     "en": "Filed after the close: patient, employee, provider and financial data exfiltrated; the intruder threatened to post it; a class action filed on 27 August; impact cannot yet be estimated. NUTX −0.8% on 1 September (SPY −0.7%, XLV +0.7%).",
+     "zh": "收盘后提交：患者、员工、医生和财务数据被窃取；入侵者威胁公开数据；8月27日 已有集体诉讼；影响尚无法估计。9月1日 NUTX 下跌 0.8%（SPY −0.7%，XLV +0.7%）。"
+    }
+   },
+   {
+    "d": "2026-09-10",
+    "kind": "sec",
+    "src": "x_upd",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Update: the data has been published",
+     "zh": "更新：数据已被公开"
+    },
+    "note": {
+     "en": "Press release (furnished on 11 September): the intruder has published the data on its website; materiality assessment unchanged. NUTX −1.3% on 10 September and +2.6% on 11 September (XLV −0.6%, −0.2%).",
+     "zh": "新闻稿（9月11日 提交 SEC）：入侵者已在其网站公开数据；重大性评估不变。9月10日 NUTX 下跌 1.3%，9月11日 上涨 2.6%（XLV −0.6%、−0.2%）。"
+    }
+   },
+   {
+    "d": "2026-11-05",
+    "kind": "earn",
+    "src": "e_q3",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q3 2026 results (after the close)",
+     "zh": "2026 年三季度业绩（收盘后）"
+    },
+    "note": {
+     "en": "Released after the close; the 10-Q filed the same evening lists the class actions and keeps the materiality assessment unchanged. NUTX −6.8% on 6 November (XLV −0.1%).",
+     "zh": "收盘后发布；同晚提交的 10-Q 列出了集体诉讼，重大性评估不变。11月6日 NUTX 下跌 6.8%（XLV −0.1%）。"
+    },
+    "src2": "q261105",
+    "by2": "SEC 10-Q"
+   }
+  ]
+ },
+ "notes": {
+  "en": "Facts come from the linked filings and dated news reports. Share prices are descriptive context only: no abnormal returns or statistical tests. Filing times are EDGAR acceptance times.",
+  "zh": "事实来自所链接的申报文件和有日期的新闻报道。股价仅作描述性背景，不计算超额收益，不做统计检验。申报时间按 EDGAR 受理时间。"
+ },
+ "zoom": [
+  "2026-08-03",
+  "2026-09-30"
+ ]
+}

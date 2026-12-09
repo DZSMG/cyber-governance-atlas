@@ -1,1 +1,866 @@
-{"id":"ST","ticker":"ST","deep":false,"company":"Sensata Technologies Holding plc","cik":"0001477294","short":{"en":"Sensata Technologies","zh":"森萨塔科技"},"sector":"Industrials","sp500":false,"day0":"2025-04-06","day0_is_filing":false,"filed":"2025-04-09","src":{"k8_1":"https://www.sec.gov/Archives/edgar/data/1477294/000147729425000047/st-20250406.htm","k250228":"https://www.sec.gov/Archives/edgar/data/1477294/000147729425000022/st-20241231.htm","q250508":"https://www.sec.gov/Archives/edgar/data/1477294/000147729425000067/st-20250331.htm","q250729":"https://www.sec.gov/Archives/edgar/data/1477294/000147729425000119/st-20250630.htm","k260227":"https://www.sec.gov/Archives/edgar/data/1477294/000147729426000007/st-20251231.htm","k240229":"https://www.sec.gov/Archives/edgar/data/1477294/000147729424000020/st-20231231.htm"},"eyebrow":{"en":"Case · Item 1.05 incident · Industrials","zh":"案例 · Item 1.05 事件 · 工业"},"h1":{"en":"Sensata: ransomware, a network taken offline, and an 8-K in three days","zh":"森萨塔：勒索软件、网络下线，三天内提交 8-K"},"dek":{"en":"Ransomware encrypted devices on Sensata’s network and files were taken. It filed three days later, said it did not expect a material effect on the next quarter, and kept first-quarter guidance.","zh":"勒索软件加密了森萨塔网络中的设备，部分文件被窃取。公司三天后提交 8-K，表示预计不会对下一季度产生重大影响，并维持第一季度业绩指引。"},"ex":{"timeline":{"title":{"en":"1 Item 1.05 filing and the reports that followed","zh":"1 份 Item 1.05 申报及其后的定期报告"}},"matrix":{"title":{"en":"Item 1C across 3 annual reports","zh":"3 份年报中的 Item 1C"}}},"timeline":[{"d":"2025-02-28","lane":1,"src":"k250228","label":{"en":"10-K FY2024","zh":"10-K 2024 财年"},"short":"10-K 2024","desc":{"en":"Last annual report before the incident (Item 1C)","zh":"事发前最后一份年报（Item 1C）"},"mat":false},{"d":"2025-04-09","lane":0,"src":"k8_1","label":"8-K","desc":{"en":"Item 1.05 8-K: ransomware; not expected to be material to Q2","zh":"Item 1.05 8-K：勒索软件；预计对 Q2 不重大"},"mat":true},{"d":"2025-05-08","lane":1,"src":"q250508","label":{"en":"10-Q Q1 2025","zh":"10-Q 2025 年 Q1"},"short":"10-Q Q1","desc":{"en":"10-Q: the attack reported as a subsequent event","zh":"10-Q：将攻击列为期后事项"},"mat":false},{"d":"2025-07-29","lane":1,"src":"q250729","label":{"en":"10-Q Q2 2025","zh":"10-Q 2025 年 Q2"},"short":"10-Q Q2","desc":{"en":"10-Q describes the ransomware incident","zh":"10-Q 描述勒索软件事件"},"mat":false},{"d":"2026-02-27","lane":1,"src":"k260227","label":{"en":"10-K FY2025","zh":"10-K 2025 财年"},"short":"10-K 2025","desc":{"en":"10-K FY2025 describes the incident","zh":"2025 财年 10-K 描述此次事件"},"mat":false}],"materiality":[{"from":"2025-04-09","to":"2025-05-08","text":{"en":"Not expected to be material to Q2","zh":"预计对 Q2 不重大"}}],"item1c":{"years":[{"fy":"2023","filed":"2024-02-29","words":1489,"src":"k240229"},{"fy":"2024","filed":"2025-02-28","words":1495,"src":"k250228"},{"fy":"2025","filed":"2026-02-27","words":1486,"src":"k260227"}],"rows":[{"k":"m_lead","v":["v_secvp","v_secvp","v_secvp"],"how":"rule"},{"k":"m_rep","v":["v_unspec","v_unspec","v_unspec"],"how":"rule"},{"k":"m_ciso","v":[false,false,false],"how":"rule"},{"k":"m_comm","v":[true,true,true],"how":"rule"},{"k":"m_q","v":[true,true,true],"how":"rule"},{"k":"m_nist","v":[true,true,true],"how":"rule"},{"k":"m_assess","v":[true,true,true],"how":"rule"},{"k":"m_pen","v":[false,false,false],"how":"rule"},{"k":"m_table","v":[true,true,true],"how":"rule"},{"k":"m_irp","v":[true,true,true],"how":"rule"},{"k":"m_vendor","v":[true,true,true],"how":"rule"},{"k":"m_train","v":[true,true,true],"how":"rule"},{"k":"m_ins","v":[false,false,false],"how":"rule"},{"k":"m_prior","v":[false,false,false],"how":"rule"},{"k":"m_nomat","v":[true,true,true],"how":"rule"}],"empty":{"en":"No Item 1C in the data for this company.","zh":"数据中没有该公司的 Item 1C。"}},"story":[{"ex":"timeline","k":{"en":"Background","zh":"背景"},"h":{"en":"A sensor and electrical component maker","zh":"传感器和电气元件制造商"},"ps":[{"en":"Sensata Technologies is in the Industrials sector. Its last annual report before the incident, the 10-K filed on 28 Feb 2025, gave Item 1C 1,495 words; the security lead it named was a security vice-president or director. <a data-src=\"k250228\"></a>","zh":"森萨塔科技属于工业行业。事发前最后一份年报（2025年2月28日 提交的 10-K）的 Item 1C 共 1,495 词，指明的安全负责人为安全副总裁或总监。<a data-src=\"k250228\"></a>"}]},{"ex":"timeline","k":{"en":"What happened","zh":"经过"},"h":{"en":"Encrypted devices, production disrupted","zh":"设备被加密，生产受扰"},"ps":[{"en":"On 6 April 2025 a ransomware incident encrypted certain devices in Sensata’s network. It took the network offline, brought in outside professionals and notified law enforcement. Shipping, receiving, manufacturing and support functions were temporarily affected, and the investigation found that files had been taken. <a data-src='k8_1'></a>","zh":"2025 年 4 月 6 日，一起勒索软件事件加密了森萨塔网络中的部分设备。公司让网络下线、聘请外部专业人员并通知执法部门。收发货、生产和支持职能暂时受到影响，调查发现部分文件被窃取。<a data-src='k8_1'></a>"}]},{"ex":"timeline","focus":"mat","k":{"en":"Materiality wording","zh":"重大性措辞"},"h":{"en":"Not expected to be material to the quarter, with a caveat","zh":"预计对当季不重大，但留有余地"},"ps":[{"en":"The 8-K said Sensata did not expect a material impact on results and operations for the quarter ending 30 June 2025, while noting that the full scope was not known and a future determination could differ. It also said first-quarter results should be within or slightly above guidance. The pipeline coded the filing as “no statement”.","zh":"8-K 称森萨塔预计事件不会对截至 2025 年 6 月 30 日的季度业绩和运营产生重大影响，同时指出全部范围尚不清楚，未来的判断可能不同。申报还称第一季度业绩将达到或略高于指引。流水线把这份申报编码为“无表述”。"}],"quotes":[{"src":"k8_1","text":"…Sensata does not expect this incident to have a material impact on the Company’s financial results and operations for the three months ended June 30, 2025…","gl":{"en":"Not expected to be material to the second quarter.","zh":"预计对第二季度不重大。"},"cite":{"en":"8-K · 9 Apr 2025","zh":"8-K · 2025年4月9日"}}],"after":[]},{"ex":"timeline","k":{"en":"Outcome","zh":"结果"},"h":{"en":"No amendment and no cost figure","zh":"没有修订，也没有成本数字"},"ps":[{"en":"No 8-K/A was filed. The 10-Q for the first quarter reported the attack as a subsequent event, and the 10-Q for the second quarter and the 10-K for 2025 describe it briefly; no cost figure for the incident was found in them. <a data-src='q250508'></a> <a data-src='q250729'></a> <a data-src='k260227'></a>","zh":"森萨塔没有提交 8-K/A。第一季度 10-Q 将此次攻击列为期后事项，第二季度 10-Q 和 2025 财年 10-K 也有简要描述，但其中没有找到事件成本数字。<a data-src='q250508'></a> <a data-src='q250729'></a> <a data-src='k260227'></a>"}]},{"ex":"matrix","k":{"en":"Item 1C before and after","zh":"事发前后的 Item 1C"},"h":{"en":"What the annual report said about governance","zh":"年报里的治理表述"},"ps":[{"en":"Between the 10-K filed on 28 Feb 2025 and the one filed on 27 Feb 2026, Item 1C went from 1,495 to 1,486 words. The rule-coded items did not change. The later Item 1C does not, by the rule coding, mention a past incident.","zh":"从 2025年2月28日 提交的 10-K 到 2026年2月27日 提交的 10-K，Item 1C 从 1,495 词变为 1,486 词。规则编码的各项没有变化。按规则编码，后一份 Item 1C 没有提到过往事件。"}]}],"rail":[{"h":{"en":"Company","zh":"公司"},"rows":[[{"en":"Ticker","zh":"代码"},"ST"],[{"en":"Name","zh":"名称"},{"en":"Sensata Technologies","zh":"森萨塔科技"}],["CIK","0001477294"],[{"en":"Sector","zh":"行业"},{"en":"Industrials","zh":"工业"}],[{"en":"S&amp;P 500","zh":"标普 500"},{"en":"No","zh":"否"}]]},{"h":{"en":"Incident","zh":"事件"},"rows":[[{"en":"Ransomware hit","zh":"勒索软件攻击"},{"en":"6 Apr 2025","zh":"2025年4月6日"}],[{"en":"First 8-K","zh":"首份 8-K"},{"en":"9 Apr 2025","zh":"2025年4月9日"}],[{"en":"Days to 8-K","zh":"提交用时（天）"},"3"],[{"en":"8-K/A filed","zh":"8-K/A 份数"},"0"],[{"en":"Materiality (hand-coded)","zh":"重大性（人工编码）"},{"en":"not material","zh":"不重大"}],[{"en":"Financial effect","zh":"财务影响"},{"en":"not material","zh":"不重大"}],[{"en":"Automatic code","zh":"自动编码"},{"en":"no statement","zh":"无表述"}],[{"en":"Flags","zh":"标记"},{"en":"ransomware, operations disrupted","zh":"勒索软件、运营中断"}]]},{"h":{"en":"Item 1C before the incident","zh":"事发前的 Item 1C"},"rows":[[{"en":"Security lead","zh":"安全负责人"},{"en":"a security vice-president or director","zh":"安全副总裁或总监"}],[{"en":"Reports to","zh":"汇报对象"},{"en":"not stated","zh":"未说明"}],[{"en":"Words","zh":"词数"},"1,495"]]}],"sources":[{"src":"k240229","label":{"en":"10-K FY2023","zh":"10-K 2023 财年"}},{"src":"k250228","label":{"en":"10-K FY2024","zh":"10-K 2024 财年"}},{"src":"k8_1","label":{"en":"8-K · 9 Apr 2025","zh":"8-K · 2025年4月9日"}},{"src":"q250508","label":{"en":"10-Q Q1 2025","zh":"10-Q 2025 年 Q1"}},{"src":"q250729","label":{"en":"10-Q Q2 2025","zh":"10-Q 2025 年 Q2"}},{"src":"k260227","label":{"en":"10-K FY2025","zh":"10-K 2025 财年"}}]}
+{
+ "id": "ST",
+ "ticker": "ST",
+ "deep": true,
+ "company": "Sensata Technologies Holding plc",
+ "cik": "0001477294",
+ "short": {
+  "en": "Sensata Technologies",
+  "zh": "森萨塔科技"
+ },
+ "sector": "Industrials",
+ "sp500": false,
+ "day0": "2025-04-06",
+ "day0_is_filing": false,
+ "filed": "2025-04-09",
+ "src": {
+  "k8_1": "https://www.sec.gov/Archives/edgar/data/1477294/000147729425000047/st-20250406.htm",
+  "k250228": "https://www.sec.gov/Archives/edgar/data/1477294/000147729425000022/st-20241231.htm",
+  "q250508": "https://www.sec.gov/Archives/edgar/data/1477294/000147729425000067/st-20250331.htm",
+  "q250729": "https://www.sec.gov/Archives/edgar/data/1477294/000147729425000119/st-20250630.htm",
+  "k260227": "https://www.sec.gov/Archives/edgar/data/1477294/000147729426000007/st-20251231.htm",
+  "k240229": "https://www.sec.gov/Archives/edgar/data/1477294/000147729424000020/st-20231231.htm",
+  "e_q1": "https://www.sec.gov/Archives/edgar/data/1477294/000147729425000065/q125pressrelease.htm",
+  "e_q2": "https://www.sec.gov/Archives/edgar/data/1477294/000147729425000118/q225pressrelease.htm",
+  "q251103": "https://www.sec.gov/Archives/edgar/data/1477294/000147729425000131/st-20250930.htm"
+ },
+ "eyebrow": {
+  "en": "Case · Item 1.05 incident · Industrials",
+  "zh": "案例 · Item 1.05 事件 · 工业"
+ },
+ "h1": {
+  "en": "Sensata: ransomware, a network taken offline, and an 8-K in three days",
+  "zh": "森萨塔：勒索软件、网络下线，三天内提交 8-K"
+ },
+ "dek": {
+  "en": "Ransomware encrypted devices on Sensata’s network and files were taken. It filed three days later, said it did not expect a material effect on the next quarter, and kept first-quarter guidance.",
+  "zh": "勒索软件加密了森萨塔网络中的设备，部分文件被窃取。公司三天后提交 8-K，表示预计不会对下一季度产生重大影响，并维持第一季度业绩指引。"
+ },
+ "ex": {
+  "timeline": {
+   "title": {
+    "en": "Ransomware on a Sunday, an 8-K three days later expecting no material impact on the quarter; the next 10-Q added that files were taken, and later filings said there was no material impact",
+    "zh": "周日遭勒索软件攻击，三天后的 8-K 预计对当季没有重大影响；下一份 10-Q 补充说文件被窃取，之后的申报称没有重大影响"
+   },
+   "src": {
+    "en": "Source: SEC EDGAR, Sensata 8-K (Item 1.05) of 9 Apr 2025, 10-Q filings for Q1–Q3 2025 and 10-K filings for 2023–2025. No 8-K/A was filed. The left panel zooms into late Mar – early Aug 2025.",
+    "zh": "来源：SEC EDGAR，Sensata 2025年4月9日 8-K（Item 1.05）、2025 年一至三季度 10-Q、2023 至 2025 年 10-K。没有提交 8-K/A。左侧面板放大显示 2025年3月下旬至8月上旬。"
+   }
+  },
+  "matrix": {
+   "title": {
+    "en": "The Item 1C sentence that past incidents have not materially affected the business was kept word for word after the ransomware attack",
+    "zh": "“以往事件未对业务产生重大影响”这句话在勒索软件攻击后一字未改"
+   },
+   "src": {
+    "en": "Source: Item 1C of the 10-K for 2023, 2024 (filed on 28 Feb 2025, before the incident) and 2025. Rows are rule-coded by this project’s pipeline; the incident sentences were read by hand (see the text).",
+    "zh": "来源：2023、2024（2025年2月28日 提交，早于事件）、2025 年 10-K 的 Item 1C。各行由本项目的规则编码得出；涉及事件的句子为人工阅读原文（见正文）。"
+   }
+  },
+  "price": {
+   "title": {
+    "en": "The 8-K came on the day of the tariff-pause rally; ST fell 6.9% the next day, but tariff news dominates the chart",
+    "zh": "8-K 恰逢关税暂停引发的大涨日；次日 ST 下跌 6.9%，但图中主导波动的是关税消息"
+   },
+   "src": {
+    "en": "Prices: Tiingo, daily adjusted close, rebased to 100 at the close on 9 Apr 2025 (the 8-K was filed after that close); SPY = S&amp;P 500 ETF, XLI = industrials ETF. Window: 30 trading days before to 120 after. Events: SEC EDGAR; each marker links to its source. Descriptive only; no abnormal returns.",
+    "zh": "股价：Tiingo 日调整收盘价，以 2025年4月9日收盘为 100（8-K 在当日收盘后提交）；SPY 为标普 500 ETF，XLI 为工业 ETF。窗口：前 30 至后 120 个交易日。事件：SEC EDGAR；每个标记都链接到出处。仅作描述，不计算超额收益。"
+   }
+  }
+ },
+ "timeline": [
+  {
+   "d": "2025-02-28",
+   "lane": 1,
+   "src": "k250228",
+   "label": {
+    "en": "10-K FY2024",
+    "zh": "10-K 2024 财年"
+   },
+   "short": "10-K 2024",
+   "desc": {
+    "en": "Last annual report before the incident (Item 1C)",
+    "zh": "事发前最后一份年报（Item 1C）"
+   },
+   "mat": false
+  },
+  {
+   "d": "2025-04-09",
+   "lane": 0,
+   "src": "k8_1",
+   "label": "8-K",
+   "desc": {
+    "en": "Item 1.05 8-K: ransomware; not expected to be material to Q2",
+    "zh": "Item 1.05 8-K：勒索软件；预计对 Q2 不重大"
+   },
+   "mat": true
+  },
+  {
+   "d": "2025-05-08",
+   "lane": 1,
+   "src": "q250508",
+   "label": {
+    "en": "10-Q Q1 2025",
+    "zh": "10-Q 2025 年 Q1"
+   },
+   "short": "10-Q Q1",
+   "desc": {
+    "en": "10-Q: the attack reported as a subsequent event",
+    "zh": "10-Q：将攻击列为期后事项"
+   },
+   "mat": false
+  },
+  {
+   "d": "2025-07-29",
+   "lane": 1,
+   "src": "q250729",
+   "label": {
+    "en": "10-Q Q2 2025",
+    "zh": "10-Q 2025 年 Q2"
+   },
+   "short": "10-Q Q2",
+   "desc": {
+    "en": "10-Q describes the ransomware incident",
+    "zh": "10-Q 描述勒索软件事件"
+   },
+   "mat": false
+  },
+  {
+   "d": "2026-02-27",
+   "lane": 1,
+   "src": "k260227",
+   "label": {
+    "en": "10-K FY2025",
+    "zh": "10-K 2025 财年"
+   },
+   "short": "10-K 2025",
+   "desc": {
+    "en": "10-K FY2025 describes the incident",
+    "zh": "2025 财年 10-K 描述此次事件"
+   },
+   "mat": false
+  }
+ ],
+ "materiality": [
+  {
+   "from": "2025-04-09",
+   "to": "2025-05-08",
+   "text": {
+    "en": "Not expected to be material to Q2",
+    "zh": "预计对二季度不重大"
+   }
+  },
+  {
+   "from": "2025-05-08",
+   "to": "2025-07-29",
+   "text": {
+    "en": "Not expected to be material to Q2 or 2025; files taken",
+    "zh": "预计对二季度和全年都不重大；文件被窃取"
+   }
+  },
+  {
+   "from": "2025-07-29",
+   "to": "2026-02-27",
+   "text": {
+    "en": "Did not have a material impact",
+    "zh": "没有产生重大影响"
+   }
+  }
+ ],
+ "item1c": {
+  "years": [
+   {
+    "fy": "2023",
+    "filed": "2024-02-29",
+    "words": 1489,
+    "src": "k240229"
+   },
+   {
+    "fy": "2024",
+    "filed": "2025-02-28",
+    "words": 1495,
+    "src": "k250228"
+   },
+   {
+    "fy": "2025",
+    "filed": "2026-02-27",
+    "words": 1486,
+    "src": "k260227"
+   }
+  ],
+  "rows": [
+   {
+    "k": "m_lead",
+    "v": [
+     "v_secvp",
+     "v_secvp",
+     "v_secvp"
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_rep",
+    "v": [
+     "v_unspec",
+     "v_unspec",
+     "v_unspec"
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_ciso",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_comm",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_q",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_nist",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_assess",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_pen",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_table",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_irp",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_vendor",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_train",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_ins",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_prior",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_nomat",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   }
+  ],
+  "empty": {
+   "en": "No Item 1C in the data for this company.",
+   "zh": "数据中没有该公司的 Item 1C。"
+  }
+ },
+ "story": [
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "Background",
+    "zh": "背景"
+   },
+   "h": {
+    "en": "A sensor and electrical component maker",
+    "zh": "传感器和电气元件制造商"
+   },
+   "ps": [
+    {
+     "en": "Sensata Technologies is in the Industrials sector. Its last annual report before the incident, the 10-K filed on 28 Feb 2025, gave Item 1C 1,495 words; the security lead it named was a security vice-president or director. <a data-src=\"k250228\"></a>",
+     "zh": "森萨塔科技属于工业行业。事发前最后一份年报（2025年2月28日 提交的 10-K）的 Item 1C 共 1,495 词，指明的安全负责人为安全副总裁或总监。<a data-src=\"k250228\"></a>"
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "What happened",
+    "zh": "经过"
+   },
+   "h": {
+    "en": "Encrypted devices, production disrupted",
+    "zh": "设备被加密，生产受扰"
+   },
+   "ps": [
+    {
+     "en": "On 6 April 2025 a ransomware incident encrypted certain devices in Sensata’s network. It took the network offline, brought in outside professionals and notified law enforcement. Shipping, receiving, manufacturing and support functions were temporarily affected, and the investigation found that files had been taken. <a data-src='k8_1'></a>",
+     "zh": "2025 年 4 月 6 日，一起勒索软件事件加密了森萨塔网络中的部分设备。公司让网络下线、聘请外部专业人员并通知执法部门。收发货、生产和支持职能暂时受到影响，调查发现部分文件被窃取。<a data-src='k8_1'></a>"
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "focus": "mat",
+   "k": {
+    "en": "Materiality wording",
+    "zh": "重大性措辞"
+   },
+   "h": {
+    "en": "Not expected to be material to the quarter, with a caveat",
+    "zh": "预计对当季不重大，但留有余地"
+   },
+   "ps": [
+    {
+     "en": "The 8-K said Sensata did not expect a material impact on results and operations for the quarter ending 30 June 2025, while noting that the full scope was not known and a future determination could differ. It also said first-quarter results should be within or slightly above guidance. The pipeline coded the filing as “no statement”.",
+     "zh": "8-K 称森萨塔预计事件不会对截至 2025 年 6 月 30 日的季度业绩和运营产生重大影响，同时指出全部范围尚不清楚，未来的判断可能不同。申报还称第一季度业绩将达到或略高于指引。流水线把这份申报编码为“无表述”。"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "k8_1",
+     "text": "As of the date of this Form 8-K, Sensata does not expect this incident to have a material impact on the Company’s financial results and operations for the three months ended June 30, 2025; however, the full scope and impact of this incident is not yet known and could result in a future determination that the incident will be material to the Company's financial statements and results of operations.",
+     "gl": {
+      "en": "",
+      "zh": "截至本 8-K 日期，Sensata 预计该事件不会对公司截至 2025年6月30日 的三个月财务业绩和运营产生重大影响；但事件的全部范围和影响尚不清楚，将来可能认定其对公司财务报表和经营成果重大。"
+     },
+     "cite": {
+      "en": "8-K (Item 1.05) · 9 Apr 2025",
+      "zh": "8-K（Item 1.05）· 2025年4月9日"
+     }
+    }
+   ],
+   "after": []
+  },
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "Outcome",
+    "zh": "结果"
+   },
+   "h": {
+    "en": "No amendment and no cost figure",
+    "zh": "没有修订，也没有成本数字"
+   },
+   "ps": [
+    {
+     "en": "No 8-K/A was filed. The 10-Q for the first quarter reported the attack as a subsequent event, and the 10-Q for the second quarter and the 10-K for 2025 describe it briefly; no cost figure for the incident was found in them. <a data-src='q250508'></a> <a data-src='q250729'></a> <a data-src='k260227'></a>",
+     "zh": "森萨塔没有提交 8-K/A。第一季度 10-Q 将此次攻击列为期后事项，第二季度 10-Q 和 2025 财年 10-K 也有简要描述，但其中没有找到事件成本数字。<a data-src='q250508'></a> <a data-src='q250729'></a> <a data-src='k260227'></a>"
+    },
+    {
+     "en": "No filing gives a cost for the incident, so there is no cost chart. The first-quarter 10-Q says operations were disrupted for about two weeks and that files were taken. The second- and third-quarter 10-Q filings and the 2025 10-K say the incident did not have a material impact on results.",
+     "zh": "没有任何申报给出事件成本，因此不做成本图。一季度 10-Q 称运营中断约两周，文件被窃取。二、三季度 10-Q 和 2025 年 10-K 称事件没有对业绩产生重大影响。"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "q250508",
+     "text": "Our ongoing investigation has identified evidence that files were taken from our environment.",
+     "gl": {
+      "en": "",
+      "zh": "我们正在进行的调查发现了文件从我们的环境中被取走的证据。"
+     },
+     "cite": {
+      "en": "10-Q Q1 2025 · Subsequent events",
+      "zh": "10-Q 2025 年 Q1 · 期后事项"
+     }
+    },
+    {
+     "src": "q250729",
+     "text": "The incident temporarily impacted our operations, but the incident did not have a material impact on the Company’s financial results and operations for the three and six months ended June 30, 2025.",
+     "gl": {
+      "en": "",
+      "zh": "该事件暂时影响了我们的运营，但没有对公司截至 2025年6月30日 的三个月和六个月财务业绩和运营产生重大影响。"
+     },
+     "cite": {
+      "en": "10-Q Q2 2025 · Notes",
+      "zh": "10-Q 2025 年 Q2 · 附注"
+     }
+    }
+   ]
+  },
+  {
+   "ex": "price",
+   "nodes": true,
+   "k": {
+    "en": "Share price",
+    "zh": "股价"
+   },
+   "h": {
+    "en": "A filing lost in the tariff swings",
+    "zh": "淹没在关税波动中的申报"
+   },
+   "ps": [
+    {
+     "en": "Sensata was hit by ransomware on Sunday 6 April 2025, in the week of the US tariff announcements: ST had fallen 17.7% on 3 April and 7.6% on 4 April. It rose 1.0% on 7 April and fell 6.4% on 8 April (XLI −0.8%). The 8-K came after the close on 9 April, the day of the tariff pause, when ST rose 18.0% and SPY 10.5%. On 10 April ST fell 6.9% against −2.6% for XLI. <a data-src='k8_1'></a>",
+     "zh": "Sensata 于 2025年4月6日（周日）遭勒索软件攻击，正值美国宣布关税的那一周：ST 在 4月3日 下跌 17.7%，4月4日 下跌 7.6%。4月7日 上涨 1.0%，4月8日 下跌 6.4%（XLI −0.8%）。8-K 于 4月9日 收盘后提交，当天关税暂停，ST 上涨 18.0%，SPY 上涨 10.5%。4月10日 ST 下跌 6.9%，XLI 下跌 2.6%。 <a data-src='k8_1'></a>"
+    },
+    {
+     "en": "The 8-K day was dominated by the tariff pause, so the two-day move (+9.9%, against +6.1% for XLI) says little about the incident. After first-quarter results ST rose 13.8%. From the close on 9 April to 1 October 2025 it gained 47.7%, against +22.5% for SPY and +22.2% for XLI. <a data-src='e_q1'></a> <a data-src='e_q2'></a>",
+     "zh": "8-K 当天的行情由关税暂停主导，所以两日涨跌（+9.9%，XLI +6.1%）很难反映事件本身。一季度业绩后 ST 上涨 13.8%。从 4月9日收盘到 2025年10月1日，ST 上涨 47.7%，SPY 上涨 22.5%，XLI 上涨 22.2%。 <a data-src='e_q1'></a> <a data-src='e_q2'></a>"
+    },
+    {
+     "en": "All moves are computed from daily adjusted closes (Tiingo). No bylined Reuters, AP, WSJ, Bloomberg, CNBC or S&amp;P Global report of the filing was found; the reports found online come from security trade sites, so the chart has no press markers and no press figure to compare with.",
+     "zh": "所有涨跌幅均按 Tiingo 的日调整收盘价计算。没有找到路透社、美联社、华尔街日报、彭博社、CNBC 或标普全球对这份申报的署名报道；网上能找到的报道都来自安全行业网站，因此图中没有媒体标记，也没有可对照的媒体数字。"
+    },
+    {
+     "en": "Dated events in Exhibit C2 (numbers match the chart):",
+     "zh": "图表 C2 中的事件（编号与图中一致）："
+    }
+   ]
+  },
+  {
+   "ex": "matrix",
+   "k": {
+    "en": "Item 1C before and after",
+    "zh": "事发前后的 Item 1C"
+   },
+   "h": {
+    "en": "What the annual report said about governance",
+    "zh": "年报里的治理表述"
+   },
+   "ps": [
+    {
+     "en": "The 2024 Item 1C was filed on 28 February 2025, five weeks before the attack: an incident response plan with a dedicated team, Audit Committee oversight and a security vice-president or director leading the programme. The 2025 version keeps the sentence that past incidents have not materially affected the business word for word, and points to a note in the financial statements for the April 2025 incident.",
+     "zh": "2024 年 Item 1C 于 2025年2月28日、攻击前五周提交：有事件响应计划和专门团队，审计委员会监督，由安全副总裁或总监负责。2025 年版本一字未改地保留了“以往事件未对业务产生重大影响”这句话，并指向财务报表附注中对 2025 年 4 月事件的说明。"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "k260227",
+     "text": "…we believe that risks from prior cybersecurity threats, including as a result of any previous cybersecurity incidents, have not materially affected our business to date.",
+     "gl": {
+      "en": "",
+      "zh": "……我们认为，以往的网络安全威胁带来的风险（包括以往网络安全事件造成的风险）迄今为止没有对我们的业务产生重大影响。"
+     },
+     "cite": {
+      "en": "10-K 2025 · Item 1C",
+      "zh": "10-K 2025 年 · Item 1C"
+     }
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "focus": "mat",
+   "k": {
+    "en": "Observations",
+    "zh": "观察"
+   },
+   "h": {
+    "en": "What the filings show, without a verdict",
+    "zh": "申报文件呈现了什么（不作评判）"
+   },
+   "list": [
+    {
+     "en": "<strong>Timing.</strong> Ransomware on Sunday 6 April 2025; the 8-K came three days later, after the close on 9 April. No amendment followed; updates came in the 10-Q filings.",
+     "zh": "<strong>节奏。</strong>2025年4月6日（周日）遭勒索软件攻击；三天后、4月9日 收盘后提交 8-K。之后没有修订；更新都在 10-Q 中。"
+    },
+    {
+     "en": "<strong>Wording.</strong> The 8-K ruled out material impact only for the second quarter and left the door open; the first-quarter 10-Q extended that to the full year, and later filings closed it.",
+     "zh": "<strong>措辞。</strong>8-K 只排除了对二季度的重大影响，并留有余地；一季度 10-Q 把范围扩大到全年，之后的申报才最终确认。"
+    },
+    {
+     "en": "<strong>Flags.</strong> Ransomware and operations disrupted match the 8-K. Data taken is off, but the first-quarter 10-Q says files were taken. The flag value is kept; see the note beside the flags.",
+     "zh": "<strong>标记。</strong>勒索软件和运营中断与 8-K 一致。数据被窃取为否，但一季度 10-Q 称文件被窃取。标记取值保留，见标记旁的附注。"
+    },
+    {
+     "en": "<strong>Share price.</strong> The 8-K came on the day of the tariff-pause rally; ST fell 6.9% the next day. Tariff news drove much larger moves before and after.",
+     "zh": "<strong>股价。</strong>8-K 恰逢关税暂停引发的大涨日；次日 ST 下跌 6.9%。前后更大的波动都来自关税消息。"
+    }
+   ]
+  }
+ ],
+ "rail": [
+  {
+   "h": {
+    "en": "Company",
+    "zh": "公司"
+   },
+   "rows": [
+    [
+     {
+      "en": "Ticker",
+      "zh": "代码"
+     },
+     "ST"
+    ],
+    [
+     {
+      "en": "Name",
+      "zh": "名称"
+     },
+     {
+      "en": "Sensata Technologies",
+      "zh": "森萨塔科技"
+     }
+    ],
+    [
+     "CIK",
+     "0001477294"
+    ],
+    [
+     {
+      "en": "Sector",
+      "zh": "行业"
+     },
+     {
+      "en": "Industrials",
+      "zh": "工业"
+     }
+    ],
+    [
+     {
+      "en": "S&amp;P 500",
+      "zh": "标普 500"
+     },
+     {
+      "en": "No",
+      "zh": "否"
+     }
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Incident",
+    "zh": "事件"
+   },
+   "rows": [
+    [
+     {
+      "en": "Ransomware hit",
+      "zh": "勒索软件攻击"
+     },
+     {
+      "en": "6 Apr 2025",
+      "zh": "2025年4月6日"
+     }
+    ],
+    [
+     {
+      "en": "First 8-K",
+      "zh": "首份 8-K"
+     },
+     {
+      "en": "9 Apr 2025",
+      "zh": "2025年4月9日"
+     }
+    ],
+    [
+     {
+      "en": "Days to 8-K",
+      "zh": "提交用时（天）"
+     },
+     "3"
+    ],
+    [
+     {
+      "en": "8-K/A filed",
+      "zh": "8-K/A 份数"
+     },
+     "0"
+    ],
+    [
+     {
+      "en": "Materiality (hand-coded)",
+      "zh": "重大性（人工编码）"
+     },
+     {
+      "en": "not material",
+      "zh": "不重大"
+     }
+    ],
+    [
+     {
+      "en": "Financial effect",
+      "zh": "财务影响"
+     },
+     {
+      "en": "not material",
+      "zh": "不重大"
+     }
+    ],
+    [
+     {
+      "en": "Automatic code",
+      "zh": "自动编码"
+     },
+     {
+      "en": "no statement",
+      "zh": "无表述"
+     }
+    ],
+    [
+     {
+      "en": "Flags",
+      "zh": "标记"
+     },
+     {
+      "en": "ransomware, operations disrupted",
+      "zh": "勒索软件、运营中断"
+     }
+    ],
+    [
+     {
+      "en": "SEC letters on the incident",
+      "zh": "SEC 就事件来函"
+     },
+     {
+      "en": "None public on EDGAR (checked 9 Dec 2026)",
+      "zh": "EDGAR 上没有公开函件（2026年12月9日 查询）"
+     }
+    ],
+    [
+     {
+      "en": "Data taken",
+      "zh": "数据被窃取"
+     },
+     {
+      "en": "No*",
+      "zh": "否*"
+     }
+    ],
+    [
+     {
+      "en": "* Note",
+      "zh": "* 注"
+     },
+     [
+      {
+       "en": "The flag is off; the 8-K does not say data was taken. The 10-Q for the first quarter of 2025, filed on 8 May 2025, says “Our ongoing investigation has identified evidence that files were taken from our environment.”",
+       "zh": "该标记为否；8-K 没有说数据被窃取。2025年5月8日 提交的 2025 年一季度 10-Q 称：“Our ongoing investigation has identified evidence that files were taken from our environment.”（调查发现了文件被取走的证据。）"
+      },
+      "q250508"
+     ]
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Item 1C before the incident",
+    "zh": "事发前的 Item 1C"
+   },
+   "rows": [
+    [
+     {
+      "en": "Security lead",
+      "zh": "安全负责人"
+     },
+     {
+      "en": "a security vice-president or director",
+      "zh": "安全副总裁或总监"
+     }
+    ],
+    [
+     {
+      "en": "Reports to",
+      "zh": "汇报对象"
+     },
+     {
+      "en": "not stated",
+      "zh": "未说明"
+     }
+    ],
+    [
+     {
+      "en": "Words",
+      "zh": "词数"
+     },
+     "1,495"
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "src": "k240229",
+   "label": {
+    "en": "10-K FY2023",
+    "zh": "10-K 2023 财年"
+   }
+  },
+  {
+   "src": "k250228",
+   "label": {
+    "en": "10-K FY2024",
+    "zh": "10-K 2024 财年"
+   }
+  },
+  {
+   "src": "k8_1",
+   "label": {
+    "en": "8-K · 9 Apr 2025",
+    "zh": "8-K · 2025年4月9日"
+   }
+  },
+  {
+   "src": "q250508",
+   "label": {
+    "en": "10-Q Q1 2025",
+    "zh": "10-Q 2025 年 Q1"
+   }
+  },
+  {
+   "src": "q250729",
+   "label": {
+    "en": "10-Q Q2 2025",
+    "zh": "10-Q 2025 年 Q2"
+   }
+  },
+  {
+   "src": "k260227",
+   "label": {
+    "en": "10-K FY2025",
+    "zh": "10-K 2025 财年"
+   }
+  },
+  {
+   "src": "e_q1",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q1 2025 results) · 8 May 2025",
+    "zh": "8-K 附件 99.1（2025 年一季度业绩）· 2025年5月8日"
+   }
+  },
+  {
+   "src": "e_q2",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q2 2025 results) · 29 Jul 2025",
+    "zh": "8-K 附件 99.1（2025 年二季度业绩）· 2025年7月29日"
+   }
+  }
+ ],
+ "price": {
+  "win": [
+   "2025-02-26",
+   "2025-10-01"
+  ],
+  "base": "2025-04-09",
+  "peers": [
+   "SPY",
+   "XLI"
+  ],
+  "nodes": [
+   {
+    "d": "2025-04-09",
+    "kind": "sec",
+    "src": "k8_1",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Item 1.05 8-K (after the close)",
+     "zh": "Item 1.05 8-K（收盘后提交）"
+    },
+    "note": {
+     "en": "Filed after the close, three days after the ransomware attack: devices encrypted, network taken offline, operations disrupted; no material impact expected for the second quarter. The day was the tariff-pause rally (SPY +10.5%); ST −6.9% on 10 April (XLI −2.6%).",
+     "zh": "勒索软件攻击三天后、收盘后提交：设备被加密，网络下线，运营中断；预计对二季度没有重大影响。当天是关税暂停引发的大涨（SPY +10.5%）；4月10日 ST 下跌 6.9%（XLI −2.6%）。"
+    }
+   },
+   {
+    "d": "2025-05-08",
+    "kind": "earn",
+    "src": "e_q1",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q1 2025 results; 10-Q says files were taken",
+     "zh": "2025 年一季度业绩；10-Q 称文件被窃取"
+    },
+    "note": {
+     "en": "Released after the close; the 10-Q filed the same evening says files were taken and that no material impact is expected for the quarter or the year. ST +13.8% on 9 May (XLI +0.1%).",
+     "zh": "收盘后发布；当晚提交的 10-Q 称文件被窃取，并预计对当季和全年没有重大影响。5月9日 ST 上涨 13.8%（XLI +0.1%）。"
+    },
+    "src2": "q250508",
+    "by2": "SEC 10-Q"
+   },
+   {
+    "d": "2025-07-29",
+    "kind": "earn",
+    "src": "e_q2",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q2 2025 results; 10-Q says no material impact",
+     "zh": "2025 年二季度业绩；10-Q 称没有重大影响"
+    },
+    "note": {
+     "en": "Released after the close; the 10-Q says the incident did not have a material impact on the half-year. ST −3.6% on 30 July (XLI −0.5%).",
+     "zh": "收盘后发布；10-Q 称事件对上半年没有重大影响。7月30日 ST 下跌 3.6%（XLI −0.5%）。"
+    },
+    "src2": "q250729",
+    "by2": "SEC 10-Q"
+   }
+  ]
+ },
+ "notes": {
+  "en": "Facts come from the linked filings and dated news reports. Share prices are descriptive context only: no abnormal returns or statistical tests. Filing times are EDGAR acceptance times.",
+  "zh": "事实来自所链接的申报文件和有日期的新闻报道。股价仅作描述性背景，不计算超额收益，不做统计检验。申报时间按 EDGAR 受理时间。"
+ },
+ "zoom": [
+  "2025-03-28",
+  "2025-08-08"
+ ]
+}

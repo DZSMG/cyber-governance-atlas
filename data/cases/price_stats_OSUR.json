@@ -1,0 +1,139 @@
+{
+ "source": "Tiingo adjClose (cache)",
+ "peers": [
+  "SPY",
+  "XLV"
+ ],
+ "rows": [
+  {
+   "label": "Aware (27 Mar 2024)",
+   "from": "2024-03-26",
+   "to": "2024-03-27",
+   "OSUR": 0.99,
+   "SPY": 0.84,
+   "OSUR-SPY": 0.15,
+   "XLV": 1.33,
+   "OSUR-XLV": -0.34
+  },
+  {
+   "label": "8-K day, filed after the close (12 Apr)",
+   "from": "2024-04-11",
+   "to": "2024-04-12",
+   "OSUR": -4.33,
+   "SPY": -1.38,
+   "OSUR-SPY": -2.95,
+   "XLV": -1.49,
+   "OSUR-XLV": -2.84
+  },
+  {
+   "label": "Day after the 8-K (15 Apr)",
+   "from": "2024-04-12",
+   "to": "2024-04-15",
+   "OSUR": -1.99,
+   "SPY": -1.25,
+   "OSUR-SPY": -0.74,
+   "XLV": -0.2,
+   "OSUR-XLV": -1.79
+  },
+  {
+   "label": "Day after Q1 results (9 May)",
+   "from": "2024-05-08",
+   "to": "2024-05-09",
+   "OSUR": -4.99,
+   "SPY": 0.58,
+   "OSUR-SPY": -5.57,
+   "XLV": 0.86,
+   "OSUR-XLV": -5.85
+  },
+  {
+   "label": "Day after Q2 results (7 Aug)",
+   "from": "2024-08-06",
+   "to": "2024-08-07",
+   "OSUR": 0.46,
+   "SPY": -0.67,
+   "OSUR-SPY": 1.13,
+   "XLV": -1.02,
+   "OSUR-XLV": 1.48
+  },
+  {
+   "label": "Aware to eve of 8-K: close 26 Mar -> close 12 Apr",
+   "from": "2024-03-26",
+   "to": "2024-04-12",
+   "OSUR": -9.21,
+   "SPY": -1.53,
+   "OSUR-SPY": -7.68,
+   "XLV": -4.71,
+   "OSUR-XLV": -4.5
+  },
+  {
+   "label": "Two days: close 11 Apr -> close 15 Apr",
+   "from": "2024-04-11",
+   "to": "2024-04-15",
+   "OSUR": -6.24,
+   "SPY": -2.62,
+   "OSUR-SPY": -3.62,
+   "XLV": -1.69,
+   "OSUR-XLV": -4.55
+  },
+  {
+   "label": "Whole window: close 12 Apr -> close 3 Oct",
+   "from": "2024-04-12",
+   "to": "2024-10-03",
+   "OSUR": -26.09,
+   "SPY": 11.85,
+   "OSUR-SPY": -37.94,
+   "XLV": 9.91,
+   "OSUR-XLV": -36.0
+  },
+  {
+   "label": "Top daily move (2024-05-13)",
+   "from": "2024-05-10",
+   "to": "2024-05-13",
+   "OSUR": 6.17,
+   "SPY": 0.01,
+   "OSUR-SPY": 6.16,
+   "XLV": -0.1,
+   "OSUR-XLV": 6.27
+  },
+  {
+   "label": "Top daily move (2024-06-20)",
+   "from": "2024-06-18",
+   "to": "2024-06-20",
+   "OSUR": 6.82,
+   "SPY": -0.27,
+   "OSUR-SPY": 7.09,
+   "XLV": 0.33,
+   "OSUR-XLV": 6.49
+  },
+  {
+   "label": "Top daily move (2024-07-16)",
+   "from": "2024-07-15",
+   "to": "2024-07-16",
+   "OSUR": 6.28,
+   "SPY": 0.59,
+   "OSUR-SPY": 5.69,
+   "XLV": 1.43,
+   "OSUR-XLV": 4.85
+  },
+  {
+   "label": "Top daily move (2024-08-09)",
+   "from": "2024-08-08",
+   "to": "2024-08-09",
+   "OSUR": -8.06,
+   "SPY": 0.44,
+   "OSUR-SPY": -8.5,
+   "XLV": 0.5,
+   "OSUR-XLV": -8.56
+  },
+  {
+   "label": "Top daily move (2024-09-06)",
+   "from": "2024-09-05",
+   "to": "2024-09-06",
+   "OSUR": -8.05,
+   "SPY": -1.68,
+   "OSUR-SPY": -6.37,
+   "XLV": -0.34,
+   "OSUR-XLV": -7.71
+  }
+ ]
+}

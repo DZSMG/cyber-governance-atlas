@@ -1,1 +1,938 @@
-{"id":"STLN","ticker":"STLN","deep":false,"company":"Starling Oncology, Inc.","cik":"0001799191","short":{"en":"Starling Oncology","zh":"Starling Oncology"},"sector":"Health Care","sp500":false,"day0":"2026-05-20","day0_is_filing":false,"filed":"2026-05-22","src":{"k8_1":"https://www.sec.gov/Archives/edgar/data/1799191/000107997326000721/toi_8k.htm","x8_9":"https://www.sec.gov/Archives/edgar/data/1799191/000107997325001666/toi_8k.htm","k260312":"https://www.sec.gov/Archives/edgar/data/1799191/000179919126000007/toi-20251231.htm","q260806":"https://www.sec.gov/Archives/edgar/data/1799191/000179919126000017/toi-20260630.htm","q261106":"https://www.sec.gov/Archives/edgar/data/1799191/000179919126000023/toi-20260930.htm","k240328":"https://www.sec.gov/Archives/edgar/data/1799191/000162828024013444/toi-20231231.htm","k250326":"https://www.sec.gov/Archives/edgar/data/1799191/000179919125000014/toi-20241231.htm"},"eyebrow":{"en":"Case · Item 1.05 incident · Health Care","zh":"案例 · Item 1.05 事件 · 医疗保健"},"h1":{"en":"Starling Oncology: a vendor incident that became an Item 1.05 filing six months later","zh":"Starling Oncology：一起供应商事件，半年后升级为 Item 1.05 申报"},"dek":{"en":"The company, which filed as The Oncology Institute, first reported a software vendor’s incident in November 2025 as a short delay in collections. In May 2026 the vendor’s administrator said patient data in the company’s systems had been accessed, and it filed under Item 1.05.","zh":"这家公司当时以 The Oncology Institute 的名义申报。2025 年 11 月，它首次披露一家软件供应商的事件，称只会造成短暂的回款延迟。2026 年 5 月，供应商的管理方通知称公司系统中的患者数据遭访问，公司随即按 Item 1.05 申报。"},"ex":{"timeline":{"title":{"en":"1 Item 1.05 filing and the reports that followed","zh":"1 份 Item 1.05 申报及其后的定期报告"}},"matrix":{"title":{"en":"Item 1C across 3 annual reports","zh":"3 份年报中的 Item 1C"}}},"timeline":[{"d":"2025-11-06","lane":0,"src":"x8_9","label":"8-K","desc":{"en":"Item 7.01 8-K: vendor incident; brief, immaterial collections delay expected","zh":"Item 7.01 8-K：供应商事件；预计回款短暂、不重大延迟"}},{"d":"2026-03-12","lane":1,"src":"k260312","label":{"en":"10-K FY2025","zh":"10-K 2025 财年"},"short":"10-K 2025","desc":{"en":"10-K FY2025: repeats the November collections determination","zh":"2025 财年 10-K：重述 11 月关于回款的判断"},"mat":false},{"d":"2026-05-22","lane":0,"src":"k8_1","label":"8-K","desc":{"en":"Item 1.05 8-K: vendor’s administrator reports access to patient data","zh":"Item 1.05 8-K：供应商管理方通报患者数据遭访问"},"mat":true},{"d":"2026-08-06","lane":1,"src":"q260806","label":{"en":"10-Q Q2 2026","zh":"10-Q 2026 年 Q2"},"short":"10-Q Q2","desc":{"en":"10-Q: no sentences about the incident found","zh":"10-Q：未找到关于该事件的句子"},"mat":false},{"d":"2026-11-06","lane":1,"src":"q261106","label":{"en":"10-Q Q3 2026","zh":"10-Q 2026 年 Q3"},"short":"10-Q Q3","desc":{"en":"10-Q: no sentences about the incident found","zh":"10-Q：未找到关于该事件的句子"},"mat":false}],"materiality":[{"from":"2026-05-22","to":"2026-08-06","text":{"en":"No material operational impact; other impact being evaluated","zh":"运营未受重大影响；其他影响评估中"}}],"item1c":{"years":[{"fy":"2023","filed":"2024-03-28","words":770,"src":"k240328"},{"fy":"2024","filed":"2025-03-26","words":770,"src":"k250326"},{"fy":"2025","filed":"2026-03-12","words":865,"src":"k260312"}],"rows":[{"k":"m_lead","v":["v_unspec","v_unspec","CIO"],"how":"rule"},{"k":"m_rep","v":["v_unspec","v_unspec","v_unspec"],"how":"rule"},{"k":"m_ciso","v":[false,false,false],"how":"rule"},{"k":"m_comm","v":[false,false,false],"how":"rule"},{"k":"m_q","v":[true,true,true],"how":"rule"},{"k":"m_nist","v":[true,true,true],"how":"rule"},{"k":"m_assess","v":[true,true,true],"how":"rule"},{"k":"m_pen","v":[true,true,true],"how":"rule"},{"k":"m_table","v":[false,false,false],"how":"rule"},{"k":"m_irp","v":[true,true,true],"how":"rule"},{"k":"m_vendor","v":[true,true,true],"how":"rule"},{"k":"m_train","v":[true,true,true],"how":"rule"},{"k":"m_ins","v":[false,false,false],"how":"rule"},{"k":"m_prior","v":[false,false,false],"how":"rule"},{"k":"m_nomat","v":[false,false,false],"how":"rule"}],"empty":{"en":"No Item 1C in the data for this company.","zh":"数据中没有该公司的 Item 1C。"}},"story":[{"ex":"timeline","k":{"en":"Background","zh":"背景"},"h":{"en":"An oncology practice group relying on outside software vendors","zh":"依赖外部软件供应商的肿瘤诊疗集团"},"ps":[{"en":"Starling Oncology is in the Health Care sector. Its last annual report before the incident, the 10-K filed on 12 Mar 2026, gave Item 1C 865 words; the security lead it named was CIO. <a data-src=\"k260312\"></a>","zh":"Starling Oncology 属于医疗保健行业。事发前最后一份年报（2026年3月12日 提交的 10-K）的 Item 1C 共 865 词，指明的安全负责人为CIO。<a data-src=\"k260312\"></a>"},{"en":"The company filed under the name The Oncology Institute, Inc. until it was renamed Starling Oncology, Inc.; the SEC record lists both names.","zh":"公司曾以 The Oncology Institute, Inc. 的名义申报，后更名为 Starling Oncology, Inc.；SEC 记录中两个名称都有。"}]},{"ex":"timeline","k":{"en":"What happened","zh":"经过"},"h":{"en":"From a billing delay to patient data","zh":"从回款延迟到患者数据"},"ps":[{"en":"On 3 November 2025 the company determined that a cybersecurity incident at an IT software provider could delay fee-for-service collections. Its voluntary Item 7.01 8-K of 6 November expected a brief, immaterial delay and said the vendor had found no evidence that patient data was compromised. <a data-src='x8_9'></a>","zh":"2025 年 11 月 3 日，公司判断一家 IT 软件供应商的网络安全事件可能延迟按服务收费业务的回款。11 月 6 日自愿提交的 Item 7.01 8-K 预计只会造成短暂、不重大的延迟，并称供应商未发现患者数据受损的证据。<a data-src='x8_9'></a>"},{"en":"On 20 May 2026 Kroll, the vendor’s third-party administrator, told the company that a third party had accessed some of the company’s information systems, including systems holding patient data. The Item 1.05 8-K followed two days later; the company said other health-care providers were also affected and that it would offer credit monitoring. <a data-src='k8_1'></a>","zh":"2026 年 5 月 20 日，供应商的第三方管理方 Kroll 通知公司，有第三方访问了公司的部分信息系统，其中包括存有患者数据的系统。两天后公司提交 Item 1.05 8-K，称其他医疗机构也受到影响，并将提供信用监控服务。<a data-src='k8_1'></a>"}]},{"ex":"timeline","focus":"mat","k":{"en":"Materiality wording","zh":"重大性措辞"},"h":{"en":"No material operational impact; the rest being evaluated","zh":"运营未受重大影响；其余影响评估中"},"ps":[{"en":"The 8-K said the incident had not had a material impact on operations, financial systems or quality of care, and that the company was evaluating any other material impact, including on financial condition. The pipeline coded it “not material”; the financial question is open.","zh":"8-K 称事件没有对运营、财务系统或医疗质量产生重大影响，公司正在评估其他可能的重大影响，包括对财务状况的影响。流水线编码为“不重大”，但财务问题实际上没有结论。"}],"quotes":[{"src":"x8_9","text":"Based on the Company's current assessment, this incident is expected to result in a brief immaterial delay in the collection of some claims in the Company's fee-for-service segment.","gl":{"en":"November 2025: an immaterial billing delay.","zh":"2025 年 11 月：短暂且不重大的回款延迟。"},"cite":{"en":"8-K (Item 7.01) · 6 Nov 2025","zh":"8-K（Item 7.01）· 2025年11月6日"}}],"after":[]},{"ex":"timeline","k":{"en":"Outcome","zh":"结果"},"h":{"en":"No further filing on the incident yet","zh":"此后尚无关于该事件的申报"},"ps":[{"en":"The 10-K for 2025 repeats the November determination about collections. The 10-Q filings for the June and September 2026 quarters were gathered but contain no sentences about the incident under this project’s search. <a data-src='k260312'></a>","zh":"2025 财年 10-K 重述了 11 月关于回款的判断。2026 年 6 月和 9 月季度的 10-Q 已收集，但按本项目的检索没有找到关于此次事件的句子。<a data-src='k260312'></a>"}]},{"ex":"matrix","k":{"en":"Item 1C before and after","zh":"事发前后的 Item 1C"},"h":{"en":"What the annual report said about governance","zh":"年报里的治理表述"},"ps":[{"en":"No annual report filed after the incident is in the data yet, so the matrix shows only the years before it.","zh":"数据中还没有事发后提交的年报，因此矩阵只显示事发前的年份。"}]}],"rail":[{"h":{"en":"Company","zh":"公司"},"rows":[[{"en":"Ticker","zh":"代码"},"STLN"],[{"en":"Name","zh":"名称"},{"en":"Starling Oncology","zh":"Starling Oncology"}],["CIK","0001799191"],[{"en":"Sector","zh":"行业"},{"en":"Health Care","zh":"医疗保健"}],[{"en":"S&amp;P 500","zh":"标普 500"},{"en":"No","zh":"否"}]]},{"h":{"en":"Incident","zh":"事件"},"rows":[[{"en":"Notified by vendor’s administrator","zh":"供应商管理方通知"},{"en":"20 May 2026","zh":"2026年5月20日"}],[{"en":"First 8-K","zh":"首份 8-K"},{"en":"22 May 2026","zh":"2026年5月22日"}],[{"en":"Days to 8-K","zh":"提交用时（天）"},"2"],[{"en":"8-K/A filed","zh":"8-K/A 份数"},"0"],[{"en":"Materiality (hand-coded)","zh":"重大性（人工编码）"},{"en":"not yet determined","zh":"尚未确定"}],[{"en":"Financial effect","zh":"财务影响"},{"en":"not yet determined","zh":"尚未确定"}],[{"en":"Automatic code","zh":"自动编码"},{"en":"not material","zh":"不重大"}],[{"en":"Flags","zh":"标记"},{"en":"data taken","zh":"数据被窃取"}]]},{"h":{"en":"Item 1C before the incident","zh":"事发前的 Item 1C"},"rows":[[{"en":"Security lead","zh":"安全负责人"},"CIO"],[{"en":"Reports to","zh":"汇报对象"},{"en":"not stated","zh":"未说明"}],[{"en":"Words","zh":"词数"},"865"]]}],"sources":[{"src":"k240328","label":{"en":"10-K FY2023","zh":"10-K 2023 财年"}},{"src":"k250326","label":{"en":"10-K FY2024","zh":"10-K 2024 财年"}},{"src":"x8_9","label":{"en":"8-K (Item 7.01) · 6 Nov 2025","zh":"8-K（Item 7.01）· 2025年11月6日"}},{"src":"k260312","label":{"en":"10-K FY2025","zh":"10-K 2025 财年"}},{"src":"k8_1","label":{"en":"8-K · 22 May 2026","zh":"8-K · 2026年5月22日"}},{"src":"q260806","label":{"en":"10-Q Q2 2026","zh":"10-Q 2026 年 Q2"}},{"src":"q261106","label":{"en":"10-Q Q3 2026","zh":"10-Q 2026 年 Q3"}}]}
+{
+ "id": "STLN",
+ "ticker": "STLN",
+ "deep": true,
+ "company": "Starling Oncology, Inc.",
+ "cik": "0001799191",
+ "short": {
+  "en": "Starling Oncology",
+  "zh": "Starling Oncology"
+ },
+ "sector": "Health Care",
+ "sp500": false,
+ "day0": "2026-05-20",
+ "day0_is_filing": false,
+ "filed": "2026-05-22",
+ "src": {
+  "k8_1": "https://www.sec.gov/Archives/edgar/data/1799191/000107997326000721/toi_8k.htm",
+  "x8_9": "https://www.sec.gov/Archives/edgar/data/1799191/000107997325001666/toi_8k.htm",
+  "k260312": "https://www.sec.gov/Archives/edgar/data/1799191/000179919126000007/toi-20251231.htm",
+  "q260806": "https://www.sec.gov/Archives/edgar/data/1799191/000179919126000017/toi-20260630.htm",
+  "q261106": "https://www.sec.gov/Archives/edgar/data/1799191/000179919126000023/toi-20260930.htm",
+  "k240328": "https://www.sec.gov/Archives/edgar/data/1799191/000162828024013444/toi-20231231.htm",
+  "k250326": "https://www.sec.gov/Archives/edgar/data/1799191/000179919125000014/toi-20241231.htm",
+  "e_q1": "https://www.sec.gov/Archives/edgar/data/1799191/000107997326000611/ex99x1.htm",
+  "e_q2": "https://www.sec.gov/Archives/edgar/data/1799191/000107997326001006/ex99x1.htm",
+  "e_q3": "https://www.sec.gov/Archives/edgar/data/1799191/000107997326001430/ex99x1.htm",
+  "x_name": "https://www.sec.gov/Archives/edgar/data/1799191/000107997326000997/toi_8k.htm"
+ },
+ "eyebrow": {
+  "en": "Case · Item 1.05 incident · Health Care",
+  "zh": "案例 · Item 1.05 事件 · 医疗保健"
+ },
+ "h1": {
+  "en": "Starling Oncology: a vendor incident that became an Item 1.05 filing six months later",
+  "zh": "Starling Oncology：一起供应商事件，半年后升级为 Item 1.05 申报"
+ },
+ "dek": {
+  "en": "The company, which filed as The Oncology Institute, first reported a software vendor’s incident in November 2025 as a short delay in collections. In May 2026 the vendor’s administrator said patient data in the company’s systems had been accessed, and it filed under Item 1.05.",
+  "zh": "这家公司当时以 The Oncology Institute 的名义申报。2025 年 11 月，它首次披露一家软件供应商的事件，称只会造成短暂的回款延迟。2026 年 5 月，供应商的管理方通知称公司系统中的患者数据遭访问，公司随即按 Item 1.05 申报。"
+ },
+ "ex": {
+  "timeline": {
+   "title": {
+    "en": "A voluntary Item 7.01 filing in November 2025 expected only a brief collections delay; six months later the vendor’s administrator reported access to patient data and an Item 1.05 8-K followed in two days",
+    "zh": "2025 年 11 月的自愿 Item 7.01 申报只预计回款短暂延迟；六个月后供应商的管理方报告患者数据系统遭访问，两天后提交 Item 1.05 8-K"
+   },
+   "src": {
+    "en": "Source: SEC EDGAR, The Oncology Institute (renamed Starling Oncology on 3 Aug 2026) 8-K (Item 7.01) of 6 Nov 2025, 8-K (Item 1.05) of 22 May 2026, 10-K for 2025, 10-Q filings for Q2 and Q3 2026 and 10-K filings for 2023–2024. No 8-K/A was filed. The left panel zooms into May – mid-Aug 2026.",
+    "zh": "来源：SEC EDGAR，The Oncology Institute（2026年8月3日 更名为 Starling Oncology）2025年11月6日 8-K（Item 7.01）、2026年5月22日 8-K（Item 1.05）、2025 年 10-K、2026 年二、三季度 10-Q 及 2023 至 2024 年 10-K。没有提交 8-K/A。左侧面板放大显示 2026年5月至8月中旬。"
+   }
+  },
+  "matrix": {
+   "title": {
+    "en": "The 2025 Item 1C, filed before the patient-data finding, describes the vendor incident as a billing delay",
+    "zh": "2025 年 Item 1C 在发现患者数据受影响之前提交，把供应商事件描述为账单延迟"
+   },
+   "src": {
+    "en": "Source: Item 1C of the 10-K for 2023, 2024 and 2025 (the last filed on 12 Mar 2026). Rows are rule-coded by this project’s pipeline; the incident sentences were read by hand (see the text).",
+    "zh": "来源：2023、2024、2025 年 10-K 的 Item 1C（最后一份于 2026年3月12日 提交）。各行由本项目的规则编码得出；涉及事件的句子为人工阅读原文（见正文）。"
+   }
+  },
+  "price": {
+   "title": {
+    "en": "STLN did not move on the first session after the Item 1.05 8-K; its largest moves in the window came with results that did not mention the incident",
+    "zh": "Item 1.05 8-K 后第一个交易日 STLN 持平；窗口内最大的波动出现在未提及事件的业绩日"
+   },
+   "src": {
+    "en": "Prices: Tiingo, daily adjusted close, rebased to 100 at the close on 22 May 2026 (the 8-K was filed after that close); SPY = S&amp;P 500 ETF, XLV = health-care ETF. Window: 30 trading days before to 120 after. Events: SEC EDGAR; each marker links to its source. Descriptive only; no abnormal returns.",
+    "zh": "股价：Tiingo 日调整收盘价，以 2026年5月22日收盘为 100（8-K 在当日收盘后提交）；SPY 为标普 500 ETF，XLV 为医疗保健 ETF。窗口：前 30 至后 120 个交易日。事件：SEC EDGAR；每个标记都链接到出处。仅作描述，不计算超额收益。"
+   }
+  }
+ },
+ "timeline": [
+  {
+   "d": "2025-11-06",
+   "lane": 0,
+   "src": "x8_9",
+   "label": "8-K",
+   "desc": {
+    "en": "Item 7.01 8-K: vendor incident; brief, immaterial collections delay expected",
+    "zh": "Item 7.01 8-K：供应商事件；预计回款短暂、不重大延迟"
+   }
+  },
+  {
+   "d": "2026-03-12",
+   "lane": 1,
+   "src": "k260312",
+   "label": {
+    "en": "10-K FY2025",
+    "zh": "10-K 2025 财年"
+   },
+   "short": "10-K 2025",
+   "desc": {
+    "en": "10-K FY2025: repeats the November collections determination",
+    "zh": "2025 财年 10-K：重述 11 月关于回款的判断"
+   },
+   "mat": false
+  },
+  {
+   "d": "2026-05-22",
+   "lane": 0,
+   "src": "k8_1",
+   "label": "8-K",
+   "desc": {
+    "en": "Item 1.05 8-K: vendor’s administrator reports access to patient data",
+    "zh": "Item 1.05 8-K：供应商管理方通报患者数据遭访问"
+   },
+   "mat": true
+  },
+  {
+   "d": "2026-08-06",
+   "lane": 1,
+   "src": "q260806",
+   "label": {
+    "en": "10-Q Q2 2026",
+    "zh": "10-Q 2026 年 Q2"
+   },
+   "short": "10-Q Q2",
+   "desc": {
+    "en": "10-Q: no sentences about the incident found",
+    "zh": "10-Q：未找到关于该事件的句子"
+   },
+   "mat": false
+  },
+  {
+   "d": "2026-11-06",
+   "lane": 1,
+   "src": "q261106",
+   "label": {
+    "en": "10-Q Q3 2026",
+    "zh": "10-Q 2026 年 Q3"
+   },
+   "short": "10-Q Q3",
+   "desc": {
+    "en": "10-Q: no sentences about the incident found",
+    "zh": "10-Q：未找到关于该事件的句子"
+   },
+   "mat": false
+  }
+ ],
+ "materiality": [
+  {
+   "from": "2025-11-06",
+   "to": "2026-05-22",
+   "text": {
+    "en": "Brief, immaterial collections delay expected (Item 7.01)",
+    "zh": "预计回款短暂、不重大的延迟（Item 7.01）"
+   }
+  },
+  {
+   "from": "2026-05-22",
+   "to": "2026-11-06",
+   "text": {
+    "en": "No material operational impact; other impact being evaluated",
+    "zh": "运营未受重大影响；其他影响评估中"
+   }
+  }
+ ],
+ "item1c": {
+  "years": [
+   {
+    "fy": "2023",
+    "filed": "2024-03-28",
+    "words": 770,
+    "src": "k240328"
+   },
+   {
+    "fy": "2024",
+    "filed": "2025-03-26",
+    "words": 770,
+    "src": "k250326"
+   },
+   {
+    "fy": "2025",
+    "filed": "2026-03-12",
+    "words": 865,
+    "src": "k260312"
+   }
+  ],
+  "rows": [
+   {
+    "k": "m_lead",
+    "v": [
+     "v_unspec",
+     "v_unspec",
+     "CIO"
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_rep",
+    "v": [
+     "v_unspec",
+     "v_unspec",
+     "v_unspec"
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_ciso",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_comm",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_q",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_nist",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_assess",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_pen",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_table",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_irp",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_vendor",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_train",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_ins",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_prior",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_nomat",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   }
+  ],
+  "empty": {
+   "en": "No Item 1C in the data for this company.",
+   "zh": "数据中没有该公司的 Item 1C。"
+  }
+ },
+ "story": [
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "Background",
+    "zh": "背景"
+   },
+   "h": {
+    "en": "An oncology practice group relying on outside software vendors",
+    "zh": "依赖外部软件供应商的肿瘤诊疗集团"
+   },
+   "ps": [
+    {
+     "en": "Starling Oncology is in the Health Care sector. Its last annual report before the incident, the 10-K filed on 12 Mar 2026, gave Item 1C 865 words; the security lead it named was CIO. <a data-src=\"k260312\"></a>",
+     "zh": "Starling Oncology 属于医疗保健行业。事发前最后一份年报（2026年3月12日 提交的 10-K）的 Item 1C 共 865 词，指明的安全负责人为CIO。<a data-src=\"k260312\"></a>"
+    },
+    {
+     "en": "The company filed under the name The Oncology Institute, Inc. until it was renamed Starling Oncology, Inc.; the SEC record lists both names.",
+     "zh": "公司曾以 The Oncology Institute, Inc. 的名义申报，后更名为 Starling Oncology, Inc.；SEC 记录中两个名称都有。"
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "What happened",
+    "zh": "经过"
+   },
+   "h": {
+    "en": "From a billing delay to patient data",
+    "zh": "从回款延迟到患者数据"
+   },
+   "ps": [
+    {
+     "en": "On 3 November 2025 the company determined that a cybersecurity incident at an IT software provider could delay fee-for-service collections. Its voluntary Item 7.01 8-K of 6 November expected a brief, immaterial delay and said the vendor had found no evidence that patient data was compromised. <a data-src='x8_9'></a>",
+     "zh": "2025 年 11 月 3 日，公司判断一家 IT 软件供应商的网络安全事件可能延迟按服务收费业务的回款。11 月 6 日自愿提交的 Item 7.01 8-K 预计只会造成短暂、不重大的延迟，并称供应商未发现患者数据受损的证据。<a data-src='x8_9'></a>"
+    },
+    {
+     "en": "On 20 May 2026 Kroll, the vendor’s third-party administrator, told the company that a third party had accessed some of the company’s information systems, including systems holding patient data. The Item 1.05 8-K followed two days later; the company said other health-care providers were also affected and that it would offer credit monitoring. <a data-src='k8_1'></a>",
+     "zh": "2026 年 5 月 20 日，供应商的第三方管理方 Kroll 通知公司，有第三方访问了公司的部分信息系统，其中包括存有患者数据的系统。两天后公司提交 Item 1.05 8-K，称其他医疗机构也受到影响，并将提供信用监控服务。<a data-src='k8_1'></a>"
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "focus": "mat",
+   "k": {
+    "en": "Materiality wording",
+    "zh": "重大性措辞"
+   },
+   "h": {
+    "en": "No material operational impact; the rest being evaluated",
+    "zh": "运营未受重大影响；其余影响评估中"
+   },
+   "ps": [
+    {
+     "en": "The 8-K said the incident had not had a material impact on operations, financial systems or quality of care, and that the company was evaluating any other material impact, including on financial condition. The pipeline coded it “not material”; the financial question is open.",
+     "zh": "8-K 称事件没有对运营、财务系统或医疗质量产生重大影响，公司正在评估其他可能的重大影响，包括对财务状况的影响。流水线编码为“不重大”，但财务问题实际上没有结论。"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "k8_1",
+     "text": "…as of the date of this filing, the Company believes that the incident has not had a material impact on the Company’s operations, financial systems, or its quality of care to its patients, and the Company is currently evaluating any other material impact, if any, including on its financial condition or results of operations.",
+     "gl": {
+      "en": "",
+      "zh": "……截至本申报日，公司认为该事件未对公司的运营、财务系统或对患者的诊疗质量产生重大影响，公司正在评估任何其他重大影响（如有），包括对财务状况或经营成果的影响。"
+     },
+     "cite": {
+      "en": "8-K (Item 1.05) · 22 May 2026",
+      "zh": "8-K（Item 1.05）· 2026年5月22日"
+     }
+    },
+    {
+     "src": "x8_9",
+     "text": "Based on the Company's current assessment, this incident is expected to result in a brief immaterial delay in the collection of some claims in the Company's fee-for-service segment.",
+     "gl": {
+      "en": "November 2025: an immaterial billing delay.",
+      "zh": "2025 年 11 月：短暂且不重大的回款延迟。"
+     },
+     "cite": {
+      "en": "8-K (Item 7.01) · 6 Nov 2025",
+      "zh": "8-K（Item 7.01）· 2025年11月6日"
+     }
+    }
+   ],
+   "after": []
+  },
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "Outcome",
+    "zh": "结果"
+   },
+   "h": {
+    "en": "No further filing on the incident yet",
+    "zh": "此后尚无关于该事件的申报"
+   },
+   "ps": [
+    {
+     "en": "The 10-K for 2025 repeats the November determination about collections. The 10-Q filings for the June and September 2026 quarters were gathered but contain no sentences about the incident under this project’s search. <a data-src='k260312'></a>",
+     "zh": "2025 财年 10-K 重述了 11 月关于回款的判断。2026 年 6 月和 9 月季度的 10-Q 已收集，但按本项目的检索没有找到关于此次事件的句子。<a data-src='k260312'></a>"
+    },
+    {
+     "en": "No filing gives a cost for the incident: the 10-Q filings for the June and September 2026 quarters and both results releases do not mention it, so there is no cost chart.",
+     "zh": "没有任何申报给出事件成本：2026 年 6 月和 9 月两个季度的 10-Q 以及两份业绩新闻稿都没有提到事件，因此不做成本图。"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "k8_1",
+     "text": "However, on May 20, 2026, Kroll, who is the third-party administrator for the Vendor, notified the Company that the Vendor had detected unauthorized access by a third party to certain information systems of the Company, including systems affecting data of patients.",
+     "gl": {
+      "en": "",
+      "zh": "然而，2026年5月20日，供应商的第三方管理方 Kroll 通知公司，供应商发现第三方未经授权访问了公司的某些信息系统，包括涉及患者数据的系统。"
+     },
+     "cite": {
+      "en": "8-K (Item 1.05) · 22 May 2026",
+      "zh": "8-K（Item 1.05）· 2026年5月22日"
+     }
+    }
+   ]
+  },
+  {
+   "ex": "price",
+   "nodes": true,
+   "k": {
+    "en": "Share price",
+    "zh": "股价"
+   },
+   "h": {
+    "en": "No visible reaction to the filing",
+    "zh": "申报后没有明显反应"
+   },
+   "ps": [
+    {
+     "en": "Kroll told the company on Wednesday 20 May that the vendor’s intruder had reached its systems; the 8-K came after the close on Friday 22 May, before the Memorial Day weekend. STLN, still trading as TOI, closed unchanged on Tuesday 26 May, while SPY rose 0.7% and the health-care ETF fell 0.9%, and rose 0.4% on 27 May. <a data-src='k8_1'></a>",
+     "zh": "Kroll 于 5月20日（周三）通知公司，供应商事件的入侵者进入了其系统；8-K 于 5月22日（周五）收盘后、阵亡将士纪念日长周末前提交。当时仍以 TOI 交易的 STLN 在 5月26日（周二）收盘持平，SPY 上涨 0.7%，医疗保健 ETF 下跌 0.9%；5月27日 上涨 0.4%。 <a data-src='k8_1'></a>"
+    },
+    {
+     "en": "The big moves came with results, and neither release mentions the incident: +28.5% on 7 August after a raised outlook, and −46.0% on 6 November after third-quarter results narrowed the revenue range. From the close on 22 May to 12 November STLN lost 18.3%, against +2.1% for SPY and +26.3% for XLV. <a data-src='e_q2'></a> <a data-src='e_q3'></a>",
+     "zh": "大幅波动出现在业绩日，两份新闻稿都没有提到事件：8月7日 上调展望后上涨 28.5%，11月6日 三季度业绩收窄营收区间后下跌 46.0%。从 5月22日收盘到 11月12日，STLN 下跌 18.3%，SPY 上涨 2.1%，XLV 上涨 26.3%。 <a data-src='e_q2'></a> <a data-src='e_q3'></a>"
+    },
+    {
+     "en": "All moves are computed from daily adjusted closes (Tiingo), under the ticker STLN for the whole window (TOI until 3 August). The first, voluntary disclosure (Item 7.01, 6 November 2025) falls outside the chart. No report from this project’s outlet list was found.",
+     "zh": "所有涨跌幅均按 Tiingo 的日调整收盘价计算，整个窗口使用 STLN 代码（8月3日 前为 TOI）。首次自愿披露（Item 7.01，2025年11月6日）不在图中。未找到本项目名单内媒体的报道。"
+    },
+    {
+     "en": "Dated events in Exhibit C2 (numbers match the chart; grey rings are concurrent news):",
+     "zh": "图表 C2 中的事件（编号与图中一致；灰色空心圈为同期其他消息）："
+    }
+   ]
+  },
+  {
+   "ex": "matrix",
+   "k": {
+    "en": "Item 1C before and after",
+    "zh": "事发前后的 Item 1C"
+   },
+   "h": {
+    "en": "What the annual report said about governance",
+    "zh": "年报里的治理表述"
+   },
+   "ps": [
+    {
+     "en": "The 2025 Item 1C, filed on 12 March 2026, already names the vendor incident, but only as a possible delay in fee-for-service collections, and says the provider had reported no evidence that patient information was compromised. The same 10-K says the company does not believe it has experienced any significant security breach to date. Two months later the vendor’s administrator reported access to systems holding patient data. No annual report has been filed since.",
+     "zh": "2026年3月12日 提交的 2025 年 Item 1C 已经提到供应商事件，但只说可能延迟按服务收费的回款，并称供应商没有报告患者信息受损的证据。同一份 10-K 称公司认为迄今没有发生重大安全漏洞。两个月后，供应商的管理方报告存有患者数据的系统遭访问。此后还没有提交年报。"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "k260312",
+     "text": "On November 3, 2025, we determined that a cybersecurity incident affecting an information technology software provider would potentially delay fee-for-service collections.",
+     "gl": {
+      "en": "",
+      "zh": "2025年11月3日，我们确定一家信息技术软件供应商遭遇的网络安全事件可能会延迟按服务收费业务的回款。"
+     },
+     "cite": {
+      "en": "10-K FY2025 · Item 1C",
+      "zh": "10-K 2025 财年 · Item 1C"
+     }
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "focus": "mat",
+   "k": {
+    "en": "Observations",
+    "zh": "观察"
+   },
+   "h": {
+    "en": "What the filings show, without a verdict",
+    "zh": "申报文件呈现了什么（不作评判）"
+   },
+   "list": [
+    {
+     "en": "<strong>Timing.</strong> The first filing, under Item 7.01 in November 2025, was voluntary and expected an immaterial delay. The Item 1.05 8-K came two days after Kroll’s notice of 20 May 2026, after the close on the Friday before a holiday weekend.",
+     "zh": "<strong>节奏。</strong>首份申报是 2025 年 11 月按 Item 7.01 自愿提交的，预计只有不重大的延迟。Item 1.05 8-K 在 Kroll 于 2026年5月20日 通知后两天、节假日长周末前的周五收盘后提交。"
+    },
+    {
+     "en": "<strong>Wording.</strong> Filed under the item for material incidents, yet the text says operations, financial systems and care were not materially affected and leaves the rest under evaluation. The pipeline coded it “not material”; the hand code is “not yet determined”.",
+     "zh": "<strong>措辞。</strong>按重大事件条目提交，但正文称运营、财务系统和诊疗都未受重大影响，其余仍在评估。流水线编码为“不重大”；人工编码为“尚未确定”。"
+    },
+    {
+     "en": "<strong>Flags.</strong> The filings say the intrusion came through a software vendor, yet the rule-coded “third party involved” flag is off; “data taken” is on, though the 8-K speaks of unauthorized access to systems affecting patient data, not of data removed. The flag values are kept; see the note beside the flags.",
+     "zh": "<strong>标记。</strong>申报称入侵来自软件供应商，但规则编码的“涉及第三方”为否；“数据被窃取”为是，但 8-K 说的是对涉及患者数据的系统的未授权访问，并没有说数据被取走。标记取值保留，见标记旁的附注。"
+    },
+    {
+     "en": "<strong>Share price.</strong> Unchanged on the first session after the 8-K; the window’s large moves, +28.5% and −46.0%, came with results that do not mention the incident.",
+     "zh": "<strong>股价。</strong>8-K 后第一个交易日持平；窗口内的大幅波动（+28.5% 和 −46.0%）出现在未提及事件的业绩日。"
+    }
+   ]
+  }
+ ],
+ "rail": [
+  {
+   "h": {
+    "en": "Company",
+    "zh": "公司"
+   },
+   "rows": [
+    [
+     {
+      "en": "Ticker",
+      "zh": "代码"
+     },
+     "STLN"
+    ],
+    [
+     {
+      "en": "Name",
+      "zh": "名称"
+     },
+     {
+      "en": "Starling Oncology",
+      "zh": "Starling Oncology"
+     }
+    ],
+    [
+     "CIK",
+     "0001799191"
+    ],
+    [
+     {
+      "en": "Sector",
+      "zh": "行业"
+     },
+     {
+      "en": "Health Care",
+      "zh": "医疗保健"
+     }
+    ],
+    [
+     {
+      "en": "S&amp;P 500",
+      "zh": "标普 500"
+     },
+     {
+      "en": "No",
+      "zh": "否"
+     }
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Incident",
+    "zh": "事件"
+   },
+   "rows": [
+    [
+     {
+      "en": "Notified by vendor’s administrator",
+      "zh": "供应商管理方通知"
+     },
+     {
+      "en": "20 May 2026",
+      "zh": "2026年5月20日"
+     }
+    ],
+    [
+     {
+      "en": "First Item 1.05 8-K",
+      "zh": "首份 Item 1.05 8-K"
+     },
+     {
+      "en": "22 May 2026",
+      "zh": "2026年5月22日"
+     }
+    ],
+    [
+     {
+      "en": "Days from notice to Item 1.05 8-K",
+      "zh": "接到通知至 Item 1.05 8-K 天数"
+     },
+     "2"
+    ],
+    [
+     {
+      "en": "8-K/A filed",
+      "zh": "8-K/A 份数"
+     },
+     "0"
+    ],
+    [
+     {
+      "en": "Materiality (hand-coded)",
+      "zh": "重大性（人工编码）"
+     },
+     {
+      "en": "not yet determined",
+      "zh": "尚未确定"
+     }
+    ],
+    [
+     {
+      "en": "Financial effect",
+      "zh": "财务影响"
+     },
+     {
+      "en": "not yet determined",
+      "zh": "尚未确定"
+     }
+    ],
+    [
+     {
+      "en": "Automatic code",
+      "zh": "自动编码"
+     },
+     {
+      "en": "not material",
+      "zh": "不重大"
+     }
+    ],
+    [
+     {
+      "en": "Flags",
+      "zh": "标记"
+     },
+     {
+      "en": "data taken",
+      "zh": "数据被窃取"
+     }
+    ],
+    [
+     {
+      "en": "SEC letters on the incident",
+      "zh": "SEC 就事件来函"
+     },
+     {
+      "en": "None public on EDGAR (checked 9 Dec 2026)",
+      "zh": "EDGAR 上没有公开函件（2026年12月9日 查询）"
+     }
+    ],
+    [
+     {
+      "en": "First 8-K on the incident (Item 7.01)",
+      "zh": "首份事件 8-K（Item 7.01）"
+     },
+     {
+      "en": "6 Nov 2025, voluntary",
+      "zh": "2025年11月6日，自愿披露"
+     }
+    ],
+    [
+     {
+      "en": "Third party",
+      "zh": "涉及第三方"
+     },
+     {
+      "en": "No*",
+      "zh": "否*"
+     }
+    ],
+    [
+     {
+      "en": "* Note",
+      "zh": "* 注"
+     },
+     [
+      {
+       "en": "The flag is off. The 8-K describes an incident “affecting a software service provider (“Vendor”) utilized by the Company”.",
+       "zh": "该标记为否。8-K 称事件“affecting a software service provider (“Vendor”) utilized by the Company”（影响了公司使用的一家软件服务供应商）。"
+      },
+      "k8_1"
+     ]
+    ],
+    [
+     {
+      "en": "Data taken",
+      "zh": "数据被窃取"
+     },
+     {
+      "en": "Yes†",
+      "zh": "是†"
+     }
+    ],
+    [
+     {
+      "en": "† Note",
+      "zh": "† 注"
+     },
+     [
+      {
+       "en": "The flag is on. The 8-K reports “unauthorized access by a third party to certain information systems of the Company”; exfiltrated data is mentioned only among the risks in its forward-looking statements.",
+       "zh": "该标记为是。8-K 报告的是“unauthorized access by a third party to certain information systems of the Company”（第三方未经授权访问公司部分信息系统）；“被窃取的数据”只出现在前瞻性陈述的风险列举中。"
+      },
+      "k8_1"
+     ]
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Item 1C before the incident",
+    "zh": "事发前的 Item 1C"
+   },
+   "rows": [
+    [
+     {
+      "en": "Security lead",
+      "zh": "安全负责人"
+     },
+     "CIO"
+    ],
+    [
+     {
+      "en": "Reports to",
+      "zh": "汇报对象"
+     },
+     {
+      "en": "not stated",
+      "zh": "未说明"
+     }
+    ],
+    [
+     {
+      "en": "Words",
+      "zh": "词数"
+     },
+     "865"
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "src": "k240328",
+   "label": {
+    "en": "10-K FY2023",
+    "zh": "10-K 2023 财年"
+   }
+  },
+  {
+   "src": "k250326",
+   "label": {
+    "en": "10-K FY2024",
+    "zh": "10-K 2024 财年"
+   }
+  },
+  {
+   "src": "x8_9",
+   "label": {
+    "en": "8-K (Item 7.01) · 6 Nov 2025",
+    "zh": "8-K（Item 7.01）· 2025年11月6日"
+   }
+  },
+  {
+   "src": "k260312",
+   "label": {
+    "en": "10-K FY2025",
+    "zh": "10-K 2025 财年"
+   }
+  },
+  {
+   "src": "k8_1",
+   "label": {
+    "en": "8-K · 22 May 2026",
+    "zh": "8-K · 2026年5月22日"
+   }
+  },
+  {
+   "src": "q260806",
+   "label": {
+    "en": "10-Q Q2 2026",
+    "zh": "10-Q 2026 年 Q2"
+   }
+  },
+  {
+   "src": "q261106",
+   "label": {
+    "en": "10-Q Q3 2026",
+    "zh": "10-Q 2026 年 Q3"
+   }
+  },
+  {
+   "src": "x_name",
+   "label": {
+    "en": "8-K (Item 7.01): name and ticker change · 3 Aug 2026",
+    "zh": "8-K（Item 7.01）：更名及代码变更 · 2026年8月3日"
+   }
+  },
+  {
+   "src": "e_q1",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q1 2026 results) · 7 May 2026",
+    "zh": "8-K 附件 99.1（2026 年一季度业绩）· 2026年5月7日"
+   }
+  },
+  {
+   "src": "e_q2",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q2 2026 results) · 6 Aug 2026",
+    "zh": "8-K 附件 99.1（2026 年二季度业绩）· 2026年8月6日"
+   }
+  },
+  {
+   "src": "e_q3",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q3 2026 results) · 5 Nov 2026",
+    "zh": "8-K 附件 99.1（2026 年三季度业绩）· 2026年11月5日"
+   }
+  }
+ ],
+ "price": {
+  "win": [
+   "2026-04-10",
+   "2026-11-12"
+  ],
+  "base": "2026-05-22",
+  "peers": [
+   "SPY",
+   "XLV"
+  ],
+  "nodes": [
+   {
+    "d": "2026-05-07",
+    "kind": "earn",
+    "src": "e_q1",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q1 2026 results (after the close)",
+     "zh": "2026 年一季度业绩（收盘后）"
+    },
+    "note": {
+     "en": "Released after the close, two weeks before the vendor’s administrator called. STLN (then TOI) −1.7% on 8 May (SPY +0.8%, XLV −0.9%).",
+     "zh": "收盘后发布，比供应商的管理方来电早两周。5月8日 STLN（当时代码 TOI）下跌 1.7%（SPY +0.8%，XLV −0.9%）。"
+    }
+   },
+   {
+    "d": "2026-05-22",
+    "kind": "sec",
+    "src": "k8_1",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Item 1.05 8-K (after the close, Friday)",
+     "zh": "Item 1.05 8-K（周五收盘后）"
+    },
+    "note": {
+     "en": "Filed after the close on the Friday before Memorial Day, two days after Kroll’s notice: a vendor’s intruder reached company systems holding patient data; operations continued in all material respects; other material impact still being evaluated. Unchanged on 26 May, the next session (SPY +0.7%, XLV −0.9%); +0.4% on 27 May.",
+     "zh": "在阵亡将士纪念日前的周五收盘后提交，距 Kroll 通知两天：供应商事件的入侵者进入了公司存有患者数据的系统；运营在所有重大方面继续；其他重大影响仍在评估。下一个交易日 5月26日 股价持平（SPY +0.7%，XLV −0.9%），5月27日 上涨 0.4%。"
+    }
+   },
+   {
+    "d": "2026-08-03",
+    "kind": "conf",
+    "src": "x_name",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Renamed Starling Oncology; ticker TOI → STLN (before the open)",
+     "zh": "更名为 Starling Oncology；代码 TOI → STLN（开盘前）"
+    },
+    "note": {
+     "en": "Concurrent news, unrelated to the incident. STLN +5.6% that day (XLV −0.2%).",
+     "zh": "同期其他消息，与事件无关。当天 STLN 上涨 5.6%（XLV −0.2%）。"
+    }
+   },
+   {
+    "d": "2026-08-06",
+    "kind": "earn",
+    "src": "e_q2",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q2 2026 results and raised outlook (after the close)",
+     "zh": "2026 年二季度业绩并上调展望（收盘后）"
+    },
+    "note": {
+     "en": "Released after the close; revenue and gross-profit guidance raised; no mention of the incident. STLN +28.5% on 7 August (XLV +0.8%).",
+     "zh": "收盘后发布；上调营收和毛利指引；没有提到事件。8月7日 STLN 上涨 28.5%（XLV +0.8%）。"
+    }
+   },
+   {
+    "d": "2026-11-05",
+    "kind": "earn",
+    "src": "e_q3",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q3 2026 results (after the close)",
+     "zh": "2026 年三季度业绩（收盘后）"
+    },
+    "note": {
+     "en": "Released after the close; full-year revenue range narrowed to $650–660 million; no mention of the incident. STLN −46.0% on 6 November (XLV −0.1%).",
+     "zh": "收盘后发布；全年营收区间收窄至 6.5 亿至 6.6 亿美元；没有提到事件。11月6日 STLN 下跌 46.0%（XLV −0.1%）。"
+    }
+   }
+  ]
+ },
+ "notes": {
+  "en": "Facts come from the linked filings and dated news reports. Share prices are descriptive context only: no abnormal returns or statistical tests. Filing times are EDGAR acceptance times.",
+  "zh": "事实来自所链接的申报文件和有日期的新闻报道。股价仅作描述性背景，不计算超额收益，不做统计检验。申报时间按 EDGAR 受理时间。"
+ },
+ "zoom": [
+  "2026-05-01",
+  "2026-08-14"
+ ]
+}

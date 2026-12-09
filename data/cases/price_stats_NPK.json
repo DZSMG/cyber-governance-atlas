@@ -1,0 +1,149 @@
+{
+ "source": "Tiingo adjClose (cache)",
+ "peers": [
+  "SPY",
+  "XLI"
+ ],
+ "rows": [
+  {
+   "label": "First session after the outage (3 Mar 2025)",
+   "from": "2025-02-28",
+   "to": "2025-03-03",
+   "NPK": -2.41,
+   "SPY": -1.75,
+   "NPK-SPY": -0.66,
+   "XLI": -1.42,
+   "NPK-XLI": -0.99
+  },
+  {
+   "label": "8-K day, filed after the close (6 Mar)",
+   "from": "2025-03-05",
+   "to": "2025-03-06",
+   "NPK": -2.37,
+   "SPY": -1.78,
+   "NPK-SPY": -0.59,
+   "XLI": -0.86,
+   "NPK-XLI": -1.51
+  },
+  {
+   "label": "Day after the 8-K (7 Mar)",
+   "from": "2025-03-06",
+   "to": "2025-03-07",
+   "NPK": -3.77,
+   "SPY": 0.56,
+   "NPK-SPY": -4.33,
+   "XLI": 1.17,
+   "NPK-XLI": -4.94
+  },
+  {
+   "label": "Day after the 10-K (17 Mar)",
+   "from": "2025-03-14",
+   "to": "2025-03-17",
+   "NPK": -0.29,
+   "SPY": 0.77,
+   "NPK-SPY": -1.06,
+   "XLI": 1.38,
+   "NPK-XLI": -1.67
+  },
+  {
+   "label": "Q1 results, released during trading (7 May)",
+   "from": "2025-05-06",
+   "to": "2025-05-07",
+   "NPK": -0.23,
+   "SPY": 0.42,
+   "NPK-SPY": -0.65,
+   "XLI": 0.51,
+   "NPK-XLI": -0.74
+  },
+  {
+   "label": "Day after (8 May)",
+   "from": "2025-05-07",
+   "to": "2025-05-08",
+   "NPK": 2.36,
+   "SPY": 0.7,
+   "NPK-SPY": 1.66,
+   "XLI": 1.38,
+   "NPK-XLI": 0.98
+  },
+  {
+   "label": "Outage to eve of 8-K: close 28 Feb -> close 6 Mar",
+   "from": "2025-02-28",
+   "to": "2025-03-06",
+   "NPK": -8.2,
+   "SPY": -3.61,
+   "NPK-SPY": -4.59,
+   "XLI": -2.66,
+   "NPK-XLI": -5.54
+  },
+  {
+   "label": "Two days: close 5 Mar -> close 7 Mar",
+   "from": "2025-03-05",
+   "to": "2025-03-07",
+   "NPK": -6.04,
+   "SPY": -1.22,
+   "NPK-SPY": -4.82,
+   "XLI": 0.3,
+   "NPK-XLI": -6.34
+  },
+  {
+   "label": "Whole window: close 6 Mar -> close 27 Aug",
+   "from": "2025-03-06",
+   "to": "2025-08-27",
+   "NPK": 16.0,
+   "SPY": 13.58,
+   "NPK-SPY": 2.42,
+   "XLI": 16.11,
+   "NPK-XLI": -0.11
+  },
+  {
+   "label": "Top daily move (2025-02-13)",
+   "from": "2025-02-12",
+   "to": "2025-02-13",
+   "NPK": 5.46,
+   "SPY": 1.06,
+   "NPK-SPY": 4.4,
+   "XLI": 0.1,
+   "NPK-XLI": 5.36
+  },
+  {
+   "label": "Top daily move (2025-04-03)",
+   "from": "2025-04-02",
+   "to": "2025-04-03",
+   "NPK": -4.75,
+   "SPY": -4.93,
+   "NPK-SPY": 0.18,
+   "XLI": -5.41,
+   "NPK-XLI": 0.66
+  },
+  {
+   "label": "Top daily move (2025-06-09)",
+   "from": "2025-06-06",
+   "to": "2025-06-09",
+   "NPK": 7.94,
+   "SPY": 0.09,
+   "NPK-SPY": 7.85,
+   "XLI": -0.09,
+   "NPK-XLI": 8.03
+  },
+  {
+   "label": "Top daily move (2025-06-10)",
+   "from": "2025-06-09",
+   "to": "2025-06-10",
+   "NPK": 4.93,
+   "SPY": 0.57,
+   "NPK-SPY": 4.36,
+   "XLI": -0.44,
+   "NPK-XLI": 5.37
+  },
+  {
+   "label": "Top daily move (2025-07-28)",
+   "from": "2025-07-25",
+   "to": "2025-07-28",
+   "NPK": -7.89,
+   "SPY": -0.03,
+   "NPK-SPY": -7.86,
+   "XLI": -0.31,
+   "NPK-XLI": -7.58
+  }
+ ]
+}

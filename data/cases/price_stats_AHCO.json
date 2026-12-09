@@ -1,0 +1,169 @@
+{
+ "source": "Tiingo adjClose (cache)",
+ "peers": [
+  "SPY",
+  "XLV"
+ ],
+ "rows": [
+  {
+   "label": "Threat actor's message (15 Jun 2026)",
+   "from": "2026-06-12",
+   "to": "2026-06-15",
+   "AHCO": -1.97,
+   "SPY": 1.76,
+   "AHCO-SPY": -3.73,
+   "XLV": -0.6,
+   "AHCO-XLV": -1.37
+  },
+  {
+   "label": "Declared material (Sat 27 Jun) -> 29 Jun",
+   "from": "2026-06-26",
+   "to": "2026-06-29",
+   "AHCO": -0.78,
+   "SPY": 1.65,
+   "AHCO-SPY": -2.43,
+   "XLV": 0.25,
+   "AHCO-XLV": -1.03
+  },
+  {
+   "label": "8-K day, filed after the close (2 Jul)",
+   "from": "2026-07-01",
+   "to": "2026-07-02",
+   "AHCO": 1.51,
+   "SPY": -0.13,
+   "AHCO-SPY": 1.64,
+   "XLV": 2.63,
+   "AHCO-XLV": -1.12
+  },
+  {
+   "label": "Next session after the 8-K (6 Jul; 3 Jul closed)",
+   "from": "2026-07-02",
+   "to": "2026-07-06",
+   "AHCO": -4.55,
+   "SPY": 0.87,
+   "AHCO-SPY": -5.42,
+   "XLV": -1.09,
+   "AHCO-XLV": -3.46
+  },
+  {
+   "label": "Q2 results, before the open (4 Aug)",
+   "from": "2026-08-03",
+   "to": "2026-08-04",
+   "AHCO": -38.04,
+   "SPY": 1.8,
+   "AHCO-SPY": -39.84,
+   "XLV": -0.09,
+   "AHCO-XLV": -37.95
+  },
+  {
+   "label": "Day after CEO-change 8-K (9 Sep)",
+   "from": "2026-09-08",
+   "to": "2026-09-09",
+   "AHCO": -7.92,
+   "SPY": -0.46,
+   "AHCO-SPY": -7.46,
+   "XLV": -0.33,
+   "AHCO-XLV": -7.59
+  },
+  {
+   "label": "Q3 results, before the open (3 Nov)",
+   "from": "2026-11-02",
+   "to": "2026-11-03",
+   "AHCO": 6.26,
+   "SPY": 0.3,
+   "AHCO-SPY": 5.96,
+   "XLV": -0.31,
+   "AHCO-XLV": 6.57
+  },
+  {
+   "label": "Message to eve of 8-K: close 12 Jun -> close 2 Jul",
+   "from": "2026-06-12",
+   "to": "2026-07-02",
+   "AHCO": 5.91,
+   "SPY": 0.66,
+   "AHCO-SPY": 5.25,
+   "XLV": 6.92,
+   "AHCO-XLV": -1.01
+  },
+  {
+   "label": "Two days: close 1 Jul -> close 6 Jul",
+   "from": "2026-07-01",
+   "to": "2026-07-06",
+   "AHCO": -3.11,
+   "SPY": 0.74,
+   "AHCO-SPY": -3.85,
+   "XLV": 1.52,
+   "AHCO-XLV": -4.63
+  },
+  {
+   "label": "Whole window: close 2 Jul -> close 8 Dec",
+   "from": "2026-07-02",
+   "to": "2026-12-08",
+   "AHCO": -28.9,
+   "SPY": -2.5,
+   "AHCO-SPY": -26.4,
+   "XLV": 13.47,
+   "AHCO-XLV": -42.37
+  },
+  {
+   "label": "Top daily move (2026-08-04)",
+   "from": "2026-08-03",
+   "to": "2026-08-04",
+   "AHCO": -38.04,
+   "SPY": 1.8,
+   "AHCO-SPY": -39.84,
+   "XLV": -0.09,
+   "AHCO-XLV": -37.95
+  },
+  {
+   "label": "Top daily move (2026-08-10)",
+   "from": "2026-08-07",
+   "to": "2026-08-10",
+   "AHCO": -8.26,
+   "SPY": -0.03,
+   "AHCO-SPY": -8.23,
+   "XLV": 1.67,
+   "AHCO-XLV": -9.93
+  },
+  {
+   "label": "Top daily move (2026-08-11)",
+   "from": "2026-08-10",
+   "to": "2026-08-11",
+   "AHCO": 8.24,
+   "SPY": -0.32,
+   "AHCO-SPY": 8.56,
+   "XLV": -0.26,
+   "AHCO-XLV": 8.5
+  },
+  {
+   "label": "Top daily move (2026-09-02)",
+   "from": "2026-09-01",
+   "to": "2026-09-02",
+   "AHCO": 9.62,
+   "SPY": 0.44,
+   "AHCO-SPY": 9.18,
+   "XLV": 0.75,
+   "AHCO-XLV": 8.87
+  },
+  {
+   "label": "Top daily move (2026-09-09)",
+   "from": "2026-09-08",
+   "to": "2026-09-09",
+   "AHCO": -7.92,
+   "SPY": -0.46,
+   "AHCO-SPY": -7.46,
+   "XLV": -0.33,
+   "AHCO-XLV": -7.59
+  },
+  {
+   "label": "Top daily move (2026-11-04)",
+   "from": "2026-11-03",
+   "to": "2026-11-04",
+   "AHCO": 16.4,
+   "SPY": 1.65,
+   "AHCO-SPY": 14.75,
+   "XLV": 3.06,
+   "AHCO-XLV": 13.34
+  }
+ ]
+}

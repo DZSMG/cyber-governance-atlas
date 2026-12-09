@@ -1,0 +1,139 @@
+{
+ "source": "Tiingo adjClose (cache)",
+ "peers": [
+  "SPY",
+  "XLV"
+ ],
+ "rows": [
+  {
+   "label": "Detected (Sat 14 Feb 2026) -> 17 Feb",
+   "from": "2026-02-13",
+   "to": "2026-02-17",
+   "UFPT": 0.13,
+   "SPY": 0.16,
+   "UFPT-SPY": -0.03,
+   "XLV": -0.19,
+   "UFPT-XLV": 0.32
+  },
+  {
+   "label": "8-K and Q4 results, after the close (24 Feb)",
+   "from": "2026-02-23",
+   "to": "2026-02-24",
+   "UFPT": -0.5,
+   "SPY": 0.73,
+   "UFPT-SPY": -1.23,
+   "XLV": -0.42,
+   "UFPT-XLV": -0.08
+  },
+  {
+   "label": "Day after (25 Feb)",
+   "from": "2026-02-24",
+   "to": "2026-02-25",
+   "UFPT": -0.17,
+   "SPY": 0.84,
+   "UFPT-SPY": -1.01,
+   "XLV": -0.03,
+   "UFPT-XLV": -0.14
+  },
+  {
+   "label": "Day after Q1 results (5 May)",
+   "from": "2026-05-04",
+   "to": "2026-05-05",
+   "UFPT": 10.32,
+   "SPY": 0.8,
+   "UFPT-SPY": 9.52,
+   "XLV": 0.39,
+   "UFPT-XLV": 9.93
+  },
+  {
+   "label": "Day after Q2 results (4 Aug)",
+   "from": "2026-08-03",
+   "to": "2026-08-04",
+   "UFPT": 25.16,
+   "SPY": 1.8,
+   "UFPT-SPY": 23.36,
+   "XLV": -0.09,
+   "UFPT-XLV": 25.25
+  },
+  {
+   "label": "Detection to eve of 8-K: close 13 Feb -> close 24 Feb",
+   "from": "2026-02-13",
+   "to": "2026-02-24",
+   "UFPT": -2.13,
+   "SPY": 0.82,
+   "UFPT-SPY": -2.95,
+   "XLV": 0.13,
+   "UFPT-XLV": -2.26
+  },
+  {
+   "label": "Two days: close 23 Feb -> close 25 Feb",
+   "from": "2026-02-23",
+   "to": "2026-02-25",
+   "UFPT": -0.67,
+   "SPY": 1.58,
+   "UFPT-SPY": -2.25,
+   "XLV": -0.45,
+   "UFPT-XLV": -0.22
+  },
+  {
+   "label": "Whole window: close 24 Feb -> close 17 Aug",
+   "from": "2026-02-24",
+   "to": "2026-08-17",
+   "UFPT": 33.56,
+   "SPY": 13.01,
+   "UFPT-SPY": 20.55,
+   "XLV": 6.71,
+   "UFPT-XLV": 26.85
+  },
+  {
+   "label": "Top daily move (2026-02-19)",
+   "from": "2026-02-18",
+   "to": "2026-02-19",
+   "UFPT": -9.36,
+   "SPY": -0.26,
+   "UFPT-SPY": -9.1,
+   "XLV": -0.26,
+   "UFPT-XLV": -9.1
+  },
+  {
+   "label": "Top daily move (2026-02-26)",
+   "from": "2026-02-25",
+   "to": "2026-02-26",
+   "UFPT": -10.2,
+   "SPY": -0.56,
+   "UFPT-SPY": -9.64,
+   "XLV": -0.26,
+   "UFPT-XLV": -9.94
+  },
+  {
+   "label": "Top daily move (2026-05-05)",
+   "from": "2026-05-04",
+   "to": "2026-05-05",
+   "UFPT": 10.32,
+   "SPY": 0.8,
+   "UFPT-SPY": 9.52,
+   "XLV": 0.39,
+   "UFPT-XLV": 9.93
+  },
+  {
+   "label": "Top daily move (2026-07-15)",
+   "from": "2026-07-14",
+   "to": "2026-07-15",
+   "UFPT": 6.87,
+   "SPY": 0.4,
+   "UFPT-SPY": 6.47,
+   "XLV": 0.0,
+   "UFPT-XLV": 6.87
+  },
+  {
+   "label": "Top daily move (2026-08-04)",
+   "from": "2026-08-03",
+   "to": "2026-08-04",
+   "UFPT": 25.16,
+   "SPY": 1.8,
+   "UFPT-SPY": 23.36,
+   "XLV": -0.09,
+   "UFPT-XLV": 25.25
+  }
+ ]
+}

@@ -1,0 +1,129 @@
+{
+ "_about": "Share-price module content for the AHCO case page (2026-12-09, batch 6). Merged into web/data/cases/AHCO.json by scripts/cases/merge_price.py. Moves computed from Tiingo daily adjusted closes (scripts/cases/price_stats.py -> data/cases/price_stats_AHCO.json); filing times from EDGAR acceptance timestamps. Concurrent news is kind=conf and is not attributed to the incident; press figures are quoted only from the linked sources, differences noted.",
+ "src": {
+  "e_q2": "https://www.sec.gov/Archives/edgar/data/1725255/000162828026052149/ahco-20260804x8k_ex991.htm",
+  "e_q3": "https://www.sec.gov/Archives/edgar/data/1725255/000162828026069116/ahco-20261103x8k_ex991.htm"
+ },
+ "price": {
+  "win": [
+   "2026-05-19",
+   "2026-12-08"
+  ],
+  "base": "2026-07-02",
+  "peers": [
+   "SPY",
+   "XLV"
+  ],
+  "nodes": [
+   {
+    "d": "2026-07-02",
+    "kind": "sec",
+    "src": "k8_1",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Item 1.05 8-K (after the close)",
+     "zh": "Item 1.05 8-K（收盘后提交）"
+    },
+    "note": {
+     "en": "Filed after the close, 17 days after the threat actor’s message: patient data and a billing password file taken; declared material on 27 June because of the data. The market was closed on 3 July; AHCO −4.6% on 6 July (XLV −1.1%).",
+     "zh": "收盘后提交，距攻击者发来信息 17 天：患者数据和一个账单密码文件被窃取；6月27日 因数据认定重大。7月3日 休市；7月6日 AHCO 下跌 4.6%（XLV −1.1%）。"
+    }
+   },
+   {
+    "d": "2026-08-04",
+    "kind": "earn",
+    "src": "e_q2",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q2 2026 results; full-year outlook cut (before the open)",
+     "zh": "2026 年二季度业绩；下调全年展望（开盘前）"
+    },
+    "note": {
+     "en": "Released before the open: full-year guidance lowered, citing a capitated contract, a manufacturer price increase and a discontinued business; the release does not mention the incident. AHCO −38.0% that day (XLV −0.1%).",
+     "zh": "开盘前发布：下调全年指引，原因是一份按人头付费合同、一家制造商提价和一项终止经营业务；新闻稿没有提到事件。当天 AHCO 下跌 38.0%（XLV −0.1%）。"
+    },
+    "src2": "q260804",
+    "by2": "SEC 10-Q"
+   },
+   {
+    "d": "2026-11-03",
+    "kind": "earn",
+    "src": "e_q3",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q3 2026 results (before the open)",
+     "zh": "2026 年三季度业绩（开盘前）"
+    },
+    "note": {
+     "en": "Released before the open: results above guidance, revenue and adjusted EBITDA guidance raised. AHCO +6.3% that day and +16.4% on 4 November (XLV −0.3% and +3.1%).",
+     "zh": "开盘前发布：业绩高于指引，上调收入和调整后 EBITDA 指引。当天 AHCO 上涨 6.3%，11月4日 再涨 16.4%（XLV 分别 −0.3% 和 +3.1%）。"
+    },
+    "src2": "q261103",
+    "by2": "SEC 10-Q"
+   }
+  ]
+ },
+ "ex": {
+  "title": {
+   "en": "AHCO fell 4.6% in the first session after the 8-K; a 38% fall a month later came with a guidance cut that did not mention the incident",
+   "zh": "8-K 后第一个交易日 AHCO 下跌 4.6%；一个月后下跌 38%，源于下调指引，与事件无关"
+  },
+  "src": {
+   "en": "Prices: Tiingo, daily adjusted close, rebased to 100 at the close on 2 Jul 2026 (the 8-K was filed after that close); SPY = S&amp;P 500 ETF, XLV = health-care ETF. Window: 30 trading days before to 120 after, but incomplete: data end on 8 Dec 2026, about 110 trading days after. Events: SEC EDGAR; each marker links to its source. Descriptive only; no abnormal returns.",
+   "zh": "股价：Tiingo 日调整收盘价，以 2026年7月2日收盘为 100（8-K 在当日收盘后提交）；SPY 为标普 500 ETF，XLV 为医疗保健 ETF。窗口：前 30 至后 120 个交易日，但未满：数据截至 2026年12月8日，约为之后 110 个交易日。事件：SEC EDGAR；每个标记都链接到出处。仅作描述，不计算超额收益。"
+  }
+ },
+ "story": {
+  "after": "Outcome",
+  "ex": "price",
+  "nodes": true,
+  "k": {
+   "en": "Share price",
+   "zh": "股价"
+  },
+  "h": {
+   "en": "A small fall after the filing, a large one after results",
+   "zh": "申报后小跌，业绩后大跌"
+  },
+  "ps": [
+   {
+    "en": "AdaptHealth received the threat actor’s message on 15 June 2026, decided on 27 June that the incident was material and filed the 8-K after the close on 2 July. Between the message and the filing AHCO rose 5.9%, close to the health-care ETF (+6.9%). The market was closed on 3 July; on 6 July AHCO fell 4.6% against −1.1% for XLV, and over the two sessions around the filing it lost 3.1% against +1.5% for XLV. <a data-src='k8_1'></a>",
+    "zh": "AdaptHealth 于 2026年6月15日 收到攻击者的信息，6月27日 认定事件重大，7月2日 收盘后提交 8-K。从收到信息到申报，AHCO 上涨 5.9%，与医疗保健 ETF（+6.9%）接近。7月3日 休市；7月6日 AHCO 下跌 4.6%，XLV 下跌 1.1%；申报前后两个交易日 AHCO 下跌 3.1%，XLV 上涨 1.5%。 <a data-src='k8_1'></a>"
+   },
+   {
+    "en": "The largest move in the window came on 4 August, when second-quarter results cut the full-year outlook and AHCO fell 38.0%; the release gives other reasons and does not mention the incident, and the 10-Q says the incident is not reasonably likely to be material to results. AHCO also fell 7.9% on 9 September, the day after a new finance chief was announced, and rose after third-quarter results. From the close on 2 July to 8 December 2026 it lost 28.9%, against −2.5% for SPY and +13.5% for XLV. <a data-src='e_q2'></a> <a data-src='q260804'></a> <a data-src='e_q3'></a>",
+    "zh": "窗口内最大的波动出现在 8月4日：二季度业绩下调全年展望，AHCO 下跌 38.0%；新闻稿给出的是其他原因，没有提到事件，10-Q 称事件不太可能对经营成果产生重大影响。9月9日（宣布新任首席财务官的次日）AHCO 下跌 7.9%，三季度业绩后上涨。从 7月2日收盘到 2026年12月8日，AHCO 下跌 28.9%，SPY 下跌 2.5%，XLV 上涨 13.5%。 <a data-src='e_q2'></a> <a data-src='q260804'></a> <a data-src='e_q3'></a>"
+   },
+   {
+    "en": "All moves are computed from daily adjusted closes (Tiingo). No bylined Reuters, AP, WSJ, Bloomberg, CNBC or S&amp;P Global report of the filing was found; the reports found online come from security trade sites, so the chart has no press markers and no press figure to compare with. The window is incomplete: prices end on 8 December 2026, about 110 trading days after the 8-K rather than 120.",
+    "zh": "所有涨跌幅均按 Tiingo 的日调整收盘价计算。没有找到路透社、美联社、华尔街日报、彭博社、CNBC 或标普全球对这份申报的署名报道；网上能找到的报道都来自安全行业网站，因此图中没有媒体标记，也没有可对照的媒体数字。窗口未满：股价数据截至 2026年12月8日，为 8-K 后约 110 个交易日，而不是 120 个。"
+   }
+  ],
+  "after_ps": [
+   {
+    "en": "Dated events in Exhibit C2 (numbers match the chart):",
+    "zh": "图表 C2 中的事件（编号与图中一致）："
+   }
+  ]
+ },
+ "sources": [
+  {
+   "src": "e_q2",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q2 2026 results) · 4 Aug 2026",
+    "zh": "8-K 附件 99.1（2026 年二季度业绩）· 2026年8月4日"
+   }
+  },
+  {
+   "src": "e_q3",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q3 2026 results) · 3 Nov 2026",
+    "zh": "8-K 附件 99.1（2026 年三季度业绩）· 2026年11月3日"
+   }
+  }
+ ],
+ "notes": {
+  "en": "Facts come from the linked filings and dated news reports. Share prices are descriptive context only: no abnormal returns or statistical tests. Filing times are EDGAR acceptance times.",
+  "zh": "事实来自所链接的申报文件和有日期的新闻报道。股价仅作描述性背景，不计算超额收益，不做统计检验。申报时间按 EDGAR 受理时间。"
+ }
+}

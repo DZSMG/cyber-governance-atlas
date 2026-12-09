@@ -1,0 +1,157 @@
+{
+ "_about": "Share-price module content for the BSX case page (2026-12-09, batch 4). Merged into web/data/cases/BSX.json by scripts/cases/merge_price.py. Moves computed from Tiingo daily adjusted closes (scripts/cases/price_stats.py -> data/cases/price_stats_BSX.json); filing times from EDGAR acceptance timestamps. Concurrent news is kind=conf and is not attributed to the incident; press figures are quoted only from the linked sources, differences noted.",
+ "src": {
+  "e_q2": "https://www.sec.gov/Archives/edgar/data/885725/000088572526000051/q22026earningsrelease.htm",
+  "e_q3": "https://www.sec.gov/Archives/edgar/data/885725/000088572526000066/earningsrelease_live.htm",
+  "rt_bsx": "https://www.insurancejournal.com/news/east/2026/09/08/884346.htm",
+  "bb_bsx": "https://news.bgov.com/health-law-and-business/boston-scientific-unlikely-to-meet-forecasts-after-cyber-attack"
+ },
+ "price": {
+  "win": [
+   "2026-07-27",
+   "2026-12-08"
+  ],
+  "base": "2026-09-08",
+  "peers": [
+   "SPY",
+   "XLV"
+  ],
+  "nodes": [
+   {
+    "d": "2026-07-29",
+    "kind": "earn",
+    "src": "e_q2",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q2 2026 results and guidance (before the open)",
+     "zh": "2026 年二季度业绩及指引（开盘前）"
+    },
+    "note": {
+     "en": "Released before the open, four weeks before the incident; the third-quarter and full-year guidance that the Item 1.05 8-K later said would be missed. BSX flat that day (SPY −1.5%, XLV −0.6%).",
+     "zh": "开盘前发布，比事件早四周；Item 1.05 8-K 后来称无法达到的正是这次给出的三季度和全年指引。当天 BSX 持平（SPY −1.5%，XLV −0.6%）。"
+    }
+   },
+   {
+    "d": "2026-08-26",
+    "kind": "sec",
+    "src": "x8_1",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Item 8.01 8-K (before the open)",
+     "zh": "Item 8.01 8-K（开盘前提交）"
+    },
+    "note": {
+     "en": "Filed before the open, the day after the incident was identified: a global disruption to operations, including order processing and shipping; materiality not yet determined. BSX −3.4% that day and −3.1% on 27 August (XLV −1.0%, −1.1%).",
+     "zh": "发现事件次日开盘前提交：全球运营中断，包括订单处理和发货；重大性尚未确定。当天 BSX 下跌 3.4%，8月27日 再跌 3.1%（XLV −1.0%、−1.1%）。"
+    }
+   },
+   {
+    "d": "2026-09-08",
+    "kind": "sec",
+    "src": "k8_1",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Item 1.05 8-K (before the open, after Labor Day)",
+     "zh": "Item 1.05 8-K（劳动节后开盘前提交）"
+    },
+    "note": {
+     "en": "Filed before the open: likely material to third-quarter and full-year 2026 results; the July guidance unlikely to be met; not material to long-term financial condition. Reuters reported the shares down 2.1% before the bell; BSX closed −5.9% (SPY −0.6%, XLV −2.5%).",
+     "zh": "开盘前提交：很可能对 2026 年三季度和全年业绩重大；7 月的指引很可能无法达到；对长期财务状况不重大。路透社报道盘前下跌 2.1%；BSX 收盘下跌 5.9%（SPY −0.6%，XLV −2.5%）。"
+    },
+    "src2": "rt_bsx",
+    "by2": "Reuters"
+   },
+   {
+    "d": "2026-10-28",
+    "kind": "earn",
+    "src": "e_q3",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q3 2026 results and lower guidance (before the open)",
+     "zh": "2026 年三季度业绩及下调指引（开盘前）"
+    },
+    "note": {
+     "en": "Released before the open: full-year organic growth now about 3.75%, fourth-quarter sales expected to decline; the chief executive cited the response to the incident. BSX −5.8% (SPY +0.3%, XLV +0.3%).",
+     "zh": "开盘前发布：全年内生增长下调至约 3.75%，预计四季度销售下降；首席执行官提到对事件的应对。BSX 下跌 5.8%（SPY +0.3%，XLV +0.3%）。"
+    }
+   }
+  ]
+ },
+ "ex": {
+  "title": {
+   "en": "BSX fell 3.4% on the Item 8.01 filing and 5.9% on the Item 1.05 8-K that withdrew its guidance; the health-care ETF fell 2.5% the same day",
+   "zh": "Item 8.01 申报当天 BSX 下跌 3.4%，撤回指引的 Item 1.05 8-K 当天下跌 5.9%；同日医疗保健 ETF 下跌 2.5%"
+  },
+  "src": {
+   "en": "Prices: Tiingo, daily adjusted close, rebased to 100 at the close on 8 Sep 2026; SPY = S&amp;P 500 ETF, XLV = health-care ETF. Window: 30 trading days before to 120 after, but incomplete: data end on 8 Dec 2026, about 64 trading days after. Events: SEC EDGAR, Reuters, Bloomberg; each marker links to its source. Descriptive only; no abnormal returns.",
+   "zh": "股价：Tiingo 日调整收盘价，以 2026年9月8日收盘为 100；SPY 为标普 500 ETF，XLV 为医疗保健 ETF。窗口：前 30 至后 120 个交易日，但未满：数据截至 2026年12月8日，约为之后 64 个交易日。事件：SEC EDGAR、路透社、彭博社；每个标记都链接到出处。仅作描述，不计算超额收益。"
+  }
+ },
+ "story": {
+  "after": "Outcome",
+  "ex": "price",
+  "nodes": true,
+  "k": {
+   "en": "Share price",
+   "zh": "股价"
+  },
+  "h": {
+   "en": "Two filings, two falls, and a sector that fell with it",
+   "zh": "两份申报、两次下跌，行业同日走弱"
+  },
+  "ps": [
+   {
+    "en": "Boston Scientific identified the incident on 25 August and filed an Item 8.01 8-K before the open the next day; BSX fell 3.4% that day and 3.1% on 27 August, against −1.0% and −1.1% for the health-care ETF. The Item 1.05 8-K came before the open on Tuesday 8 September, after the Labor Day weekend, and said the July guidance would probably be missed. Reuters (Siddhi Mahatole) reported the shares down 2.1% before the bell; BSX closed 5.9% lower. <a data-src='x8_1'></a> <a data-src='k8_1'></a> <a data-src='rt_bsx'></a>",
+    "zh": "Boston Scientific 于 8月25日 发现事件，次日开盘前提交 Item 8.01 8-K；当天 BSX 下跌 3.4%，8月27日 再跌 3.1%，医疗保健 ETF 分别下跌 1.0% 和 1.1%。Item 1.05 8-K 于劳动节长周末后的 9月8日（周二）开盘前提交，称 7 月的指引很可能无法达到。路透社（Siddhi Mahatole）报道盘前下跌 2.1%；BSX 收盘下跌 5.9%。 <a data-src='x8_1'></a> <a data-src='k8_1'></a> <a data-src='rt_bsx'></a>"
+   },
+   {
+    "en": "The sector fell too: XLV lost 2.5% that day, and Bloomberg (Anna Edney) reported that both Boston Scientific and Stryker fell as each dealt with the fallout of separate cyberattacks. Third-quarter results on 28 October cut the full-year outlook and BSX fell another 5.8%. From the close on 8 September to 8 December BSX lost 2.0%, against −5.2% for SPY and +11.2% for XLV; from the 8.01 filing (close on 25 August) it lost 11.6%. <a data-src='bb_bsx'></a> <a data-src='e_q3'></a>",
+    "zh": "行业同日走弱：当天 XLV 下跌 2.5%，彭博社（Anna Edney）报道 Boston Scientific 和 Stryker 都因各自遭遇的网络攻击后果而下跌。10月28日 的三季度业绩下调了全年展望，BSX 再跌 5.8%。从 9月8日收盘到 12月8日，BSX 下跌 2.0%，SPY 下跌 5.2%，XLV 上涨 11.2%；从 8.01 申报算起（8月25日收盘）累计下跌 11.6%。 <a data-src='bb_bsx'></a> <a data-src='e_q3'></a>"
+   },
+   {
+    "en": "All moves are computed from daily adjusted closes (Tiingo). Reuters’ 2.1% for 8 September is premarket; the close was −5.9%. The window is incomplete: the chart ends on 8 December 2026, about 64 trading days after the 8-K rather than 120.",
+    "zh": "所有涨跌幅均按 Tiingo 的日调整收盘价计算。路透社报道的 9月8日 2.1% 是盘前数，收盘为 −5.9%。窗口未满：图截至 2026年12月8日，为 8-K 后约 64 个交易日，而不是 120 个。"
+   }
+  ],
+  "after_ps": [
+   {
+    "en": "Dated events in Exhibit C2 (numbers match the chart):",
+    "zh": "图表 C2 中的事件（编号与图中一致）："
+   }
+  ]
+ },
+ "sources": [
+  {
+   "src": "rt_bsx",
+   "label": {
+    "en": "Reuters (Siddhi Mahatole), repost by Insurance Journal · 8 Sep 2026",
+    "zh": "路透社（Siddhi Mahatole），Insurance Journal 转载 · 2026年9月8日"
+   }
+  },
+  {
+   "src": "bb_bsx",
+   "label": {
+    "en": "Bloomberg (Anna Edney), Bloomberg Government · 8 Sep 2026",
+    "zh": "彭博社（Anna Edney），Bloomberg Government · 2026年9月8日"
+   }
+  },
+  {
+   "src": "e_q2",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q2 2026 results) · 29 Jul 2026",
+    "zh": "8-K 附件 99.1（2026 年二季度业绩）· 2026年7月29日"
+   }
+  },
+  {
+   "src": "e_q3",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q3 2026 results) · 28 Oct 2026",
+    "zh": "8-K 附件 99.1（2026 年三季度业绩）· 2026年10月28日"
+   }
+  }
+ ],
+ "notes": {
+  "en": "Facts come from the linked filings and dated news reports. Share prices are descriptive context only: no abnormal returns or statistical tests. Filing times are EDGAR acceptance times.",
+  "zh": "事实来自所链接的申报文件和有日期的新闻报道。股价仅作描述性背景，不计算超额收益，不做统计检验。申报时间按 EDGAR 受理时间。"
+ }
+}

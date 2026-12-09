@@ -1,0 +1,169 @@
+{
+ "_about": "Share-price module content for the STLN case page (2026-12-09, batch 4). Merged into web/data/cases/STLN.json by scripts/cases/merge_price.py. Moves computed from Tiingo daily adjusted closes (scripts/cases/price_stats.py -> data/cases/price_stats_STLN.json); filing times from EDGAR acceptance timestamps. Concurrent news is kind=conf and is not attributed to the incident; press figures are quoted only from the linked sources, differences noted.",
+ "src": {
+  "e_q1": "https://www.sec.gov/Archives/edgar/data/1799191/000107997326000611/ex99x1.htm",
+  "e_q2": "https://www.sec.gov/Archives/edgar/data/1799191/000107997326001006/ex99x1.htm",
+  "e_q3": "https://www.sec.gov/Archives/edgar/data/1799191/000107997326001430/ex99x1.htm",
+  "x_name": "https://www.sec.gov/Archives/edgar/data/1799191/000107997326000997/toi_8k.htm"
+ },
+ "price": {
+  "win": [
+   "2026-04-10",
+   "2026-11-12"
+  ],
+  "base": "2026-05-22",
+  "peers": [
+   "SPY",
+   "XLV"
+  ],
+  "nodes": [
+   {
+    "d": "2026-05-07",
+    "kind": "earn",
+    "src": "e_q1",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q1 2026 results (after the close)",
+     "zh": "2026 年一季度业绩（收盘后）"
+    },
+    "note": {
+     "en": "Released after the close, two weeks before the vendor’s administrator called. STLN (then TOI) −1.7% on 8 May (SPY +0.8%, XLV −0.9%).",
+     "zh": "收盘后发布，比供应商的管理方来电早两周。5月8日 STLN（当时代码 TOI）下跌 1.7%（SPY +0.8%，XLV −0.9%）。"
+    }
+   },
+   {
+    "d": "2026-05-22",
+    "kind": "sec",
+    "src": "k8_1",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Item 1.05 8-K (after the close, Friday)",
+     "zh": "Item 1.05 8-K（周五收盘后）"
+    },
+    "note": {
+     "en": "Filed after the close on the Friday before Memorial Day, two days after Kroll’s notice: a vendor’s intruder reached company systems holding patient data; operations continued in all material respects; other material impact still being evaluated. Unchanged on 26 May, the next session (SPY +0.7%, XLV −0.9%); +0.4% on 27 May.",
+     "zh": "在阵亡将士纪念日前的周五收盘后提交，距 Kroll 通知两天：供应商事件的入侵者进入了公司存有患者数据的系统；运营在所有重大方面继续；其他重大影响仍在评估。下一个交易日 5月26日 股价持平（SPY +0.7%，XLV −0.9%），5月27日 上涨 0.4%。"
+    }
+   },
+   {
+    "d": "2026-08-03",
+    "kind": "conf",
+    "src": "x_name",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Renamed Starling Oncology; ticker TOI → STLN (before the open)",
+     "zh": "更名为 Starling Oncology；代码 TOI → STLN（开盘前）"
+    },
+    "note": {
+     "en": "Concurrent news, unrelated to the incident. STLN +5.6% that day (XLV −0.2%).",
+     "zh": "同期其他消息，与事件无关。当天 STLN 上涨 5.6%（XLV −0.2%）。"
+    }
+   },
+   {
+    "d": "2026-08-06",
+    "kind": "earn",
+    "src": "e_q2",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q2 2026 results and raised outlook (after the close)",
+     "zh": "2026 年二季度业绩并上调展望（收盘后）"
+    },
+    "note": {
+     "en": "Released after the close; revenue and gross-profit guidance raised; no mention of the incident. STLN +28.5% on 7 August (XLV +0.8%).",
+     "zh": "收盘后发布；上调营收和毛利指引；没有提到事件。8月7日 STLN 上涨 28.5%（XLV +0.8%）。"
+    }
+   },
+   {
+    "d": "2026-11-05",
+    "kind": "earn",
+    "src": "e_q3",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q3 2026 results (after the close)",
+     "zh": "2026 年三季度业绩（收盘后）"
+    },
+    "note": {
+     "en": "Released after the close; full-year revenue range narrowed to $650–660 million; no mention of the incident. STLN −46.0% on 6 November (XLV −0.1%).",
+     "zh": "收盘后发布；全年营收区间收窄至 6.5 亿至 6.6 亿美元；没有提到事件。11月6日 STLN 下跌 46.0%（XLV −0.1%）。"
+    }
+   }
+  ]
+ },
+ "ex": {
+  "title": {
+   "en": "STLN did not move on the first session after the Item 1.05 8-K; its largest moves in the window came with results that did not mention the incident",
+   "zh": "Item 1.05 8-K 后第一个交易日 STLN 持平；窗口内最大的波动出现在未提及事件的业绩日"
+  },
+  "src": {
+   "en": "Prices: Tiingo, daily adjusted close, rebased to 100 at the close on 22 May 2026 (the 8-K was filed after that close); SPY = S&amp;P 500 ETF, XLV = health-care ETF. Window: 30 trading days before to 120 after. Events: SEC EDGAR; each marker links to its source. Descriptive only; no abnormal returns.",
+   "zh": "股价：Tiingo 日调整收盘价，以 2026年5月22日收盘为 100（8-K 在当日收盘后提交）；SPY 为标普 500 ETF，XLV 为医疗保健 ETF。窗口：前 30 至后 120 个交易日。事件：SEC EDGAR；每个标记都链接到出处。仅作描述，不计算超额收益。"
+  }
+ },
+ "story": {
+  "after": "Outcome",
+  "ex": "price",
+  "nodes": true,
+  "k": {
+   "en": "Share price",
+   "zh": "股价"
+  },
+  "h": {
+   "en": "No visible reaction to the filing",
+   "zh": "申报后没有明显反应"
+  },
+  "ps": [
+   {
+    "en": "Kroll told the company on Wednesday 20 May that the vendor’s intruder had reached its systems; the 8-K came after the close on Friday 22 May, before the Memorial Day weekend. STLN, still trading as TOI, closed unchanged on Tuesday 26 May, while SPY rose 0.7% and the health-care ETF fell 0.9%, and rose 0.4% on 27 May. <a data-src='k8_1'></a>",
+    "zh": "Kroll 于 5月20日（周三）通知公司，供应商事件的入侵者进入了其系统；8-K 于 5月22日（周五）收盘后、阵亡将士纪念日长周末前提交。当时仍以 TOI 交易的 STLN 在 5月26日（周二）收盘持平，SPY 上涨 0.7%，医疗保健 ETF 下跌 0.9%；5月27日 上涨 0.4%。 <a data-src='k8_1'></a>"
+   },
+   {
+    "en": "The big moves came with results, and neither release mentions the incident: +28.5% on 7 August after a raised outlook, and −46.0% on 6 November after third-quarter results narrowed the revenue range. From the close on 22 May to 12 November STLN lost 18.3%, against +2.1% for SPY and +26.3% for XLV. <a data-src='e_q2'></a> <a data-src='e_q3'></a>",
+    "zh": "大幅波动出现在业绩日，两份新闻稿都没有提到事件：8月7日 上调展望后上涨 28.5%，11月6日 三季度业绩收窄营收区间后下跌 46.0%。从 5月22日收盘到 11月12日，STLN 下跌 18.3%，SPY 上涨 2.1%，XLV 上涨 26.3%。 <a data-src='e_q2'></a> <a data-src='e_q3'></a>"
+   },
+   {
+    "en": "All moves are computed from daily adjusted closes (Tiingo), under the ticker STLN for the whole window (TOI until 3 August). The first, voluntary disclosure (Item 7.01, 6 November 2025) falls outside the chart. No report from this project’s outlet list was found.",
+    "zh": "所有涨跌幅均按 Tiingo 的日调整收盘价计算，整个窗口使用 STLN 代码（8月3日 前为 TOI）。首次自愿披露（Item 7.01，2025年11月6日）不在图中。未找到本项目名单内媒体的报道。"
+   }
+  ],
+  "after_ps": [
+   {
+    "en": "Dated events in Exhibit C2 (numbers match the chart; grey rings are concurrent news):",
+    "zh": "图表 C2 中的事件（编号与图中一致；灰色空心圈为同期其他消息）："
+   }
+  ]
+ },
+ "sources": [
+  {
+   "src": "x_name",
+   "label": {
+    "en": "8-K (Item 7.01): name and ticker change · 3 Aug 2026",
+    "zh": "8-K（Item 7.01）：更名及代码变更 · 2026年8月3日"
+   }
+  },
+  {
+   "src": "e_q1",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q1 2026 results) · 7 May 2026",
+    "zh": "8-K 附件 99.1（2026 年一季度业绩）· 2026年5月7日"
+   }
+  },
+  {
+   "src": "e_q2",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q2 2026 results) · 6 Aug 2026",
+    "zh": "8-K 附件 99.1（2026 年二季度业绩）· 2026年8月6日"
+   }
+  },
+  {
+   "src": "e_q3",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q3 2026 results) · 5 Nov 2026",
+    "zh": "8-K 附件 99.1（2026 年三季度业绩）· 2026年11月5日"
+   }
+  }
+ ],
+ "notes": {
+  "en": "Facts come from the linked filings and dated news reports. Share prices are descriptive context only: no abnormal returns or statistical tests. Filing times are EDGAR acceptance times.",
+  "zh": "事实来自所链接的申报文件和有日期的新闻报道。股价仅作描述性背景，不计算超额收益，不做统计检验。申报时间按 EDGAR 受理时间。"
+ }
+}

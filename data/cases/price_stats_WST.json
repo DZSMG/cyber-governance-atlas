@@ -1,0 +1,199 @@
+{
+ "source": "Tiingo adjClose (cache)",
+ "peers": [
+  "SPY",
+  "XLV"
+ ],
+ "rows": [
+  {
+   "label": "Q1 results before the open (23 Apr)",
+   "from": "2026-04-22",
+   "to": "2026-04-23",
+   "WST": 12.86,
+   "SPY": -0.39,
+   "WST-SPY": 13.25,
+   "XLV": -0.1,
+   "WST-XLV": 12.96
+  },
+  {
+   "label": "Intrusion detected (Mon 4 May)",
+   "from": "2026-05-01",
+   "to": "2026-05-04",
+   "WST": -0.17,
+   "SPY": -0.37,
+   "WST-SPY": 0.2,
+   "XLV": -0.3,
+   "WST-XLV": 0.13
+  },
+  {
+   "label": "5 May",
+   "from": "2026-05-04",
+   "to": "2026-05-05",
+   "WST": 3.26,
+   "SPY": 0.8,
+   "WST-SPY": 2.46,
+   "XLV": 0.39,
+   "WST-XLV": 2.87
+  },
+  {
+   "label": "6 May",
+   "from": "2026-05-05",
+   "to": "2026-05-06",
+   "WST": 0.83,
+   "SPY": 1.39,
+   "WST-SPY": -0.56,
+   "XLV": 0.07,
+   "WST-XLV": 0.76
+  },
+  {
+   "label": "7 May (determined material)",
+   "from": "2026-05-06",
+   "to": "2026-05-07",
+   "WST": 3.03,
+   "SPY": -0.31,
+   "WST-SPY": 3.34,
+   "XLV": -0.47,
+   "WST-XLV": 3.5
+  },
+  {
+   "label": "8 May",
+   "from": "2026-05-07",
+   "to": "2026-05-08",
+   "WST": 1.21,
+   "SPY": 0.83,
+   "WST-SPY": 0.38,
+   "XLV": -0.85,
+   "WST-XLV": 2.06
+  },
+  {
+   "label": "8-K day, filed after the close (11 May)",
+   "from": "2026-05-08",
+   "to": "2026-05-11",
+   "WST": -1.11,
+   "SPY": 0.23,
+   "WST-SPY": -1.34,
+   "XLV": -0.31,
+   "WST-XLV": -0.8
+  },
+  {
+   "label": "Day after the 8-K (12 May)",
+   "from": "2026-05-11",
+   "to": "2026-05-12",
+   "WST": -3.17,
+   "SPY": -0.15,
+   "WST-SPY": -3.02,
+   "XLV": 1.96,
+   "WST-XLV": -5.13
+  },
+  {
+   "label": "Day after the 8-K/A, filed after the close (21 May)",
+   "from": "2026-05-20",
+   "to": "2026-05-21",
+   "WST": 3.48,
+   "SPY": 0.2,
+   "WST-SPY": 3.28,
+   "XLV": 0.69,
+   "WST-XLV": 2.79
+  },
+  {
+   "label": "Q2 results before the open (23 Jul)",
+   "from": "2026-07-22",
+   "to": "2026-07-23",
+   "WST": -0.82,
+   "SPY": -1.23,
+   "WST-SPY": 0.41,
+   "XLV": 1.26,
+   "WST-XLV": -2.08
+  },
+  {
+   "label": "Q3 results before the open (29 Oct)",
+   "from": "2026-10-28",
+   "to": "2026-10-29",
+   "WST": 3.23,
+   "SPY": -0.38,
+   "WST-SPY": 3.61,
+   "XLV": 2.4,
+   "WST-XLV": 0.83
+  },
+  {
+   "label": "Detection to 8-K: close 1 May -> close 11 May",
+   "from": "2026-05-01",
+   "to": "2026-05-11",
+   "WST": 7.19,
+   "SPY": 2.59,
+   "WST-SPY": 4.6,
+   "XLV": -1.46,
+   "WST-XLV": 8.65
+  },
+  {
+   "label": "Whole window: close 11 May -> close 30 Oct",
+   "from": "2026-05-11",
+   "to": "2026-10-30",
+   "WST": 28.11,
+   "SPY": 2.74,
+   "WST-SPY": 25.37,
+   "XLV": 30.3,
+   "WST-XLV": -2.19
+  },
+  {
+   "label": "Top daily move (2026-04-23)",
+   "from": "2026-04-22",
+   "to": "2026-04-23",
+   "WST": 12.86,
+   "SPY": -0.39,
+   "WST-SPY": 13.25,
+   "XLV": -0.1,
+   "WST-XLV": 12.96
+  },
+  {
+   "label": "Top daily move (2026-04-28)",
+   "from": "2026-04-27",
+   "to": "2026-04-28",
+   "WST": -3.33,
+   "SPY": -0.49,
+   "WST-SPY": -2.84,
+   "XLV": 0.26,
+   "WST-XLV": -3.59
+  },
+  {
+   "label": "Top daily move (2026-05-05)",
+   "from": "2026-05-04",
+   "to": "2026-05-05",
+   "WST": 3.26,
+   "SPY": 0.8,
+   "WST-SPY": 2.46,
+   "XLV": 0.39,
+   "WST-XLV": 2.87
+  },
+  {
+   "label": "Top daily move (2026-05-21)",
+   "from": "2026-05-20",
+   "to": "2026-05-21",
+   "WST": 3.48,
+   "SPY": 0.2,
+   "WST-SPY": 3.28,
+   "XLV": 0.69,
+   "WST-XLV": 2.79
+  },
+  {
+   "label": "Top daily move (2026-06-09)",
+   "from": "2026-06-08",
+   "to": "2026-06-09",
+   "WST": 4.66,
+   "SPY": -0.29,
+   "WST-SPY": 4.95,
+   "XLV": 1.26,
+   "WST-XLV": 3.4
+  },
+  {
+   "label": "Top daily move (2026-07-24)",
+   "from": "2026-07-23",
+   "to": "2026-07-24",
+   "WST": -7.67,
+   "SPY": 0.1,
+   "WST-SPY": -7.77,
+   "XLV": 0.7,
+   "WST-XLV": -8.37
+  }
+ ]
+}

@@ -1,1 +1,891 @@
-{"id":"AHCO","ticker":"AHCO","deep":false,"company":"AdaptHealth Corp.","cik":"0001725255","short":{"en":"AdaptHealth","zh":"AdaptHealth"},"sector":"Health Care","sp500":false,"day0":"2026-06-15","day0_is_filing":false,"filed":"2026-07-02","src":{"k8_1":"https://www.sec.gov/Archives/edgar/data/1725255/000110465926080297/ahco-20260627x8k.htm","k260224":"https://www.sec.gov/Archives/edgar/data/1725255/000162828026011213/ahco-20251231.htm","q260804":"https://www.sec.gov/Archives/edgar/data/1725255/000162828026052646/ahco-20260630.htm","q261103":"https://www.sec.gov/Archives/edgar/data/1725255/000162828026069570/ahco-20260930.htm","k240227":"https://www.sec.gov/Archives/edgar/data/1725255/000162828024007254/ahco-20231231.htm","k250225":"https://www.sec.gov/Archives/edgar/data/1725255/000162828025007740/ahco-20241231.htm"},"eyebrow":{"en":"Case · Item 1.05 incident · Health Care","zh":"案例 · Item 1.05 事件 · 医疗保健"},"h1":{"en":"AdaptHealth: material because of the data, not the operations","zh":"AdaptHealth：因数据而重大，运营未受重大影响"},"dek":{"en":"A threat actor reached cloud business applications through a contractor’s hijacked session and took patient data. AdaptHealth called the incident material because of the data, while saying operations were not materially affected.","zh":"攻击者借助被盗用的承包商会话进入云端业务应用，窃取了患者数据。AdaptHealth 因数据的性质和数量认定事件重大，同时表示运营没有受到重大影响。"},"ex":{"timeline":{"title":{"en":"1 Item 1.05 filing and the reports that followed","zh":"1 份 Item 1.05 申报及其后的定期报告"}},"matrix":{"title":{"en":"Item 1C across 3 annual reports","zh":"3 份年报中的 Item 1C"}}},"timeline":[{"d":"2026-02-24","lane":1,"src":"k260224","label":{"en":"10-K FY2025","zh":"10-K 2025 财年"},"short":"10-K 2025","desc":{"en":"Last annual report before the incident (Item 1C)","zh":"事发前最后一份年报（Item 1C）"},"mat":false},{"d":"2026-07-02","lane":0,"src":"k8_1","label":"8-K","desc":{"en":"Item 1.05 8-K: incident declared material because of the data at risk","zh":"Item 1.05 8-K：因涉及的数据认定事件重大"},"mat":true},{"d":"2026-08-04","lane":1,"src":"q260804","label":{"en":"10-Q Q2 2026","zh":"10-Q 2026 年 Q2"},"short":"10-Q Q2","desc":{"en":"10-Q repeats the incident description","zh":"10-Q 重述事件经过"},"mat":false},{"d":"2026-11-03","lane":1,"src":"q261103","label":{"en":"10-Q Q3 2026","zh":"10-Q 2026 年 Q3"},"short":"10-Q Q3","desc":{"en":"Quarterly report for the period ended 30 Sep 2026","zh":"截至 2026年9月30日 的季度报告"},"mat":false}],"materiality":[{"from":"2026-07-02","to":"2026-08-04","text":{"en":"Material (data); operations not materially affected","zh":"重大（数据）；运营未受重大影响"},"tone":"material"}],"item1c":{"years":[{"fy":"2023","filed":"2024-02-27","words":549,"src":"k240227"},{"fy":"2024","filed":"2025-02-25","words":581,"src":"k250225"},{"fy":"2025","filed":"2026-02-24","words":561,"src":"k260224"}],"rows":[{"k":"m_lead","v":["CISO","CISO","CISO"],"how":"rule"},{"k":"m_rep","v":["v_unspec","v_unspec","v_unspec"],"how":"rule"},{"k":"m_ciso","v":[true,true,true],"how":"rule"},{"k":"m_comm","v":[true,true,true],"how":"rule"},{"k":"m_q","v":[false,false,false],"how":"rule"},{"k":"m_nist","v":[true,true,true],"how":"rule"},{"k":"m_assess","v":[false,false,false],"how":"rule"},{"k":"m_pen","v":[false,false,false],"how":"rule"},{"k":"m_table","v":[false,false,false],"how":"rule"},{"k":"m_irp","v":[false,false,false],"how":"rule"},{"k":"m_vendor","v":[true,true,true],"how":"rule"},{"k":"m_train","v":[false,false,false],"how":"rule"},{"k":"m_ins","v":[false,false,false],"how":"rule"},{"k":"m_prior","v":[false,false,false],"how":"rule"},{"k":"m_nomat","v":[false,false,false],"how":"rule"}],"empty":{"en":"No Item 1C in the data for this company.","zh":"数据中没有该公司的 Item 1C。"}},"story":[{"ex":"timeline","k":{"en":"Background","zh":"背景"},"h":{"en":"Patient data held in cloud business applications","zh":"存放在云端业务应用中的患者数据"},"ps":[{"en":"AdaptHealth is in the Health Care sector. Its last annual report before the incident, the 10-K filed on 24 Feb 2026, gave Item 1C 561 words; the security lead it named was CISO. <a data-src=\"k260224\"></a>","zh":"AdaptHealth 属于医疗保健行业。事发前最后一份年报（2026年2月24日 提交的 10-K）的 Item 1C 共 561 词，指明的安全负责人为CISO。<a data-src=\"k260224\"></a>"}]},{"ex":"timeline","k":{"en":"What happened","zh":"经过"},"h":{"en":"A contractor’s session, a password file and a threat actor’s message","zh":"承包商会话、密码文件和攻击者的消息"},"ps":[{"en":"On 15 June 2026 a threat actor contacted AdaptHealth claiming to hold data from its systems. The 8-K of 2 July says the actor reached cloud-based business applications, including internal patient management systems and document storage, after a social engineering attack compromised a user session of a third-party contractor. <a data-src='k8_1'></a>","zh":"2026 年 6 月 15 日，攻击者联系 AdaptHealth，声称已取得其系统中的数据。7 月 2 日的 8-K 称，一次社会工程攻击盗用了第三方承包商的用户会话，攻击者借此进入云端业务应用，包括内部患者管理系统和文档存储平台。<a data-src='k8_1'></a>"},{"en":"The data taken included a stored password file used for insurance billing, and personal and protected health information of patients; some external electronic health record portals were also accessed. The company said it does not keep Social Security numbers or payment card data in the affected systems, and that the account was disabled and credentials reset. <a data-src='k8_1'></a>","zh":"被窃取的数据包括一个用于保险结算的密码文件，以及患者的个人信息和受保护健康信息；部分外部电子病历门户也被访问。公司表示受影响系统中不保存社会安全号码和支付卡信息，相关账户已停用、凭证已重置。<a data-src='k8_1'></a>"}]},{"ex":"timeline","focus":"mat","k":{"en":"Materiality wording","zh":"重大性措辞"},"h":{"en":"Material because of the data at risk","zh":"因涉及的数据而认定重大"},"ps":[{"en":"AdaptHealth decided on 27 June 2026 that the incident was material, citing the nature and possible volume of the data. The same 8-K said operations had not been materially affected and that the full financial impact could not yet be estimated. This project’s pipeline coded the filing as “not material”; the text says “material”, so that code needs review.","zh":"AdaptHealth 于 2026 年 6 月 27 日认定事件重大，理由是数据的性质和可能的数量。同一份 8-K 也说运营未受重大影响，全部财务影响尚无法估计。本项目流水线把这份申报编码为“不重大”，但原文写的是“重大”，该编码需要复核。"}],"quotes":[{"src":"k8_1","text":"…on June 27, 2026, the Company determined that the incident is material, due to the nature and potential volume of the data that is at risk.","gl":{"en":"The company concluded the incident was material because of the data at risk.","zh":"公司因可能涉及的数据而认定事件重大。"},"cite":{"en":"8-K · 2 Jul 2026","zh":"8-K · 2026年7月2日"}},{"src":"k8_1","text":"…the incident has not had a material impact on the Company’s operations…","gl":{"en":"Operations were not materially affected.","zh":"运营未受到重大影响。"},"cite":{"en":"8-K · 2 Jul 2026","zh":"8-K · 2026年7月2日"}}],"after":[]},{"ex":"timeline","k":{"en":"Outcome","zh":"结果"},"h":{"en":"No amendment yet; the next 10-Q repeats the facts","zh":"尚无修订；随后的 10-Q 重述事实"},"ps":[{"en":"No 8-K/A had been filed when the data were gathered. The 10-Q for the second quarter of 2026 repeated the description of the incident and the threat actor’s message of 15 June. The 8-K noted that cyber insurance may cover certain losses. <a data-src='q260804'></a>","zh":"截至数据收集时，公司尚未提交 8-K/A。2026 年第二季度 10-Q 重述了事件经过和 6 月 15 日攻击者的联系。8-K 提到网络安全保险可能覆盖部分损失。<a data-src='q260804'></a>"}]},{"ex":"matrix","k":{"en":"Item 1C before and after","zh":"事发前后的 Item 1C"},"h":{"en":"What the annual report said about governance","zh":"年报里的治理表述"},"ps":[{"en":"No annual report filed after the incident is in the data yet, so the matrix shows only the years before it.","zh":"数据中还没有事发后提交的年报，因此矩阵只显示事发前的年份。"}]}],"rail":[{"h":{"en":"Company","zh":"公司"},"rows":[[{"en":"Ticker","zh":"代码"},"AHCO"],[{"en":"Name","zh":"名称"},{"en":"AdaptHealth","zh":"AdaptHealth"}],["CIK","0001725255"],[{"en":"Sector","zh":"行业"},{"en":"Health Care","zh":"医疗保健"}],[{"en":"S&amp;P 500","zh":"标普 500"},{"en":"No","zh":"否"}]]},{"h":{"en":"Incident","zh":"事件"},"rows":[[{"en":"Threat actor’s claim","zh":"攻击者联系公司"},{"en":"15 Jun 2026","zh":"2026年6月15日"}],[{"en":"First 8-K","zh":"首份 8-K"},{"en":"2 Jul 2026","zh":"2026年7月2日"}],[{"en":"Days to 8-K","zh":"提交用时（天）"},"17"],[{"en":"8-K/A filed","zh":"8-K/A 份数"},"0"],[{"en":"Materiality (hand-coded)","zh":"重大性（人工编码）"},{"en":"material","zh":"重大"}],[{"en":"Financial effect","zh":"财务影响"},{"en":"not yet determined","zh":"尚未确定"}],[{"en":"Automatic code","zh":"自动编码"},{"en":"not material","zh":"不重大"}],[{"en":"Flags","zh":"标记"},{"en":"data taken","zh":"数据被窃取"}]]},{"h":{"en":"Key figures","zh":"关键数字"},"rows":[[{"en":"Declared material","zh":"认定重大"},[{"en":"27 Jun 2026","zh":"2026年6月27日"},"k8_1"]]]},{"h":{"en":"Item 1C before the incident","zh":"事发前的 Item 1C"},"rows":[[{"en":"Security lead","zh":"安全负责人"},"CISO"],[{"en":"Reports to","zh":"汇报对象"},{"en":"not stated","zh":"未说明"}],[{"en":"Words","zh":"词数"},"561"]]}],"sources":[{"src":"k240227","label":{"en":"10-K FY2023","zh":"10-K 2023 财年"}},{"src":"k250225","label":{"en":"10-K FY2024","zh":"10-K 2024 财年"}},{"src":"k260224","label":{"en":"10-K FY2025","zh":"10-K 2025 财年"}},{"src":"k8_1","label":{"en":"8-K · 2 Jul 2026","zh":"8-K · 2026年7月2日"}},{"src":"q260804","label":{"en":"10-Q Q2 2026","zh":"10-Q 2026 年 Q2"}},{"src":"q261103","label":{"en":"10-Q Q3 2026","zh":"10-Q 2026 年 Q3"}}]}
+{
+ "id": "AHCO",
+ "ticker": "AHCO",
+ "deep": true,
+ "company": "AdaptHealth Corp.",
+ "cik": "0001725255",
+ "short": {
+  "en": "AdaptHealth",
+  "zh": "AdaptHealth"
+ },
+ "sector": "Health Care",
+ "sp500": false,
+ "day0": "2026-06-15",
+ "day0_is_filing": false,
+ "filed": "2026-07-02",
+ "src": {
+  "k8_1": "https://www.sec.gov/Archives/edgar/data/1725255/000110465926080297/ahco-20260627x8k.htm",
+  "k260224": "https://www.sec.gov/Archives/edgar/data/1725255/000162828026011213/ahco-20251231.htm",
+  "q260804": "https://www.sec.gov/Archives/edgar/data/1725255/000162828026052646/ahco-20260630.htm",
+  "q261103": "https://www.sec.gov/Archives/edgar/data/1725255/000162828026069570/ahco-20260930.htm",
+  "k240227": "https://www.sec.gov/Archives/edgar/data/1725255/000162828024007254/ahco-20231231.htm",
+  "k250225": "https://www.sec.gov/Archives/edgar/data/1725255/000162828025007740/ahco-20241231.htm",
+  "e_q2": "https://www.sec.gov/Archives/edgar/data/1725255/000162828026052149/ahco-20260804x8k_ex991.htm",
+  "e_q3": "https://www.sec.gov/Archives/edgar/data/1725255/000162828026069116/ahco-20261103x8k_ex991.htm"
+ },
+ "eyebrow": {
+  "en": "Case · Item 1.05 incident · Health Care",
+  "zh": "案例 · Item 1.05 事件 · 医疗保健"
+ },
+ "h1": {
+  "en": "AdaptHealth: material because of the data, not the operations",
+  "zh": "AdaptHealth：因数据而重大，运营未受重大影响"
+ },
+ "dek": {
+  "en": "A threat actor reached cloud business applications through a contractor’s hijacked session and took patient data. AdaptHealth called the incident material because of the data, while saying operations were not materially affected.",
+  "zh": "攻击者借助被盗用的承包商会话进入云端业务应用，窃取了患者数据。AdaptHealth 因数据的性质和数量认定事件重大，同时表示运营没有受到重大影响。"
+ },
+ "ex": {
+  "timeline": {
+   "title": {
+    "en": "A threat actor’s message on 15 June, a materiality decision on 27 June and an 8-K on 2 July; the next 10-Q added that the financial impact was not reasonably likely to be material",
+    "zh": "6月15日 收到攻击者信息，6月27日 认定重大，7月2日 提交 8-K；下一份 10-Q 补充称财务影响不太可能重大"
+   },
+   "src": {
+    "en": "Source: SEC EDGAR, AdaptHealth 8-K (Item 1.05) of 2 Jul 2026, 10-Q filings for Q2 and Q3 2026 and 10-K filings for 2023–2025. No 8-K/A was filed. The left panel zooms into Jun – mid-Aug 2026. The price window is incomplete (about 110 trading days after the 8-K).",
+    "zh": "来源：SEC EDGAR，AdaptHealth 2026年7月2日 8-K（Item 1.05）、2026 年二、三季度 10-Q、2023 至 2025 年 10-K。没有提交 8-K/A。左侧面板放大显示 2026年6月至8月中旬。股价窗口未满（8-K 后约 110 个交易日）。"
+   }
+  },
+  "matrix": {
+   "title": {
+    "en": "Every Item 1C so far predates the incident: a CTO, CIO and CISO jointly lead the programme and update the Audit Committee",
+    "zh": "目前所有 Item 1C 都早于事件：CTO、CIO 和 CISO 共同负责安全项目，并向审计委员会汇报"
+   },
+   "src": {
+    "en": "Source: Item 1C of the 10-K for 2023, 2024 and 2025 (the last filed on 24 Feb 2026, four months before the incident). Rows are rule-coded by this project’s pipeline. The first annual report after the incident is due in early 2027.",
+    "zh": "来源：2023、2024、2025 年 10-K 的 Item 1C（最后一份于 2026年2月24日 提交，比事件早四个月）。各行由本项目的规则编码得出。事件后的第一份年报预计在 2027 年初提交。"
+   }
+  },
+  "price": {
+   "title": {
+    "en": "AHCO fell 4.6% in the first session after the 8-K; a 38% fall a month later came with a guidance cut that did not mention the incident",
+    "zh": "8-K 后第一个交易日 AHCO 下跌 4.6%；一个月后下跌 38%，源于下调指引，与事件无关"
+   },
+   "src": {
+    "en": "Prices: Tiingo, daily adjusted close, rebased to 100 at the close on 2 Jul 2026 (the 8-K was filed after that close); SPY = S&amp;P 500 ETF, XLV = health-care ETF. Window: 30 trading days before to 120 after, but incomplete: data end on 8 Dec 2026, about 110 trading days after. Events: SEC EDGAR; each marker links to its source. Descriptive only; no abnormal returns.",
+    "zh": "股价：Tiingo 日调整收盘价，以 2026年7月2日收盘为 100（8-K 在当日收盘后提交）；SPY 为标普 500 ETF，XLV 为医疗保健 ETF。窗口：前 30 至后 120 个交易日，但未满：数据截至 2026年12月8日，约为之后 110 个交易日。事件：SEC EDGAR；每个标记都链接到出处。仅作描述，不计算超额收益。"
+   }
+  }
+ },
+ "timeline": [
+  {
+   "d": "2026-02-24",
+   "lane": 1,
+   "src": "k260224",
+   "label": {
+    "en": "10-K FY2025",
+    "zh": "10-K 2025 财年"
+   },
+   "short": "10-K 2025",
+   "desc": {
+    "en": "Last annual report before the incident (Item 1C)",
+    "zh": "事发前最后一份年报（Item 1C）"
+   },
+   "mat": false
+  },
+  {
+   "d": "2026-07-02",
+   "lane": 0,
+   "src": "k8_1",
+   "label": "8-K",
+   "desc": {
+    "en": "Item 1.05 8-K: incident declared material because of the data at risk",
+    "zh": "Item 1.05 8-K：因涉及的数据认定事件重大"
+   },
+   "mat": true
+  },
+  {
+   "d": "2026-08-04",
+   "lane": 1,
+   "src": "q260804",
+   "label": {
+    "en": "10-Q Q2 2026",
+    "zh": "10-Q 2026 年 Q2"
+   },
+   "short": "10-Q Q2",
+   "desc": {
+    "en": "10-Q: facts repeated; a “single Company user session”; financial impact not reasonably likely to be material",
+    "zh": "10-Q：重复事实；“公司的单个用户会话”；财务影响不太可能重大"
+   },
+   "mat": false
+  },
+  {
+   "d": "2026-11-03",
+   "lane": 1,
+   "src": "q261103",
+   "label": {
+    "en": "10-Q Q3 2026",
+    "zh": "10-Q 2026 年 Q3"
+   },
+   "short": "10-Q Q3",
+   "desc": {
+    "en": "10-Q repeats the Q2 wording",
+    "zh": "10-Q 重复二季度的表述"
+   },
+   "mat": false
+  }
+ ],
+ "materiality": [
+  {
+   "from": "2026-07-02",
+   "to": "2026-08-04",
+   "text": {
+    "en": "Material (data); operations not materially affected",
+    "zh": "重大（数据）；运营未受重大影响"
+   },
+   "tone": "material"
+  },
+  {
+   "from": "2026-08-04",
+   "to": "2026-11-03",
+   "text": {
+    "en": "Material (data); financial impact not reasonably likely to be material (10-Q)",
+    "zh": "重大（数据）；财务影响不太可能重大（10-Q）"
+   },
+   "tone": "material"
+  }
+ ],
+ "item1c": {
+  "years": [
+   {
+    "fy": "2023",
+    "filed": "2024-02-27",
+    "words": 549,
+    "src": "k240227"
+   },
+   {
+    "fy": "2024",
+    "filed": "2025-02-25",
+    "words": 581,
+    "src": "k250225"
+   },
+   {
+    "fy": "2025",
+    "filed": "2026-02-24",
+    "words": 561,
+    "src": "k260224"
+   }
+  ],
+  "rows": [
+   {
+    "k": "m_lead",
+    "v": [
+     "CISO",
+     "CISO",
+     "CISO"
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_rep",
+    "v": [
+     "v_unspec",
+     "v_unspec",
+     "v_unspec"
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_ciso",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_comm",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_q",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_nist",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_assess",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_pen",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_table",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_irp",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_vendor",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_train",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_ins",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_prior",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_nomat",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   }
+  ],
+  "empty": {
+   "en": "No Item 1C in the data for this company.",
+   "zh": "数据中没有该公司的 Item 1C。"
+  }
+ },
+ "story": [
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "Background",
+    "zh": "背景"
+   },
+   "h": {
+    "en": "Patient data held in cloud business applications",
+    "zh": "存放在云端业务应用中的患者数据"
+   },
+   "ps": [
+    {
+     "en": "AdaptHealth is in the Health Care sector. Its last annual report before the incident, the 10-K filed on 24 Feb 2026, gave Item 1C 561 words; the security lead it named was CISO. <a data-src=\"k260224\"></a>",
+     "zh": "AdaptHealth 属于医疗保健行业。事发前最后一份年报（2026年2月24日 提交的 10-K）的 Item 1C 共 561 词，指明的安全负责人为CISO。<a data-src=\"k260224\"></a>"
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "What happened",
+    "zh": "经过"
+   },
+   "h": {
+    "en": "A contractor’s session, a password file and a threat actor’s message",
+    "zh": "承包商会话、密码文件和攻击者的消息"
+   },
+   "ps": [
+    {
+     "en": "On 15 June 2026 a threat actor contacted AdaptHealth claiming to hold data from its systems. The 8-K of 2 July says the actor reached cloud-based business applications, including internal patient management systems and document storage, after a social engineering attack compromised a user session of a third-party contractor. <a data-src='k8_1'></a>",
+     "zh": "2026 年 6 月 15 日，攻击者联系 AdaptHealth，声称已取得其系统中的数据。7 月 2 日的 8-K 称，一次社会工程攻击盗用了第三方承包商的用户会话，攻击者借此进入云端业务应用，包括内部患者管理系统和文档存储平台。<a data-src='k8_1'></a>"
+    },
+    {
+     "en": "The data taken included a stored password file used for insurance billing, and personal and protected health information of patients; some external electronic health record portals were also accessed. The company said it does not keep Social Security numbers or payment card data in the affected systems, and that the account was disabled and credentials reset. <a data-src='k8_1'></a>",
+     "zh": "被窃取的数据包括一个用于保险结算的密码文件，以及患者的个人信息和受保护健康信息；部分外部电子病历门户也被访问。公司表示受影响系统中不保存社会安全号码和支付卡信息，相关账户已停用、凭证已重置。<a data-src='k8_1'></a>"
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "focus": "mat",
+   "k": {
+    "en": "Materiality wording",
+    "zh": "重大性措辞"
+   },
+   "h": {
+    "en": "Material because of the data at risk",
+    "zh": "因涉及的数据而认定重大"
+   },
+   "ps": [
+    {
+     "en": "AdaptHealth decided on 27 June 2026 that the incident was material, citing the nature and possible volume of the data. The same 8-K said operations had not been materially affected and that the full financial impact could not yet be estimated. This project’s pipeline coded the filing as “not material”, but the text says “material” (see the note beside the code).",
+     "zh": "AdaptHealth 于 2026 年 6 月 27 日认定事件重大，理由是数据的性质和可能的数量。同一份 8-K 也说运营未受重大影响，全部财务影响尚无法估计。本项目流水线把这份申报编码为“不重大”，但原文写的是“重大”；见编码旁的附注。"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "k8_1",
+     "text": "…on June 27, 2026, the Company determined that the incident is material, due to the nature and potential volume of the data that is at risk.",
+     "gl": {
+      "en": "The company concluded the incident was material because of the data at risk.",
+      "zh": "公司因可能涉及的数据而认定事件重大。"
+     },
+     "cite": {
+      "en": "8-K · 2 Jul 2026",
+      "zh": "8-K · 2026年7月2日"
+     }
+    },
+    {
+     "src": "k8_1",
+     "text": "…the incident has not had a material impact on the Company’s operations…",
+     "gl": {
+      "en": "Operations were not materially affected.",
+      "zh": "运营未受到重大影响。"
+     },
+     "cite": {
+      "en": "8-K · 2 Jul 2026",
+      "zh": "8-K · 2026年7月2日"
+     }
+    }
+   ],
+   "after": []
+  },
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "Outcome",
+    "zh": "结果"
+   },
+   "h": {
+    "en": "No amendment yet; the next 10-Q repeats the facts",
+    "zh": "尚无修订；随后的 10-Q 重述事实"
+   },
+   "ps": [
+    {
+     "en": "No 8-K/A had been filed when the data were gathered. The 10-Q for the second quarter of 2026 repeated the description of the incident and the threat actor’s message of 15 June. The 8-K noted that cyber insurance may cover certain losses. <a data-src='q260804'></a>",
+     "zh": "截至数据收集时，公司尚未提交 8-K/A。2026 年第二季度 10-Q 重述了事件经过和 6 月 15 日攻击者的联系。8-K 提到网络安全保险可能覆盖部分损失。<a data-src='q260804'></a>"
+    },
+    {
+     "en": "No filing gives a cost for the incident, so there is no cost chart. The two 10-Q filings since the 8-K repeat its facts with two changes: they describe the compromised session as “a single Company user session”, where the 8-K had said it was associated with a third-party contractor, and they add that the incident is not reasonably likely to have a material impact on financial condition or results. The second-quarter results release, which cut the full-year outlook, does not mention the incident. <a data-src='q260804'></a> <a data-src='q261103'></a> <a data-src='e_q2'></a>",
+     "zh": "没有任何申报给出事件成本，因此不做成本图。8-K 之后的两份 10-Q 重复了事实，但有两处变化：把被入侵的会话写成“公司的单个用户会话”，而 8-K 说的是与一家第三方承包商有关的会话；并补充称事件不太可能对财务状况或经营成果产生重大影响。下调全年展望的二季度业绩新闻稿没有提到事件。<a data-src='q260804'></a> <a data-src='q261103'></a> <a data-src='e_q2'></a>"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "q260804",
+     "text": "The incident was the result of a successful social engineering attack that compromised a single Company user session.",
+     "gl": {
+      "en": "",
+      "zh": "该事件源于一次成功的社会工程攻击，攻击危及了公司的单个用户会话。"
+     },
+     "cite": {
+      "en": "10-Q Q2 2026 · Note",
+      "zh": "10-Q 2026 年 Q2 · 附注"
+     }
+    },
+    {
+     "src": "q260804",
+     "text": "…but currently believes the incident is not reasonably likely to have a material impact on its financial condition or results of operations.",
+     "gl": {
+      "en": "",
+      "zh": "……但目前认为该事件不太可能对其财务状况或经营成果产生重大影响。"
+     },
+     "cite": {
+      "en": "10-Q Q2 2026 · Note",
+      "zh": "10-Q 2026 年 Q2 · 附注"
+     }
+    }
+   ]
+  },
+  {
+   "ex": "price",
+   "nodes": true,
+   "k": {
+    "en": "Share price",
+    "zh": "股价"
+   },
+   "h": {
+    "en": "A small fall after the filing, a large one after results",
+    "zh": "申报后小跌，业绩后大跌"
+   },
+   "ps": [
+    {
+     "en": "AdaptHealth received the threat actor’s message on 15 June 2026, decided on 27 June that the incident was material and filed the 8-K after the close on 2 July. Between the message and the filing AHCO rose 5.9%, close to the health-care ETF (+6.9%). The market was closed on 3 July; on 6 July AHCO fell 4.6% against −1.1% for XLV, and over the two sessions around the filing it lost 3.1% against +1.5% for XLV. <a data-src='k8_1'></a>",
+     "zh": "AdaptHealth 于 2026年6月15日 收到攻击者的信息，6月27日 认定事件重大，7月2日 收盘后提交 8-K。从收到信息到申报，AHCO 上涨 5.9%，与医疗保健 ETF（+6.9%）接近。7月3日 休市；7月6日 AHCO 下跌 4.6%，XLV 下跌 1.1%；申报前后两个交易日 AHCO 下跌 3.1%，XLV 上涨 1.5%。 <a data-src='k8_1'></a>"
+    },
+    {
+     "en": "The largest move in the window came on 4 August, when second-quarter results cut the full-year outlook and AHCO fell 38.0%; the release gives other reasons and does not mention the incident, and the 10-Q says the incident is not reasonably likely to be material to results. AHCO also fell 7.9% on 9 September, the day after a new finance chief was announced, and rose after third-quarter results. From the close on 2 July to 8 December 2026 it lost 28.9%, against −2.5% for SPY and +13.5% for XLV. <a data-src='e_q2'></a> <a data-src='q260804'></a> <a data-src='e_q3'></a>",
+     "zh": "窗口内最大的波动出现在 8月4日：二季度业绩下调全年展望，AHCO 下跌 38.0%；新闻稿给出的是其他原因，没有提到事件，10-Q 称事件不太可能对经营成果产生重大影响。9月9日（宣布新任首席财务官的次日）AHCO 下跌 7.9%，三季度业绩后上涨。从 7月2日收盘到 2026年12月8日，AHCO 下跌 28.9%，SPY 下跌 2.5%，XLV 上涨 13.5%。 <a data-src='e_q2'></a> <a data-src='q260804'></a> <a data-src='e_q3'></a>"
+    },
+    {
+     "en": "All moves are computed from daily adjusted closes (Tiingo). No bylined Reuters, AP, WSJ, Bloomberg, CNBC or S&amp;P Global report of the filing was found; the reports found online come from security trade sites, so the chart has no press markers and no press figure to compare with. The window is incomplete: prices end on 8 December 2026, about 110 trading days after the 8-K rather than 120.",
+     "zh": "所有涨跌幅均按 Tiingo 的日调整收盘价计算。没有找到路透社、美联社、华尔街日报、彭博社、CNBC 或标普全球对这份申报的署名报道；网上能找到的报道都来自安全行业网站，因此图中没有媒体标记，也没有可对照的媒体数字。窗口未满：股价数据截至 2026年12月8日，为 8-K 后约 110 个交易日，而不是 120 个。"
+    },
+    {
+     "en": "Dated events in Exhibit C2 (numbers match the chart):",
+     "zh": "图表 C2 中的事件（编号与图中一致）："
+    }
+   ]
+  },
+  {
+   "ex": "matrix",
+   "k": {
+    "en": "Item 1C before and after",
+    "zh": "事发前后的 Item 1C"
+   },
+   "h": {
+    "en": "What the annual report said about governance",
+    "zh": "年报里的治理表述"
+   },
+   "ps": [
+    {
+     "en": "The 2025 Item 1C, filed on 24 February 2026, has the Chief Technology Officer, Chief Information Officer and CISO lead the programme together and give periodic updates to the Audit Committee, which reviews a “cybersecurity materiality matrix” used to decide on timely disclosure. It says no previous incident has materially affected the company. The first annual report after the incident is not yet filed.",
+     "zh": "2026年2月24日 提交的 2025 年 Item 1C 由首席技术官、首席信息官和 CISO 共同负责安全项目，并定期向审计委员会汇报；审计委员会还审阅用于决定及时披露的“网络安全重大性矩阵”。它称以往事件都没有对公司产生重大影响。事件后的第一份年报尚未提交。"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "k260224",
+     "text": "During the period covered by this report, AdaptHealth has not identified any previous cybersecurity incidents that have materially affected or are reasonably likely to materially affect AdaptHealth, including its business strategy, results of operations or financial condition.",
+     "gl": {
+      "en": "",
+      "zh": "在本报告所涵盖的期间内，AdaptHealth 没有发现任何以往的网络安全事件对公司（包括业务战略、经营成果或财务状况）产生重大影响或合理可能产生重大影响。"
+     },
+     "cite": {
+      "en": "10-K 2025 · Item 1C",
+      "zh": "10-K 2025 年 · Item 1C"
+     }
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "focus": "mat",
+   "k": {
+    "en": "Observations",
+    "zh": "观察"
+   },
+   "h": {
+    "en": "What the filings show, without a verdict",
+    "zh": "申报文件呈现了什么（不作评判）"
+   },
+   "list": [
+    {
+     "en": "<strong>Timing.</strong> A threat actor’s message on 15 June 2026, a materiality decision on Saturday 27 June and the 8-K five days later, after the close on 2 July, the eve of a market holiday. No amendment followed.",
+     "zh": "<strong>节奏。</strong>2026年6月15日 收到攻击者信息，6月27日（周六）认定重大，五天后、7月2日 收盘后提交 8-K，次日休市。之后没有修订。"
+    },
+    {
+     "en": "<strong>Wording.</strong> Material “due to the nature and potential volume of the data”, with operations unaffected and the financial impact not yet known; the next 10-Q added that it was not reasonably likely to be material to results. The automatic code reads “not material”; see the note beside the code.",
+     "zh": "<strong>措辞。</strong>因“数据的性质和可能的数量”认定重大，运营未受影响，财务影响尚不清楚；下一份 10-Q 补充称不太可能对经营成果产生重大影响。自动编码为“不重大”；见编码旁的附注。"
+    },
+    {
+     "en": "<strong>Flags.</strong> Data taken matches the 8-K. Third party is off, although the 8-K says the compromised session was associated with a third-party contractor; the 10-Q calls it a Company user session. The flag value is kept; see the note beside the flags.",
+     "zh": "<strong>标记。</strong>数据被窃取与 8-K 一致。涉及第三方为否，但 8-K 称被入侵的会话与一家第三方承包商有关；10-Q 则称其为公司的用户会话。标记取值保留，见标记旁的附注。"
+    },
+    {
+     "en": "<strong>Share price.</strong> AHCO fell 4.6% in the first session after the 8-K; the −38.0% on 4 August came with a guidance cut that gives other reasons. The window ends about 110 trading days after the 8-K, short of 120.",
+     "zh": "<strong>股价。</strong>8-K 后第一个交易日 AHCO 下跌 4.6%；8月4日 的 −38.0% 伴随下调指引，给出的是其他原因。窗口截至 8-K 后约 110 个交易日，不足 120 个。"
+    }
+   ]
+  }
+ ],
+ "rail": [
+  {
+   "h": {
+    "en": "Company",
+    "zh": "公司"
+   },
+   "rows": [
+    [
+     {
+      "en": "Ticker",
+      "zh": "代码"
+     },
+     "AHCO"
+    ],
+    [
+     {
+      "en": "Name",
+      "zh": "名称"
+     },
+     {
+      "en": "AdaptHealth",
+      "zh": "AdaptHealth"
+     }
+    ],
+    [
+     "CIK",
+     "0001725255"
+    ],
+    [
+     {
+      "en": "Sector",
+      "zh": "行业"
+     },
+     {
+      "en": "Health Care",
+      "zh": "医疗保健"
+     }
+    ],
+    [
+     {
+      "en": "S&amp;P 500",
+      "zh": "标普 500"
+     },
+     {
+      "en": "No",
+      "zh": "否"
+     }
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Incident",
+    "zh": "事件"
+   },
+   "rows": [
+    [
+     {
+      "en": "Threat actor’s claim",
+      "zh": "攻击者联系公司"
+     },
+     {
+      "en": "15 Jun 2026",
+      "zh": "2026年6月15日"
+     }
+    ],
+    [
+     {
+      "en": "First 8-K",
+      "zh": "首份 8-K"
+     },
+     {
+      "en": "2 Jul 2026",
+      "zh": "2026年7月2日"
+     }
+    ],
+    [
+     {
+      "en": "Days to 8-K",
+      "zh": "提交用时（天）"
+     },
+     "17"
+    ],
+    [
+     {
+      "en": "8-K/A filed",
+      "zh": "8-K/A 份数"
+     },
+     "0"
+    ],
+    [
+     {
+      "en": "Materiality (hand-coded)",
+      "zh": "重大性（人工编码）"
+     },
+     {
+      "en": "material",
+      "zh": "重大"
+     }
+    ],
+    [
+     {
+      "en": "Financial effect",
+      "zh": "财务影响"
+     },
+     {
+      "en": "not yet determined",
+      "zh": "尚未确定"
+     }
+    ],
+    [
+     {
+      "en": "Automatic code",
+      "zh": "自动编码"
+     },
+     {
+      "en": "not material*",
+      "zh": "不重大*"
+     }
+    ],
+    [
+     {
+      "en": "Flags",
+      "zh": "标记"
+     },
+     {
+      "en": "data taken",
+      "zh": "数据被窃取"
+     }
+    ],
+    [
+     {
+      "en": "SEC letters on the incident",
+      "zh": "SEC 就事件来函"
+     },
+     {
+      "en": "None public on EDGAR (checked 9 Dec 2026)",
+      "zh": "EDGAR 上没有公开函件（2026年12月9日 查询）"
+     }
+    ],
+    [
+     {
+      "en": "* Note",
+      "zh": "* 注"
+     },
+     [
+      {
+       "en": "The automatic code reads “not material”. The 8-K says “the Company determined that the incident is material”; the hand-coded value is “material”.",
+       "zh": "自动编码为“不重大”。8-K 称“the Company determined that the incident is material”（公司认定事件重大）；人工编码为“重大”。"
+      },
+      "k8_1"
+     ]
+    ],
+    [
+     {
+      "en": "Third party",
+      "zh": "涉及第三方"
+     },
+     {
+      "en": "No†",
+      "zh": "否†"
+     }
+    ],
+    [
+     {
+      "en": "† Note",
+      "zh": "† 注"
+     },
+     [
+      {
+       "en": "The flag is off. The 8-K says the attack “compromised a user session associated with a third-party contractor”; the 10-Q for the second quarter of 2026 says “a single Company user session”.",
+       "zh": "该标记为否。8-K 称攻击“compromised a user session associated with a third-party contractor”（危及与一家第三方承包商有关的用户会话）；2026 年二季度 10-Q 则称“a single Company user session”（公司的单个用户会话）。"
+      },
+      "k8_1"
+     ]
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Key figures",
+    "zh": "关键数字"
+   },
+   "rows": [
+    [
+     {
+      "en": "Declared material",
+      "zh": "认定重大"
+     },
+     [
+      {
+       "en": "27 Jun 2026",
+       "zh": "2026年6月27日"
+      },
+      "k8_1"
+     ]
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Item 1C before the incident",
+    "zh": "事发前的 Item 1C"
+   },
+   "rows": [
+    [
+     {
+      "en": "Security lead",
+      "zh": "安全负责人"
+     },
+     "CISO"
+    ],
+    [
+     {
+      "en": "Reports to",
+      "zh": "汇报对象"
+     },
+     {
+      "en": "not stated",
+      "zh": "未说明"
+     }
+    ],
+    [
+     {
+      "en": "Words",
+      "zh": "词数"
+     },
+     "561"
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "src": "k240227",
+   "label": {
+    "en": "10-K FY2023",
+    "zh": "10-K 2023 财年"
+   }
+  },
+  {
+   "src": "k250225",
+   "label": {
+    "en": "10-K FY2024",
+    "zh": "10-K 2024 财年"
+   }
+  },
+  {
+   "src": "k260224",
+   "label": {
+    "en": "10-K FY2025",
+    "zh": "10-K 2025 财年"
+   }
+  },
+  {
+   "src": "k8_1",
+   "label": {
+    "en": "8-K · 2 Jul 2026",
+    "zh": "8-K · 2026年7月2日"
+   }
+  },
+  {
+   "src": "q260804",
+   "label": {
+    "en": "10-Q Q2 2026",
+    "zh": "10-Q 2026 年 Q2"
+   }
+  },
+  {
+   "src": "q261103",
+   "label": {
+    "en": "10-Q Q3 2026",
+    "zh": "10-Q 2026 年 Q3"
+   }
+  },
+  {
+   "src": "e_q2",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q2 2026 results) · 4 Aug 2026",
+    "zh": "8-K 附件 99.1（2026 年二季度业绩）· 2026年8月4日"
+   }
+  },
+  {
+   "src": "e_q3",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q3 2026 results) · 3 Nov 2026",
+    "zh": "8-K 附件 99.1（2026 年三季度业绩）· 2026年11月3日"
+   }
+  }
+ ],
+ "price": {
+  "win": [
+   "2026-05-19",
+   "2026-12-08"
+  ],
+  "base": "2026-07-02",
+  "peers": [
+   "SPY",
+   "XLV"
+  ],
+  "nodes": [
+   {
+    "d": "2026-07-02",
+    "kind": "sec",
+    "src": "k8_1",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Item 1.05 8-K (after the close)",
+     "zh": "Item 1.05 8-K（收盘后提交）"
+    },
+    "note": {
+     "en": "Filed after the close, 17 days after the threat actor’s message: patient data and a billing password file taken; declared material on 27 June because of the data. The market was closed on 3 July; AHCO −4.6% on 6 July (XLV −1.1%).",
+     "zh": "收盘后提交，距攻击者发来信息 17 天：患者数据和一个账单密码文件被窃取；6月27日 因数据认定重大。7月3日 休市；7月6日 AHCO 下跌 4.6%（XLV −1.1%）。"
+    }
+   },
+   {
+    "d": "2026-08-04",
+    "kind": "earn",
+    "src": "e_q2",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q2 2026 results; full-year outlook cut (before the open)",
+     "zh": "2026 年二季度业绩；下调全年展望（开盘前）"
+    },
+    "note": {
+     "en": "Released before the open: full-year guidance lowered, citing a capitated contract, a manufacturer price increase and a discontinued business; the release does not mention the incident. AHCO −38.0% that day (XLV −0.1%).",
+     "zh": "开盘前发布：下调全年指引，原因是一份按人头付费合同、一家制造商提价和一项终止经营业务；新闻稿没有提到事件。当天 AHCO 下跌 38.0%（XLV −0.1%）。"
+    },
+    "src2": "q260804",
+    "by2": "SEC 10-Q"
+   },
+   {
+    "d": "2026-11-03",
+    "kind": "earn",
+    "src": "e_q3",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q3 2026 results (before the open)",
+     "zh": "2026 年三季度业绩（开盘前）"
+    },
+    "note": {
+     "en": "Released before the open: results above guidance, revenue and adjusted EBITDA guidance raised. AHCO +6.3% that day and +16.4% on 4 November (XLV −0.3% and +3.1%).",
+     "zh": "开盘前发布：业绩高于指引，上调收入和调整后 EBITDA 指引。当天 AHCO 上涨 6.3%，11月4日 再涨 16.4%（XLV 分别 −0.3% 和 +3.1%）。"
+    },
+    "src2": "q261103",
+    "by2": "SEC 10-Q"
+   }
+  ]
+ },
+ "notes": {
+  "en": "Facts come from the linked filings and dated news reports. Share prices are descriptive context only: no abnormal returns or statistical tests. Filing times are EDGAR acceptance times.",
+  "zh": "事实来自所链接的申报文件和有日期的新闻报道。股价仅作描述性背景，不计算超额收益，不做统计检验。申报时间按 EDGAR 受理时间。"
+ },
+ "zoom": [
+  "2026-06-01",
+  "2026-08-14"
+ ]
+}

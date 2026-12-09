@@ -1,0 +1,125 @@
+{
+ "_about": "Share-price module content for the OSUR case page (2026-12-09, batch 5). Merged into web/data/cases/OSUR.json by scripts/cases/merge_price.py. Moves computed from Tiingo daily adjusted closes (scripts/cases/price_stats.py -> data/cases/price_stats_OSUR.json); filing times from EDGAR acceptance timestamps. Concurrent news is kind=conf and is not attributed to the incident; press figures are quoted only from the linked sources, differences noted.",
+ "src": {
+  "e_q1": "https://www.sec.gov/Archives/edgar/data/1116463/000162828024021671/pressreleaseq12024.htm",
+  "e_q2": "https://www.sec.gov/Archives/edgar/data/1116463/000111646324000034/pressreleaseq22024.htm"
+ },
+ "price": {
+  "win": [
+   "2024-02-29",
+   "2024-10-03"
+  ],
+  "base": "2024-04-12",
+  "peers": [
+   "SPY",
+   "XLV"
+  ],
+  "nodes": [
+   {
+    "d": "2024-04-12",
+    "kind": "sec",
+    "src": "k8_1",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Item 1.05 8-K (after the close)",
+     "zh": "Item 1.05 8-K（收盘后提交）"
+    },
+    "note": {
+     "en": "Filed after the close, 16 days after the company became aware: files exfiltrated; systems operational; no material impact expected. OSUR had fallen 4.3% during the day (XLV −1.5%) and fell 2.0% on 15 April (XLV −0.2%).",
+     "zh": "收盘后提交，距发现 16 天：文件被窃取；系统正常运行；预计没有重大影响。OSUR 当天盘中已下跌 4.3%（XLV −1.5%），4月15日 再跌 2.0%（XLV −0.2%）。"
+    }
+   },
+   {
+    "d": "2024-05-08",
+    "kind": "earn",
+    "src": "e_q1",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q1 2024 results (after the close)",
+     "zh": "2024 年一季度业绩（收盘后）"
+    },
+    "note": {
+     "en": "Released after the close; the release and the 10-Q filed the next day do not mention the incident. OSUR −5.0% on 9 May (XLV +0.9%).",
+     "zh": "收盘后发布；新闻稿和次日提交的 10-Q 都没有提到事件。5月9日 OSUR 下跌 5.0%（XLV +0.9%）。"
+    }
+   },
+   {
+    "d": "2024-08-06",
+    "kind": "earn",
+    "src": "e_q2",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q2 2024 results (after the close)",
+     "zh": "2024 年二季度业绩（收盘后）"
+    },
+    "note": {
+     "en": "Released after the close. OSUR +0.5% on 7 August (XLV −1.0%).",
+     "zh": "收盘后发布。8月7日 OSUR 上涨 0.5%（XLV −1.0%）。"
+    }
+   }
+  ]
+ },
+ "ex": {
+  "title": {
+   "en": "OSUR fell 6.2% over the two days around the after-hours 8-K, against −1.7% for XLV, and lost 26% over the window",
+   "zh": "收盘后 8-K 前后两天 OSUR 下跌 6.2%（XLV −1.7%），整个窗口下跌 26%"
+  },
+  "src": {
+   "en": "Prices: Tiingo, daily adjusted close, rebased to 100 at the close on 12 Apr 2024 (the 8-K was filed after that close); SPY = S&amp;P 500 ETF, XLV = health-care ETF. Window: 30 trading days before to 120 after. Events: SEC EDGAR; each marker links to its source. Descriptive only; no abnormal returns.",
+   "zh": "股价：Tiingo 日调整收盘价，以 2024年4月12日收盘为 100（8-K 在当日收盘后提交）；SPY 为标普 500 ETF，XLV 为医疗保健 ETF。窗口：前 30 至后 120 个交易日。事件：SEC EDGAR；每个标记都链接到出处。仅作描述，不计算超额收益。"
+  }
+ },
+ "story": {
+  "after": "Outcome",
+  "ex": "price",
+  "nodes": true,
+  "k": {
+   "en": "Share price",
+   "zh": "股价"
+  },
+  "h": {
+   "en": "A fall on the filing day, before the filing",
+   "zh": "申报当天的下跌发生在申报之前"
+  },
+  "ps": [
+   {
+    "en": "OraSure filed its 8-K after the close on 12 April 2024. The shares had already fallen 4.3% that day, with the health-care ETF down 1.5%, and fell another 2.0% on 15 April. Over the two days OSUR lost 6.2% against −1.7% for XLV. Between awareness on 27 March and the filing it lost 9.2%. <a data-src='k8_1'></a>",
+    "zh": "OraSure 于 2024年4月12日 收盘后提交 8-K。当天股价已下跌 4.3%，医疗保健 ETF 下跌 1.5%；4月15日 再跌 2.0%。两天合计 OSUR 下跌 6.2%，XLV 下跌 1.7%。从 3月27日 发现事件到申报，OSUR 下跌 9.2%。 <a data-src='k8_1'></a>"
+   },
+   {
+    "en": "The later fall was larger than the filing-day move and came without any further incident disclosure: −5.0% after first-quarter results and −8.1% on both 9 August and 6 September. From the close on 12 April to 3 October 2024 OSUR lost 26.1%, against +11.9% for SPY and +9.9% for XLV. The SEC staff letters about the 8-K (May–December 2024) were not public during the window. <a data-src='e_q1'></a> <a data-src='e_q2'></a>",
+    "zh": "之后的跌幅大于申报日，而且期间没有再披露事件信息：一季度业绩后下跌 5.0%，8月9日 和 9月6日 各下跌 8.1%。从 4月12日收盘到 2024年10月3日，OSUR 下跌 26.1%，SPY 上涨 11.9%，XLV 上涨 9.9%。SEC 工作人员就 8-K 的函件（2024 年 5 至 12 月）在窗口内尚未公开。 <a data-src='e_q1'></a> <a data-src='e_q2'></a>"
+   },
+   {
+    "en": "All moves are computed from daily adjusted closes (Tiingo). No bylined Reuters, AP, WSJ, Bloomberg, CNBC or S&amp;P Global report of the filing was found; the reports found online come from security trade sites, so the chart has no press markers and no press figure to compare with.",
+    "zh": "所有涨跌幅均按 Tiingo 的日调整收盘价计算。没有找到路透社、美联社、华尔街日报、彭博社、CNBC 或标普全球对这份申报的署名报道；网上能找到的报道都来自安全行业网站，因此图中没有媒体标记，也没有可对照的媒体数字。"
+   }
+  ],
+  "after_ps": [
+   {
+    "en": "Dated events in Exhibit C2 (numbers match the chart):",
+    "zh": "图表 C2 中的事件（编号与图中一致）："
+   }
+  ]
+ },
+ "sources": [
+  {
+   "src": "e_q1",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q1 2024 results) · 8 May 2024",
+    "zh": "8-K 附件 99.1（2024 年一季度业绩）· 2024年5月8日"
+   }
+  },
+  {
+   "src": "e_q2",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q2 2024 results) · 6 Aug 2024",
+    "zh": "8-K 附件 99.1（2024 年二季度业绩）· 2024年8月6日"
+   }
+  }
+ ],
+ "notes": {
+  "en": "Facts come from the linked filings and dated news reports. Share prices are descriptive context only: no abnormal returns or statistical tests. Filing times are EDGAR acceptance times.",
+  "zh": "事实来自所链接的申报文件和有日期的新闻报道。股价仅作描述性背景，不计算超额收益，不做统计检验。申报时间按 EDGAR 受理时间。"
+ }
+}

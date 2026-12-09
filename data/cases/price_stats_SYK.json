@@ -1,0 +1,189 @@
+{
+ "source": "Tiingo adjClose (cache)",
+ "peers": [
+  "SPY",
+  "XLV"
+ ],
+ "rows": [
+  {
+   "label": "8.01 day, filed after the close (11 Mar)",
+   "from": "2026-03-10",
+   "to": "2026-03-11",
+   "SYK": -3.59,
+   "SPY": -0.13,
+   "SYK-SPY": -3.46,
+   "XLV": -0.2,
+   "SYK-XLV": -3.39
+  },
+  {
+   "label": "Day after the 8.01 8-K (12 Mar)",
+   "from": "2026-03-11",
+   "to": "2026-03-12",
+   "SYK": -2.48,
+   "SPY": -1.52,
+   "SYK-SPY": -0.96,
+   "XLV": -1.76,
+   "SYK-XLV": -0.72
+  },
+  {
+   "label": "Day after the 12 Mar 7.01, filed after the close (13 Mar)",
+   "from": "2026-03-12",
+   "to": "2026-03-13",
+   "SYK": -0.13,
+   "SPY": -0.57,
+   "SYK-SPY": 0.44,
+   "XLV": -0.25,
+   "SYK-XLV": 0.12
+  },
+  {
+   "label": "7.01 update before the open (23 Mar)",
+   "from": "2026-03-20",
+   "to": "2026-03-23",
+   "SYK": -0.92,
+   "SPY": 1.05,
+   "SYK-SPY": -1.97,
+   "XLV": 0.02,
+   "SYK-XLV": -0.94
+  },
+  {
+   "label": "Day after the 8-K/A, filed after the close (10 Apr)",
+   "from": "2026-04-09",
+   "to": "2026-04-10",
+   "SYK": 0.0,
+   "SPY": -0.07,
+   "SYK-SPY": 0.07,
+   "XLV": -1.35,
+   "SYK-XLV": 1.35
+  },
+  {
+   "label": "Day after Q1 results (1 May)",
+   "from": "2026-04-30",
+   "to": "2026-05-01",
+   "SYK": -6.47,
+   "SPY": 0.28,
+   "SYK-SPY": -6.75,
+   "XLV": -0.57,
+   "SYK-XLV": -5.9
+  },
+  {
+   "label": "Day after Q2 results (31 Jul)",
+   "from": "2026-07-30",
+   "to": "2026-07-31",
+   "SYK": -6.42,
+   "SPY": 0.72,
+   "SYK-SPY": -7.14,
+   "XLV": -0.59,
+   "SYK-XLV": -5.83
+  },
+  {
+   "label": "Outage weeks: close 11 Mar -> close 9 Apr",
+   "from": "2026-03-11",
+   "to": "2026-04-09",
+   "SYK": -1.66,
+   "SPY": 0.81,
+   "SYK-SPY": -2.47,
+   "XLV": -1.9,
+   "SYK-XLV": 0.24
+  },
+  {
+   "label": "Whole window: close 9 Apr -> close 30 Sep",
+   "from": "2026-04-09",
+   "to": "2026-09-30",
+   "SYK": -18.31,
+   "SPY": 12.73,
+   "SYK-SPY": -31.04,
+   "XLV": 13.71,
+   "SYK-XLV": -32.02
+  },
+  {
+   "label": "From the 8.01: close 11 Mar -> close 30 Sep",
+   "from": "2026-03-11",
+   "to": "2026-09-30",
+   "SYK": -19.66,
+   "SPY": 13.64,
+   "SYK-SPY": -33.3,
+   "XLV": 11.55,
+   "SYK-XLV": -31.21
+  },
+  {
+   "label": "Top daily move (2026-05-01)",
+   "from": "2026-04-30",
+   "to": "2026-05-01",
+   "SYK": -6.47,
+   "SPY": 0.28,
+   "SYK-SPY": -6.75,
+   "XLV": -0.57,
+   "SYK-XLV": -5.9
+  },
+  {
+   "label": "Top daily move (2026-06-26)",
+   "from": "2026-06-25",
+   "to": "2026-06-26",
+   "SYK": 5.25,
+   "SPY": -0.72,
+   "SYK-SPY": 5.97,
+   "XLV": 3.03,
+   "SYK-XLV": 2.22
+  },
+  {
+   "label": "Top daily move (2026-06-30)",
+   "from": "2026-06-29",
+   "to": "2026-06-30",
+   "SYK": -4.48,
+   "SPY": 0.78,
+   "SYK-SPY": -5.26,
+   "XLV": -1.29,
+   "SYK-XLV": -3.19
+  },
+  {
+   "label": "Top daily move (2026-07-14)",
+   "from": "2026-07-13",
+   "to": "2026-07-14",
+   "SYK": -6.15,
+   "SPY": 0.36,
+   "SYK-SPY": -6.51,
+   "XLV": -1.93,
+   "SYK-XLV": -4.22
+  },
+  {
+   "label": "Top daily move (2026-07-16)",
+   "from": "2026-07-15",
+   "to": "2026-07-16",
+   "SYK": 4.66,
+   "SPY": -0.54,
+   "SYK-SPY": 5.2,
+   "XLV": 2.22,
+   "SYK-XLV": 2.44
+  },
+  {
+   "label": "Top daily move (2026-07-31)",
+   "from": "2026-07-30",
+   "to": "2026-07-31",
+   "SYK": -6.42,
+   "SPY": 0.72,
+   "SYK-SPY": -7.14,
+   "XLV": -0.59,
+   "SYK-XLV": -5.83
+  },
+  {
+   "label": "Top daily move (2026-08-03)",
+   "from": "2026-07-31",
+   "to": "2026-08-03",
+   "SYK": 4.76,
+   "SPY": 1.42,
+   "SYK-SPY": 3.34,
+   "XLV": -0.19,
+   "SYK-XLV": 4.95
+  },
+  {
+   "label": "Top daily move (2026-09-08)",
+   "from": "2026-09-04",
+   "to": "2026-09-08",
+   "SYK": -8.81,
+   "SPY": -0.55,
+   "SYK-SPY": -8.26,
+   "XLV": -2.52,
+   "SYK-XLV": -6.29
+  }
+ ]
+}
