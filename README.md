@@ -6,7 +6,7 @@
 
 **An independent, personal data analysis and visualization project.** It reads what U.S. listed companies say about cybersecurity in their annual reports (10-K, Item 1C) and incident reports (8-K, Item 1.05), turns that text into comparable figures, and shows the results on an interactive bilingual website.
 
-### 👉 [<u>Open the Link</u>](https://dzsmg.github.io/cyber-governance-atlas/)
+### [<u>Open the Link</u>](https://dzsmg.github.io/cyber-governance-atlas/)
 
 No install and no code needed. It opens in any modern browser, on desktop or phone, in English or Chinese, light or dark.
 

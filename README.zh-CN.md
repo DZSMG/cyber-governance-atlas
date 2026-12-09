@@ -6,7 +6,7 @@
 
 **这是一个个人独立完成的数据分析与可视化项目。** 它阅读美国上市公司在年报（10-K 的 Item 1C）和事件报告（8-K 的 Item 1.05）里关于网络安全的披露，把文字整理成可以比较的数字，并做成一个中英双语的交互网页。
 
-### 👉 [<u>Open the Link</u>](https://dzsmg.github.io/cyber-governance-atlas/)
+### [<u>打开链接</u>](https://dzsmg.github.io/cyber-governance-atlas/)
 
 无需安装、无需运行代码。用任何现代浏览器打开即可，电脑和手机都行，中英文、浅色深色都支持。
 
