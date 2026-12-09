@@ -1,0 +1,69 @@
+{
+ "source": "Tiingo adjClose (cache)",
+ "peers": [
+  "SPY",
+  "XLK"
+ ],
+ "rows": [
+  {
+   "label": "8-K day (19 Jan, filed after the close)",
+   "from": "2024-01-18",
+   "to": "2024-01-19",
+   "MSFT": 1.22,
+   "SPY": 1.25,
+   "MSFT-SPY": -0.03,
+   "XLK": 2.31,
+   "MSFT-XLK": -1.09
+  },
+  {
+   "label": "First trading day after the 8-K (22 Jan)",
+   "from": "2024-01-19",
+   "to": "2024-01-22",
+   "MSFT": -0.54,
+   "SPY": 0.21,
+   "MSFT-SPY": -0.75,
+   "XLK": 0.44,
+   "MSFT-XLK": -0.98
+  },
+  {
+   "label": "Day after Q2 FY24 results (31 Jan)",
+   "from": "2024-01-30",
+   "to": "2024-01-31",
+   "MSFT": -2.69,
+   "SPY": -1.63,
+   "MSFT-SPY": -1.06,
+   "XLK": -2.1,
+   "MSFT-XLK": -0.59
+  },
+  {
+   "label": "8-K/A day (8 Mar, filed before the open)",
+   "from": "2024-03-07",
+   "to": "2024-03-08",
+   "MSFT": -0.71,
+   "SPY": -0.6,
+   "MSFT-SPY": -0.11,
+   "XLK": -1.49,
+   "MSFT-XLK": 0.78
+  },
+  {
+   "label": "Day after Q3 FY24 results (26 Apr)",
+   "from": "2024-04-25",
+   "to": "2024-04-26",
+   "MSFT": 1.82,
+   "SPY": 0.95,
+   "MSFT-SPY": 0.87,
+   "XLK": 1.13,
+   "MSFT-XLK": 0.69
+  },
+  {
+   "label": "Whole window: close 19 Jan -> close 12 Jul",
+   "from": "2024-01-19",
+   "to": "2024-07-12",
+   "MSFT": 14.18,
+   "SPY": 16.82,
+   "MSFT-SPY": -2.64,
+   "XLK": 17.2,
+   "MSFT-XLK": -3.02
+  }
+ ]
+}

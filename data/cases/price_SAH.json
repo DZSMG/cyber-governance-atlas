@@ -1,0 +1,167 @@
+{
+ "_about": "Share-price module content for the SAH case page (2026-12-08, batch 2). Merged into web/data/cases/SAH.json by scripts/cases/merge_price.py. Moves computed from Tiingo daily adjusted closes (scripts/cases/price_stats.py -> data/cases/price_stats_SAH.json); filing times from EDGAR acceptance timestamps. Concurrent news is kind=conf and is not attributed to the incident; press figures are quoted only from the linked sources, differences noted.",
+ "src": {
+  "e_q2": "https://www.sec.gov/Archives/edgar/data/1043509/000104350924000062/q220248kexhibit991.htm",
+  "e_q3": "https://www.sec.gov/Archives/edgar/data/1043509/000104350924000069/q320248kexhibit991.htm"
+ },
+ "price": {
+  "win": [
+   "2024-05-21",
+   "2024-12-24"
+  ],
+  "base": "2024-07-05",
+  "peers": [
+   "SPY",
+   "XLY"
+  ],
+  "nodes": [
+   {
+    "d": "2024-06-21",
+    "kind": "sec",
+    "src": "x8_1",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Item 8.01 8-K (after the close)",
+     "zh": "Item 8.01 8-K（收盘后提交）"
+    },
+    "note": {
+     "en": "Filed after the close: CDK suspended systems on 19 June; dealerships open on workarounds; materiality not yet determined. SAH −2.8% on 20 June, the first trading day after the outage (XLY +0.1%); −1.3% on 21 June and +1.2% on 24 June (XLY −0.4%).",
+     "zh": "收盘后提交：CDK 于 6月19日暂停系统；经销店靠替代方案营业；重大性尚未确定。停机后首个交易日 6月20日 SAH 下跌 2.8%（XLY +0.1%）；6月21日 下跌 1.3%，6月24日 上涨 1.2%（XLY −0.4%）。"
+    }
+   },
+   {
+    "d": "2024-07-05",
+    "kind": "sec",
+    "src": "k8_1",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Item 1.05 8-K (after the close)",
+     "zh": "Item 1.05 8-K（收盘后提交）"
+    },
+    "note": {
+     "en": "Filed after the close: reasonably likely to be material to second-quarter results because vehicle sales slowed. SAH −2.8% on 5 July before the filing (XLY +0.8%) and +1.0% on 8 July (XLY +0.1%).",
+     "zh": "收盘后提交：由于汽车销售放缓，事件很可能对二季度业绩产生重大影响。申报前的 7月5日 SAH 下跌 2.8%（XLY +0.8%），7月8日 上涨 1.0%（XLY +0.1%）。"
+    }
+   },
+   {
+    "d": "2024-08-05",
+    "kind": "earn",
+    "src": "e_q2",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q2 2024 results (before the open)",
+     "zh": "2024 年二季度业绩（开盘前）"
+    },
+    "note": {
+     "en": "Released before the open: the outage cut second-quarter pre-tax income by about $30.0 million, or $0.64 a share. SAH +3.4% on 5 August while SPY fell 2.9% and XLY 2.8%.",
+     "zh": "开盘前发布：停机使二季度税前利润减少约 3,000 万美元，即每股 0.64 美元。8月5日 SAH 上涨 3.4%，SPY 下跌 2.9%，XLY 下跌 2.8%。"
+    }
+   },
+   {
+    "d": "2024-08-05",
+    "kind": "sec",
+    "src": "k8_2",
+    "by": "SEC 8-K/A",
+    "label": {
+     "en": "8-K/A (after the close)",
+     "zh": "8-K/A（收盘后提交）"
+    },
+    "note": {
+     "en": "Filed after the close: material to the second quarter, about $0.64 of $1.18 diluted EPS; not reasonably likely to be material beyond that. SAH −0.4% on 6 August (XLY +1.1%).",
+     "zh": "收盘后提交：对二季度重大，影响约 0.64 美元（稀释每股收益 1.18 美元）；此外不太可能重大。8月6日 SAH 下跌 0.4%（XLY +1.1%）。"
+    }
+   },
+   {
+    "d": "2024-08-08",
+    "kind": "sec",
+    "src": "q240808",
+    "by": "SEC 10-Q",
+    "label": {
+     "en": "10-Q (after the close)",
+     "zh": "10-Q（收盘后提交）"
+    },
+    "note": {
+     "en": "Filed after the close: $30.0 million estimate, including about $11.6 million of extra compensation; no material impact expected beyond the quarter. SAH −0.1% on 9 August (XLY +0.3%).",
+     "zh": "收盘后提交：估计 3,000 万美元，其中约 1,160 万美元为额外薪酬；预计季度之后不会有重大影响。8月9日 SAH 下跌 0.1%（XLY +0.3%）。"
+    }
+   },
+   {
+    "d": "2024-10-24",
+    "kind": "earn",
+    "src": "e_q3",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q3 2024 results (before the open)",
+     "zh": "2024 年三季度业绩（开盘前）"
+    },
+    "note": {
+     "en": "Released before the open: CDK-related disruption through July hurt the franchised dealerships; the 10-Q that evening put the third-quarter effect at about $17.2 million. SAH +3.6% on 24 October (XLY +3.2%).",
+     "zh": "开盘前发布：7 月持续的 CDK 相关干扰拖累了特许经销店；当晚的 10-Q 估计三季度影响约 1,720 万美元。10月24日 SAH 上涨 3.6%（XLY +3.2%）。"
+    }
+   }
+  ]
+ },
+ "ex": {
+  "title": {
+   "en": "SAH fell 8.4% between the CDK outage and the Item 1.05 8-K while the consumer ETF rose 4.9%; the filings themselves moved it little",
+   "zh": "从 CDK 停机到 Item 1.05 8-K，SAH 下跌 8.4%，可选消费 ETF 上涨 4.9%；申报本身对股价影响很小"
+  },
+  "src": {
+   "en": "Prices: Tiingo, daily adjusted close, rebased to 100 at the close on 5 Jul 2024 (the 8-K was filed after that close); SPY = S&amp;P 500 ETF, XLY = consumer-discretionary ETF. Window: 30 trading days before to 120 after. Events: SEC EDGAR; each marker links to its source. Descriptive only; no abnormal returns.",
+   "zh": "股价：Tiingo 日调整收盘价，以 2024年7月5日收盘为 100（8-K 在当日收盘后提交）；SPY 为标普 500 ETF，XLY 为可选消费 ETF。窗口：前 30 至后 120 个交易日。事件：SEC EDGAR；每个标记都链接到出处。仅作描述，不计算超额收益。"
+  }
+ },
+ "story": {
+  "after": "Outcome",
+  "ex": "price",
+  "nodes": true,
+  "k": {
+   "en": "Share price",
+   "zh": "股价"
+  },
+  "h": {
+   "en": "The fall came with the outage, before the filings; the results day went the other way",
+   "zh": "下跌发生在停机时、申报之前；业绩日则反向上涨"
+  },
+  "ps": [
+   {
+    "en": "CDK suspended its systems on 19 June, a market holiday. On 20 June SAH fell 2.8% while the consumer-discretionary ETF was flat (+0.1%). From the close on 18 June to the close on 5 July, when the Item 1.05 8-K came out after the close, SAH fell 8.4% while SPY rose 1.5% and XLY 4.9%. On the first trading days after the two 8-Ks it rose 1.2% and 1.0%. <a data-src='x8_1'></a> <a data-src='k8_1'></a>",
+    "zh": "CDK 于 6月19日（美股休市日）暂停系统。6月20日 SAH 下跌 2.8%，可选消费 ETF 基本持平（+0.1%）。从 6月18日收盘到 7月5日收盘（Item 1.05 8-K 当天收盘后提交），SAH 下跌 8.4%，SPY 上涨 1.5%，XLY 上涨 4.9%。两份 8-K 之后的首个交易日，SAH 分别上涨 1.2% 和 1.0%。 <a data-src='x8_1'></a> <a data-src='k8_1'></a>"
+   },
+   {
+    "en": "Second-quarter results came before the open on 5 August with the $30.0 million estimate; SAH rose 3.4% on a day when SPY fell 2.9%. The 8-K/A followed after the close, and SAH fell 0.4% the next day. Over the whole window, from the close on 5 July to 24 December, SAH gained 24.2%, against +9.1% for SPY and +24.4% for XLY; its largest one-day move, +10.6% on 6 November, came the day after the US election. <a data-src='e_q2'></a> <a data-src='k8_2'></a> <a data-src='e_q3'></a>",
+    "zh": "二季度业绩于 8月5日开盘前发布，给出 3,000 万美元的估计；当天 SPY 下跌 2.9%，SAH 上涨 3.4%。8-K/A 于当天收盘后提交，次日 SAH 下跌 0.4%。整个窗口（7月5日收盘至 12月24日）SAH 上涨 24.2%，SPY 上涨 9.1%，XLY 上涨 24.4%；最大的单日波动是美国大选次日 11月6日 的 +10.6%。 <a data-src='e_q2'></a> <a data-src='k8_2'></a> <a data-src='e_q3'></a>"
+   },
+   {
+    "en": "All moves are computed from daily adjusted closes (Tiingo). No Reuters, AP, WSJ, Bloomberg, CNBC or S&amp;P Global report of Sonic’s filings could be verified with a byline, so the chart has no press markers and no press figure to compare with.",
+    "zh": "所有涨跌幅均按 Tiingo 的日调整收盘价计算。没有找到能核实署名的路透社、美联社、华尔街日报、彭博社、CNBC 或标普全球对 Sonic 申报的报道，因此图中没有媒体标记，也没有可对照的媒体数字。"
+   }
+  ],
+  "after_ps": [
+   {
+    "en": "Dated events in Exhibit C3 (numbers match the chart):",
+    "zh": "图表 C3 中的事件（编号与图中一致）："
+   }
+  ]
+ },
+ "sources": [
+  {
+   "src": "e_q2",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q2 2024 results) · 5 Aug 2024",
+    "zh": "8-K 附件 99.1（2024 年二季度业绩）· 2024年8月5日"
+   }
+  },
+  {
+   "src": "e_q3",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q3 2024 results) · 24 Oct 2024",
+    "zh": "8-K 附件 99.1（2024 年三季度业绩）· 2024年10月24日"
+   }
+  }
+ ],
+ "notes": {
+  "en": "Facts come from the linked filings and dated news reports. Share prices are descriptive context only: no abnormal returns or statistical tests. Filing times are EDGAR acceptance times.",
+  "zh": "事实来自所链接的申报文件和有日期的新闻报道。股价仅作描述性背景，不计算超额收益，不做统计检验。申报时间按 EDGAR 受理时间。"
+ }
+}

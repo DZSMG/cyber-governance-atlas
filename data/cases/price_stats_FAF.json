@@ -1,0 +1,99 @@
+{
+ "source": "Tiingo adjClose (cache)",
+ "peers": [
+  "SPY",
+  "XLF"
+ ],
+ "rows": [
+  {
+   "label": "Company statement day (21 Dec)",
+   "from": "2023-12-20",
+   "to": "2023-12-21",
+   "FAF": -0.62,
+   "SPY": 0.95,
+   "FAF-SPY": -1.57,
+   "XLF": 0.98,
+   "FAF-XLF": -1.6
+  },
+  {
+   "label": "8-K day (22 Dec, filed during trading)",
+   "from": "2023-12-21",
+   "to": "2023-12-22",
+   "FAF": 1.63,
+   "SPY": 0.2,
+   "FAF-SPY": 1.43,
+   "XLF": 0.21,
+   "FAF-XLF": 1.42
+  },
+  {
+   "label": "Isolation to eve of Q4 results: 19 Dec -> 7 Feb",
+   "from": "2023-12-19",
+   "to": "2024-02-07",
+   "FAF": -8.66,
+   "SPY": 4.9,
+   "FAF-SPY": -13.56,
+   "XLF": 4.13,
+   "FAF-XLF": -12.79
+  },
+  {
+   "label": "First trading day after 8-K/A no. 1 (2 Jan)",
+   "from": "2023-12-29",
+   "to": "2024-01-02",
+   "FAF": -3.03,
+   "SPY": -0.56,
+   "FAF-SPY": -2.47,
+   "XLF": 0.43,
+   "FAF-XLF": -3.46
+  },
+  {
+   "label": "First trading day after 8-K/A no. 2 (16 Jan)",
+   "from": "2024-01-12",
+   "to": "2024-01-16",
+   "FAF": -1.87,
+   "SPY": -0.37,
+   "FAF-SPY": -1.5,
+   "XLF": -0.69,
+   "FAF-XLF": -1.18
+  },
+  {
+   "label": "Day after Q4 results (8 Feb)",
+   "from": "2024-02-07",
+   "to": "2024-02-08",
+   "FAF": -0.84,
+   "SPY": 0.04,
+   "FAF-SPY": -0.88,
+   "XLF": -0.38,
+   "FAF-XLF": -0.46
+  },
+  {
+   "label": "Hot CPI day (10 Apr)",
+   "from": "2024-04-09",
+   "to": "2024-04-10",
+   "FAF": -7.66,
+   "SPY": -1.0,
+   "FAF-SPY": -6.66,
+   "XLF": -1.49,
+   "FAF-XLF": -6.17
+  },
+  {
+   "label": "Day after Q1 results (25 Apr)",
+   "from": "2024-04-24",
+   "to": "2024-04-25",
+   "FAF": -6.07,
+   "SPY": -0.38,
+   "FAF-SPY": -5.69,
+   "XLF": -0.58,
+   "FAF-XLF": -5.49
+  },
+  {
+   "label": "Whole window: close 22 Dec -> close 17 Jun",
+   "from": "2023-12-22",
+   "to": "2024-06-17",
+   "FAF": -15.65,
+   "SPY": 15.87,
+   "FAF-SPY": -31.52,
+   "XLF": 10.24,
+   "FAF-XLF": -25.89
+  }
+ ]
+}

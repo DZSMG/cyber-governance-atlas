@@ -1,0 +1,32 @@
+{
+"short": ["Halliburton", "哈里伯顿"],
+"day0": "2024-08-21", "day0_label": ["Became aware", "获悉日期"],
+"h1": ["Halliburton: “not material” in the 8-K, “a material event” in the 10-K", "哈里伯顿：8-K 称“不重大”，10-K 却称“重大事件”"],
+"dek": ["An intruder got into Halliburton’s systems, took data and forced some business applications offline. The Item 1.05 8-K said the incident was not reasonably likely to be material; the next 10-K described it as a material event. The cost was a $35 million charge, $10 million of which was later released.", "入侵者进入哈里伯顿的系统，窃取数据并导致部分业务应用下线。Item 1.05 8-K 称事件不太可能重大；下一份 10-K 却把它描述为重大事件。成本为 3,500 万美元的费用，其中 1,000 万美元后来被转回。"],
+"bg_h": ["An oilfield services company with global operations", "业务遍布全球的油田服务公司"],
+"what_h": ["Systems taken offline, data taken", "系统下线，数据被窃"],
+"what": [
+ ["On 21 August 2024 Halliburton became aware that an unauthorised third party had gained access to some systems. It took certain systems offline as a precaution and notified law enforcement; an Item 8.01 8-K followed two days later. <a data-src='x8_1'></a>",
+  "2024 年 8 月 21 日，哈里伯顿得知未经授权的第三方进入了其部分系统。公司主动让部分系统下线并通知执法部门，两天后提交 Item 8.01 8-K。<a data-src='x8_1'></a>"],
+ ["The Item 1.05 8-K of 3 September said the incident had disrupted business applications supporting operations and corporate functions, and that the intruder had exfiltrated information. Halliburton kept providing products and services to customers. <a data-src='k8_1'></a>",
+  "9 月 3 日的 Item 1.05 8-K 称事件干扰了支撑运营和企业职能的业务应用，入侵者窃取了信息。哈里伯顿继续向客户提供产品和服务。<a data-src='k8_1'></a>"]
+],
+"mat_h": ["Two different answers in two filings", "两份申报，两个不同答案"],
+"mat_ps": [["The Item 1.05 8-K said the incident had not had, and was not reasonably likely to have, a material impact on financial condition or results. Yet the 10-K for 2024 describes the same intrusion as one “which we determined was a material event” disclosed in the 8-K of 3 September. The pipeline coded the 8-K as “no statement”; its text reads as “not material”.",
+  "Item 1.05 8-K 称事件没有也不太可能对财务状况或经营成果产生重大影响。但 2024 财年 10-K 把同一次入侵描述为“我们认定为重大事件”，并指向 9 月 3 日的 8-K。流水线把 8-K 编码为“无表述”，而原文应读作“不重大”。"]],
+"quotes": [
+ {"src": "k8_1", "text": "…the incident has not had, and is not reasonably likely to have, a material impact on the Company’s financial condition or results of operations.", "gl": ["The 8-K: not material.", "8-K：不重大。"]},
+ {"src": "k250212", "text": "…which we determined was a material event as previously disclosed in a Form 8-K we filed with the SEC on September 3, 2024 .", "gl": ["The 10-K: a material event.", "10-K：重大事件。"]}
+],
+"out_h": ["A $35 million charge, $10 million released a year later", "3,500 万美元费用，一年后转回 1,000 万美元"],
+"out": [["The 10-Q for the third quarter of 2024 recorded $35 million of expenses for the incident within impairments and other charges. In the third quarter of 2025 Halliburton released $10 million of those accruals. <a data-src='q241107'></a> <a data-src='q251024'></a>",
+  "2024 年第三季度 10-Q 在减值及其他费用中计入 3,500 万美元事件相关费用。2025 年第三季度，哈里伯顿转回其中 1,000 万美元的预提。<a data-src='q241107'></a> <a data-src='q251024'></a>"]],
+"figs": [[["Incident expense, Q3 2024", "2024 年 Q3 事件费用"], ["$35 million", "3,500 万美元"], "q241107"], [["Accrual released, Q3 2025", "2025 年 Q3 转回预提"], ["$10 million", "1,000 万美元"], "q251024"]],
+"tl": {"x8_1": ["Item 8.01 8-K: unauthorised access; systems taken offline", "Item 8.01 8-K：未经授权访问；系统下线"],
+       "k8_1": ["Item 1.05 8-K: data exfiltrated; not reasonably likely to be material", "Item 1.05 8-K：数据被窃；不太可能重大"],
+       "q241107": ["10-Q: $35 million of incident expenses", "10-Q：事件费用 3,500 万美元"],
+       "k250212": ["10-K: calls the intrusion “a material event”", "10-K：称这次入侵为“重大事件”"],
+       "q251024": ["10-Q: $10 million of the accrual released", "10-Q：转回 1,000 万美元预提"]},
+"mat": {"k8_1": {"text": ["Not reasonably likely to be material (8-K)", "不太可能重大（8-K）"]}},
+"issues": ["8-K says not material, but the FY2024 10-K calls it a material event; inconsistent", "pipeline materiality code none, but the 8-K text reads as not material", "no FY2023 Item 1C row in governance_features_v2 for HAL although the FY2023 10-K (6 Feb 2024) predates the incident", "first filing was an Item 8.01 8-K (23 Aug 2024)"]
+}

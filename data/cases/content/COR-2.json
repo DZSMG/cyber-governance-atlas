@@ -1,0 +1,25 @@
+{
+"short": ["Cencora (8-K/A)", "Cencora（8-K/A）"],
+"day0": "2024-02-21", "day0_label": ["Learned of data theft", "得知数据被窃"],
+"h1": ["Cencora, second card: the same incident, amended", "Cencora 第二张卡片：同一起事件的修订"],
+"dek": ["This card exists because the pipeline counted Cencora’s July 2024 amendment as a new incident. It is the follow-up to the February 2024 data theft, and the full story is on the first Cencora page.", "这张卡片之所以存在，是因为流水线把 Cencora 2024 年 7 月的修订计为一起新事件。它其实是 2024 年 2 月数据窃取事件的后续，完整经过见第一个 Cencora 案例页。"],
+"bg_h": ["One event, two records in the data", "一起事件，数据中有两条记录"],
+"bg": [["See the first Cencora case, <a href='#case/COR'>#case/COR</a>, for the background and the first 8-K.", "背景和首份 8-K 见第一个 Cencora 案例 <a href='#case/COR'>#case/COR</a>。"]],
+"what_h": ["The amendment of 31 July 2024", "2024 年 7 月 31 日的修订"],
+"what": [
+ ["The 8-K/A restates that on 21 February 2024 Cencora learned of exfiltrated data. The investigation found more data than first identified, mostly personal and protected health information held by a patient-support subsidiary. Notifications had been sent, there was no evidence of publication, and the incident was contained. <a data-src='k8_1'></a>",
+  "8-K/A 重申 Cencora 于 2024 年 2 月 21 日得知数据被窃。调查发现被窃数据比最初识别的更多，主要是一家患者支持子公司保存的个人信息和受保护健康信息。相关通知已经发出，没有证据显示数据被公开，事件已得到遏制。<a data-src='k8_1'></a>"]
+],
+"mat_h": ["Not reasonably likely to be material", "不太可能重大"],
+"quotes": [
+ {"src": "k8_1", "text": "The Company does not believe the incident is reasonably likely to materially impact the Company’s financial condition or results of operations.", "gl": ["The amendment’s conclusion on materiality.", "修订版对重大性的结论。"]}
+],
+"out_h": ["Why it shows up twice", "为什么出现两次"],
+"out": [["The amendment came 155 days after the original 8-K, beyond the window the pipeline uses to chain an 8-K/A to its original filing. It should be merged into the first Cencora incident when the event table is next rebuilt.",
+  "修订距首份 8-K 155 天，超出了流水线把 8-K/A 归并到原申报的时间窗口。下次重建事件表时，应将其并入第一起 Cencora 事件。"]],
+"tl": {"k8_1": ["8-K/A: more data found; not reasonably likely to be material", "8-K/A：发现更多被窃数据；不太可能重大"]},
+"drop": ["x8_1"],
+"horizon_days": 200,
+"notes": ["Pipeline duplicate of the Cencora incident of February 2024; kept so that every card opens a page. Facts come from the linked filings.", "这是 2024 年 2 月 Cencora 事件在流水线中的重复记录；保留它是为了让每张卡片都能打开页面。事实均来自所链接的申报文件。"],
+"issues": ["duplicate of COR (same incident, 8-K/A)"]
+}

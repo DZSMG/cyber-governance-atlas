@@ -1,0 +1,139 @@
+{
+ "_about": "Share-price module content for the DBX case page (2026-12-08, batch 2). Merged into web/data/cases/DBX.json by scripts/cases/merge_price.py. Moves computed from Tiingo daily adjusted closes (scripts/cases/price_stats.py -> data/cases/price_stats_DBX.json); filing times from EDGAR acceptance timestamps. Concurrent news is kind=conf and is not attributed to the incident; press figures are quoted only from the linked sources, differences noted.",
+ "src": {
+  "e_q1": "https://www.sec.gov/Archives/edgar/data/1467623/000146762324000027/q12024er-exhibit991q1only.htm",
+  "e_q2": "https://www.sec.gov/Archives/edgar/data/1467623/000146762324000039/q22024er-exhibit991q2xq4.htm"
+ },
+ "price": {
+  "win": [
+   "2024-03-19",
+   "2024-10-22"
+  ],
+  "base": "2024-05-01",
+  "peers": [
+   "SPY",
+   "XLK"
+  ],
+  "nodes": [
+   {
+    "d": "2024-05-01",
+    "kind": "sec",
+    "src": "k8_1",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Item 1.05 8-K (after the close)",
+     "zh": "Item 1.05 8-K（收盘后提交）"
+    },
+    "note": {
+     "en": "Filed after the close: unauthorised access to Dropbox Sign, found on 24 April; not material to overall operations; financial effect not determined. DBX +0.4% on 2 May (SPY +0.9%, XLK +1.4%).",
+     "zh": "收盘后提交：4月24日发现 Dropbox Sign 遭未经授权访问；对整体运营不重大；财务影响尚未确定。5月2日 DBX 上涨 0.4%（SPY +0.9%，XLK +1.4%）。"
+    }
+   },
+   {
+    "d": "2024-05-09",
+    "kind": "earn",
+    "src": "e_q1",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q1 2024 results (after the close)",
+     "zh": "2024 年一季度业绩（收盘后）"
+    },
+    "note": {
+     "en": "Released after the close; revenue up 3.3% year on year; the release does not mention the incident. DBX −0.0% on 10 May (XLK +0.4%).",
+     "zh": "收盘后发布；营收同比增长 3.3%；新闻稿未提及网络事件。5月10日 DBX 基本持平（−0.0%，XLK +0.4%）。"
+    }
+   },
+   {
+    "d": "2024-05-10",
+    "kind": "sec",
+    "src": "q240510",
+    "by": "SEC 10-Q",
+    "label": {
+     "en": "10-Q (after the close): investigation ongoing",
+     "zh": "10-Q（收盘后）：调查仍在进行"
+    },
+    "note": {
+     "en": "Filed after the close: the investigation is ongoing and new impacts could still affect operations, financial condition or results; no cost figure. DBX +2.9% on 13 May (SPY +0.0%, XLK +0.5%).",
+     "zh": "收盘后提交：调查仍在进行，可能发现新的影响，进而影响运营、财务状况或经营成果；没有成本数字。5月13日 DBX 上涨 2.9%（SPY +0.0%，XLK +0.5%）。"
+    }
+   },
+   {
+    "d": "2024-08-08",
+    "kind": "earn",
+    "src": "e_q2",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q2 2024 results (after the close)",
+     "zh": "2024 年二季度业绩（收盘后）"
+    },
+    "note": {
+     "en": "Released after the close; revenue up 1.9% year on year; no mention of the incident. DBX +3.3% on 9 August (SPY +0.4%, XLK +0.5%).",
+     "zh": "收盘后发布；营收同比增长 1.9%；未提及网络事件。8月9日 DBX 上涨 3.3%（SPY +0.4%，XLK +0.5%）。"
+    }
+   }
+  ]
+ },
+ "ex": {
+  "title": {
+   "en": "DBX rose 0.4% after the 8-K while the tech ETF rose 1.4%; over the window it lagged both ETFs",
+   "zh": "8-K 后 DBX 上涨 0.4%，科技 ETF 上涨 1.4%；整个窗口内 DBX 落后于两只 ETF"
+  },
+  "src": {
+   "en": "Prices: Tiingo, daily adjusted close, rebased to 100 at the close on 1 May 2024 (the 8-K was filed after that close); SPY = S&amp;P 500 ETF, XLK = technology ETF. Window: 30 trading days before to 120 after. Events: SEC EDGAR; each marker links to its source. Descriptive only; no abnormal returns.",
+   "zh": "股价：Tiingo 日调整收盘价，以 2024年5月1日收盘为 100（8-K 在当日收盘后提交）；SPY 为标普 500 ETF，XLK 为科技 ETF。窗口：前 30 至后 120 个交易日。事件：SEC EDGAR；每个标记都链接到出处。仅作描述，不计算超额收益。"
+  }
+ },
+ "story": {
+  "after": "Outcome",
+  "ex": "price",
+  "nodes": true,
+  "k": {
+   "en": "Share price",
+   "zh": "股价"
+  },
+  "h": {
+   "en": "No visible reaction to the filing; the shares trailed the market over the window",
+   "zh": "申报没有引起明显反应；整个窗口内股价落后于大盘"
+  },
+  "ps": [
+   {
+    "en": "The 8-K came out after the close on 1 May. On 2 May DBX rose 0.4%, less than SPY (+0.9%) and the technology ETF (+1.4%). From the close on 23 April, the day before Dropbox became aware of the access, to the close on 1 May, DBX was flat (+0.1%) while SPY fell 1.0% and XLK 1.5%. The largest fall in that week, −4.3% on 30 April, came on a day when SPY fell 1.6% and XLK 2.2%, before anything was public. <a data-src='k8_1'></a>",
+    "zh": "8-K 于 5月1日收盘后发布。5月2日 DBX 上涨 0.4%，低于 SPY（+0.9%）和科技 ETF（+1.4%）。从 Dropbox 得知遭访问前一天的 4月23日收盘到 5月1日收盘，DBX 基本持平（+0.1%），SPY 下跌 1.0%，XLK 下跌 1.5%。这一周最大的跌幅是 4月30日的 −4.3%，当天 SPY 下跌 1.6%，XLK 下跌 2.2%，那时事件尚未公开。 <a data-src='k8_1'></a>"
+   },
+   {
+    "en": "Neither results release mentions the incident. DBX was flat the day after first-quarter results and rose 2.9% on 13 May, after the 10-Q said the investigation was ongoing; it rose 3.3% the day after second-quarter results. Over the whole window, from the close on 1 May to 22 October, DBX gained 11.9%, against +17.3% for SPY and +19.7% for XLK. <a data-src='e_q1'></a> <a data-src='q240510'></a> <a data-src='e_q2'></a>",
+    "zh": "两份业绩新闻稿都没有提到网络事件。一季度业绩次日 DBX 基本持平；10-Q 称调查仍在进行，之后的 5月13日 DBX 上涨 2.9%；二季度业绩次日上涨 3.3%。整个窗口（5月1日收盘至 10月22日）DBX 上涨 11.9%，SPY 上涨 17.3%，XLK 上涨 19.7%。 <a data-src='e_q1'></a> <a data-src='q240510'></a> <a data-src='e_q2'></a>"
+   },
+   {
+    "en": "All moves are computed from daily adjusted closes (Tiingo). No Reuters, AP, WSJ, CNBC or verifiable Bloomberg report of the filing was found, so the chart has no press markers and no press figure to compare with.",
+    "zh": "所有涨跌幅均按 Tiingo 的日调整收盘价计算。没有找到路透社、美联社、华尔街日报、CNBC 或可核实的彭博社对这份申报的报道，因此图中没有媒体标记，也没有可对照的媒体数字。"
+   }
+  ],
+  "after_ps": [
+   {
+    "en": "Dated events in Exhibit C2 (numbers match the chart):",
+    "zh": "图表 C2 中的事件（编号与图中一致）："
+   }
+  ]
+ },
+ "sources": [
+  {
+   "src": "e_q1",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q1 2024 results) · 9 May 2024",
+    "zh": "8-K 附件 99.1（2024 年一季度业绩）· 2024年5月9日"
+   }
+  },
+  {
+   "src": "e_q2",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q2 2024 results) · 8 Aug 2024",
+    "zh": "8-K 附件 99.1（2024 年二季度业绩）· 2024年8月8日"
+   }
+  }
+ ],
+ "notes": {
+  "en": "Facts come from the linked filings and dated news reports. Share prices are descriptive context only: no abnormal returns or statistical tests. Filing times are EDGAR acceptance times.",
+  "zh": "事实来自所链接的申报文件和有日期的新闻报道。股价仅作描述性背景，不计算超额收益，不做统计检验。申报时间按 EDGAR 受理时间。"
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "seed": 20261208,
+ "quick_seed": 20261209,
+ "n": 150,
+ "population_usable": 6948,
+ "strata": [
+  {
+   "size_bucket": "Large (top 200)",
+   "cohort": "Y1",
+   "N_usable": 175,
+   "n_sampled": 16
+  },
+  {
+   "size_bucket": "Large (top 200)",
+   "cohort": "Y2",
+   "N_usable": 194,
+   "n_sampled": 16
+  },
+  {
+   "size_bucket": "Large (top 200)",
+   "cohort": "Y3",
+   "N_usable": 189,
+   "n_sampled": 16
+  },
+  {
+   "size_bucket": "Mid (201-1000)",
+   "cohort": "Y1",
+   "N_usable": 716,
+   "n_sampled": 17
+  },
+  {
+   "size_bucket": "Mid (201-1000)",
+   "cohort": "Y2",
+   "N_usable": 764,
+   "n_sampled": 17
+  },
+  {
+   "size_bucket": "Mid (201-1000)",
+   "cohort": "Y3",
+   "N_usable": 768,
+   "n_sampled": 17
+  },
+  {
+   "size_bucket": "Small (1001+)",
+   "cohort": "Y1",
+   "N_usable": 1305,
+   "n_sampled": 17
+  },
+  {
+   "size_bucket": "Small (1001+)",
+   "cohort": "Y2",
+   "N_usable": 1411,
+   "n_sampled": 17
+  },
+  {
+   "size_bucket": "Small (1001+)",
+   "cohort": "Y3",
+   "N_usable": 1426,
+   "n_sampled": 17
+  }
+ ],
+ "sectors": {
+  "Industrials": 24,
+  "Financials": 24,
+  "Information Technology": 21,
+  "Health Care": 21,
+  "Consumer Discretionary": 15,
+  "Energy": 9,
+  "Consumer Staples": 9,
+  "Materials": 9,
+  "Real Estate": 8,
+  "Communication": 6,
+  "Utilities": 4
+ },
+ "items": 3600,
+ "items_priority_A": 2400,
+ "evidence_kind": {
+  "hint": 1550,
+  "rule_match": 1534,
+  "none": 516
+ },
+ "rule_true_share_in_sample": {
+  "has_ciso": 0.547,
+  "board_audit_committee": 0.787,
+  "board_risk_committee": 0.187,
+  "board_tech_committee": 0.093,
+  "freq_quarterly": 0.54,
+  "fw_nist": 0.6,
+  "fw_iso27001": 0.087,
+  "third_party_assessor": 0.847,
+  "pen_testing": 0.62,
+  "tabletop": 0.44,
+  "incident_response_plan": 0.707,
+  "vendor_risk_program": 0.96,
+  "cyber_insurance": 0.227,
+  "cert_cissp_cism": 0.127,
+  "board_governance_committee": 0.06,
+  "freq_annual": 0.853,
+  "fw_cis": 0.08,
+  "fw_soc2": 0.073,
+  "fw_pci": 0.02,
+  "employee_training": 0.88,
+  "no_material_effect_statement": 0.22,
+  "prior_incident_mentioned": 0.007
+ },
+ "words_median": 866,
+ "vendor_pool": 2193
+}

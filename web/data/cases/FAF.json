@@ -1,0 +1,996 @@
+{
+ "id": "FAF",
+ "ticker": "FAF",
+ "deep": true,
+ "company": "First American Financial Corp",
+ "cik": "0001472787",
+ "short": {
+  "en": "First American Financial",
+  "zh": "First American Financial"
+ },
+ "sector": "Financials",
+ "sp500": false,
+ "day0": "2023-12-20",
+ "day0_is_filing": false,
+ "filed": "2023-12-22",
+ "src": {
+  "k8_1": "https://www.sec.gov/Archives/edgar/data/1472787/000095017023072513/faf-20231220.htm",
+  "k8_2": "https://www.sec.gov/Archives/edgar/data/1472787/000095017023073848/faf-20231220.htm",
+  "k8_3": "https://www.sec.gov/Archives/edgar/data/1472787/000095017024004247/faf-20231220.htm",
+  "k230215": "https://www.sec.gov/Archives/edgar/data/1472787/000095017023002816/faf-20221231.htm",
+  "k240221": "https://www.sec.gov/Archives/edgar/data/1472787/000095017024017418/faf-20231231.htm",
+  "q240426": "https://www.sec.gov/Archives/edgar/data/1472787/000095017024048522/faf-20240331.htm",
+  "k250221": "https://www.sec.gov/Archives/edgar/data/1472787/000095017025024488/faf-20241231.htm",
+  "k260218": "https://www.sec.gov/Archives/edgar/data/1472787/000119312526055516/faf-20251231.htm",
+  "e_q4": "https://www.sec.gov/Archives/edgar/data/1472787/000095017024012211/faf-ex99_1.htm",
+  "e_q1": "https://www.sec.gov/Archives/edgar/data/1472787/000095017024047628/faf-ex99_1.htm",
+  "rt_faf": "https://www.boursorama.com/bourse/actualites/first-american-financial-chute-apres-un-incident-de-cybersecurite-fe80c0a8069cd3e0c95e6514d3935910",
+  "rt_cpi": "https://www.kitco.com/news/off-the-wire/2024-04-10/wall-st-drops-over-1-after-hot-consumer-prices-data",
+  "x8_4": "https://www.sec.gov/Archives/edgar/data/1472787/000095017024065359/faf-20240521.htm"
+ },
+ "eyebrow": {
+  "en": "Case · Item 1.05 incident · Financials",
+  "zh": "案例 · Item 1.05 事件 · 金融"
+ },
+ "h1": {
+  "en": "First American: three filings in three weeks, ending in “material to the quarter”",
+  "zh": "First American：三周三份申报，最终认定“对当季重大”"
+ },
+ "dek": {
+  "en": "The title insurer took systems offline days before Christmas 2023, one of the first incidents under the new rule. Two amendments followed within three weeks; the last said the incident would be material to fourth-quarter results but not to the company overall.",
+  "zh": "这家产权保险公司在 2023 年圣诞节前几天把系统断网，这是新规生效后最早的事件之一。三周内又提交两份修订，最后一份称事件将对第四季度业绩产生重大影响，但对公司整体不重大。"
+ },
+ "ex": {
+  "timeline": {
+   "title": {
+    "en": "Three Item 1.05 filings in three weeks: “cannot be determined” twice, then material to one quarter",
+    "zh": "三周内三份 Item 1.05 申报：两次“无法确定”，随后认定对一个季度重大"
+   },
+   "src": {
+    "en": "Source: SEC EDGAR, First American 8-K (Item 1.05) of 22 Dec 2023, 8-K/A of 29 Dec 2023 and 12 Jan 2024, 8-K (Item 7.01) of 28 May 2024, 10-Q for Q1 2024 and 10-K filings for fiscal 2023–2025. The left panel zooms into Dec 2023 – Feb 2024.",
+    "zh": "来源：SEC EDGAR，First American 2023年12月22日 8-K（Item 1.05）、2023年12月29日 与 2024年1月12日 8-K/A、2024年5月28日 8-K（Item 7.01）、2024 年 Q1 的 10-Q、2023 至 2025 财年 10-K。左侧面板放大显示 2023年12月至2024年2月。"
+   }
+  },
+  "matrix": {
+   "title": {
+    "en": "Every Item 1C since the incident names it as the one exception to “not materially affected”",
+    "zh": "事发后的每份 Item 1C 都把这次事件列为“未受重大影响”的唯一例外"
+   },
+   "src": {
+    "en": "Source: Item 1C of the 10-K for fiscal 2023, 2024 and 2025, all filed after the incident. Rows are rule-coded by this project’s pipeline. The “prior incident” row turns off after fiscal 2023, but read by hand all three name the incident (see the text).",
+    "zh": "来源：2023、2024、2025 财年 10-K 的 Item 1C，均在事发后提交。各行由本项目的规则编码得出。“提及过往事件”一行在 2023 财年之后变为未提及，但人工阅读原文，三份都点名了这次事件（见正文）。"
+   }
+  },
+  "price": {
+   "title": {
+    "en": "First American lagged its sector from the incident onward; its largest falls came with an inflation report and first-quarter results",
+    "zh": "First American 自事件起落后于所在板块；最大的两次下跌出现在通胀数据和一季度业绩发布后"
+   },
+   "src": {
+    "en": "Prices: Tiingo, daily adjusted close, rebased to 100 at the close on 22 Dec 2023; SPY = S&amp;P 500 ETF, XLF = financials ETF. Window: 30 trading days before to 120 after. Events: SEC EDGAR and Reuters; each marker links to its source. Descriptive only; no abnormal returns.",
+    "zh": "股价：Tiingo 日调整收盘价，以 2023年12月22日收盘为 100；SPY 为标普 500 ETF，XLF 为金融 ETF。窗口：前 30 至后 120 个交易日。事件：SEC EDGAR 和路透社；每个标记都链接到出处。仅作描述，不计算超额收益。"
+   }
+  }
+ },
+ "timeline": [
+  {
+   "d": "2023-02-15",
+   "lane": 1,
+   "src": "k230215",
+   "label": {
+    "en": "10-K FY2022",
+    "zh": "10-K 2022 财年"
+   },
+   "short": "10-K 2022",
+   "desc": {
+    "en": "Last annual report before the incident (Item 1C)",
+    "zh": "事发前最后一份年报（Item 1C）"
+   },
+   "mat": false
+  },
+  {
+   "d": "2023-12-22",
+   "lane": 0,
+   "src": "k8_1",
+   "label": "8-K",
+   "desc": {
+    "en": "Item 1.05 8-K: systems isolated; impact cannot be determined",
+    "zh": "Item 1.05 8-K：系统断网；影响无法确定"
+   },
+   "mat": true
+  },
+  {
+   "d": "2023-12-29",
+   "lane": 0,
+   "src": "k8_2",
+   "label": "8-K/A",
+   "desc": {
+    "en": "8-K/A: contained; data exfiltrated and encrypted",
+    "zh": "8-K/A：已遏制；数据被窃取和加密"
+   },
+   "mat": true
+  },
+  {
+   "d": "2024-01-12",
+   "lane": 0,
+   "src": "k8_3",
+   "label": "8-K/A",
+   "desc": {
+    "en": "8-K/A: material to Q4 2023 results, not to the company overall",
+    "zh": "8-K/A：对 2023 年 Q4 业绩重大，对公司整体不重大"
+   },
+   "mat": true
+  },
+  {
+   "d": "2024-02-21",
+   "lane": 1,
+   "src": "k240221",
+   "label": {
+    "en": "10-K FY2023",
+    "zh": "10-K 2023 财年"
+   },
+   "short": "10-K 2023",
+   "desc": {
+    "en": "10-K: Item 1C names the incident as the exception; $11 million of direct expenses",
+    "zh": "10-K：Item 1C 将该事件列为例外；直接费用 1,100 万美元"
+   },
+   "mat": false
+  },
+  {
+   "d": "2024-04-26",
+   "lane": 1,
+   "src": "q240426",
+   "label": {
+    "en": "10-Q Q1 2024",
+    "zh": "10-Q 2024 年 Q1"
+   },
+   "short": "10-Q Q1",
+   "desc": {
+    "en": "10-Q: higher escrow deposits held at its bank because of the incident",
+    "zh": "10-Q：因事件在自有银行留存更多托管存款"
+   },
+   "mat": false
+  },
+  {
+   "d": "2024-05-28",
+   "lane": 0,
+   "src": "x8_4",
+   "label": "8-K",
+   "short": "8-K 7.01",
+   "desc": {
+    "en": "Item 7.01 8-K: investigation concluded; personal information of about 44,000 individuals may have been accessed",
+    "zh": "Item 7.01 8-K：调查结束；约 4.4 万人的个人信息可能被访问"
+   },
+   "mat": null
+  }
+ ],
+ "materiality": [
+  {
+   "from": "2023-12-22",
+   "to": "2023-12-29",
+   "text": {
+    "en": "Cannot be determined",
+    "zh": "无法确定"
+   }
+  },
+  {
+   "from": "2023-12-29",
+   "to": "2024-01-12",
+   "text": {
+    "en": "Still cannot be determined",
+    "zh": "仍无法确定"
+   }
+  },
+  {
+   "from": "2024-01-12",
+   "to": "2024-02-21",
+   "text": {
+    "en": "Material to Q4 2023 results only",
+    "zh": "仅对 2023 年 Q4 业绩重大"
+   },
+   "tone": "material"
+  }
+ ],
+ "item1c": {
+  "years": [
+   {
+    "fy": "2023",
+    "filed": "2024-02-21",
+    "words": 881,
+    "src": "k240221"
+   },
+   {
+    "fy": "2024",
+    "filed": "2025-02-21",
+    "words": 864,
+    "src": "k250221"
+   },
+   {
+    "fy": "2025",
+    "filed": "2026-02-18",
+    "words": 841,
+    "src": "k260218"
+   }
+  ],
+  "rows": [
+   {
+    "k": "m_lead",
+    "v": [
+     "CISO",
+     "CISO",
+     "CISO"
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_rep",
+    "v": [
+     "v_board",
+     "v_board",
+     "v_board"
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_ciso",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_comm",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_q",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_nist",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_assess",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_pen",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_table",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_irp",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_vendor",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_train",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_ins",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_prior",
+    "v": [
+     true,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_nomat",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   }
+  ],
+  "empty": {
+   "en": "No Item 1C in the data for this company.",
+   "zh": "数据中没有该公司的 Item 1C。"
+  }
+ },
+ "story": [
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "Background",
+    "zh": "背景"
+   },
+   "h": {
+    "en": "A title insurer whose deals close on its systems",
+    "zh": "依靠自身系统完成交易的产权保险公司"
+   },
+   "ps": [
+    {
+     "en": "First American Financial is in the Financials sector. This project’s data holds no Item 1C from an annual report filed before the incident.",
+     "zh": "First American Financial 属于金融行业。本项目的数据中没有事发前年报的 Item 1C。"
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "What happened",
+    "zh": "经过"
+   },
+   "h": {
+    "en": "Offline, then exfiltration and encryption confirmed",
+    "zh": "断网，随后确认数据被窃和加密"
+   },
+   "ps": [
+    {
+     "en": "First American identified unauthorised activity and on 20 December 2023 isolated systems from the internet; its main website could go dark and it set up a separate site for updates. The 8-K was filed on 22 December. <a data-src='k8_1'></a>",
+     "zh": "First American 发现未经授权的活动，于 2023 年 12 月 20 日将系统与互联网隔离；主网站可能无法访问，公司另设网站发布最新消息。8-K 于 12 月 22 日提交。<a data-src='k8_1'></a>"
+    },
+    {
+     "en": "The first amendment, on 29 December, said the incident was contained and that the intruder had exfiltrated data and encrypted data on some non-production systems. The second, on 12 January 2024, said operations had resumed, and that some fourth-quarter deals were delayed into 2024 or lost to other providers. <a data-src='k8_2'></a> <a data-src='k8_3'></a>",
+     "zh": "12 月 29 日的第一份修订称事件已得到遏制，入侵者窃取了数据并加密了部分非生产系统上的数据。2024 年 1 月 12 日的第二份修订称业务已恢复，部分第四季度交易推迟到 2024 年或流失给其他服务商。<a data-src='k8_2'></a> <a data-src='k8_3'></a>"
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "focus": "mat",
+   "k": {
+    "en": "Materiality wording",
+    "zh": "重大性措辞"
+   },
+   "h": {
+    "en": "“Cannot be determined”, twice, then material to the quarter",
+    "zh": "两次“无法确定”，然后对当季重大"
+   },
+   "ps": [
+    {
+     "en": "The first two filings said materiality could not yet be determined. The third said the incident was expected to have a material impact on fourth-quarter 2023 results, but not on overall financial condition or ongoing results. The pipeline coded all three as “no statement”, which misses that last conclusion.",
+     "zh": "前两份申报都说重大性尚无法确定。第三份称事件预计将对 2023 年第四季度业绩产生重大影响，但不会对整体财务状况或持续经营成果产生重大影响。流水线把三份都编码为“无表述”，遗漏了最后这一结论。"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "k8_1",
+     "text": "The Company is also assessing the impact of the incident and whether it may have a material impact on its financial condition and results of operations, which at this point cannot be determined.",
+     "gl": {
+      "en": "",
+      "zh": "公司也在评估事件的影响，以及它是否可能对财务状况和经营成果产生重大影响，目前尚无法确定。"
+     },
+     "cite": {
+      "en": "8-K · 22 Dec 2023",
+      "zh": "8-K · 2023年12月22日"
+     }
+    },
+    {
+     "src": "k8_3",
+     "text": "While the Company expects the incident to have a material impact on the fourth quarter of 2023 results of operations, the Company does not believe the incident will have a material impact on the Company’s overall financial condition or on its ongoing results of operations.",
+     "gl": {
+      "en": "Material to one quarter, not to the company.",
+      "zh": "对一个季度重大，对公司整体不重大。"
+     },
+     "cite": {
+      "en": "8-K/A · 12 Jan 2024",
+      "zh": "8-K/A · 2024年1月12日"
+     }
+    }
+   ],
+   "after": []
+  },
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "Outcome",
+    "zh": "结果"
+   },
+   "h": {
+    "en": "A 36-cent shortfall and $11 million of direct expenses",
+    "zh": "每股 36 美分的缺口和 1,100 万美元直接费用"
+   },
+   "ps": [
+    {
+     "en": "The 10-K for 2023 said that before systems went offline it had forecast adjusted earnings of $1.00 per share for the quarter; most of the 36-cent shortfall was related to the incident, including $11 million of direct expenses and its $5 million insurance retention. Its Item 1C says threats had not materially affected the company, with the exception of this incident. <a data-src='k240221'></a>",
+     "zh": "2023 财年 10-K 称，系统断网前公司预测当季调整后每股收益为 1.00 美元；36 美分的缺口大部分与事件有关，其中包括 1,100 万美元直接费用及 500 万美元保险自留额。其 Item 1C 写道，网络威胁未对公司造成重大影响，但这起事件除外。<a data-src='k240221'></a>"
+    },
+    {
+     "en": "An Item 7.01 8-K of 28 May 2024 said the investigation had concluded and that personal information of about 44,000 individuals may have been accessed. The 10-K for 2024 reports a class action complaint received on 21 June 2024. <a data-src='x8_4'></a> <a data-src='k250221'></a>",
+     "zh": "2024年5月28日 的 Item 7.01 8-K 称调查已经结束，约 4.4 万人的个人信息可能被未经授权访问。2024 财年 10-K 披露公司于 2024年6月21日 收到一份集体诉讼起诉书。<a data-src='x8_4'></a> <a data-src='k250221'></a>"
+    },
+    {
+     "en": "The filings give one figure for one quarter ($11 million in the fourth quarter of 2023) and no per-period series, so this page has no cost chart.",
+     "zh": "申报只给出一个季度的一个数字（2023 年第四季度 1,100 万美元），没有逐期序列，因此本页不画成本图。"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "k240221",
+     "text": "Included in this 36 cent shortfall was $11 million of direct expenses related to the incident in our corporate segment including our $5 million insurance retention.",
+     "gl": {
+      "en": "",
+      "zh": "这 36 美分的缺口中，包括公司分部与事件相关的 1,100 万美元直接费用，其中含 500 万美元保险自留额。"
+     },
+     "cite": {
+      "en": "10-K FY2023 · MD&amp;A",
+      "zh": "10-K 2023 财年 · MD&amp;A"
+     }
+    },
+    {
+     "src": "x8_4",
+     "text": "Based upon our investigation and findings, the Company has determined that personal information pertaining to approximately 44,000 individuals may have been accessed without authorization as a result of the incident.",
+     "gl": {
+      "en": "",
+      "zh": "根据调查结果，公司认定约 4.4 万人的个人信息可能因事件而遭未经授权访问。"
+     },
+     "cite": {
+      "en": "8-K · 28 May 2024",
+      "zh": "8-K · 2024年5月28日"
+     }
+    }
+   ]
+  },
+  {
+   "ex": "price",
+   "nodes": true,
+   "k": {
+    "en": "Share price",
+    "zh": "股价"
+   },
+   "h": {
+    "en": "Each filing drew a small move; the cost reached investors through the fourth-quarter results",
+    "zh": "每份申报只引起小幅波动；成本通过四季度业绩传达给投资者"
+   },
+   "ps": [
+    {
+     "en": "First American said on 21 December that it had taken some systems offline. Reuters reported the shares down 2.8% during trading; they closed down 0.6%, while the S&amp;P 500 ETF and the financials ETF each rose 1.0%. The 8-K, filed during trading on 22 December, left the impact undetermined, and FAF closed up 1.6%. After the first 8-K/A, filed after the close on 29 December, FAF fell 3.0% on 2 January while XLF rose 0.4%. <a data-src='rt_faf'></a> <a data-src='k8_1'></a> <a data-src='k8_2'></a>",
+     "zh": "First American 于 12月21日称已让部分系统下线。路透社报道盘中股价下跌 2.8%；收盘下跌 0.6%，标普 500 ETF 和金融 ETF 均上涨 1.0%。12月22日交易时段提交的 8-K 称影响尚无法确定，当日 FAF 收涨 1.6%。12月29日收盘后提交第一份 8-K/A，1月2日 FAF 下跌 3.0%，XLF 上涨 0.4%。 <a data-src='rt_faf'></a> <a data-src='k8_1'></a> <a data-src='k8_2'></a>"
+    },
+    {
+     "en": "The figures came with the fourth-quarter results after the close on 7 February, which said results were “materially impacted” by the incident (EPS $0.33, or $0.69 adjusted; revenue down 15%). FAF fell 0.8% the next day. From the close on 19 December, the day before systems were isolated, to 7 February, FAF lost 8.7%, against +4.9% for SPY and +4.1% for XLF. <a data-src='e_q4'></a>",
+     "zh": "具体数字随 2月7日收盘后的四季度业绩公布，称业绩受事件“重大影响”（每股收益 0.33 美元，调整后 0.69 美元；营收下降 15%）。次日 FAF 下跌 0.8%。从系统隔离前一天（12月19日）收盘到 2月7日，FAF 下跌 8.7%，SPY 上涨 4.9%，XLF 上涨 4.1%。 <a data-src='e_q4'></a>"
+    },
+    {
+     "en": "The two largest falls in the window came later and are not part of the incident: −7.7% on 10 April, when Reuters reported stocks down after a hotter inflation reading and the 10-year yield near 4.48% (XLF −1.5%), and −6.1% on 25 April, the day after first-quarter results (XLF −0.6%). Over the whole window, from 22 December to 17 June, FAF lost 15.7%, against +15.9% for SPY and +10.2% for XLF. The gap cannot be assigned to the incident alone. <a data-src='rt_cpi'></a> <a data-src='e_q1'></a>",
+     "zh": "窗口内最大的两次下跌出现得更晚，与网络事件无关：4月10日下跌 7.7%，当天路透社报道通胀数据高于预期后股市下跌、10 年期收益率升至约 4.48%（XLF −1.5%）；4月25日下跌 6.1%，即一季度业绩发布次日（XLF −0.6%）。整个窗口（12月22日至次年6月17日）FAF 下跌 15.7%，SPY 上涨 15.9%，XLF 上涨 10.2%。这一差距不能单独归因于网络事件。 <a data-src='rt_cpi'></a> <a data-src='e_q1'></a>"
+    },
+    {
+     "en": "All moves are computed from daily adjusted closes (Tiingo). Reuters’ −2.8% on 21 December was an intraday figure; the close was −0.6%.",
+     "zh": "所有涨跌幅均按 Tiingo 的日调整收盘价计算。路透社 12月21日的 −2.8% 是盘中数字，收盘为 −0.6%。"
+    },
+    {
+     "en": "Dated events in Exhibit C2 (numbers match the chart; grey rings are concurrent news):",
+     "zh": "图表 C2 中的事件（编号与图中一致；灰色空心圈为同期其他消息）："
+    }
+   ]
+  },
+  {
+   "ex": "matrix",
+   "k": {
+    "en": "Item 1C before and after",
+    "zh": "事发前后的 Item 1C"
+   },
+   "h": {
+    "en": "What the annual report said about governance",
+    "zh": "年报里的治理表述"
+   },
+   "ps": [
+    {
+     "en": "Only annual reports filed after the incident are in the data, so there is no before-and-after comparison of practices. Read by hand, all three Item 1C sections (fiscal 2023–2025) keep the same sentence: threats have not materially affected the company, with the exception of the fourth-quarter 2023 incident. The rule-coded “prior incident” row turns off after fiscal 2023 although the sentence is still there.",
+     "zh": "数据中只有事发后提交的年报，所以无法比较事发前后的做法。人工阅读原文，2023 至 2025 财年的三份 Item 1C 都保留同一句话：网络安全威胁未对公司产生重大影响，2023 年第四季度的事件除外。规则编码的“提及过往事件”一行在 2023 财年之后变为未提及，但这句话仍在。"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "k240221",
+     "text": "While the Company has experienced cybersecurity threats to its data and systems, such threats have not materially affected the Company, including our business strategy, results of operations or financial condition, with the exception of an incident in the fourth quarter of 2023…",
+     "gl": {
+      "en": "",
+      "zh": "虽然公司的数据和系统遭遇过网络安全威胁，但这些威胁未对公司（包括业务战略、经营成果或财务状况）产生重大影响，2023 年第四季度的一起事件除外。"
+     },
+     "cite": {
+      "en": "10-K FY2023 · Item 1C",
+      "zh": "10-K 2023 财年 · Item 1C"
+     }
+    },
+    {
+     "src": "k260218",
+     "text": "…with the exception of an incident in the fourth quarter of 2023, as disclosed in Current Reports on Form 8-K filed by the Company in late 2023 and early 2024.",
+     "gl": {
+      "en": "",
+      "zh": "……2023 年第四季度的一起事件除外，该事件已在公司 2023 年底和 2024 年初提交的 8-K 中披露。"
+     },
+     "cite": {
+      "en": "10-K FY2025 · Item 1C",
+      "zh": "10-K 2025 财年 · Item 1C"
+     }
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "focus": "mat",
+   "k": {
+    "en": "Observations",
+    "zh": "观察"
+   },
+   "h": {
+    "en": "What the filings show, without a verdict",
+    "zh": "申报文件呈现了什么（不作评判）"
+   },
+   "list": [
+    {
+     "en": "<strong>Timing.</strong> Three Item 1.05 filings came within 21 days (22 December – 12 January). An Item 7.01 8-K in May 2024 gave the number of people affected.",
+     "zh": "<strong>节奏。</strong>21 天内（12月22日至1月12日）三份 Item 1.05 申报。2024 年 5 月的 Item 7.01 8-K 给出了受影响人数。"
+    },
+    {
+     "en": "<strong>Wording.</strong> The stance moved from “cannot be determined” (twice) to material to fourth-quarter 2023 results but not to overall financial condition or ongoing results. The pipeline coded all three filings as “no statement”.",
+     "zh": "<strong>措辞。</strong>立场从“无法确定”（两次）变为对 2023 年第四季度业绩重大、但对整体财务状况和持续经营成果不重大。流水线把三份申报都编码为“无表述”。"
+    },
+    {
+     "en": "<strong>Cost channel.</strong> The only cost figure is in the 10-K for 2023: $11 million of direct expenses, including the $5 million insurance retention, within a 36-cent shortfall against the company’s own forecast. The fourth-quarter results had said results were “materially impacted”.",
+     "zh": "<strong>成本渠道。</strong>唯一的成本数字在 2023 财年 10-K 中：1,100 万美元直接费用（含 500 万美元保险自留额），属于相对公司自身预测 36 美分缺口的一部分。四季度业绩发布称业绩受到“重大影响”。"
+    },
+    {
+     "en": "<strong>Item 1C.</strong> Each Item 1C since the incident keeps the same exception sentence; the fiscal 2024 version also lists the May 2024 8-K. The rule-coded practices are otherwise the same in all three years.",
+     "zh": "<strong>Item 1C。</strong>事发后的每份 Item 1C 都保留同一个例外句；2024 财年版本还列入了 2024 年 5 月的 8-K。除此之外，三年规则编码的各项做法相同。"
+    },
+    {
+     "en": "<strong>Share price.</strong> Each filing day drew a small move (−0.6%, +1.6%, −3.0%). The two largest falls in the window came on an inflation reading and the day after first-quarter results.",
+     "zh": "<strong>股价。</strong>每个申报日的波动都不大（−0.6%、+1.6%、−3.0%）。窗口内最大的两次下跌分别出现在通胀数据公布日和一季度业绩发布次日。"
+    }
+   ]
+  }
+ ],
+ "rail": [
+  {
+   "h": {
+    "en": "Company",
+    "zh": "公司"
+   },
+   "rows": [
+    [
+     {
+      "en": "Ticker",
+      "zh": "代码"
+     },
+     "FAF"
+    ],
+    [
+     {
+      "en": "Name",
+      "zh": "名称"
+     },
+     {
+      "en": "First American Financial",
+      "zh": "First American Financial"
+     }
+    ],
+    [
+     "CIK",
+     "0001472787"
+    ],
+    [
+     {
+      "en": "Sector",
+      "zh": "行业"
+     },
+     {
+      "en": "Financials",
+      "zh": "金融"
+     }
+    ],
+    [
+     {
+      "en": "S&amp;P 500",
+      "zh": "标普 500"
+     },
+     {
+      "en": "No",
+      "zh": "否"
+     }
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Incident",
+    "zh": "事件"
+   },
+   "rows": [
+    [
+     {
+      "en": "Systems isolated",
+      "zh": "系统断网日期"
+     },
+     {
+      "en": "20 Dec 2023",
+      "zh": "2023年12月20日"
+     }
+    ],
+    [
+     {
+      "en": "First 8-K",
+      "zh": "首份 8-K"
+     },
+     {
+      "en": "22 Dec 2023",
+      "zh": "2023年12月22日"
+     }
+    ],
+    [
+     {
+      "en": "Days to 8-K",
+      "zh": "提交用时（天）"
+     },
+     "2"
+    ],
+    [
+     {
+      "en": "8-K/A filed",
+      "zh": "8-K/A 份数"
+     },
+     "2"
+    ],
+    [
+     {
+      "en": "Materiality (hand-coded)",
+      "zh": "重大性（人工编码）"
+     },
+     {
+      "en": "not yet determined → material",
+      "zh": "尚未确定 → 重大"
+     }
+    ],
+    [
+     {
+      "en": "Financial effect",
+      "zh": "财务影响"
+     },
+     {
+      "en": "not yet determined → material",
+      "zh": "尚未确定 → 重大"
+     }
+    ],
+    [
+     {
+      "en": "Automatic code",
+      "zh": "自动编码"
+     },
+     {
+      "en": "no statement",
+      "zh": "无表述"
+     }
+    ],
+    [
+     {
+      "en": "Flags",
+      "zh": "标记"
+     },
+     {
+      "en": "operations disrupted, data taken",
+      "zh": "运营中断、数据被窃取"
+     }
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Key figures",
+    "zh": "关键数字"
+   },
+   "rows": [
+    [
+     {
+      "en": "Direct expenses, Q4 2023",
+      "zh": "2023 年 Q4 直接费用"
+     },
+     [
+      {
+       "en": "$11 million",
+       "zh": "1,100 万美元"
+      },
+      "k240221"
+     ]
+    ],
+    [
+     {
+      "en": "Adjusted EPS shortfall vs. forecast",
+      "zh": "调整后每股收益较预测缺口"
+     },
+     [
+      {
+       "en": "$0.36",
+       "zh": "0.36 美元"
+      },
+      "k240221"
+     ]
+    ],
+    [
+     {
+      "en": "Amendments",
+      "zh": "修订份数"
+     },
+     [
+      {
+       "en": "2 in three weeks",
+       "zh": "三周内 2 份"
+      },
+      "k8_3"
+     ]
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "src": "k230215",
+   "label": {
+    "en": "10-K FY2022",
+    "zh": "10-K 2022 财年"
+   }
+  },
+  {
+   "src": "k8_1",
+   "label": {
+    "en": "8-K · 22 Dec 2023",
+    "zh": "8-K · 2023年12月22日"
+   }
+  },
+  {
+   "src": "k8_2",
+   "label": {
+    "en": "8-K/A · 29 Dec 2023",
+    "zh": "8-K/A · 2023年12月29日"
+   }
+  },
+  {
+   "src": "k8_3",
+   "label": {
+    "en": "8-K/A · 12 Jan 2024",
+    "zh": "8-K/A · 2024年1月12日"
+   }
+  },
+  {
+   "src": "k240221",
+   "label": {
+    "en": "10-K FY2023",
+    "zh": "10-K 2023 财年"
+   }
+  },
+  {
+   "src": "q240426",
+   "label": {
+    "en": "10-Q Q1 2024",
+    "zh": "10-Q 2024 年 Q1"
+   }
+  },
+  {
+   "src": "k250221",
+   "label": {
+    "en": "10-K FY2024",
+    "zh": "10-K 2024 财年"
+   }
+  },
+  {
+   "src": "k260218",
+   "label": {
+    "en": "10-K FY2025",
+    "zh": "10-K 2025 财年"
+   }
+  },
+  {
+   "src": "e_q4",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q4 2023 results) · 7 Feb 2024",
+    "zh": "8-K 附件 99.1（2023 年四季度业绩）· 2024年2月7日"
+   }
+  },
+  {
+   "src": "e_q1",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q1 2024 results) · 24 Apr 2024",
+    "zh": "8-K 附件 99.1（2024 年一季度业绩）· 2024年4月24日"
+   }
+  },
+  {
+   "src": "rt_faf",
+   "label": {
+    "en": "Reuters (via Boursorama, in French) · 21 Dec 2023",
+    "zh": "路透社（Boursorama 法文转载）· 2023年12月21日"
+   }
+  },
+  {
+   "src": "rt_cpi",
+   "label": {
+    "en": "Reuters (via Kitco) · 10 Apr 2024",
+    "zh": "路透社（Kitco 转载）· 2024年4月10日"
+   }
+  },
+  {
+   "src": "x8_4",
+   "label": {
+    "en": "8-K (Item 7.01) · 28 May 2024",
+    "zh": "8-K（Item 7.01）· 2024年5月28日"
+   }
+  }
+ ],
+ "price": {
+  "win": [
+   "2023-11-09",
+   "2024-06-17"
+  ],
+  "base": "2023-12-22",
+  "peers": [
+   "SPY",
+   "XLF"
+  ],
+  "nodes": [
+   {
+    "d": "2023-12-21",
+    "kind": "ev",
+    "src": "rt_faf",
+    "by": "Reuters",
+    "label": {
+     "en": "Company: systems taken offline",
+     "zh": "公司：系统下线"
+    },
+    "note": {
+     "en": "First American said it had taken some systems offline. Reuters reported the shares down 2.8% to $62.36 during trading; FAF closed −0.6% while SPY and XLF rose 1.0%.",
+     "zh": "First American 称已让部分系统下线。路透社报道盘中股价下跌 2.8% 至 62.36 美元；当日 FAF 收跌 0.6%，SPY 和 XLF 均上涨 1.0%。"
+    }
+   },
+   {
+    "d": "2023-12-22",
+    "kind": "sec",
+    "src": "k8_1",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Item 1.05 8-K (during trading)",
+     "zh": "Item 1.05 8-K（交易时段提交）"
+    },
+    "note": {
+     "en": "Systems isolated; impact could not yet be determined. FAF closed +1.6% (XLF +0.2%).",
+     "zh": "系统已隔离；影响尚无法确定。当日 FAF 收涨 1.6%（XLF +0.2%）。"
+    }
+   },
+   {
+    "d": "2023-12-29",
+    "kind": "sec",
+    "src": "k8_2",
+    "by": "SEC 8-K/A",
+    "label": {
+     "en": "8-K/A: data exfiltrated, encrypted",
+     "zh": "8-K/A：数据被窃取并加密"
+    },
+    "note": {
+     "en": "Filed after the close. On the next trading day, 2 January, FAF fell 3.0% while XLF rose 0.4%.",
+     "zh": "收盘后提交。下一个交易日（1月2日）FAF 下跌 3.0%，XLF 上涨 0.4%。"
+    }
+   },
+   {
+    "d": "2024-01-12",
+    "kind": "sec",
+    "src": "k8_3",
+    "by": "SEC 8-K/A",
+    "label": {
+     "en": "8-K/A: material to Q4 results",
+     "zh": "8-K/A：对四季度业绩重大"
+    },
+    "note": {
+     "en": "Filed after the close: material to fourth-quarter results, not to the company overall. FAF −1.9% on 16 January (XLF −0.7%).",
+     "zh": "收盘后提交：对四季度业绩重大，对公司整体不重大。1月16日 FAF 下跌 1.9%（XLF −0.7%）。"
+    }
+   },
+   {
+    "d": "2024-02-07",
+    "kind": "earn",
+    "src": "e_q4",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q4 2023 results",
+     "zh": "2023 年四季度业绩"
+    },
+    "note": {
+     "en": "Released after the close: results “materially impacted” by the incident; EPS $0.33 ($0.69 adjusted), revenue −15%. FAF −0.8% the next day.",
+     "zh": "收盘后发布：业绩受事件“重大影响”；每股收益 0.33 美元（调整后 0.69 美元），营收下降 15%。次日 FAF 下跌 0.8%。"
+    }
+   },
+   {
+    "d": "2024-04-10",
+    "kind": "conf",
+    "src": "rt_cpi",
+    "by": "Reuters",
+    "label": {
+     "en": "Hot March CPI",
+     "zh": "3 月 CPI 高于预期"
+    },
+    "note": {
+     "en": "Reuters reported the main indexes down after a stronger-than-expected inflation reading, with the 10-year yield near 4.48%. FAF −7.7%, XLF −1.5%. Concurrent news, not part of the incident.",
+     "zh": "路透社报道通胀数据高于预期后主要指数下跌，10 年期收益率升至约 4.48%。当日 FAF 下跌 7.7%，XLF 下跌 1.5%。属同期消息，与网络事件无关。"
+    }
+   },
+   {
+    "d": "2024-04-24",
+    "kind": "earn",
+    "src": "e_q1",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q1 2024 results",
+     "zh": "2024 年一季度业绩"
+    },
+    "note": {
+     "en": "Released after the close. FAF −6.1% the next day (XLF −0.6%).",
+     "zh": "收盘后发布。次日 FAF 下跌 6.1%（XLF −0.6%）。"
+    }
+   }
+  ]
+ },
+ "notes": {
+  "en": "Facts come from the linked filings and dated news reports. Share prices are descriptive context only: no abnormal returns or statistical tests. Filing times are EDGAR acceptance times.",
+  "zh": "事实来自所链接的申报文件和有日期的新闻报道。股价仅作描述性背景，不计算超额收益，不做统计检验。申报时间按 EDGAR 受理时间。"
+ },
+ "zoom": [
+  "2023-11-28",
+  "2024-03-01"
+ ]
+}

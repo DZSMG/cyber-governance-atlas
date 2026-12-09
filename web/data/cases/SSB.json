@@ -1,0 +1,1143 @@
+{
+ "id": "SSB",
+ "ticker": "SSB",
+ "deep": true,
+ "company": "SouthState Bank Corp",
+ "cik": "0000764038",
+ "short": {
+  "en": "SouthState",
+  "zh": "SouthState"
+ },
+ "sector": "Financials",
+ "sp500": false,
+ "day0": "2024-02-06",
+ "day0_is_filing": false,
+ "filed": "2024-02-09",
+ "src": {
+  "k8_1": "https://www.sec.gov/Archives/edgar/data/764038/000095010324002017/dp206600_8k.htm",
+  "k8_2": "https://www.sec.gov/Archives/edgar/data/764038/000155837024004390/ssb-20240206x8ka.htm",
+  "k230224": "https://www.sec.gov/Archives/edgar/data/764038/000155837023002028/ssb-20221231x10k.htm",
+  "k240304": "https://www.sec.gov/Archives/edgar/data/764038/000155837024002302/ssb-20231231x10k.htm",
+  "q240503": "https://www.sec.gov/Archives/edgar/data/764038/000155837024006602/ssb-20240331x10q.htm",
+  "q240802": "https://www.sec.gov/Archives/edgar/data/764038/000155837024010655/ssb-20240630x10q.htm",
+  "q241101": "https://www.sec.gov/Archives/edgar/data/764038/000155837024014094/ssb-20240930x10q.htm",
+  "k250221": "https://www.sec.gov/Archives/edgar/data/764038/000155837025001274/ssb-20241231x10k.htm",
+  "q250502": "https://www.sec.gov/Archives/edgar/data/764038/000155837025006162/ssb-20250331x10q.htm",
+  "q250801": "https://www.sec.gov/Archives/edgar/data/764038/000155837025009936/ssb-20250630x10q.htm",
+  "q251031": "https://www.sec.gov/Archives/edgar/data/764038/000110465925104685/ssb-20250930x10q.htm",
+  "k260220": "https://www.sec.gov/Archives/edgar/data/764038/000110465926017884/ssb-20251231x10k.htm",
+  "q260501": "https://www.sec.gov/Archives/edgar/data/764038/000110465926053548/ssb-20260331x10q.htm",
+  "e_q1": "https://www.sec.gov/Archives/edgar/data/764038/000155837024005776/ssb-20240425xex99d1.htm",
+  "e_q2": "https://www.sec.gov/Archives/edgar/data/764038/000155837024010040/ssb-20240724xex99d1.htm",
+  "x_ibtx": "https://www.sec.gov/Archives/edgar/data/764038/000155837024008442/ssb-20240517xex99d1.htm",
+  "rt_ibtx": "https://www.investing.com/news/stock-market-news/regional-lender-southstate-to-buy-independent-bank-for-about-2-billion-3447822",
+  "rt_nycb": "https://investing.com/news/stock-market-news/nycb-shares-drop-as-rate-worries-add-to-cre-exposure-risk-3302145"
+ },
+ "eyebrow": {
+  "en": "Case · Item 1.05 incident · Financials",
+  "zh": "案例 · Item 1.05 事件 · 金融"
+ },
+ "h1": {
+  "en": "SouthState: “significant” to processes, “not material” to results, and a settlement two years on",
+  "zh": "SouthState：对业务流程“影响重大”，对业绩“不重大”，两年后达成和解"
+ },
+ "dek": {
+  "en": "SouthState Bank isolated parts of its network after detecting an intrusion and filed three days later. Its amendment said the incident had a significant impact on some business processes but was not reasonably likely to be material. About $8 million of one-time costs, a class action and a settlement followed.",
+  "zh": "SouthState 银行发现入侵后隔离了部分网络，三天后提交 8-K。修订称事件对部分业务流程影响重大，但不太可能产生重大财务影响。随后是约 800 万美元的一次性成本、一起集体诉讼和一份和解协议。"
+ },
+ "ex": {
+  "timeline": {
+   "title": {
+    "en": "From “not determined” to “not reasonably likely” in seven weeks; the costs then came quarter by quarter",
+    "zh": "七周内从“尚未确定”改为“不太可能重大”；成本随后逐季披露"
+   },
+   "src": {
+    "en": "Source: SEC EDGAR, SouthState 8-K (Item 1.05) of 9 Feb 2024 and 8-K/A of 29 Mar 2024, 10-Q filings for Q1 2024 – Q1 2026 and 10-K filings for fiscal 2023–2025. The left panel zooms into Feb–May 2024.",
+    "zh": "来源：SEC EDGAR，SouthState 2024年2月9日 8-K（Item 1.05）与 2024年3月29日 8-K/A、2024 年 Q1 至 2026 年 Q1 的 10-Q、2023 至 2025 财年 10-K。左侧面板放大显示 2024年2–5月。"
+   }
+  },
+  "matrix": {
+   "title": {
+    "en": "Item 1C’s practices did not change, and none of the three versions names the February 2024 incident",
+    "zh": "Item 1C 的各项做法没有变化，三个版本都没有点名 2024 年 2 月的事件"
+   },
+   "src": {
+    "en": "Source: Item 1C of the 10-K for fiscal 2023, 2024 and 2025, all filed after the incident. Rows are rule-coded by this project’s pipeline; the incident mentions were checked by hand.",
+    "zh": "来源：2023、2024、2025 财年 10-K 的 Item 1C，均在事发后提交。各行由本项目的规则编码得出；是否提及事件为人工核对。"
+   }
+  },
+  "price": {
+   "title": {
+    "en": "SouthState barely moved on the 8-K; its larger moves came with inflation data and results",
+    "zh": "SouthState 在 8-K 后几乎没有波动；更大的波动来自通胀数据和业绩"
+   },
+   "src": {
+    "en": "Prices: Tiingo, daily adjusted close, rebased to 100 at the close on 9 Feb 2024 (the 8-K was filed after that close); SPY = S&amp;P 500 ETF, XLF = financials ETF. Window: 30 trading days before to 120 after. Events: SEC EDGAR and Reuters; each marker links to its source. Descriptive only; no abnormal returns.",
+    "zh": "股价：Tiingo 日调整收盘价，以 2024年2月9日收盘为 100（8-K 在当日收盘后提交）；SPY 为标普 500 ETF，XLF 为金融 ETF。窗口：前 30 至后 120 个交易日。事件：SEC EDGAR 和路透社；每个标记都链接到出处。仅作描述，不计算超额收益。"
+   }
+  },
+  "cost": {
+   "title": {
+    "en": "About $4.4 million in the first quarter and $3.5 million in the second; the 10-K put the 2024 increase at about $8.3 million",
+    "zh": "一季度约 440 万美元，二季度约 350 万美元；10-K 称 2024 年因此增加约 830 万美元"
+   },
+   "src": {
+    "en": "Source: SouthState 10-Q for Q1 and Q2 2024, three-month expense as disclosed (“approximately”), $ millions; the basis differs by company, as each discloses it. Later filings give only cumulative figures, so no third or fourth quarter is shown.",
+    "zh": "来源：SouthState 2024 年 Q1、Q2 的 10-Q 中披露的单季费用（“约”），单位百万美元；口径因公司披露而异。之后的申报只给累计数，因此不显示第三、第四季度。"
+   }
+  }
+ },
+ "timeline": [
+  {
+   "d": "2023-02-24",
+   "lane": 1,
+   "src": "k230224",
+   "label": {
+    "en": "10-K FY2022",
+    "zh": "10-K 2022 财年"
+   },
+   "short": "10-K 2022",
+   "desc": {
+    "en": "Last annual report before the incident (Item 1C)",
+    "zh": "事发前最后一份年报（Item 1C）"
+   },
+   "mat": false
+  },
+  {
+   "d": "2024-02-09",
+   "lane": 0,
+   "src": "k8_1",
+   "label": "8-K",
+   "desc": {
+    "en": "Item 1.05 8-K: network isolated; materiality not determined",
+    "zh": "Item 1.05 8-K：隔离网络；重大性尚未确定"
+   },
+   "mat": true
+  },
+  {
+   "d": "2024-03-04",
+   "lane": 1,
+   "src": "k240304",
+   "label": {
+    "en": "10-K FY2023",
+    "zh": "10-K 2023 财年"
+   },
+   "short": "10-K 2023",
+   "desc": {
+    "en": "Annual report (Item 1C)",
+    "zh": "年报（Item 1C）"
+   },
+   "mat": false
+  },
+  {
+   "d": "2024-03-29",
+   "lane": 0,
+   "src": "k8_2",
+   "label": "8-K/A",
+   "desc": {
+    "en": "8-K/A: contained; significant to processes, not reasonably likely to be material",
+    "zh": "8-K/A：已遏制；对流程影响重大，但不太可能重大"
+   },
+   "mat": true
+  },
+  {
+   "d": "2024-05-03",
+   "lane": 1,
+   "src": "q240503",
+   "label": {
+    "en": "10-Q Q1 2024",
+    "zh": "10-Q 2024 年 Q1"
+   },
+   "short": "10-Q Q1",
+   "desc": {
+    "en": "10-Q: about $4.4 million of one-time costs; first class action",
+    "zh": "10-Q：一次性成本约 440 万美元；首起集体诉讼"
+   },
+   "mat": false
+  },
+  {
+   "d": "2024-08-02",
+   "lane": 1,
+   "src": "q240802",
+   "label": {
+    "en": "10-Q Q2 2024",
+    "zh": "10-Q 2024 年 Q2"
+   },
+   "short": "10-Q Q2",
+   "desc": {
+    "en": "10-Q: about $7.9 million of one-time costs in the half",
+    "zh": "10-Q：上半年一次性成本约 790 万美元"
+   },
+   "mat": false
+  },
+  {
+   "d": "2024-11-01",
+   "lane": 1,
+   "src": "q241101",
+   "label": {
+    "en": "10-Q Q3 2024",
+    "zh": "10-Q 2024 年 Q3"
+   },
+   "short": "10-Q Q3",
+   "desc": {
+    "en": "Quarterly report for the period ended 30 Sep 2024",
+    "zh": "截至 2024年9月30日 的季度报告"
+   },
+   "mat": false
+  },
+  {
+   "d": "2025-02-21",
+   "lane": 1,
+   "src": "k250221",
+   "label": {
+    "en": "10-K FY2024",
+    "zh": "10-K 2024 财年"
+   },
+   "short": "10-K 2024",
+   "desc": {
+    "en": "10-K: about $8.3 million; XBRL material-effect flag set",
+    "zh": "10-K：约 830 万美元；XBRL 重大影响标记为是"
+   },
+   "mat": false
+  },
+  {
+   "d": "2025-05-02",
+   "lane": 1,
+   "src": "q250502",
+   "label": {
+    "en": "10-Q Q1 2025",
+    "zh": "10-Q 2025 年 Q1"
+   },
+   "short": "10-Q Q1",
+   "desc": {
+    "en": "Quarterly report for the period ended 31 Mar 2025",
+    "zh": "截至 2025年3月31日 的季度报告"
+   },
+   "mat": false
+  },
+  {
+   "d": "2025-08-01",
+   "lane": 1,
+   "src": "q250801",
+   "label": {
+    "en": "10-Q Q2 2025",
+    "zh": "10-Q 2025 年 Q2"
+   },
+   "short": "10-Q Q2",
+   "desc": {
+    "en": "10-Q: reimbursement of earlier incident costs",
+    "zh": "10-Q：此前事件成本获得补偿"
+   },
+   "mat": false
+  },
+  {
+   "d": "2025-10-31",
+   "lane": 1,
+   "src": "q251031",
+   "label": {
+    "en": "10-Q Q3 2025",
+    "zh": "10-Q 2025 年 Q3"
+   },
+   "short": "10-Q Q3",
+   "desc": {
+    "en": "Quarterly report for the period ended 30 Sep 2025",
+    "zh": "截至 2025年9月30日 的季度报告"
+   },
+   "mat": false
+  },
+  {
+   "d": "2026-02-20",
+   "lane": 1,
+   "src": "k260220",
+   "label": {
+    "en": "10-K FY2025",
+    "zh": "10-K 2025 财年"
+   },
+   "short": "10-K 2025",
+   "desc": {
+    "en": "Annual report (Item 1C)",
+    "zh": "年报（Item 1C）"
+   },
+   "mat": false
+  },
+  {
+   "d": "2026-05-01",
+   "lane": 1,
+   "src": "q260501",
+   "label": {
+    "en": "10-Q Q1 2026",
+    "zh": "10-Q 2026 年 Q1"
+   },
+   "short": "10-Q Q1",
+   "desc": {
+    "en": "10-Q: class action settlement agreed",
+    "zh": "10-Q：同意集体诉讼和解"
+   },
+   "mat": false
+  }
+ ],
+ "materiality": [
+  {
+   "from": "2024-02-09",
+   "to": "2024-03-29",
+   "text": {
+    "en": "Not determined",
+    "zh": "尚未确定"
+   }
+  },
+  {
+   "from": "2024-03-29",
+   "to": "2024-05-03",
+   "text": {
+    "en": "Not reasonably likely to be material",
+    "zh": "不太可能重大"
+   }
+  }
+ ],
+ "item1c": {
+  "years": [
+   {
+    "fy": "2023",
+    "filed": "2024-03-04",
+    "words": 1344,
+    "src": "k240304"
+   },
+   {
+    "fy": "2024",
+    "filed": "2025-02-21",
+    "words": 1362,
+    "src": "k250221"
+   },
+   {
+    "fy": "2025",
+    "filed": "2026-02-20",
+    "words": 1362,
+    "src": "k260220"
+   }
+  ],
+  "rows": [
+   {
+    "k": "m_lead",
+    "v": [
+     "CISO",
+     "CISO",
+     "CISO"
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_rep",
+    "v": [
+     "v_unspec",
+     "v_unspec",
+     "v_unspec"
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_ciso",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_comm",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_q",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_nist",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_assess",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_pen",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_table",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_irp",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_vendor",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_train",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_ins",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_prior",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_nomat",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   }
+  ],
+  "empty": {
+   "en": "No Item 1C in the data for this company.",
+   "zh": "数据中没有该公司的 Item 1C。"
+  }
+ },
+ "story": [
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "Background",
+    "zh": "背景"
+   },
+   "h": {
+    "en": "A regional bank holding company",
+    "zh": "一家地区性银行控股公司"
+   },
+   "ps": [
+    {
+     "en": "SouthState is in the Financials sector. This project’s data holds no Item 1C from an annual report filed before the incident.",
+     "zh": "SouthState 属于金融行业。本项目的数据中没有事发前年报的 Item 1C。"
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "What happened",
+    "zh": "经过"
+   },
+   "h": {
+    "en": "Network isolated, personal data possibly involved",
+    "zh": "网络被隔离，个人数据可能受影响"
+   },
+   "ps": [
+    {
+     "en": "SouthState Bank detected a cybersecurity incident on 6 February 2024. It started its incident response and business continuity protocols and isolated parts of its network, which disrupted some business processes; operations continued in all material respects. Banking regulators and law enforcement were notified. <a data-src='k8_1'></a>",
+     "zh": "SouthState 银行于 2024 年 2 月 6 日发现一起网络安全事件。公司启动事件响应和业务连续性程序，隔离了部分网络，导致部分业务流程中断；运营在所有重大方面保持正常。公司已通知银行监管机构和执法部门。<a data-src='k8_1'></a>"
+    },
+    {
+     "en": "The amendment of 29 March said the incident was contained and that the bank would mail notification letters to people whose personal information may have been involved. <a data-src='k8_2'></a>",
+     "zh": "3 月 29 日的修订称事件已得到遏制，银行将向个人信息可能受影响的人士寄发通知信。<a data-src='k8_2'></a>"
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "focus": "mat",
+   "k": {
+    "en": "Materiality wording",
+    "zh": "重大性措辞"
+   },
+   "h": {
+    "en": "From “not determined” to “not reasonably likely”",
+    "zh": "从“尚未确定”到“不太可能重大”"
+   },
+   "ps": [
+    {
+     "en": "The first 8-K said the bank had not determined whether the incident was reasonably likely to be material. The amendment said that, while it had a significant impact on certain business processes, it was not reasonably likely to have a material impact on financial condition or results. In the bank’s 10-K for 2024 and 2025, the XBRL flag that cybersecurity risks have materially affected, or are reasonably likely to materially affect, the company is set to true. The pipeline coded the first filing “not material”.",
+     "zh": "首份 8-K 称银行尚未确定事件是否可能重大。修订称事件虽然对部分业务流程影响重大，但不太可能对财务状况或经营成果产生重大影响。在该行 2024 和 2025 财年 10-K 中，表示网络安全风险已经或可能产生重大影响的 XBRL 标记为“是”。流水线把首份申报编码为“不重大”。"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "k8_1",
+     "text": "…the incident has not had a material impact on the Company's operations, and the Company has not determined the incident is reasonably likely to materially impact the Company's financial conditions or results of operations.",
+     "gl": {
+      "en": "",
+      "zh": "事件未对公司运营产生重大影响，公司尚未认定该事件合理可能对其财务状况或经营成果产生重大影响。"
+     },
+     "cite": {
+      "en": "8-K · 9 Feb 2024",
+      "zh": "8-K · 2024年2月9日"
+     }
+    },
+    {
+     "src": "k8_2",
+     "text": "While the cybersecurity incident had a significant impact on certain of SouthState’s business processes, as of the date of this filing, it has not had a material impact on SouthState’s overall financial condition or results of operations…",
+     "gl": {
+      "en": "Significant to processes; not material to results.",
+      "zh": "对业务流程影响重大；对业绩不重大。"
+     },
+     "cite": {
+      "en": "8-K/A · 29 Mar 2024",
+      "zh": "8-K/A · 2024年3月29日"
+     }
+    }
+   ],
+   "after": []
+  },
+  {
+   "ex": "cost",
+   "k": {
+    "en": "Outcome",
+    "zh": "结果"
+   },
+   "h": {
+    "en": "About $8 million of one-time costs and a class settlement",
+    "zh": "约 800 万美元一次性成本和集体诉讼和解"
+   },
+   "ps": [
+    {
+     "en": "One-time costs were reported each quarter in 2024: about $4.4 million in the first quarter and about $7.9 million by mid-year; the 10-K for 2024 put the increase from the incident at about $8.3 million. An insurance reimbursement of about $3.6 million for those costs was reported in the second quarter of 2025. <a data-src='q240503'></a> <a data-src='q240802'></a> <a data-src='k250221'></a> <a data-src='q250801'></a>",
+     "zh": "2024 年各季度均披露了一次性成本：第一季度约 440 万美元，上半年约 790 万美元；2024 财年 10-K 称事件带来的费用增加约 830 万美元。2025 年第二季度披露收到约 360 万美元保险赔付，用于补偿此前成本。<a data-src='q240503'></a> <a data-src='q240802'></a> <a data-src='k250221'></a> <a data-src='q250801'></a>"
+    },
+    {
+     "en": "A putative class action was filed on 3 April 2024; later suits were consolidated in the Circuit Court for Polk County, Florida. In the first quarter of 2026 the parties agreed to settle, subject to court approval, with the company funding documented losses, fees and credit monitoring. <a data-src='q240503'></a> <a data-src='q260501'></a>",
+     "zh": "2024 年 4 月 3 日有人提起拟议集体诉讼；之后的诉讼合并至佛罗里达州波尔克县巡回法院审理。2026 年第一季度，双方同意和解（尚需法院批准），由公司承担有据可查的损失、律师费和信用监控费用。<a data-src='q240503'></a> <a data-src='q260501'></a>"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "q240503",
+     "text": "Of the $4.5 million in 2024, approximately $4.4 million pertains to one-time costs associated with the cybersecurity incident…",
+     "gl": {
+      "en": "",
+      "zh": "2024 年（一季度）的 450 万美元中，约 440 万美元是与网络安全事件相关的一次性成本。"
+     },
+     "cite": {
+      "en": "10-Q Q1 2024 · MD&amp;A",
+      "zh": "10-Q 2024 年 Q1 · MD&amp;A"
+     }
+    },
+    {
+     "src": "q250801",
+     "text": "The expense was partially offset by an insurance reimbursement of approximately $3.6 million received in the same period. The reimbursement pertains to costs previously incurred in connection with the cybersecurity incident in February 2024.",
+     "gl": {
+      "en": "",
+      "zh": "该费用被同期收到的约 360 万美元保险赔付部分抵消。这笔赔付对应的是此前因 2024 年 2 月网络安全事件发生的成本。"
+     },
+     "cite": {
+      "en": "10-Q Q2 2025 · MD&amp;A",
+      "zh": "10-Q 2025 年 Q2 · MD&amp;A"
+     }
+    }
+   ]
+  },
+  {
+   "ex": "price",
+   "nodes": true,
+   "k": {
+    "en": "Share price",
+    "zh": "股价"
+   },
+   "h": {
+    "en": "The 8-K drew little reaction; costs arrived in small instalments with the quarterly results",
+    "zh": "8-K 几乎没有引起反应；成本随季度业绩分次公布"
+   },
+   "ps": [
+    {
+     "en": "The 8-K was filed after the close on Friday 9 February. On 12 February SSB rose 1.4%, while the S&amp;P 500 ETF was flat and the financials ETF rose 0.5%. The next day a hotter inflation reading hit regional lenders: Reuters reported the KBW Regional Banking index down 3.3%, and SSB fell 5.5% (XLF −1.4%). After the 8-K/A of 29 March said the incident was contained and not reasonably likely to be material, SSB fell 2.1% on 1 April (XLF −0.6%). <a data-src='k8_1'></a> <a data-src='rt_nycb'></a> <a data-src='k8_2'></a>",
+     "zh": "8-K 于 2月9日（周五）收盘后提交。2月12日 SSB 上涨 1.4%，标普 500 ETF 持平，金融 ETF 上涨 0.5%。次日通胀数据高于预期，地区银行股承压：路透社报道 KBW 地区银行指数下跌 3.3%，SSB 下跌 5.5%（XLF −1.4%）。3月29日的 8-K/A 称事件已控制、不太可能产生重大影响，4月1日 SSB 下跌 2.1%（XLF −0.6%）。 <a data-src='k8_1'></a> <a data-src='rt_nycb'></a> <a data-src='k8_2'></a>"
+    },
+    {
+     "en": "The costs reached investors in footnotes to the earnings releases: $4.4 million before tax in the first quarter (released 25 April; SSB −1.3% the next day) and $3.5 million in the second ($7.9 million for the half-year; released 24 July; SSB +6.1% the next day, XLF +0.4%). <a data-src='e_q1'></a> <a data-src='e_q2'></a>",
+     "zh": "成本通过业绩新闻稿的脚注传达给投资者：一季度税前 440 万美元（4月25日发布，次日 SSB 下跌 1.3%），二季度 350 万美元（上半年合计 790 万美元；7月24日发布，次日 SSB 上涨 6.1%，XLF +0.4%）。 <a data-src='e_q1'></a> <a data-src='e_q2'></a>"
+    },
+    {
+     "en": "Other news in the window is not part of the incident. On 20 May SouthState agreed to buy Independent Bank Group in an all-stock deal of about $2 billion; SSB fell 1.2% (XLF −1.4%). On 11 July SSB rose 5.6% with no company filing. Over the whole window, from 9 February to 2 August, SSB rose 11.0%, against 7.0% for SPY and 8.5% for XLF. These comparisons are descriptive only. <a data-src='x_ibtx'></a> <a data-src='rt_ibtx'></a>",
+     "zh": "窗口内的其他消息与网络事件无关：5月20日 SouthState 同意以约 20 亿美元的全股票交易收购 Independent Bank Group，当日 SSB 下跌 1.2%（XLF −1.4%）；7月11日 SSB 上涨 5.6%，当天公司没有申报。整个窗口（2月9日至8月2日）SSB 上涨 11.0%，SPY 上涨 7.0%，XLF 上涨 8.5%。以上对比仅作描述。 <a data-src='x_ibtx'></a> <a data-src='rt_ibtx'></a>"
+    },
+    {
+     "en": "All moves are computed from daily adjusted closes (Tiingo). I found no Reuters, AP, Bloomberg or CNBC report giving SouthState’s share move on the 8-K, so there is no press figure to compare.",
+     "zh": "所有涨跌幅均按 Tiingo 的日调整收盘价计算。未找到路透社、美联社、彭博或 CNBC 对 8-K 后 SouthState 股价的报道，因此没有媒体数字可供对照。"
+    },
+    {
+     "en": "Dated events in Exhibit C3 (numbers match the chart; grey rings are concurrent news):",
+     "zh": "图表 C3 中的事件（编号与图中一致；灰色空心圈为同期其他消息）："
+    }
+   ]
+  },
+  {
+   "ex": "matrix",
+   "k": {
+    "en": "Item 1C before and after",
+    "zh": "事发前后的 Item 1C"
+   },
+   "h": {
+    "en": "What the annual report said about governance",
+    "zh": "年报里的治理表述"
+   },
+   "ps": [
+    {
+     "en": "Only annual reports filed after the incident are in the data, so there is no before-and-after comparison of practices. Read by hand, none of the three Item 1C sections names the February 2024 incident; the 10-K for 2023, filed on 4 March 2024, 27 days after detection, does not mention it. The 10-K filings for 2024 and 2025 describe it in the risk factors, which say no material losses had been experienced.",
+     "zh": "数据中只有事发后提交的年报，所以无法比较事发前后的做法。人工阅读原文，三份 Item 1C 都没有点名 2024 年 2 月的事件；2024年3月4日 提交的 2023 财年 10-K（发现事件后 27 天）没有提到它。2024 和 2025 财年 10-K 在风险因素中描述了它，并称尚未因此遭受重大损失。"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "k250221",
+     "text": "We experienced a cybersecurity incident in February 2024 involving unauthorized activity in the Company’s systems, which was investigated using a cybersecurity firm and as a result of which we mailed notices to individuals that may have been impacted.",
+     "gl": {
+      "en": "",
+      "zh": "我们在 2024 年 2 月发生了一起网络安全事件，涉及公司系统中的未经授权活动；我们请网络安全公司进行了调查，并据此向可能受影响的个人寄送了通知。"
+     },
+     "cite": {
+      "en": "10-K FY2024 · Risk factors",
+      "zh": "10-K 2024 财年 · 风险因素"
+     }
+    },
+    {
+     "src": "k250221",
+     "text": "…we have not experienced any material losses related to this event…",
+     "gl": {
+      "en": "",
+      "zh": "我们尚未因该事件遭受任何重大损失。"
+     },
+     "cite": {
+      "en": "10-K FY2024 · Risk factors",
+      "zh": "10-K 2024 财年 · 风险因素"
+     }
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "focus": "mat",
+   "k": {
+    "en": "Observations",
+    "zh": "观察"
+   },
+   "h": {
+    "en": "What the filings show, without a verdict",
+    "zh": "申报文件呈现了什么（不作评判）"
+   },
+   "list": [
+    {
+     "en": "<strong>Timing.</strong> The 8-K came three days after detection and the amendment seven weeks later. The 10-K filed in between (4 March) does not mention the incident. The costs then appeared in each 10-Q of 2024.",
+     "zh": "<strong>节奏。</strong>8-K 在发现后 3 天提交，修订在 7 周后。其间提交的 10-K（3月4日）没有提到这次事件。此后成本出现在 2024 年的每一份 10-Q 中。"
+    },
+    {
+     "en": "<strong>Wording.</strong> The amendment said the incident had a significant impact on certain business processes but was not reasonably likely to be material. In the 10-Ks for 2024 and 2025 the XBRL flag that cybersecurity risks have materially affected, or are reasonably likely to materially affect, the company is true.",
+     "zh": "<strong>措辞。</strong>修订称事件对部分业务流程影响显著，但不太可能重大。2024 和 2025 财年 10-K 中，“网络安全风险已经或合理可能对公司产生重大影响”的 XBRL 标记为 true。"
+    },
+    {
+     "en": "<strong>Cost channel.</strong> Costs were disclosed as approximate three-month figures in the first two 10-Qs (about $4.4 million and $3.5 million) and as cumulative figures afterwards (about $8.3 million for 2024). About $3.6 million was reimbursed by insurance in the second quarter of 2025.",
+     "zh": "<strong>成本渠道。</strong>成本在前两份 10-Q 中以约数的单季数字披露（约 440 万和 350 万美元），之后改为累计数（2024 年约 830 万美元）。2025 年第二季度收到保险赔付约 360 万美元。"
+    },
+    {
+     "en": "<strong>Item 1C.</strong> No Item 1C names the incident; the risk factors do, and say no material losses had been experienced. The rule-coded practices are the same in all three years.",
+     "zh": "<strong>Item 1C。</strong>没有一份 Item 1C 点名这次事件；风险因素部分点名了，并称尚未遭受重大损失。三年规则编码的各项做法相同。"
+    },
+    {
+     "en": "<strong>Share price.</strong> SSB rose 1.4% on the first trading day after the 8-K and fell 5.5% the next day, when an inflation reading hit regional lenders.",
+     "zh": "<strong>股价。</strong>8-K 后第一个交易日 SSB 上涨 1.4%，次日在通胀数据冲击地区银行时下跌 5.5%。"
+    }
+   ]
+  }
+ ],
+ "rail": [
+  {
+   "h": {
+    "en": "Company",
+    "zh": "公司"
+   },
+   "rows": [
+    [
+     {
+      "en": "Ticker",
+      "zh": "代码"
+     },
+     "SSB"
+    ],
+    [
+     {
+      "en": "Name",
+      "zh": "名称"
+     },
+     {
+      "en": "SouthState",
+      "zh": "SouthState"
+     }
+    ],
+    [
+     "CIK",
+     "0000764038"
+    ],
+    [
+     {
+      "en": "Sector",
+      "zh": "行业"
+     },
+     {
+      "en": "Financials",
+      "zh": "金融"
+     }
+    ],
+    [
+     {
+      "en": "S&amp;P 500",
+      "zh": "标普 500"
+     },
+     {
+      "en": "No",
+      "zh": "否"
+     }
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Incident",
+    "zh": "事件"
+   },
+   "rows": [
+    [
+     {
+      "en": "Detected",
+      "zh": "发现日期"
+     },
+     {
+      "en": "6 Feb 2024",
+      "zh": "2024年2月6日"
+     }
+    ],
+    [
+     {
+      "en": "First 8-K",
+      "zh": "首份 8-K"
+     },
+     {
+      "en": "9 Feb 2024",
+      "zh": "2024年2月9日"
+     }
+    ],
+    [
+     {
+      "en": "Days to 8-K",
+      "zh": "提交用时（天）"
+     },
+     "3"
+    ],
+    [
+     {
+      "en": "8-K/A filed",
+      "zh": "8-K/A 份数"
+     },
+     "1"
+    ],
+    [
+     {
+      "en": "Materiality (hand-coded)",
+      "zh": "重大性（人工编码）"
+     },
+     {
+      "en": "not yet determined → not material",
+      "zh": "尚未确定 → 不重大"
+     }
+    ],
+    [
+     {
+      "en": "Financial effect",
+      "zh": "财务影响"
+     },
+     {
+      "en": "not yet determined → not material",
+      "zh": "尚未确定 → 不重大"
+     }
+    ],
+    [
+     {
+      "en": "Automatic code",
+      "zh": "自动编码"
+     },
+     {
+      "en": "not material",
+      "zh": "不重大"
+     }
+    ],
+    [
+     {
+      "en": "Flags",
+      "zh": "标记"
+     },
+     {
+      "en": "operations disrupted",
+      "zh": "运营中断"
+     }
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Key figures",
+    "zh": "关键数字"
+   },
+   "rows": [
+    [
+     {
+      "en": "One-time costs, 2024",
+      "zh": "2024 年一次性成本"
+     },
+     [
+      {
+       "en": "≈ $8.3 million",
+       "zh": "约 830 万美元"
+      },
+      "k250221"
+     ]
+    ],
+    [
+     {
+      "en": "Class settlement agreed",
+      "zh": "同意集体和解"
+     },
+     [
+      {
+       "en": "Q1 2026",
+       "zh": "2026 年第一季度"
+      },
+      "q260501"
+     ]
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "src": "k230224",
+   "label": {
+    "en": "10-K FY2022",
+    "zh": "10-K 2022 财年"
+   }
+  },
+  {
+   "src": "k8_1",
+   "label": {
+    "en": "8-K · 9 Feb 2024",
+    "zh": "8-K · 2024年2月9日"
+   }
+  },
+  {
+   "src": "k240304",
+   "label": {
+    "en": "10-K FY2023",
+    "zh": "10-K 2023 财年"
+   }
+  },
+  {
+   "src": "k8_2",
+   "label": {
+    "en": "8-K/A · 29 Mar 2024",
+    "zh": "8-K/A · 2024年3月29日"
+   }
+  },
+  {
+   "src": "q240503",
+   "label": {
+    "en": "10-Q Q1 2024",
+    "zh": "10-Q 2024 年 Q1"
+   }
+  },
+  {
+   "src": "q240802",
+   "label": {
+    "en": "10-Q Q2 2024",
+    "zh": "10-Q 2024 年 Q2"
+   }
+  },
+  {
+   "src": "q241101",
+   "label": {
+    "en": "10-Q Q3 2024",
+    "zh": "10-Q 2024 年 Q3"
+   }
+  },
+  {
+   "src": "k250221",
+   "label": {
+    "en": "10-K FY2024",
+    "zh": "10-K 2024 财年"
+   }
+  },
+  {
+   "src": "q250502",
+   "label": {
+    "en": "10-Q Q1 2025",
+    "zh": "10-Q 2025 年 Q1"
+   }
+  },
+  {
+   "src": "q250801",
+   "label": {
+    "en": "10-Q Q2 2025",
+    "zh": "10-Q 2025 年 Q2"
+   }
+  },
+  {
+   "src": "q251031",
+   "label": {
+    "en": "10-Q Q3 2025",
+    "zh": "10-Q 2025 年 Q3"
+   }
+  },
+  {
+   "src": "k260220",
+   "label": {
+    "en": "10-K FY2025",
+    "zh": "10-K 2025 财年"
+   }
+  },
+  {
+   "src": "q260501",
+   "label": {
+    "en": "10-Q Q1 2026",
+    "zh": "10-Q 2026 年 Q1"
+   }
+  },
+  {
+   "src": "e_q1",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q1 2024 results) · 25 Apr 2024",
+    "zh": "8-K 附件 99.1（2024 年一季度业绩）· 2024年4月25日"
+   }
+  },
+  {
+   "src": "e_q2",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q2 2024 results) · 24 Jul 2024",
+    "zh": "8-K 附件 99.1（2024 年二季度业绩）· 2024年7月24日"
+   }
+  },
+  {
+   "src": "x_ibtx",
+   "label": {
+    "en": "8-K Ex. 99.1 (Independent Bank Group) · 20 May 2024",
+    "zh": "8-K 附件 99.1（收购 Independent Bank Group）· 2024年5月20日"
+   }
+  },
+  {
+   "src": "rt_ibtx",
+   "label": {
+    "en": "Reuters · 20 May 2024",
+    "zh": "路透社 · 2024年5月20日"
+   }
+  },
+  {
+   "src": "rt_nycb",
+   "label": {
+    "en": "Reuters · 13 Feb 2024",
+    "zh": "路透社 · 2024年2月13日"
+   }
+  }
+ ],
+ "price": {
+  "win": [
+   "2023-12-27",
+   "2024-08-02"
+  ],
+  "base": "2024-02-09",
+  "peers": [
+   "SPY",
+   "XLF"
+  ],
+  "nodes": [
+   {
+    "d": "2024-02-09",
+    "kind": "sec",
+    "src": "k8_1",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Item 1.05 8-K (after the close)",
+     "zh": "Item 1.05 8-K（收盘后提交）"
+    },
+    "note": {
+     "en": "Filed after the close on a Friday; operations continued in all material respects. SSB +1.4% on 12 February (XLF +0.5%).",
+     "zh": "周五收盘后提交；各项运营在所有重大方面持续进行。2月12日 SSB 上涨 1.4%（XLF +0.5%）。"
+    }
+   },
+   {
+    "d": "2024-02-13",
+    "kind": "conf",
+    "src": "rt_nycb",
+    "by": "Reuters",
+    "label": {
+     "en": "Hot January CPI; regional banks fall",
+     "zh": "1 月 CPI 高于预期，地区银行股下跌"
+    },
+    "note": {
+     "en": "Reuters reported the KBW Regional Banking index down 3.3% after a hotter inflation reading. SSB −5.5%, XLF −1.4%. Concurrent news, not part of the incident.",
+     "zh": "路透社报道通胀数据高于预期后 KBW 地区银行指数下跌 3.3%。当日 SSB 下跌 5.5%，XLF 下跌 1.4%。属同期消息，与网络事件无关。"
+    }
+   },
+   {
+    "d": "2024-03-29",
+    "kind": "sec",
+    "src": "k8_2",
+    "by": "SEC 8-K/A",
+    "label": {
+     "en": "8-K/A: contained, not material",
+     "zh": "8-K/A：已控制，不重大"
+    },
+    "note": {
+     "en": "Filed after the close (Good Friday, market closed): incident contained and not reasonably likely to be material to finances. SSB −2.1% on 1 April (XLF −0.6%).",
+     "zh": "收盘后提交（耶稣受难日休市）：事件已控制，对财务不太可能产生重大影响。4月1日 SSB 下跌 2.1%（XLF −0.6%）。"
+    }
+   },
+   {
+    "d": "2024-04-25",
+    "kind": "earn",
+    "src": "e_q1",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q1 results: $4.4m cyber costs",
+     "zh": "一季度业绩：网络事件成本 440 万美元"
+    },
+    "note": {
+     "en": "Released after the close; a footnote shows $4.4 million of pre-tax cyber incident costs. SSB −1.3% the next day (XLF −0.2%).",
+     "zh": "收盘后发布；脚注列出税前网络事件成本 440 万美元。次日 SSB 下跌 1.3%（XLF −0.2%）。"
+    }
+   },
+   {
+    "d": "2024-05-20",
+    "kind": "ev",
+    "src": "x_ibtx",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Deal to buy Independent Bank Group",
+     "zh": "收购 Independent Bank Group"
+    },
+    "note": {
+     "en": "All-stock deal valued at about $2 billion (Reuters). SSB −1.2% that day (XLF −1.4%).",
+     "zh": "全股票交易，估值约 20 亿美元（路透社）。当日 SSB 下跌 1.2%（XLF −1.4%）。"
+    },
+    "src2": "rt_ibtx",
+    "by2": "Reuters"
+   },
+   {
+    "d": "2024-07-24",
+    "kind": "earn",
+    "src": "e_q2",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q2 results: $3.5m more",
+     "zh": "二季度业绩：再计 350 万美元"
+    },
+    "note": {
+     "en": "Released after the close; $3.5 million of cyber incident costs in the quarter, $7.9 million for the half-year. SSB +6.1% the next day (XLF +0.4%).",
+     "zh": "收盘后发布；当季网络事件成本 350 万美元，上半年合计 790 万美元。次日 SSB 上涨 6.1%（XLF +0.4%）。"
+    }
+   }
+  ]
+ },
+ "notes": {
+  "en": "Facts come from the linked filings and dated news reports. Share prices are descriptive context only: no abnormal returns or statistical tests. Filing times are EDGAR acceptance times.",
+  "zh": "事实来自所链接的申报文件和有日期的新闻报道。股价仅作描述性背景，不计算超额收益，不做统计检验。申报时间按 EDGAR 受理时间。"
+ },
+ "zoom": [
+  "2024-01-28",
+  "2024-05-12"
+ ],
+ "cost": {
+  "series": [
+   {
+    "k": "onetime",
+    "label": {
+     "en": "One-time costs tied to the incident",
+     "zh": "与事件相关的一次性成本"
+    },
+    "color": "primary"
+   }
+  ],
+  "bars": [
+   {
+    "label": {
+     "en": "Q1 2024",
+     "zh": "2024 年 Q1"
+    },
+    "src": "q240503",
+    "vals": {
+     "onetime": 4.4
+    }
+   },
+   {
+    "label": {
+     "en": "Q2 2024",
+     "zh": "2024 年 Q2"
+    },
+    "src": "q240802",
+    "vals": {
+     "onetime": 3.5
+    }
+   }
+  ],
+  "note": {
+   "en": "Cumulative, as reported: about $7.9 million for the first half (10-Q Q2 2024), an increase of about $8.0 million for nine months (10-Q Q3 2024) and about $8.3 million for the year (10-K 2024). The 10-Q for Q2 2025 reports an insurance reimbursement of about <strong>$3.6 million</strong> for costs incurred in the February 2024 incident. <a data-src=\"q241101\">10-Q Q3 2024 ↗</a> <a data-src=\"k250221\">10-K 2024 ↗</a> <a data-src=\"q250801\">10-Q Q2 2025 ↗</a>",
+   "zh": "累计数（按原文）：上半年约 790 万美元（2024 年 Q2 的 10-Q），前九个月增加约 800 万美元（2024 年 Q3 的 10-Q），全年约 830 万美元（2024 财年 10-K）。2025 年 Q2 的 10-Q 披露，就 2024 年 2 月事件的已发生成本收到保险赔付约 <strong>360 万美元</strong>。<a data-src=\"q241101\">10-Q 2024 年 Q3 ↗</a> <a data-src=\"k250221\">10-K 2024 ↗</a> <a data-src=\"q250801\">10-Q 2025 年 Q2 ↗</a>"
+  }
+ }
+}

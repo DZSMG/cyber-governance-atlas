@@ -1,0 +1,27 @@
+{
+"short": ["Astrana Health", "Astrana Health"],
+"h1": ["Astrana Health: phone impersonation, then class actions", "Astrana Health：冒充电话入侵，随后遭集体诉讼"],
+"dek": ["Callers spoofing the company’s main phone number tried to talk employees into giving access. Astrana Health called the incident material because of the data involved; within weeks it faced several class actions.", "有人冒用公司总机号码致电员工，试图骗取系统访问权限。Astrana Health 因涉及数据的敏感性认定事件重大，几周内便面临多起集体诉讼。"],
+"bg_h": ["A health-care company and its management services subsidiary", "医疗保健公司及其管理服务子公司"],
+"what_h": ["Social engineering by phone", "通过电话实施的社会工程攻击"],
+"what": [
+ ["Astrana’s subsidiary Astrana Health Management detected unusual activity. Threat actors impersonating staff and spoofing the main corporate phone number had called employees to get access to systems. The company reset credentials, restricted remote-access tools, restored some systems from clean backups and notified law enforcement and regulators. <a data-src='k8_1'></a>",
+  "Astrana 的子公司 Astrana Health Management 发现异常活动：攻击者冒充公司员工、伪造公司总机号码致电员工，试图获取系统访问权限。公司重置了凭证、限制远程访问工具、用干净备份恢复了部分系统，并通知了执法部门和监管机构。<a data-src='k8_1'></a>"],
+ ["The 8-K said private or confidential information on company servers had been accessed or acquired, and that it was still assessing whether patient, employee, provider, business and financial data were affected. <a data-src='k8_1'></a>",
+  "8-K 称公司服务器上的部分私密或机密信息已被访问或获取，公司仍在评估患者、员工、签约医生、业务和财务数据是否受到影响。<a data-src='k8_1'></a>"]
+],
+"mat_h": ["Material as of 22 September, financial effect not expected to be material", "9 月 22 日认定重大，预计财务影响不重大"],
+"mat_ps": [["Astrana determined the incident was material as of 22 September 2026 because of the confidential and sensitive data involved, and filed the 8-K the next day. It also said it did not currently expect a material effect on its financial condition. The pipeline coded the filing as “not yet determined”; the text reads as “material”.",
+  "Astrana 因涉及机密和敏感数据，于 2026 年 9 月 22 日认定事件重大，次日提交 8-K。公司同时表示目前预计不会对财务状况产生重大影响。流水线把这份申报编码为“尚未确定”，但原文应读作“重大”。"]],
+"quotes": [
+ {"src": "k8_1", "text": "…the Company has determined that the incident is material as of September 22, 2026 , due to the potential confidential and sensitive nature of the data that is involved.", "gl": ["The company called the incident material because of the data involved.", "公司因涉及的数据而认定事件重大。"]}
+],
+"out_h": ["Class actions, no provision recorded, insurance expected to cover part", "集体诉讼、未计提准备、保险预计覆盖部分损失"],
+"out": [["The 10-Q for the third quarter of 2026 says the company was served with several putative class actions in Los Angeles Superior Court and the federal court for the Central District of California. It recorded no provision for losses at 30 September 2026 and said its cyber insurance should offset part of the costs, though perhaps not all. <a data-src='q261106'></a>",
+  "2026 年第三季度 10-Q 称，公司在洛杉矶高等法院和加州中区联邦法院被提起多起拟议集体诉讼。截至 2026 年 9 月 30 日未计提损失准备，并表示网络安全保险预计可抵消部分成本，但可能无法覆盖全部。<a data-src='q261106'></a>"]],
+"figs": [[["Declared material", "认定重大"], ["22 Sep 2026", "2026年9月22日"], "k8_1"], [["Loss provision at 30 Sep 2026", "截至 2026年9月30日的损失准备"], ["None recorded", "未计提"], "q261106"]],
+"tl": {"k8_1": ["Item 1.05 8-K: incident material as of 22 September because of the data", "Item 1.05 8-K：因数据于 9 月 22 日认定重大"],
+       "q261106": ["10-Q: class actions filed; no loss provision; insurance expected to cover part", "10-Q：遭集体诉讼；未计提准备；保险预计覆盖部分"]},
+"mat": {"k8_1": {"text": ["Material (data); no material financial effect expected", "重大（数据）；预计无重大财务影响"], "tone": "material"}},
+"issues": ["pipeline materiality code undetermined, but the 8-K says the incident is material as of 22 Sep 2026; review"]
+}

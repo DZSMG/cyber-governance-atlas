@@ -1,0 +1,147 @@
+{
+ "AHCO": [
+  "no post-incident Item 1C yet",
+  "pipeline materiality code not_material, but the 8-K says the incident is material (data); review"
+ ],
+ "AMGN": [
+  "no post-incident Item 1C yet",
+  "pipeline materiality code undetermined, but the 8-K says the incident is material (data); review",
+  "the 7.01 8-K of 24 Nov 2026 found by the keyword search is unrelated boilerplate and is left out"
+ ],
+ "ASTH": [
+  "no post-incident Item 1C yet",
+  "pipeline materiality code undetermined, but the 8-K says the incident is material as of 22 Sep 2026; review"
+ ],
+ "BDN": [
+  "8-K describes encryption deployed by a third party, but the pipeline ransomware flag is false (the word is not used)"
+ ],
+ "BSX": [
+  "no post-incident Item 1C yet",
+  "pipeline materiality code none, but the Item 1.05 8-K says the incident is likely to have a material impact on Q3/FY2026 results; review",
+  "the first filing was an Item 8.01 8-K (26 Aug 2026) that the pipeline does not count as an Item 1.05 filing"
+ ],
+ "CNDT": [
+  "8-K filed 91 days after the disruption (the filing explains the wait as time to analyse the stolen files)",
+  "pipeline materiality code none, though the 8-K reports material non-recurring expenses"
+ ],
+ "COIN": [],
+ "COR": [
+  "no pre-incident Item 1C in the data",
+  "broken chain: the 8-K/A of 31 Jul 2024 is split into its own incident (INC0023 = COR-2) because it came 155 days after the 8-K",
+  "pipeline code for the first 8-K is not_material; the text says not yet determined",
+  "no pre-incident Item 1C exists (fiscal year ends in September; FY2023 10-K predates the rule)"
+ ],
+ "COR-2": [
+  "no pre-incident Item 1C in the data",
+  "duplicate of COR (same incident, 8-K/A)"
+ ],
+ "CPNG": [],
+ "DBX": [],
+ "DNUT": [],
+ "EGHT": [
+  "no post-incident Item 1C yet",
+  "pipeline materiality code none, but the 8-K says not expected to be material; review"
+ ],
+ "FAF": [
+  "no pre-incident Item 1C in the data",
+  "pipeline materiality code none/none, but the final 8-K/A says material to Q4 2023 results; review",
+  "FY2023 Item 1C names this incident as an exception, yet prior_incident_mentioned is false; review"
+ ],
+ "FFIV": [
+  "pipeline materiality code not_material, but the 8-K leaves the financial effect under evaluation; review",
+  "8-K filed 67 days after discovery under a DOJ national-security delay (Item 1.05(c))"
+ ],
+ "HAL": [
+  "no pre-incident Item 1C in the data",
+  "8-K says not material, but the FY2024 10-K calls it a material event; inconsistent",
+  "pipeline materiality code none, but the 8-K text reads as not material",
+  "no FY2023 Item 1C row in governance_features_v2 for HAL although the FY2023 10-K (6 Feb 2024) predates the incident",
+  "first filing was an Item 8.01 8-K (23 Aug 2024)"
+ ],
+ "HPE": [
+  "no pre-incident Item 1C in the data",
+  "pipeline materiality code not_material, but the 8-K leaves the financial effect undetermined; review",
+  "no pre-incident Item 1C (fiscal year ends October; FY2023 10-K predates the rule)",
+  "8-K filed 43 days after notification"
+ ],
+ "IRTC": [
+  "no post-incident Item 1C yet",
+  "pipeline materiality code undetermined, but the 8-K says the incident is material (data volume); review"
+ ],
+ "MSFT": [
+  "no pre-incident Item 1C in the data",
+  "pipeline materiality code not_material for both filings, but the text says not yet determined; review",
+  "FY2024 Item 1C extracted as 4 words (extraction failure)",
+  "no pre-incident Item 1C (fiscal year ends June; FY2023 10-K predates the rule)"
+ ],
+ "NPK": [
+  "no 8-K/A resolving the possible material impact (broken chain: open question never closed)",
+  "FY2025 Item 1C describes the incident, yet prior_incident_mentioned is false; review",
+  "pipeline materiality code none; the 8-K says possibly material"
+ ],
+ "NUE": [
+  "pipeline code for the first 8-K is not_material; the text leaves materiality open"
+ ],
+ "NUTX": [
+  "no post-incident Item 1C yet",
+  "pipeline materiality code not_material, but the Item 1.05 8-K says the impact cannot be estimated; review",
+  "the Q3 2026 10-Q refers to a September 2026 update that is not among the gathered 8-K filings; not verified",
+  "first filing was an Item 8.01 8-K (24 Aug 2026)"
+ ],
+ "OSUR": [
+  "no pre-incident Item 1C in the data",
+  "no FY2023 Item 1C row in governance_features_v2 for OSUR although the FY2023 10-K (11 Mar 2024) predates the incident"
+ ],
+ "PRU": [
+  "no pre-incident Item 1C in the data",
+  "pipeline materiality code not_material for both filings, but the text says not determined; review",
+  "ransomware flag is a false positive (the amendment says no ransomware was found)",
+  "no pre-incident Item 1C (the FY2023 10-K was filed after the 8-K)"
+ ],
+ "SAH": [
+  "third_party_involved flag is false, but the incident was at a vendor (CDK Global); review",
+  "first filing was an Item 8.01 8-K (21 Jun 2024)"
+ ],
+ "SSB": [
+  "no pre-incident Item 1C in the data",
+  "pipeline code for the first 8-K is not_material; the text says not determined",
+  "8-K/A says not reasonably likely to be material, yet the FY2024 and FY2025 10-K XBRL material-effect flag is true",
+  "no pre-incident Item 1C (the FY2023 10-K was filed after the 8-K)"
+ ],
+ "ST": [
+  "pipeline materiality code none, but the 8-K says not expected to be material for Q2; review"
+ ],
+ "STLN": [
+  "no post-incident Item 1C yet",
+  "broken chain: the voluntary Item 7.01 8-K of 6 Nov 2025 about the same vendor incident is outside the pipeline's window; added by hand",
+  "pipeline materiality code not_material, but the 8-K leaves the financial effect under evaluation; review"
+ ],
+ "SYK": [
+  "no post-incident Item 1C yet",
+  "the original report (11 Mar 2026) was an Item 8.01 8-K; the pipeline's only Item 1.05 filing is the 8-K/A",
+  "MedSurg margin figure is the manufacturing/supply chain line, which the 10-Q attributes primarily (not only) to idle production time"
+ ],
+ "T": [
+  "8-K filed 84 days after AT&T learned of the claim, under two DOJ delay determinations",
+  "third_party_involved flag is false, although the data was taken from a workspace on a third-party cloud platform; review"
+ ],
+ "UFPT": [
+  "contradiction: 8-K says not reasonably likely to be material; the 10-K risk factor three days later calls it a material IT systems incident",
+  "FY2025 Item 1C defines the incident, but prior_incident_mentioned is false"
+ ],
+ "UNFI": [
+  "broken chain: the first report was an Item 8.01 8-K on 9 Jun 2025, outside the pipeline; added by hand",
+  "law_enforcement_notified and external_experts_engaged are false, but the 9 Jun 8.01 filing says both; the flags read only the Item 1.05 text"
+ ],
+ "VFC": [
+  "no pre-incident Item 1C in the data",
+  "pipeline codes first undetermined / last none; the first 8-K says material to operations, the 8-K/A says not material to results",
+  "no pre-incident Item 1C (the FY2023 10-K predates the Item 1C rule)",
+  "the 17 Jul 2024 8-K mentions the incident only in forward-looking boilerplate; dropped"
+ ],
+ "WST": [
+  "no post-incident Item 1C yet",
+  "pipeline materiality code none for both filings, but the 8-K determines a \u201cmaterial cybersecurity attack\u201d and the 8-K/A says not material to guidance",
+  "Item 1C shrank from 659 to 406 words in the FY2025 10-K, filed before the incident"
+ ]
+}

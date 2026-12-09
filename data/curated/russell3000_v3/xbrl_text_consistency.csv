@@ -1,0 +1,7 @@
+xbrl_flag,meaning,text_proxy,n,xbrl_true_share,text_true_share,both_true,xbrl_only,text_only,both_false,agreement
+CybersecurityRiskManagementProcessesIntegratedFlag,Processes integrated into overall risk management,text_erm_integration,4292,0.996,0.839,3584,690,15,3,0.836
+CybersecurityRiskManagementThirdPartyEngagedFlag,"Third parties (assessors, consultants, auditors) engaged",third_party_assessor,4430,0.995,0.846,3738,670,11,11,0.846
+CybersecurityRiskThirdPartyOversightAndIdentificationProcessesFlag,Processes to oversee third-party service provider risk,vendor_risk_program,4413,0.994,0.722,3173,1215,15,10,0.721
+CybersecurityRiskManagementPositionsOrCommitteesResponsibleFlag,Management positions or committees responsible,lead_role_disclosed,4447,0.998,0.873,3873,565,8,1,0.871
+CybersecurityRiskManagementPositionsOrCommitteesResponsibleReportToBoardFlag,Responsible positions report to the board or a committee,board_reporting_mentioned,4387,0.997,0.972,4248,125,14,0,0.968
+CybersecurityRiskMateriallyAffectedOrReasonablyLikelyToMateriallyAffectRegistrantFlag,"Risks materially affected, or are reasonably likely to (text proxy: prior incident mentioned; weak)",prior_incident_mentioned,4454,0.044,0.225,53,141,947,3313,0.756

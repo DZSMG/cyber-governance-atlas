@@ -1,0 +1,255 @@
+{
+ "_about": "Share-price module content for the PRU case page (2026-12-08, batch 2). Merged into web/data/cases/PRU.json by scripts/cases/merge_price.py. Moves computed from Tiingo daily adjusted closes (scripts/cases/price_stats.py -> data/cases/price_stats_PRU.json); filing times from EDGAR acceptance timestamps. Concurrent news is kind=conf and is not attributed to the incident; press figures are quoted only from the linked sources, differences noted.",
+ "src": {
+  "e_q4": "https://www.sec.gov/Archives/edgar/data/1137774/000113777424000007/exhibit991-4q23earningspre.htm",
+  "e_q1": "https://www.sec.gov/Archives/edgar/data/1137774/000113777424000064/exhibit991-1q24earningspre.htm",
+  "e_q2": "https://www.sec.gov/Archives/edgar/data/1137774/000113777424000147/exhibit991-2q24earningspre.htm",
+  "x_cfo": "https://www.sec.gov/Archives/edgar/data/1137774/000119312524025336/d92706d8k.htm",
+  "bl_pru": "https://news.bloomberglaw.com/insurance/prudential-says-hackers-gained-access-to-its-computer-systems",
+  "rt_cpi": "https://www.kitco.com/news/off-the-wire/2024-02-14/wall-st-ends-sharply-lower-hot-inflation-sparks-sell",
+  "rt_jobs": "https://www.kitco.com/news/off-the-wire/2024-08-02/us-jobs-data-fuels-stock-selloff-investors-turn-safe-haven-bonds"
+ },
+ "price": {
+  "win": [
+   "2023-12-29",
+   "2024-08-06"
+  ],
+  "base": "2024-02-13",
+  "peers": [
+   "SPY",
+   "XLF"
+  ],
+  "nodes": [
+   {
+    "d": "2024-02-06",
+    "kind": "earn",
+    "src": "e_q4",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q4 2023 results",
+     "zh": "2023 年四季度业绩"
+    },
+    "note": {
+     "en": "Released after the close, the day after detection; the release does not mention the incident. PRU rose 5.6% on 7 February (SPY +0.8%, XLF +0.8%).",
+     "zh": "收盘后发布，即发现入侵的次日；新闻稿未提及网络事件。2月7日 PRU 上涨 5.6%（SPY +0.8%，XLF +0.8%）。"
+    }
+   },
+   {
+    "d": "2024-02-06",
+    "kind": "ev",
+    "src": "x_cfo",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "New CFO named",
+     "zh": "任命新首席财务官"
+    },
+    "note": {
+     "en": "Item 5.02 8-K filed the same evening: Yanela Frias to become chief financial officer from 15 March 2024. Not part of the incident.",
+     "zh": "同晚提交的 Item 5.02 8-K：Yanela Frias 自 2024年3月15日 起任首席财务官。与网络事件无关。"
+    }
+   },
+   {
+    "d": "2024-02-13",
+    "kind": "conf",
+    "src": "rt_cpi",
+    "by": "Reuters",
+    "label": {
+     "en": "Hot inflation: market sell-off",
+     "zh": "通胀超预期：大盘下跌"
+    },
+    "note": {
+     "en": "Reuters reported Wall Street ending sharply lower after hotter-than-expected consumer prices. PRU closed −1.9%, SPY −1.4%, XLF −1.4%, all before the 8-K. Concurrent news, not part of the incident.",
+     "zh": "路透社报道消费者物价高于预期后美股大幅收低。当日 PRU 收跌 1.9%，SPY 和 XLF 均收跌 1.4%，均发生在 8-K 提交之前。属同期消息，与网络事件无关。"
+    }
+   },
+   {
+    "d": "2024-02-13",
+    "kind": "sec",
+    "src": "k8_1",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Item 1.05 8-K (after the close)",
+     "zh": "Item 1.05 8-K（收盘后提交）"
+    },
+    "note": {
+     "en": "Filed after the close: unauthorized access detected on 5 February; no material impact on operations so far and not determined to be reasonably likely to be material to results. Bloomberg Law reported the filing the same evening. PRU +1.1% on 14 February (SPY +0.9%, XLF +1.0%).",
+     "zh": "收盘后提交：2月5日发现未经授权的访问；迄今对运营没有重大影响，尚未认定可能对经营成果产生重大影响。彭博法律当晚报道了这份申报。2月14日 PRU 上涨 1.1%（SPY +0.9%，XLF +1.0%）。"
+    },
+    "src2": "bl_pru",
+    "by2": "Bloomberg Law"
+   },
+   {
+    "d": "2024-02-21",
+    "kind": "sec",
+    "src": "k8_2",
+    "by": "SEC 8-K/A",
+    "label": {
+     "en": "8-K/A before the open: client data taken",
+     "zh": "8-K/A（开盘前）：客户数据被窃"
+    },
+    "note": {
+     "en": "Filed before the open: limited data including some client information and personal data was exfiltrated; the materiality sentence is unchanged. PRU +0.3% that day (SPY +0.1%, XLF +0.3%).",
+     "zh": "开盘前提交：包括部分客户信息和个人数据在内的少量数据被窃取；重大性表述不变。当日 PRU 上涨 0.3%（SPY +0.1%，XLF +0.3%）。"
+    }
+   },
+   {
+    "d": "2024-02-21",
+    "kind": "sec",
+    "src": "k240221",
+    "by": "SEC 10-K",
+    "label": {
+     "en": "10-K FY2023 (during trading)",
+     "zh": "2023 财年 10-K（交易时段提交）"
+    },
+    "note": {
+     "en": "Filed during trading the same day. Its first Item 1C refers to the incident and repeats the materiality sentence; no cost figure.",
+     "zh": "同日交易时段提交。其首份 Item 1C 提及此次事件并重复重大性表述；没有成本数字。"
+    }
+   },
+   {
+    "d": "2024-04-30",
+    "kind": "earn",
+    "src": "e_q1",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q1 2024 results",
+     "zh": "2024 年一季度业绩"
+    },
+    "note": {
+     "en": "Released after the close; no mention of the incident. PRU +1.7% on 1 May (SPY −0.3%, XLF 0.0%).",
+     "zh": "收盘后发布；未提及网络事件。5月1日 PRU 上涨 1.7%（SPY −0.3%，XLF 0.0%）。"
+    }
+   },
+   {
+    "d": "2024-08-01",
+    "kind": "earn",
+    "src": "e_q2",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q2 2024 results",
+     "zh": "2024 年二季度业绩"
+    },
+    "note": {
+     "en": "Released after the close; no mention of the incident. PRU fell 10.0% on 2 August (SPY −1.9%, XLF −2.5%), the largest daily move in the window.",
+     "zh": "收盘后发布；未提及网络事件。8月2日 PRU 下跌 10.0%（SPY −1.9%，XLF −2.5%），为窗口内最大单日波动。"
+    }
+   },
+   {
+    "d": "2024-08-02",
+    "kind": "conf",
+    "src": "rt_jobs",
+    "by": "Reuters",
+    "label": {
+     "en": "Weak jobs data: market sell-off",
+     "zh": "就业数据疲弱：大盘下跌"
+    },
+    "note": {
+     "en": "Reuters reported July jobs data fuelling a stock sell-off and a move into bonds. SPY −1.9%, XLF −2.5% that day. Concurrent news, not part of the incident.",
+     "zh": "路透社报道 7 月就业数据引发股市抛售、资金转向债券。当日 SPY 下跌 1.9%，XLF 下跌 2.5%。属同期消息，与网络事件无关。"
+    }
+   }
+  ]
+ },
+ "ex": {
+  "title": {
+   "en": "PRU moved about as much as the market on the filing days; its large moves came the days after results",
+   "zh": "申报日 PRU 的波动与大盘相近；大幅波动出现在业绩发布次日"
+  },
+  "src": {
+   "en": "Prices: Tiingo, daily adjusted close, rebased to 100 at the close on 13 Feb 2024 (the 8-K was filed after that close); SPY = S&amp;P 500 ETF, XLF = financials ETF. Window: 30 trading days before to 120 after. Events: SEC EDGAR, Bloomberg Law and Reuters; each marker links to its source. Descriptive only; no abnormal returns.",
+   "zh": "股价：Tiingo 日调整收盘价，以 2024年2月13日收盘为 100（8-K 在当日收盘后提交）；SPY 为标普 500 ETF，XLF 为金融 ETF。窗口：前 30 至后 120 个交易日。事件：SEC EDGAR、彭博法律和路透社；每个标记都链接到出处。仅作描述，不计算超额收益。"
+  }
+ },
+ "story": {
+  "after": "Outcome",
+  "ex": "price",
+  "nodes": true,
+  "k": {
+   "en": "Share price",
+   "zh": "股价"
+  },
+  "h": {
+   "en": "The filing days moved with the market; results days moved more",
+   "zh": "申报日随大盘波动；业绩日波动更大"
+  },
+  "ps": [
+   {
+    "en": "The 8-K came out after the close on 13 February, a day on which hotter-than-expected inflation data had already pulled the market down: PRU closed −1.9%, SPY −1.4% and XLF −1.4%. On 14 February, the first trading day after the 8-K, PRU rose 1.1% (SPY +0.9%, XLF +1.0%). The amendment that disclosed client data, filed before the open on 21 February, came on a +0.3% day (XLF +0.3%). <a data-src='k8_1'></a> <a data-src='rt_cpi'></a> <a data-src='k8_2'></a>",
+    "zh": "8-K 于 2月13日收盘后发布。当天通胀数据高于预期，大盘已经下跌：PRU 收跌 1.9%，SPY 和 XLF 均收跌 1.4%。8-K 后的首个交易日 2月14日，PRU 上涨 1.1%（SPY +0.9%，XLF +1.0%）。2月21日开盘前提交、披露客户数据被窃的修订当天，PRU 上涨 0.3%（XLF +0.3%）。 <a data-src='k8_1'></a> <a data-src='rt_cpi'></a> <a data-src='k8_2'></a>"
+   },
+   {
+    "en": "Between detection and the filing, the fourth-quarter results came out after the close on 6 February, without a mention of the incident, together with the appointment of a new CFO. PRU rose 5.6% the next day (SPY +0.8%, XLF +0.8%). From the close on 2 February, before detection, to the close on 13 February, before the 8-K, PRU gained 2.0% while SPY was flat (−0.1%) and XLF fell 0.6%. <a data-src='e_q4'></a> <a data-src='x_cfo'></a>",
+    "zh": "在发现入侵与提交 8-K 之间，2月6日收盘后发布了四季度业绩（未提及网络事件），同时宣布任命新首席财务官。次日 PRU 上涨 5.6%（SPY +0.8%，XLF +0.8%）。从发现前的 2月2日收盘到 8-K 之前的 2月13日收盘，PRU 上涨 2.0%，SPY 基本持平（−0.1%），XLF 下跌 0.6%。 <a data-src='e_q4'></a> <a data-src='x_cfo'></a>"
+   },
+   {
+    "en": "The largest move in the window was a 10.0% fall on 2 August, the day after second-quarter results and the day of weak US jobs data (SPY −1.9%, XLF −2.5%); no report found gives a reason tied to the incident, and the release does not mention it. Over the whole window, from the close on 13 February to 6 August, PRU gained 4.1%, against +6.4% for SPY and +8.0% for XLF. <a data-src='e_q2'></a> <a data-src='rt_jobs'></a>",
+    "zh": "窗口内最大的波动是 8月2日下跌 10.0%，即二季度业绩发布次日，也是美国就业数据疲弱的当天（SPY −1.9%，XLF −2.5%）；没有找到把这次下跌与网络事件联系起来的报道，新闻稿也未提及事件。整个窗口（2月13日收盘至 8月6日）PRU 上涨 4.1%，SPY 上涨 6.4%，XLF 上涨 8.0%。 <a data-src='e_q2'></a> <a data-src='rt_jobs'></a>"
+   },
+   {
+    "en": "All moves are computed from daily adjusted closes (Tiingo). The two press reports are dated summaries of market-wide days and give no figure for Prudential.",
+    "zh": "所有涨跌幅均按 Tiingo 的日调整收盘价计算。两篇路透社报道是对大盘行情的当日综述，没有给出保德信的数字。"
+   }
+  ],
+  "after_ps": [
+   {
+    "en": "Dated events in Exhibit C2 (numbers match the chart; grey rings are concurrent news):",
+    "zh": "图表 C2 中的事件（编号与图中一致；灰色空心圈为同期其他消息）："
+   }
+  ]
+ },
+ "sources": [
+  {
+   "src": "e_q4",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q4 2023 results) · 6 Feb 2024",
+    "zh": "8-K 附件 99.1（2023 年四季度业绩）· 2024年2月6日"
+   }
+  },
+  {
+   "src": "x_cfo",
+   "label": {
+    "en": "8-K (Item 5.02) · 6 Feb 2024",
+    "zh": "8-K（Item 5.02）· 2024年2月6日"
+   }
+  },
+  {
+   "src": "e_q1",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q1 2024 results) · 30 Apr 2024",
+    "zh": "8-K 附件 99.1（2024 年一季度业绩）· 2024年4月30日"
+   }
+  },
+  {
+   "src": "e_q2",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q2 2024 results) · 1 Aug 2024",
+    "zh": "8-K 附件 99.1（2024 年二季度业绩）· 2024年8月1日"
+   }
+  },
+  {
+   "src": "bl_pru",
+   "label": {
+    "en": "Bloomberg Law · 13 Feb 2024",
+    "zh": "彭博法律 · 2024年2月13日"
+   }
+  },
+  {
+   "src": "rt_cpi",
+   "label": {
+    "en": "Reuters · 13 Feb 2024",
+    "zh": "路透社 · 2024年2月13日"
+   }
+  },
+  {
+   "src": "rt_jobs",
+   "label": {
+    "en": "Reuters · 2 Aug 2024",
+    "zh": "路透社 · 2024年8月2日"
+   }
+  }
+ ],
+ "notes": {
+  "en": "Facts come from the linked filings and dated news reports. Share prices are descriptive context only: no abnormal returns or statistical tests. Filing times are EDGAR acceptance times.",
+  "zh": "事实来自所链接的申报文件和有日期的新闻报道。股价仅作描述性背景，不计算超额收益，不做统计检验。申报时间按 EDGAR 受理时间。"
+ }
+}

@@ -1,0 +1,32 @@
+{
+"short": ["Starling Oncology", "Starling Oncology"],
+"day0": "2026-05-20", "day0_label": ["Notified by vendor’s administrator", "供应商管理方通知"],
+"h1": ["Starling Oncology: a vendor incident that became an Item 1.05 filing six months later", "Starling Oncology：一起供应商事件，半年后升级为 Item 1.05 申报"],
+"dek": ["The company, which filed as The Oncology Institute, first reported a software vendor’s incident in November 2025 as a short delay in collections. In May 2026 the vendor’s administrator said patient data in the company’s systems had been accessed, and it filed under Item 1.05.", "这家公司当时以 The Oncology Institute 的名义申报。2025 年 11 月，它首次披露一家软件供应商的事件，称只会造成短暂的回款延迟。2026 年 5 月，供应商的管理方通知称公司系统中的患者数据遭访问，公司随即按 Item 1.05 申报。"],
+"bg_h": ["An oncology practice group relying on outside software vendors", "依赖外部软件供应商的肿瘤诊疗集团"],
+"bg": [["The company filed under the name The Oncology Institute, Inc. until it was renamed Starling Oncology, Inc.; the SEC record lists both names.", "公司曾以 The Oncology Institute, Inc. 的名义申报，后更名为 Starling Oncology, Inc.；SEC 记录中两个名称都有。"]],
+"what_h": ["From a billing delay to patient data", "从回款延迟到患者数据"],
+"what": [
+ ["On 3 November 2025 the company determined that a cybersecurity incident at an IT software provider could delay fee-for-service collections. Its voluntary Item 7.01 8-K of 6 November expected a brief, immaterial delay and said the vendor had found no evidence that patient data was compromised. <a data-src='x8_9'></a>",
+  "2025 年 11 月 3 日，公司判断一家 IT 软件供应商的网络安全事件可能延迟按服务收费业务的回款。11 月 6 日自愿提交的 Item 7.01 8-K 预计只会造成短暂、不重大的延迟，并称供应商未发现患者数据受损的证据。<a data-src='x8_9'></a>"],
+ ["On 20 May 2026 Kroll, the vendor’s third-party administrator, told the company that a third party had accessed some of the company’s information systems, including systems holding patient data. The Item 1.05 8-K followed two days later; the company said other health-care providers were also affected and that it would offer credit monitoring. <a data-src='k8_1'></a>",
+  "2026 年 5 月 20 日，供应商的第三方管理方 Kroll 通知公司，有第三方访问了公司的部分信息系统，其中包括存有患者数据的系统。两天后公司提交 Item 1.05 8-K，称其他医疗机构也受到影响，并将提供信用监控服务。<a data-src='k8_1'></a>"]
+],
+"mat_h": ["No material operational impact; the rest being evaluated", "运营未受重大影响；其余影响评估中"],
+"mat_ps": [["The 8-K said the incident had not had a material impact on operations, financial systems or quality of care, and that the company was evaluating any other material impact, including on financial condition. The pipeline coded it “not material”; the financial question is open.",
+  "8-K 称事件没有对运营、财务系统或医疗质量产生重大影响，公司正在评估其他可能的重大影响，包括对财务状况的影响。流水线编码为“不重大”，但财务问题实际上没有结论。"]],
+"quotes": [
+ {"src": "x8_9", "text": "Based on the Company's current assessment, this incident is expected to result in a brief immaterial delay in the collection of some claims in the Company's fee-for-service segment.", "gl": ["November 2025: an immaterial billing delay.", "2025 年 11 月：短暂且不重大的回款延迟。"]}
+],
+"out_h": ["No further filing on the incident yet", "此后尚无关于该事件的申报"],
+"out": [["The 10-K for 2025 repeats the November determination about collections. The 10-Q filings for the June and September 2026 quarters were gathered but contain no sentences about the incident under this project’s search. <a data-src='k260312'></a>",
+  "2025 财年 10-K 重述了 11 月关于回款的判断。2026 年 6 月和 9 月季度的 10-Q 已收集，但按本项目的检索没有找到关于此次事件的句子。<a data-src='k260312'></a>"]],
+"extra_8k": [{"key": "x8_9", "date": "2025-11-06", "items": "7.01", "url": "https://www.sec.gov/Archives/edgar/data/1799191/000107997325001666/toi_8k.htm",
+              "desc": ["Item 7.01 8-K: vendor incident; brief, immaterial collections delay expected", "Item 7.01 8-K：供应商事件；预计回款短暂、不重大延迟"]}],
+"tl": {"k8_1": ["Item 1.05 8-K: vendor’s administrator reports access to patient data", "Item 1.05 8-K：供应商管理方通报患者数据遭访问"],
+       "k260312": ["10-K FY2025: repeats the November collections determination", "2025 财年 10-K：重述 11 月关于回款的判断"],
+       "q260806": ["10-Q: no sentences about the incident found", "10-Q：未找到关于该事件的句子"],
+       "q261106": ["10-Q: no sentences about the incident found", "10-Q：未找到关于该事件的句子"]},
+"mat": {"k8_1": {"text": ["No material operational impact; other impact being evaluated", "运营未受重大影响；其他影响评估中"]}},
+"issues": ["broken chain: the voluntary Item 7.01 8-K of 6 Nov 2025 about the same vendor incident is outside the pipeline's window; added by hand", "pipeline materiality code not_material, but the 8-K leaves the financial effect under evaluation; review"]
+}

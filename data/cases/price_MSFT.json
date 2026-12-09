@@ -1,0 +1,139 @@
+{
+ "_about": "Share-price module content for the MSFT case page (2026-12-08, batch 1). Merged into web/data/cases/MSFT.json by scripts/cases/merge_price.py. Moves computed from Tiingo daily adjusted closes (scripts/cases/price_stats.py -> data/cases/price_stats_MSFT.json); filing times from EDGAR acceptance timestamps. Concurrent news is kind=conf and is not attributed to the incident; press figures are quoted only from the linked sources, differences noted.",
+ "src": {
+  "e_q2": "https://www.sec.gov/Archives/edgar/data/789019/000095017024008809/msft-ex99_1.htm",
+  "e_q3": "https://www.sec.gov/Archives/edgar/data/789019/000095017024048268/msft-ex99_1.htm"
+ },
+ "price": {
+  "win": [
+   "2023-12-05",
+   "2024-07-12"
+  ],
+  "base": "2024-01-19",
+  "peers": [
+   "SPY",
+   "XLK"
+  ],
+  "nodes": [
+   {
+    "d": "2024-01-19",
+    "kind": "sec",
+    "src": "k8_1",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Item 1.05 8-K (after the close)",
+     "zh": "Item 1.05 8-K（收盘后提交）"
+    },
+    "note": {
+     "en": "Filed after the close: a nation-state actor reached a small share of corporate email accounts, including senior leaders’. MSFT had closed +1.2% (SPY +1.3%, XLK +2.3%); on 22 January it fell 0.5% (SPY +0.2%, XLK +0.4%).",
+     "zh": "收盘后提交：国家背景的攻击者进入少量公司邮箱，包括高管邮箱。当日 MSFT 已收涨 1.2%（SPY +1.3%，XLK +2.3%）；1月22日下跌 0.5%（SPY +0.2%，XLK +0.4%）。"
+    }
+   },
+   {
+    "d": "2024-01-30",
+    "kind": "earn",
+    "src": "e_q2",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q2 FY2024 results",
+     "zh": "2024 财年二季度业绩"
+    },
+    "note": {
+     "en": "Released after the close; the incident is not mentioned beyond general cyber risk wording. MSFT −2.7% the next day (SPY −1.6%, XLK −2.1%).",
+     "zh": "收盘后发布；除一般性网络风险表述外未提及该事件。次日 MSFT 下跌 2.7%（SPY −1.6%，XLK −2.1%）。"
+    }
+   },
+   {
+    "d": "2024-03-08",
+    "kind": "sec",
+    "src": "k8_2",
+    "by": "SEC 8-K/A",
+    "label": {
+     "en": "8-K/A: source code accessed",
+     "zh": "8-K/A：源代码库被访问"
+    },
+    "note": {
+     "en": "Filed before the open: the actor had used information from the emails to reach some source-code repositories and internal systems. MSFT −0.7% (SPY −0.6%, XLK −1.5%).",
+     "zh": "开盘前提交：攻击者利用邮件中的信息进入部分源代码库和内部系统。当日 MSFT 下跌 0.7%（SPY −0.6%，XLK −1.5%）。"
+    }
+   },
+   {
+    "d": "2024-04-25",
+    "kind": "earn",
+    "src": "e_q3",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q3 FY2024 results",
+     "zh": "2024 财年三季度业绩"
+    },
+    "note": {
+     "en": "Released after the close. MSFT +1.8% the next day (SPY +1.0%, XLK +1.1%).",
+     "zh": "收盘后发布。次日 MSFT 上涨 1.8%（SPY +1.0%，XLK +1.1%）。"
+    }
+   }
+  ]
+ },
+ "ex": {
+  "title": {
+   "en": "Microsoft’s moves on the two disclosure days were within a percentage point of the market’s",
+   "zh": "微软在两次披露日的波动与大盘相差不到 1 个百分点"
+  },
+  "src": {
+   "en": "Prices: Tiingo, daily adjusted close, rebased to 100 at the close on 19 Jan 2024 (the 8-K was filed after that close); SPY = S&amp;P 500 ETF, XLK = technology ETF. Window: 30 trading days before to 120 after. Events: SEC EDGAR; each marker links to its source. Descriptive only; no abnormal returns.",
+   "zh": "股价：Tiingo 日调整收盘价，以 2024年1月19日收盘为 100（8-K 在当日收盘后提交）；SPY 为标普 500 ETF，XLK 为科技 ETF。窗口：前 30 至后 120 个交易日。事件：SEC EDGAR；每个标记都链接到出处。仅作描述，不计算超额收益。"
+  }
+ },
+ "story": {
+  "after": "Outcome",
+  "ex": "price",
+  "nodes": true,
+  "k": {
+   "en": "Share price",
+   "zh": "股价"
+  },
+  "h": {
+   "en": "Neither filing moved the stock much more than the market; no cost figure was ever disclosed",
+   "zh": "两份申报引起的波动都与大盘相近；公司始终没有披露成本数字"
+  },
+  "ps": [
+   {
+    "en": "The 8-K was filed after the close on Friday 19 January, so the first reaction came on 22 January: MSFT fell 0.5%, while the S&amp;P 500 ETF rose 0.2% and the technology ETF 0.4%. The 8-K/A of 8 March, filed before the open, added that some source-code repositories and internal systems had been reached; MSFT fell 0.7% that day, against −0.6% for SPY and −1.5% for XLK. <a data-src='k8_1'></a> <a data-src='k8_2'></a>",
+    "zh": "8-K 于 1月19日（周五）收盘后提交，因此第一个交易日反应在 1月22日：MSFT 下跌 0.5%，标普 500 ETF 上涨 0.2%，科技 ETF 上涨 0.4%。3月8日开盘前提交的 8-K/A 补充说部分源代码库和内部系统被访问；当日 MSFT 下跌 0.7%，SPY 下跌 0.6%，XLK 下跌 1.5%。 <a data-src='k8_1'></a> <a data-src='k8_2'></a>"
+   },
+   {
+    "en": "The two earnings releases in the window do not mention the incident beyond general cyber risk wording. MSFT fell 2.7% the day after the January results (SPY −1.6%, XLK −2.1%) and rose 1.8% after the April results. Over the whole window, from 19 January to 12 July, MSFT rose 14.2%, against 16.8% for SPY and 17.2% for XLK. These comparisons are descriptive only. <a data-src='e_q2'></a> <a data-src='e_q3'></a>",
+    "zh": "窗口内两次业绩发布除一般性网络风险表述外都未提及该事件。1月业绩发布次日 MSFT 下跌 2.7%（SPY −1.6%，XLK −2.1%），4月业绩发布次日上涨 1.8%。整个窗口（1月19日至7月12日）MSFT 上涨 14.2%，SPY 上涨 16.8%，XLK 上涨 17.2%。以上对比仅作描述。 <a data-src='e_q2'></a> <a data-src='e_q3'></a>"
+   },
+   {
+    "en": "All moves are computed from daily adjusted closes (Tiingo). I found no Reuters, AP, Bloomberg or CNBC report giving Microsoft’s share move on either disclosure day, so there is no press figure to compare.",
+    "zh": "所有涨跌幅均按 Tiingo 的日调整收盘价计算。未找到路透社、美联社、彭博或 CNBC 对两次披露日微软股价的报道，因此没有媒体数字可供对照。"
+   }
+  ],
+  "after_ps": [
+   {
+    "en": "Dated events in Exhibit C2 (numbers match the chart):",
+    "zh": "图表 C2 中的事件（编号与图中一致）："
+   }
+  ]
+ },
+ "sources": [
+  {
+   "src": "e_q2",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q2 FY2024 results) · 30 Jan 2024",
+    "zh": "8-K 附件 99.1（2024 财年二季度业绩）· 2024年1月30日"
+   }
+  },
+  {
+   "src": "e_q3",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q3 FY2024 results) · 25 Apr 2024",
+    "zh": "8-K 附件 99.1（2024 财年三季度业绩）· 2024年4月25日"
+   }
+  }
+ ],
+ "notes": {
+  "en": "Facts come from the linked filings and dated news reports. Share prices are descriptive context only: no abnormal returns or statistical tests. Filing times are EDGAR acceptance times.",
+  "zh": "事实来自所链接的申报文件和有日期的新闻报道。股价仅作描述性背景，不计算超额收益，不做统计检验。申报时间按 EDGAR 受理时间。"
+ }
+}

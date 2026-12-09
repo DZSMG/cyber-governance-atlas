@@ -1,0 +1,28 @@
+{
+"short": ["Nucor", "纽柯钢铁"],
+"h1": ["Nucor: production halted, then “not material” five weeks later", "纽柯钢铁：停产，五周后认定“不重大”"],
+"dek": ["After an intrusion, Nucor halted some production as a precaution. The first 8-K left materiality open; the amendment five weeks later said the incident was not, and was not likely to be, material.", "遭入侵后，纽柯钢铁出于谨慎暂停了部分生产。首份 8-K 对重大性未作结论；五周后的修订称事件没有也不太可能产生重大影响。"],
+"bg_h": ["A steelmaker with plants across the US", "在全美设有工厂的钢铁企业"],
+"what_h": ["Systems offline, production paused, limited data taken", "系统下线、生产暂停、少量数据被窃"],
+"what": [
+ ["Nucor recently identified unauthorised third-party access to some IT systems, the 8-K of 14 May 2025 said. It took affected systems offline and, as a precaution, halted certain production operations at various locations, which it was restarting at the time of filing. <a data-src='k8_1'></a>",
+  "2025 年 5 月 14 日的 8-K 称，纽柯钢铁近期发现第三方未经授权访问其部分 IT 系统。公司让受影响系统下线，并出于谨慎暂停了多个地点的部分生产，申报时正在恢复。<a data-src='k8_1'></a>"],
+ ["The amendment of 20 June said a threat actor had exfiltrated limited data, that data had been restored from backups, and that production and access to applications had been restored. <a data-src='k8_2'></a>",
+  "6 月 20 日的修订称，攻击者窃取了少量数据，数据已从备份恢复，生产和应用访问均已恢复。<a data-src='k8_2'></a>"]
+],
+"mat_h": ["Open at first, then not material on every count", "起初未定，随后在各方面都不重大"],
+"mat_ps": [["The 8-K said Nucor would continue to monitor the timing and materiality of the incident. The amendment said it had not had, and was not reasonably likely to have, a material impact on operations, financial condition or results. The pipeline coded the first filing as “not material”, which matches the amendment rather than the first wording.",
+  "8-K 称纽柯将继续关注事件的时间和重大性。修订称事件没有也不太可能对运营、财务状况或经营成果产生重大影响。流水线把首份申报编码为“不重大”，这与修订一致，而不是首份申报的措辞。"]],
+"quotes": [
+ {"src": "k8_1", "text": "As the investigation of the incident is ongoing, the Company will continue to monitor the timing and materiality of the incident.", "gl": ["Materiality was left open in the first filing.", "首份申报对重大性未作结论。"]},
+ {"src": "k260225", "text": "…no risks from cybersecurity threats, including as a result of cybersecurity incidents we have experienced in the past, have materially affected or are reasonably likely to materially affect the Company…", "gl": ["The next annual report’s Item 1C: no material effect.", "下一份年报的 Item 1C：没有重大影响。"]}
+],
+"out_h": ["No costs disclosed; Item 1C says no material effect", "没有披露成本；Item 1C 称无重大影响"],
+"out": [["None of the later 10-Q filings mention the incident. The Item 1C of the 10-K for 2025 says no cybersecurity risks, including past incidents, have materially affected the company. <a data-src='k260225'></a>",
+  "之后的 10-Q 都没有提及此次事件。2025 财年 10-K 的 Item 1C 称，包括过往事件在内的网络安全风险均未对公司产生重大影响。<a data-src='k260225'></a>"]],
+"tl": {"k8_1": ["Item 1.05 8-K: production halted as a precaution; materiality being monitored", "Item 1.05 8-K：出于谨慎暂停生产；重大性持续关注"],
+       "k8_2": ["8-K/A: limited data taken; operations restored; not material", "8-K/A：少量数据被窃；运营已恢复；不重大"],
+       "k260225": ["10-K FY2025: Item 1C says no material effect from past incidents", "2025 财年 10-K：Item 1C 称过往事件无重大影响"]},
+"mat": {"k8_1": {"text": ["Being monitored", "持续关注"]}, "k8_2": {"text": ["Not material, not reasonably likely to be", "不重大，也不太可能重大"]}},
+"issues": ["pipeline code for the first 8-K is not_material; the text leaves materiality open"]
+}

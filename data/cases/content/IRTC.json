@@ -1,0 +1,29 @@
+{
+"short": ["iRhythm", "iRhythm"],
+"day0": "2026-06-08", "day0_label": ["Identified", "发现日期"],
+"h1": ["iRhythm: material in two days, $0.8 million of costs so far", "iRhythm：两天内认定重大，迄今成本 80 万美元"],
+"dek": ["Data in third-party business applications was taken through social engineering, and a threat actor demanded payment. iRhythm called the incident material because of the volume of data two days after finding it, but expected no material financial impact.", "攻击者通过社会工程手段窃取了第三方托管业务应用中的数据并索要赎金。iRhythm 在发现事件两天后因数据量认定其重大，但预计不会产生重大财务影响。"],
+"bg_h": ["A heart-monitoring device company holding patient data", "掌握患者数据的心脏监测设备公司"],
+"what_h": ["Third-party-hosted applications and an extortion demand", "第三方托管应用和一份勒索要求"],
+"what": [
+ ["On 8 June 2026 iRhythm identified unauthorised activity in data held on some third-party-hosted business applications. The next day a threat actor claimed to have proprietary data, protected health information and other personal information, and demanded payment not to publish it. iRhythm confirmed data had been exfiltrated, obtained through social engineering. <a data-src='k8_1'></a>",
+  "2026 年 6 月 8 日，iRhythm 发现部分第三方托管业务应用中的数据存在未经授权的活动。次日，攻击者声称掌握公司的专有数据、受保护健康信息和其他个人信息，并索要赎金以换取不公开。iRhythm 确认数据已被窃取，攻击者是通过社会工程手段获得的。<a data-src='k8_1'></a>"],
+ ["The company said no impact was found on its products, clinical or medical device systems, patient safety, manufacturing, distribution or financial reporting. <a data-src='k8_1'></a>",
+  "公司表示未发现对产品、临床或医疗设备系统、患者安全、生产、分销或财务报告造成影响。<a data-src='k8_1'></a>"]
+],
+"mat_h": ["Material because of the data volume, not the money", "因数据量而重大，而非因金额"],
+"mat_ps": [["On 10 June iRhythm determined that the incident was material in light of the volume of potentially affected data. The same 8-K said it was not reasonably likely to have a material impact on financial condition or results. The pipeline coded the filing as “not yet determined”; the text reads as “material”.",
+  "6 月 10 日，iRhythm 因可能受影响的数据量认定事件重大。同一份 8-K 又称事件不太可能对财务状况或经营成果产生重大影响。流水线把这份申报编码为“尚未确定”，但原文应读作“重大”。"]],
+"quotes": [
+ {"src": "k8_1", "text": "On June 10, 2026, the Company determined that the incident is material in light of the volume of the potentially affected data.", "gl": ["Material because of how much data may be affected.", "因可能受影响的数据量而认定重大。"]}
+],
+"out_h": ["Small costs, several lawsuits", "成本不大，诉讼不少"],
+"out": [["The 10-Q for the second quarter of 2026 reported $0.7 million of incident costs and said iRhythm had been named in several lawsuits; it excludes these costs, net of expected insurance, from Adjusted EBITDA. The third-quarter 10-Q added $0.1 million, for $0.8 million over nine months. <a data-src='q260806'></a> <a data-src='q261105'></a>",
+  "2026 年第二季度 10-Q 披露事件成本 70 万美元，并称公司已在多起诉讼中被列为被告；公司在调整后 EBITDA 中剔除扣除预期保险后的这些成本。第三季度 10-Q 又增加 10 万美元，九个月合计 80 万美元。<a data-src='q260806'></a> <a data-src='q261105'></a>"]],
+"figs": [[["Declared material", "认定重大"], ["10 Jun 2026", "2026年6月10日"], "k8_1"], [["Incident costs, nine months 2026", "2026 年前九个月事件成本"], ["$0.8 million", "80 万美元"], "q261105"]],
+"tl": {"k8_1": ["Item 1.05 8-K: material because of the data volume; no material financial effect expected", "Item 1.05 8-K：因数据量认定重大；预计无重大财务影响"],
+       "q260806": ["10-Q: $0.7 million of costs; several lawsuits", "10-Q：成本 70 万美元；多起诉讼"],
+       "q261105": ["10-Q: $0.8 million of costs over nine months", "10-Q：前九个月成本 80 万美元"]},
+"mat": {"k8_1": {"text": ["Material (data volume); no material financial effect expected", "重大（数据量）；预计无重大财务影响"], "tone": "material"}},
+"issues": ["pipeline materiality code undetermined, but the 8-K says the incident is material (data volume); review"]
+}

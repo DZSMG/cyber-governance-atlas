@@ -1,0 +1,26 @@
+{
+"short": ["8x8", "8x8"],
+"day0": "2026-06-13", "day0_label": ["Informed", "获悉日期"],
+"h1": ["8x8: reportable, but not expected to be material", "8x8：需要申报，但预计不重大"],
+"dek": ["An attacker used a third-party sales-intelligence integration to pull customer records out of 8x8’s Salesforce system. 8x8 filed under Item 1.05 because of what the data was, while saying it expected no material impact.", "攻击者利用第三方销售情报集成，从 8x8 的 Salesforce 系统中导出客户记录。8x8 因数据的性质按 Item 1.05 申报，同时表示预计不会产生重大影响。"],
+"bg_h": ["A communications software company whose fiscal year ends in March", "财年截至 3 月的通信软件公司"],
+"what_h": ["A third-party integration into the CRM", "通过第三方集成进入客户关系管理系统"],
+"what": [
+ ["On 13 June 2026 8x8 was told that a threat actor had exploited the Klue Labs integration connected to its Salesforce customer relationship management system. Between 11 and 12 June the actor took competitively sensitive data on current, former and prospective customers: contract and opportunity fragments, sales notes and business contact details. <a data-src='k8_1'></a>",
+  "2026 年 6 月 13 日，8x8 获悉攻击者利用了连接其 Salesforce 客户关系管理系统的 Klue Labs 集成。6 月 11 日至 12 日，攻击者窃取了现有、过往和潜在客户的竞争敏感信息，包括合同和商机片段、销售记录以及业务联系方式。<a data-src='k8_1'></a>"],
+ ["8x8, Klue and Salesforce disabled the integration. 8x8 said the incident was isolated to data reachable through that integration, and that its services and systems were not disrupted. <a data-src='k8_1'></a>",
+  "8x8、Klue 和 Salesforce 停用了该集成。8x8 表示事件仅限于通过该集成可访问的数据，服务和系统没有中断。<a data-src='k8_1'></a>"]
+],
+"mat_h": ["Filed because of the data, not because of the impact", "因数据性质而申报，而非因影响"],
+"mat_ps": [["8x8 said it had decided the incident was reportable under Item 1.05 because of the nature of the information, while expecting no material impact on operations, financial condition or results. The pipeline coded the filing as “no statement”, although the text gives a “not expected to be material” view.",
+  "8x8 表示，因所涉信息的性质而判断事件需按 Item 1.05 申报，同时预计不会对运营、财务状况或经营成果产生重大影响。流水线把这份申报编码为“无表述”，但原文其实给出了“预计不重大”的判断。"]],
+"quotes": [
+ {"src": "k8_1", "text": "While the Company has determined this incident is reportable under Item 1.05 of Form 8-K due to the nature of the information accessed, based on the investigation to date, the incident is not expected to have a material impact…", "gl": ["Reportable because of the data; not expected to be material.", "因数据性质需要申报；预计不重大。"]}
+],
+"out_h": ["No follow-up in the next quarterly report", "下一份季度报告没有后续"],
+"out": [["No 8-K/A was found, and the 10-Q filings for the June and September 2026 quarters do not mention the Klue or Salesforce incident. <a data-src='q260805'></a> <a data-src='q261105'></a>",
+  "没有发现 8-K/A，2026 年 6 月和 9 月季度的 10-Q 也没有提及 Klue 或 Salesforce 事件。<a data-src='q260805'></a> <a data-src='q261105'></a>"]],
+"tl": {"k8_1": ["Item 1.05 8-K: CRM data taken via a third-party integration; not expected to be material", "Item 1.05 8-K：经第三方集成窃取 CRM 数据；预计不重大"], "q260805": ["10-Q: no mention of the incident", "10-Q：未提及该事件"], "q261105": ["10-Q: no mention of the incident", "10-Q：未提及该事件"]},
+"mat": {"k8_1": {"text": ["Reportable because of the data; not expected to be material", "因数据性质申报；预计不重大"]}},
+"issues": ["pipeline materiality code none, but the 8-K says not expected to be material; review"]
+}

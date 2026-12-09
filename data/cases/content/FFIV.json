@@ -1,0 +1,38 @@
+{
+"short": ["F5", "F5"],
+"day0": "2025-08-09", "day0_label": ["Learned of access", "获悉入侵"],
+"h1": ["F5: a nation-state intruder, source code taken, and a disclosure delay granted by the Justice Department", "F5：国家级攻击者、源代码被窃，以及司法部批准的延迟披露"],
+"dek": ["F5 learned in August 2025 that a nation-state actor had long-term access to its BIG-IP development systems and had taken source code and vulnerability notes. The Justice Department allowed a delay, so the 8-K came 67 days later; response costs reached $28 million in the fiscal year.", "F5 于 2025 年 8 月得知一个国家级攻击者长期潜伏在其 BIG-IP 开发系统中，窃取了源代码和漏洞资料。经司法部批准延迟披露，8-K 在 67 天后才提交；该财年的应对成本达到 2,800 万美元。"],
+"bg_h": ["A network security vendor whose fiscal year ends in September", "财年截至 9 月的网络安全厂商"],
+"what_h": ["Long-term access to the BIG-IP development environment", "长期潜伏在 BIG-IP 开发环境中"],
+"what": [
+ ["On 9 August 2025 F5 learned that a highly sophisticated nation-state actor had gained access to some systems. The actor had long-term, persistent access to the BIG-IP product development environment and an engineering knowledge platform, and took files containing parts of the BIG-IP source code and notes on vulnerabilities not yet disclosed. <a data-src='k8_1'></a>",
+  "2025 年 8 月 9 日，F5 得知一个高度复杂的国家级攻击者进入了其部分系统。攻击者长期潜伏在 BIG-IP 产品开发环境和工程知识平台中，窃取了包含部分 BIG-IP 源代码和尚未公开漏洞资料的文件。<a data-src='k8_1'></a>"],
+ ["F5 said it had no evidence of changes to its software supply chain, of access to its CRM, financial or support systems, or of access to NGINX source code. Some files held configuration details for a small share of customers. On 12 September the Justice Department decided that a delay in disclosure was warranted under Item 1.05(c); the 8-K followed on 15 October. <a data-src='k8_1'></a>",
+  "F5 表示没有证据显示其软件供应链被篡改，也没有证据显示 CRM、财务或支持系统以及 NGINX 源代码遭访问。部分文件含有少数客户的配置信息。9 月 12 日，司法部根据 Item 1.05(c) 认定延迟披露是合理的；8-K 于 10 月 15 日提交。<a data-src='k8_1'></a>"]
+],
+"mat_h": ["Operations not affected; financial effect being evaluated", "运营未受重大影响；财务影响仍在评估"],
+"mat_ps": [["The 8-K said the incident had not had a material impact on operations and that F5 was still evaluating its likely effect on financial condition and results. The pipeline coded it “not material”; the financial question was actually left open. A year later, the Item 1C of the 10-K for fiscal 2026 made the incident the one exception to its statement that cyber risks had not materially affected the company.",
+  "8-K 称事件没有对运营产生重大影响，F5 仍在评估其对财务状况和经营成果可能的影响。流水线编码为“不重大”，但财务问题实际上没有结论。一年后，2026 财年 10-K 的 Item 1C 在“网络风险未对公司产生重大影响”的表述中，把这起事件列为唯一例外。"]],
+"quotes": [
+ {"src": "k8_1", "text": "On September 12, 2025, the U.S. Department of Justice determined that a delay in public disclosure was warranted pursuant to Item 1.05(c) of Form 8-K.", "gl": ["One of the few uses of the national-security delay.", "极少数使用国家安全延迟条款的案例之一。"]},
+ {"src": "k261117", "text": "…other than with respect to the Cyber Incident, we do not believe that any risks from cybersecurity threats… have materially affected or are reasonably likely to materially affect our Company…", "gl": ["The annual report carves out this incident from the “no material effect” statement.", "年报在“未产生重大影响”的表述中把这起事件排除在外。"]}
+],
+"out_h": ["$28 million of response costs and $10 million of insurance", "2,800 万美元应对成本和 1,000 万美元保险赔付"],
+"out": [["Each 10-Q reported the costs of responding: $17.5 million in the December 2025 quarter, $6.0 million in the March quarter and $3.0 million in the June quarter. The 10-K for fiscal 2026 gave $28.0 million for the year and $10.0 million of insurance recoveries. <a data-src='q260205'></a> <a data-src='q260505'></a> <a data-src='q260806'></a> <a data-src='k261117'></a>",
+  "每份 10-Q 都披露了应对成本：2025 年 12 月季度 1,750 万美元，3 月季度 600 万美元，6 月季度 300 万美元。2026 财年 10-K 披露全年 2,800 万美元，保险赔付 1,000 万美元。<a data-src='q260205'></a> <a data-src='q260505'></a> <a data-src='q260806'></a> <a data-src='k261117'></a>"]],
+"cost_title": ["Costs of responding to the incident, by quarter (fiscal 2026)", "按季度披露的事件应对成本（2026 财年）"],
+"cost_src": ["Source: F5 10-Q filings for the quarters ended December 2025, March 2026 and June 2026, three-month figures as disclosed, $ millions. The fourth quarter is not shown because the 10-K reports only the full-year total.", "来源：F5 截至 2025 年 12 月、2026 年 3 月和 6 月季度的 10-Q 中披露的单季数字，单位百万美元。第四季度不单列，因为 10-K 只披露全年合计。"],
+"cost": {"series": [{"k": "resp", "label": ["Response costs", "应对成本"], "color": "primary"}],
+         "bars": [{"label": ["Q1 FY26", "2026 财年 Q1"], "src": "q260205", "vals": {"resp": 17.5}}, {"label": ["Q2 FY26", "2026 财年 Q2"], "src": "q260505", "vals": {"resp": 6.0}}, {"label": ["Q3 FY26", "2026 财年 Q3"], "src": "q260806", "vals": {"resp": 3.0}}],
+         "note": ["Fiscal 2026, per the 10-K: response costs <strong>$28.0 million</strong>; insurance recoveries <strong>$10.0 million</strong>. <a data-src='k261117'>10-K FY2026 ↗</a>", "2026 财年（据 10-K）：应对成本 <strong>2,800 万美元</strong>；保险赔付 <strong>1,000 万美元</strong>。<a data-src='k261117'>2026 财年 10-K ↗</a>"]},
+"figs": [[["DOJ delay granted", "司法部批准延迟"], ["12 Sep 2025", "2025年9月12日"], "k8_1"], [["Response costs, FY2026", "2026 财年应对成本"], ["$28.0 million", "2,800 万美元"], "k261117"], [["Insurance recoveries, FY2026", "2026 财年保险赔付"], ["$10.0 million", "1,000 万美元"], "k261117"]],
+"tl": {"k8_1": ["Item 1.05 8-K after a DOJ-approved delay; financial impact being evaluated", "经司法部批准延迟后的 Item 1.05 8-K；财务影响评估中"],
+       "k251125": ["10-K FY2025: describes the Cyber Incident; XBRL material-effect flag set", "2025 财年 10-K：描述网络事件；XBRL 重大影响标记为是"],
+       "q260205": ["10-Q: $17.5 million of response costs", "10-Q：应对成本 1,750 万美元"],
+       "q260505": ["10-Q: $6.0 million of response costs", "10-Q：应对成本 600 万美元"],
+       "q260806": ["10-Q: $3.0 million of costs; $5.3 million of insurance recoveries", "10-Q：成本 300 万美元；保险赔付 530 万美元"],
+       "k261117": ["10-K FY2026: $28.0 million of costs; Item 1C carves out the incident", "2026 财年 10-K：成本 2,800 万美元；Item 1C 将事件列为例外"]},
+"mat": {"k8_1": {"text": ["Operations not materially affected; financial impact under evaluation", "运营未受重大影响；财务影响评估中"]}},
+"issues": ["pipeline materiality code not_material, but the 8-K leaves the financial effect under evaluation; review", "8-K filed 67 days after discovery under a DOJ national-security delay (Item 1.05(c))"]
+}

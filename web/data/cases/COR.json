@@ -1,0 +1,1011 @@
+{
+ "id": "COR",
+ "ticker": "COR",
+ "deep": true,
+ "company": "Cencora, Inc.",
+ "cik": "0001140859",
+ "short": {
+  "en": "Cencora",
+  "zh": "Cencora"
+ },
+ "sector": "Health Care",
+ "sp500": true,
+ "day0": "2024-02-21",
+ "day0_is_filing": false,
+ "filed": "2024-02-27",
+ "src": {
+  "k8_1": "https://www.sec.gov/Archives/edgar/data/1140859/000110465924028288/tm247267d1_8k.htm",
+  "x8_1": "https://www.sec.gov/Archives/edgar/data/1140859/000110465924084351/tm2420501d1_8ka.htm",
+  "k231121": "https://www.sec.gov/Archives/edgar/data/1140859/000114085923000197/cor-20230930.htm",
+  "q240501": "https://www.sec.gov/Archives/edgar/data/1140859/000114085924000072/cor-20240331.htm",
+  "k241126": "https://www.sec.gov/Archives/edgar/data/1140859/000114085924000177/cor-20240930.htm",
+  "k251125": "https://www.sec.gov/Archives/edgar/data/1140859/000114085925000131/cor-20250930.htm",
+  "k261124": "https://www.sec.gov/Archives/edgar/data/1140859/000114085926000044/cor-20260930.htm",
+  "e_q1": "https://www.sec.gov/Archives/edgar/data/1140859/000114085924000017/exhibit991-q12024.htm",
+  "e_q2": "https://www.sec.gov/Archives/edgar/data/1140859/000114085924000070/exhibit991-q22024.htm",
+  "e_q3": "https://www.sec.gov/Archives/edgar/data/1140859/000114085924000117/exhibit991-q32024.htm",
+  "x_ceo": "https://www.sec.gov/Archives/edgar/data/1140859/000110465924033278/tm248543d1_ex99-1.htm",
+  "x_unh": "https://www.sec.gov/Archives/edgar/data/731766/000073176624000045/unh-20240221.htm",
+  "rt_cor": "https://finance.yahoo.com/news/1-cencora-discloses-data-breach-232146371.html",
+  "rt_cor2": "https://finance.yahoo.com/news/cencora-says-additional-data-stolen-221404262.html",
+  "q240731": "https://www.sec.gov/Archives/edgar/data/1140859/000114085924000119/cor-20240630.htm",
+  "c_sec": "https://www.sec.gov/Archives/edgar/data/1140859/000114085924000101/filename1.htm"
+ },
+ "eyebrow": {
+  "en": "Case · Item 1.05 incident · Health Care",
+  "zh": "案例 · Item 1.05 事件 · 医疗保健"
+ },
+ "h1": {
+  "en": "Cencora: from “not yet determined” to “not reasonably likely” in five months",
+  "zh": "Cencora：五个月内从“尚未确定”变为“不太可能重大”"
+ },
+ "dek": {
+  "en": "Cencora learned that data had been taken from its systems and filed six days later without a view on materiality. Its amendment in July found more stolen data, mostly patient information held by a patient-support subsidiary, and said the incident was not reasonably likely to be material.",
+  "zh": "Cencora 得知系统数据被窃取，六天后提交 8-K，但未对重大性下结论。7 月的修订发现被窃数据比最初更多，大部分是一家患者支持子公司保存的患者信息，并认为事件不太可能产生重大影响。"
+ },
+ "ex": {
+  "timeline": {
+   "title": {
+    "en": "Materiality stayed open for 155 days, through an SEC staff query, until the 8-K/A said “not reasonably likely”",
+    "zh": "重大性悬而未决 155 天，其间 SEC 工作人员提出询问，直到 8-K/A 称“不太可能重大”"
+   },
+   "src": {
+    "en": "Source: SEC EDGAR, Cencora 8-K (Item 1.05) of 27 Feb 2024, 8-K/A of 31 Jul 2024, 10-Q filings for the March and June 2024 quarters, 10-K filings for fiscal 2023–2024, and Cencora’s reply of 20 Jun 2024 to an SEC staff comment. The left panel zooms into mid-Feb – early May 2024.",
+    "zh": "来源：SEC EDGAR，Cencora 2024年2月27日 8-K（Item 1.05）、2024年7月31日 8-K/A、2024 年 3 月和 6 月季度的 10-Q、2023 至 2024 财年 10-K，以及 Cencora 2024年6月20日 对 SEC 审阅意见的回复。左侧面板放大显示 2024年2月中旬至5月上旬。"
+   }
+  },
+  "matrix": {
+   "title": {
+    "en": "Only the first Item 1C names the incident; the later ones say no incident has been material, yet the rule-coded rows stay off",
+    "zh": "只有第一份 Item 1C 点名事件；之后两份称没有事件产生重大影响，但规则编码的相应行始终为否"
+   },
+   "src": {
+    "en": "Source: Item 1C of the 10-K for fiscal 2024, 2025 and 2026 (fiscal years end 30 September), all filed after the incident. Rows are rule-coded by this project’s pipeline; the incident sentences were read by hand (see the text).",
+    "zh": "来源：2024、2025、2026 财年 10-K 的 Item 1C（财年截至 9 月 30 日），均在事发后提交。各行由本项目的规则编码得出；涉及事件的句子为人工阅读原文（见正文）。"
+   }
+  },
+  "price": {
+   "title": {
+    "en": "COR fell 0.2% after the 8-K and rose 2.8% after the 8-K/A; its larger moves came on results days",
+    "zh": "8-K 后 COR 下跌 0.2%，8-K/A 后上涨 2.8%；更大的波动出现在业绩发布日"
+   },
+   "src": {
+    "en": "Prices: Tiingo, daily adjusted close, rebased to 100 at the close on 27 Feb 2024 (the 8-K was filed after that close); SPY = S&amp;P 500 ETF, XLV = health-care ETF. Window: 30 trading days before to 120 after. Events: SEC EDGAR and Reuters; each marker links to its source. Descriptive only; no abnormal returns.",
+    "zh": "股价：Tiingo 日调整收盘价，以 2024年2月27日收盘为 100（8-K 在当日收盘后提交）；SPY 为标普 500 ETF，XLV 为医疗保健 ETF。窗口：前 30 至后 120 个交易日。事件：SEC EDGAR 和路透社；每个标记都链接到出处。仅作描述，不计算超额收益。"
+   }
+  }
+ },
+ "timeline": [
+  {
+   "d": "2023-11-21",
+   "lane": 1,
+   "src": "k231121",
+   "label": {
+    "en": "10-K FY2023",
+    "zh": "10-K 2023 财年"
+   },
+   "short": "10-K 2023",
+   "desc": {
+    "en": "Last annual report before the incident; filed before Item 1C was required",
+    "zh": "事发前最后一份年报；提交时尚无 Item 1C 要求"
+   },
+   "mat": false
+  },
+  {
+   "d": "2024-02-27",
+   "lane": 0,
+   "src": "k8_1",
+   "label": "8-K",
+   "desc": {
+    "en": "Item 1.05 8-K: data exfiltrated; materiality not yet determined",
+    "zh": "Item 1.05 8-K：数据被窃；重大性尚未确定"
+   },
+   "mat": true
+  },
+  {
+   "d": "2024-05-01",
+   "lane": 1,
+   "src": "q240501",
+   "label": {
+    "en": "10-Q Q1 2024",
+    "zh": "10-Q 2024 年 Q1"
+   },
+   "short": "10-Q Q1",
+   "desc": {
+    "en": "10-Q: incident costs in “Other, net”; separately, about $600 million of delayed collections from the Change Healthcare attack",
+    "zh": "10-Q：事件成本计入“其他净额”；另有 Change Healthcare 攻击导致约 6 亿美元回款延迟"
+   },
+   "mat": false
+  },
+  {
+   "d": "2024-07-31",
+   "lane": 0,
+   "src": "x8_1",
+   "label": "8-K/A",
+   "desc": {
+    "en": "8-K/A: more data found; not reasonably likely to be material",
+    "zh": "8-K/A：发现更多被窃数据；不太可能重大"
+   }
+  },
+  {
+   "d": "2024-11-26",
+   "lane": 1,
+   "src": "k241126",
+   "label": {
+    "en": "10-K FY2024",
+    "zh": "10-K 2024 财年"
+   },
+   "short": "10-K 2024",
+   "desc": {
+    "en": "10-K FY2024: first Item 1C; lists the February 2024 incident",
+    "zh": "2024 财年 10-K：首份 Item 1C；提及 2024 年 2 月事件"
+   },
+   "mat": false
+  }
+ ],
+ "materiality": [
+  {
+   "from": "2024-02-27",
+   "to": "2024-07-31",
+   "text": {
+    "en": "Not yet determined",
+    "zh": "尚未确定"
+   }
+  },
+  {
+   "from": "2024-07-31",
+   "to": "2024-11-26",
+   "text": {
+    "en": "Not reasonably likely to be material",
+    "zh": "认为不太可能产生重大影响"
+   }
+  }
+ ],
+ "item1c": {
+  "years": [
+   {
+    "fy": "2024",
+    "filed": "2024-11-26",
+    "words": 1339,
+    "src": "k241126"
+   },
+   {
+    "fy": "2025",
+    "filed": "2025-11-25",
+    "words": 1347,
+    "src": "k251125"
+   },
+   {
+    "fy": "2026",
+    "filed": "2026-11-24",
+    "words": 1480,
+    "src": "k261124"
+   }
+  ],
+  "rows": [
+   {
+    "k": "m_lead",
+    "v": [
+     "CISO",
+     "CISO",
+     "CISO"
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_rep",
+    "v": [
+     "v_board",
+     "v_board",
+     "v_board"
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_ciso",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_comm",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_q",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_nist",
+    "v": [
+     false,
+     false,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_assess",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_pen",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_table",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_irp",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_vendor",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_train",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_ins",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_prior",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_nomat",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   }
+  ],
+  "empty": {
+   "en": "No Item 1C in the data for this company.",
+   "zh": "数据中没有该公司的 Item 1C。"
+  }
+ },
+ "story": [
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "Background",
+    "zh": "背景"
+   },
+   "h": {
+    "en": "A drug distributor whose fiscal year ends in September",
+    "zh": "财年截至 9 月的药品分销商"
+   },
+   "ps": [
+    {
+     "en": "Cencora is in the Health Care sector and in the S&amp;P 500. This project’s data holds no Item 1C from an annual report filed before the incident.",
+     "zh": "Cencora 属于医疗保健行业，是标普 500 成分股。本项目的数据中没有事发前年报的 Item 1C。"
+    },
+    {
+     "en": "Because its fiscal year ends on 30 September, Cencora’s first annual report with an Item 1C was the 10-K for fiscal 2024, filed in November 2024, after the incident.",
+     "zh": "由于财年截至 9 月 30 日，Cencora 第一份包含 Item 1C 的年报是 2024 年 11 月提交的 2024 财年 10-K，晚于事件发生。"
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "What happened",
+    "zh": "经过"
+   },
+   "h": {
+    "en": "Data exfiltration, then more data found",
+    "zh": "数据被窃，随后发现更多"
+   },
+   "ps": [
+    {
+     "en": "On 21 February 2024 Cencora learned that data had been exfiltrated from its information systems, some of which might contain personal information. It contained the activity and began an investigation with law enforcement, outside experts and counsel. Operations were not materially affected. <a data-src='k8_1'></a>",
+     "zh": "2024 年 2 月 21 日，Cencora 得知其信息系统中的数据被窃取，其中部分可能含有个人信息。公司采取遏制措施，并与执法部门、外部专家和律师一起展开调查。运营未受重大影响。<a data-src='k8_1'></a>"
+    },
+    {
+     "en": "The amendment of 31 July said the investigation had found more exfiltrated data than first identified. The data included personal and protected health information, most of it held by a subsidiary that provides patient support services, and notifications had been sent. <a data-src='x8_1'></a>",
+     "zh": "7 月 31 日的修订称，调查发现被窃数据比最初识别的更多，其中包括个人信息和受保护健康信息，大部分由一家提供患者支持服务的子公司保存，相关通知已经发出。<a data-src='x8_1'></a>"
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "focus": "mat",
+   "k": {
+    "en": "Materiality wording",
+    "zh": "重大性措辞"
+   },
+   "h": {
+    "en": "Undetermined at first, then not reasonably likely",
+    "zh": "起初尚未确定，之后认为不太可能重大"
+   },
+   "ps": [
+    {
+     "en": "The first 8-K said the company had not yet determined whether the incident was reasonably likely to have a material impact. The amendment concluded that it was not. The pipeline coded the first filing as “not material”, which matches the amendment rather than the original wording.",
+     "zh": "首份 8-K 称公司尚未确定事件是否可能产生重大影响；修订版得出不太可能重大的结论。流水线把首份申报编码为“不重大”，这与修订版一致，而不是原始措辞。"
+    },
+    {
+     "en": "Before the amendment, the SEC staff asked in a letter of 6 June 2024 why Cencora had filed under Item 1.05 while it had not yet determined materiality. Cencora replied on 20 June that its investigation and materiality analysis were still ongoing and that it would amend the 8-K once it had decided. SEC correspondence is made public only after a review ends, so investors could not see this exchange at the time. <a data-src='c_sec'></a>",
+     "zh": "修订之前，SEC 工作人员在 2024年6月6日 的信中询问 Cencora 为何在尚未确定重大性时按 Item 1.05 申报。Cencora 于 6月20日 回复称调查和重大性分析仍在进行，确定后会修订 8-K。SEC 往来函件要在审阅结束后才公开，所以投资者当时看不到这次往来。<a data-src='c_sec'></a>"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "k8_1",
+     "text": "The Company has not yet determined whether the incident is reasonably likely to materially impact the Company’s financial condition or results of operations.",
+     "gl": {
+      "en": "Materiality was left open in the first filing.",
+      "zh": "首份申报对重大性未作结论。"
+     },
+     "cite": {
+      "en": "8-K · 27 Feb 2024",
+      "zh": "8-K · 2024年2月27日"
+     }
+    },
+    {
+     "src": "x8_1",
+     "text": "The Company does not believe the incident is reasonably likely to materially impact the Company’s financial condition or results of operations.",
+     "gl": {
+      "en": "The amendment closed the question: not reasonably likely.",
+      "zh": "修订版给出结论：不太可能重大。"
+     },
+     "cite": {
+      "en": "8-K/A · 31 Jul 2024",
+      "zh": "8-K/A · 2024年7月31日"
+     }
+    },
+    {
+     "src": "c_sec",
+     "text": "Please advise us as to why you determined to file under Item 1.05 of Form 8-K given the statement that you have not yet determined whether the incident is reasonably likely to materially impact your financial condition or results of operations.",
+     "gl": {
+      "en": "",
+      "zh": "请说明：既然你们声明尚未确定事件是否合理可能对财务状况或经营成果产生重大影响，为何决定按 8-K 的 Item 1.05 申报。"
+     },
+     "cite": {
+      "en": "SEC staff comment, quoted in Cencora’s reply · 20 Jun 2024",
+      "zh": "SEC 工作人员意见（引自 Cencora 回复）· 2024年6月20日"
+     }
+    }
+   ],
+   "after": []
+  },
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "Outcome",
+    "zh": "结果"
+   },
+   "h": {
+    "en": "One amendment, filed 155 days later; counted twice by the pipeline",
+    "zh": "一份 155 天后提交的修订，被流水线计为两起事件"
+   },
+   "ps": [
+    {
+     "en": "The amendment was filed 155 days after the first 8-K. This project’s pipeline treated it as a separate incident, so the case library shows a second Cencora card; it is the same event. <a data-src='x8_1'></a>",
+     "zh": "修订在首份 8-K 之后 155 天提交。本项目的流水线把它当作另一起事件，因此案例库中出现第二张 Cencora 卡片，但两者是同一起事件。<a data-src='x8_1'></a>"
+    },
+    {
+     "en": "The 10-Qs for the March and June quarters say the incident’s costs were recorded in “Other, net” (see below). The March-quarter 10-Q also reports about $600 million of delayed customer collections caused by the separate Change Healthcare attack (see the UnitedHealth case). The 10-K for fiscal 2024 lists the February 2024 incident as a past one. <a data-src='q240501'></a> <a data-src='k241126'></a>",
+     "zh": "3 月和 6 月季度的 10-Q 称事件成本计入“其他净额”（见下）；10-Q 还讨论了另一起事件，即 Change Healthcare 遭攻击导致约 6 亿美元客户回款延迟（见联合健康集团案例）。2024 财年 10-K 把 2024 年 2 月的事件列为过往事件。<a data-src='q240501'></a> <a data-src='k241126'></a>"
+    },
+    {
+     "en": "No filing gives a figure for the incident itself. The 10-Qs and the 10-K say that most of “Other, net” in restructuring and other expenses related to it: $30.2 million in the quarter to March 2024, $2.8 million in the quarter to June 2024 and $33.6 million for fiscal 2024. That line also holds other items, so these are not the incident’s cost, and this page has no cost chart. The fiscal 2024 10-K dates the event to March 2024; the 8-K says Cencora learned of it on 21 February. <a data-src='q240501'></a> <a data-src='q240731'></a> <a data-src='k241126'></a>",
+     "zh": "没有任何申报给出事件本身的成本数字。10-Q 和 10-K 称，“重组及其他费用”中“其他净额”的大部分与事件有关：截至 2024 年 3 月的季度 3,020 万美元，截至 2024 年 6 月的季度 280 万美元，2024 财年 3,360 万美元。这一行还包含其他项目，所以这些数字不是事件成本，本页不画成本图。2024 财年 10-K 把事件写成发生在 2024 年 3 月，而 8-K 称公司于 2 月 21 日得知。<a data-src='q240501'></a> <a data-src='q240731'></a> <a data-src='k241126'></a>"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "q240501",
+     "text": "In connection with this event, the Company incurred costs that were recorded in Other, net in the above table. The majority of Other, net in the three and six months ended March 31, 2024 related to this cybersecurity event.",
+     "gl": {
+      "en": "",
+      "zh": "公司因此事件发生的成本计入上表的“其他净额”。截至 2024年3月31日 的三个月和六个月中，“其他净额”的大部分与此次网络安全事件有关。"
+     },
+     "cite": {
+      "en": "10-Q · quarter to 31 Mar 2024",
+      "zh": "10-Q · 截至 2024年3月31日 的季度"
+     }
+    },
+    {
+     "src": "k241126",
+     "text": "In March 2024, we experienced a cybersecurity event where data from our information systems was exfiltrated.",
+     "gl": {
+      "en": "",
+      "zh": "2024 年 3 月，我们发生了一起网络安全事件，信息系统中的数据被窃取。"
+     },
+     "cite": {
+      "en": "10-K FY2024 · MD&amp;A",
+      "zh": "10-K 2024 财年 · MD&amp;A"
+     }
+    }
+   ]
+  },
+  {
+   "ex": "price",
+   "nodes": true,
+   "k": {
+    "en": "Share price",
+    "zh": "股价"
+   },
+   "h": {
+    "en": "The 8-K barely moved the shares; results days moved them more",
+    "zh": "8-K 对股价几乎没有影响；业绩日的波动更大"
+   },
+   "ps": [
+    {
+     "en": "The 8-K came out after the close on 27 February. On 28 February COR slipped 0.2%, while SPY fell 0.1% and the health-care ETF 0.5%. The amendment, filed after the close on 31 July, the day of third-quarter results, was followed by a 2.8% rise on 1 August, a day when SPY fell 1.4% and XLV rose 1.0%. Reuters reported both filings without a share-price figure. <a data-src='k8_1'></a> <a data-src='rt_cor'></a> <a data-src='x8_1'></a> <a data-src='rt_cor2'></a>",
+     "zh": "8-K 于 2月27日收盘后发布。2月28日 COR 下跌 0.2%，SPY 下跌 0.1%，医疗保健 ETF 下跌 0.5%。修订于 7月31日（三季度业绩发布当天）收盘后提交，8月1日 COR 上涨 2.8%，当天 SPY 下跌 1.4%，XLV 上涨 1.0%。路透社报道了两份申报，均未给出股价数字。 <a data-src='k8_1'></a> <a data-src='rt_cor'></a> <a data-src='x8_1'></a> <a data-src='rt_cor2'></a>"
+    },
+    {
+     "en": "Cencora learned of the theft on 21 February, the same day the separate attack on UnitedHealth’s Change Healthcare unit was detected; UnitedHealth disclosed that one on 22 February. Cencora’s 10-Q for the March quarter attributes about $600 million of delayed customer collections to the Change Healthcare attack, not to its own incident. From the close on 20 February to the close on 27 February, before the 8-K, COR rose 1.8% (SPY +2.1%, XLV +1.1%). <a data-src='x_unh'></a> <a data-src='q240501'></a>",
+     "zh": "Cencora 于 2月21日得知数据被窃，同一天联合健康集团旗下 Change Healthcare 遭另一起攻击被发现，联合健康于 2月22日披露。Cencora 三月季度的 10-Q 把约 6 亿美元客户回款延迟归因于 Change Healthcare 攻击，而不是自身事件。从 2月20日收盘到 8-K 之前的 2月27日收盘，COR 上涨 1.8%（SPY +2.1%，XLV +1.1%）。 <a data-src='x_unh'></a> <a data-src='q240501'></a>"
+    },
+    {
+     "en": "The larger moves came on results days, all released before the open: +5.5% on 31 January, before the incident; −4.1% on 1 May; +3.0% on 31 July. None of the releases mentions the incident. Over the whole window, from the close on 27 February to 19 August, COR gained 1.4%, against +11.1% for SPY and +5.6% for XLV. <a data-src='e_q1'></a> <a data-src='e_q2'></a> <a data-src='e_q3'></a>",
+     "zh": "更大的波动出现在业绩日（均在开盘前发布）：1月31日（事件之前）上涨 5.5%；5月1日下跌 4.1%；7月31日上涨 3.0%。各份业绩新闻稿都未提及网络事件。整个窗口（2月27日收盘至 8月19日）COR 上涨 1.4%，SPY 上涨 11.1%，XLV 上涨 5.6%。 <a data-src='e_q1'></a> <a data-src='e_q2'></a> <a data-src='e_q3'></a>"
+    },
+    {
+     "en": "All moves are computed from daily adjusted closes (Tiingo). The two Reuters reports give no share-price figure to compare with.",
+     "zh": "所有涨跌幅均按 Tiingo 的日调整收盘价计算。两篇路透社报道都没有给出可对照的股价数字。"
+    },
+    {
+     "en": "Dated events in Exhibit C2 (numbers match the chart; grey rings are concurrent news):",
+     "zh": "图表 C2 中的事件（编号与图中一致；灰色空心圈为同期其他消息）："
+    }
+   ]
+  },
+  {
+   "ex": "matrix",
+   "k": {
+    "en": "Item 1C before and after",
+    "zh": "事发前后的 Item 1C"
+   },
+   "h": {
+    "en": "What the annual report said about governance",
+    "zh": "年报里的治理表述"
+   },
+   "ps": [
+    {
+     "en": "Cencora’s fiscal year ends on 30 September, so its first Item 1C is in the 10-K for fiscal 2024, filed in November 2024; there is no before-and-after comparison of practices. Read by hand, the fiscal 2024 Item 1C names the February 2024 incident and repeats that it is not reasonably likely to be material. The fiscal 2025 and 2026 versions no longer name it; they say the systems have been subject to incidents in the past and that the company is not aware of any incident that has materially affected it. The rule-coded “prior incident” and “no material effect” rows are off in all three years although these sentences are there. The risk factors of each 10-K still name the February 2024 incident (fiscal 2024 and 2025 also a March 2023 incident at a foreign business unit). The NIST row turns on in fiscal 2026; that change was not checked by hand.",
+     "zh": "Cencora 的财年截至 9 月 30 日，所以第一份 Item 1C 在 2024 年 11 月提交的 2024 财年 10-K 中，无法比较事发前后的做法。人工阅读原文：2024 财年 Item 1C 点名 2024 年 2 月的事件，并重申它不太可能产生重大影响；2025 和 2026 财年版本不再点名，只说系统过去曾遭遇事件，公司不知道有任何事件对其产生重大影响。规则编码的“提及过往事件”和“无重大影响”两行三年都为否，但这些句子都在。各年 10-K 的风险因素仍点名 2024 年 2 月的事件（2024、2025 财年还提到 2023 年 3 月一家海外业务单位的事件）。NIST 一行在 2026 财年变为是，这一变化未经人工核对。"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "k241126",
+     "text": "Our information systems have been subject to cybersecurity incidents in the past, including the incident disclosed in February 2024 relating to certain exfiltrated data.",
+     "gl": {
+      "en": "",
+      "zh": "我们的信息系统过去曾遭遇网络安全事件，包括 2024 年 2 月披露的涉及部分数据被窃取的事件。"
+     },
+     "cite": {
+      "en": "10-K FY2024 · Item 1C",
+      "zh": "10-K 2024 财年 · Item 1C"
+     }
+    },
+    {
+     "src": "k251125",
+     "text": "Our information systems have been subject to cybersecurity incidents in the past. To date, we are not aware of cybersecurity incidents that have materially affected or are reasonably likely to materially affect us.",
+     "gl": {
+      "en": "",
+      "zh": "我们的信息系统过去曾遭遇网络安全事件。迄今为止，我们不知道有任何网络安全事件已对或合理可能对我们产生重大影响。"
+     },
+     "cite": {
+      "en": "10-K FY2025 · Item 1C",
+      "zh": "10-K 2025 财年 · Item 1C"
+     }
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "focus": "mat",
+   "k": {
+    "en": "Observations",
+    "zh": "观察"
+   },
+   "h": {
+    "en": "What the filings show, without a verdict",
+    "zh": "申报文件呈现了什么（不作评判）"
+   },
+   "list": [
+    {
+     "en": "<strong>Timing.</strong> The 8-K came six days after Cencora learned of the theft, after the close on 27 February. The 8-K/A came 155 days later, after the close on 31 July, the day of third-quarter results. In between, in June 2024, the SEC staff asked why the company had used Item 1.05 while materiality was undetermined; Cencora replied that it would amend once it had decided.",
+     "zh": "<strong>节奏。</strong>8-K 在 Cencora 得知数据被窃 6 天后、于 2月27日收盘后提交。8-K/A 在 155 天后、于 7月31日（三季度业绩发布当天）收盘后提交。其间，2024 年 6 月 SEC 工作人员询问公司为何在重大性未确定时使用 Item 1.05；Cencora 回复称确定后会提交修订。"
+    },
+    {
+     "en": "<strong>Wording.</strong> The stance moved from “not yet determined” to “does not believe the incident is reasonably likely” to be material. The pipeline coded the first filing as “not material”, which matches the amendment rather than the first filing.",
+     "zh": "<strong>措辞。</strong>立场从“尚未确定”变为“不认为事件合理可能”产生重大影响。流水线把首份申报编码为“不重大”，这与修订一致，而不是首份申报。"
+    },
+    {
+     "en": "<strong>Cost channel.</strong> No filing gives the incident’s own cost. Most of “Other, net” related to it: $30.2 million in the March 2024 quarter and $33.6 million for fiscal 2024. The about $600 million of delayed collections in the same 10-Q came from the separate Change Healthcare attack.",
+     "zh": "<strong>成本渠道。</strong>没有任何申报给出事件本身的成本。“其他净额”的大部分与事件有关：2024 年 3 月季度 3,020 万美元，2024 财年 3,360 万美元。同一份 10-Q 中约 6 亿美元的回款延迟来自另一起 Change Healthcare 攻击。"
+    },
+    {
+     "en": "<strong>Item 1C.</strong> Only the fiscal 2024 Item 1C names the incident; the next two say no incident has been material. The rule-coded “prior incident” and “no material effect” rows are off in every year.",
+     "zh": "<strong>Item 1C。</strong>只有 2024 财年 Item 1C 点名事件；之后两份称没有事件产生重大影响。规则编码的“提及过往事件”和“无重大影响”两行每年都为否。"
+    },
+    {
+     "en": "<strong>Share price.</strong> COR fell 0.2% the day after the 8-K (XLV −0.5%) and rose 2.8% the day after the 8-K/A (XLV +1.0%). Results days moved more: +5.5%, −4.1% and +3.0%.",
+     "zh": "<strong>股价。</strong>8-K 次日 COR 下跌 0.2%（XLV −0.5%），8-K/A 次日上涨 2.8%（XLV +1.0%）。业绩日的波动更大：+5.5%、−4.1% 和 +3.0%。"
+    }
+   ]
+  }
+ ],
+ "rail": [
+  {
+   "h": {
+    "en": "Company",
+    "zh": "公司"
+   },
+   "rows": [
+    [
+     {
+      "en": "Ticker",
+      "zh": "代码"
+     },
+     "COR"
+    ],
+    [
+     {
+      "en": "Name",
+      "zh": "名称"
+     },
+     {
+      "en": "Cencora",
+      "zh": "Cencora"
+     }
+    ],
+    [
+     "CIK",
+     "0001140859"
+    ],
+    [
+     {
+      "en": "Sector",
+      "zh": "行业"
+     },
+     {
+      "en": "Health Care",
+      "zh": "医疗保健"
+     }
+    ],
+    [
+     {
+      "en": "S&amp;P 500",
+      "zh": "标普 500"
+     },
+     {
+      "en": "Yes",
+      "zh": "是"
+     }
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Incident",
+    "zh": "事件"
+   },
+   "rows": [
+    [
+     {
+      "en": "Learned of data theft",
+      "zh": "得知数据被窃"
+     },
+     {
+      "en": "21 Feb 2024",
+      "zh": "2024年2月21日"
+     }
+    ],
+    [
+     {
+      "en": "First 8-K",
+      "zh": "首份 8-K"
+     },
+     {
+      "en": "27 Feb 2024",
+      "zh": "2024年2月27日"
+     }
+    ],
+    [
+     {
+      "en": "Days to 8-K",
+      "zh": "提交用时（天）"
+     },
+     "6"
+    ],
+    [
+     {
+      "en": "8-K/A filed",
+      "zh": "8-K/A 份数"
+     },
+     "1"
+    ],
+    [
+     {
+      "en": "Materiality (hand-coded)",
+      "zh": "重大性（人工编码）"
+     },
+     {
+      "en": "not yet determined → not material",
+      "zh": "尚未确定 → 不重大"
+     }
+    ],
+    [
+     {
+      "en": "Financial effect",
+      "zh": "财务影响"
+     },
+     {
+      "en": "not yet determined → not material",
+      "zh": "尚未确定 → 不重大"
+     }
+    ],
+    [
+     {
+      "en": "Automatic code",
+      "zh": "自动编码"
+     },
+     {
+      "en": "not material",
+      "zh": "不重大"
+     }
+    ],
+    [
+     {
+      "en": "Flags",
+      "zh": "标记"
+     },
+     {
+      "en": "data taken",
+      "zh": "数据被窃取"
+     }
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Key figures",
+    "zh": "关键数字"
+   },
+   "rows": [
+    [
+     {
+      "en": "Days from first 8-K to 8-K/A",
+      "zh": "首份 8-K 至 8-K/A 天数"
+     },
+     [
+      {
+       "en": "155",
+       "zh": "155"
+      },
+      "x8_1"
+     ]
+    ],
+    [
+     {
+      "en": "“Other, net”, quarter to Mar 2024 (mostly the incident)",
+      "zh": "“其他净额”，截至 2024年3月 的季度（大部分与事件有关）"
+     },
+     [
+      {
+       "en": "$30.2m",
+       "zh": "3,020 万美元"
+      },
+      "q240501"
+     ]
+    ],
+    [
+     {
+      "en": "“Other, net”, fiscal 2024 (mostly the incident)",
+      "zh": "“其他净额”，2024 财年（大部分与事件有关）"
+     },
+     [
+      {
+       "en": "$33.6m",
+       "zh": "3,360 万美元"
+      },
+      "k241126"
+     ]
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "src": "k231121",
+   "label": {
+    "en": "10-K FY2023",
+    "zh": "10-K 2023 财年"
+   }
+  },
+  {
+   "src": "k8_1",
+   "label": {
+    "en": "8-K · 27 Feb 2024",
+    "zh": "8-K · 2024年2月27日"
+   }
+  },
+  {
+   "src": "q240501",
+   "label": {
+    "en": "10-Q Q2 FY2024 (March quarter) · 1 May 2024",
+    "zh": "10-Q 2024 财年二季度（3 月季度）· 2024年5月1日"
+   }
+  },
+  {
+   "src": "x8_1",
+   "label": {
+    "en": "8-K/A (Item 1.05) · 31 Jul 2024",
+    "zh": "8-K/A（Item 1.05）· 2024年7月31日"
+   }
+  },
+  {
+   "src": "k241126",
+   "label": {
+    "en": "10-K FY2024",
+    "zh": "10-K 2024 财年"
+   }
+  },
+  {
+   "src": "k251125",
+   "label": {
+    "en": "10-K FY2025",
+    "zh": "10-K 2025 财年"
+   }
+  },
+  {
+   "src": "k261124",
+   "label": {
+    "en": "10-K FY2026",
+    "zh": "10-K 2026 财年"
+   }
+  },
+  {
+   "src": "e_q1",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q1 FY2024 results) · 31 Jan 2024",
+    "zh": "8-K 附件 99.1（2024 财年一季度业绩）· 2024年1月31日"
+   }
+  },
+  {
+   "src": "x_unh",
+   "label": {
+    "en": "UnitedHealth 8-K (Change Healthcare) · 22 Feb 2024",
+    "zh": "联合健康集团 8-K（Change Healthcare）· 2024年2月22日"
+   }
+  },
+  {
+   "src": "x_ceo",
+   "label": {
+    "en": "8-K Ex. 99.1 (CEO succession) · 12 Mar 2024",
+    "zh": "8-K 附件 99.1（首席执行官继任）· 2024年3月12日"
+   }
+  },
+  {
+   "src": "e_q2",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q2 FY2024 results) · 1 May 2024",
+    "zh": "8-K 附件 99.1（2024 财年二季度业绩）· 2024年5月1日"
+   }
+  },
+  {
+   "src": "e_q3",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q3 FY2024 results) · 31 Jul 2024",
+    "zh": "8-K 附件 99.1（2024 财年三季度业绩）· 2024年7月31日"
+   }
+  },
+  {
+   "src": "rt_cor",
+   "label": {
+    "en": "Reuters · 27 Feb 2024",
+    "zh": "路透社 · 2024年2月27日"
+   }
+  },
+  {
+   "src": "rt_cor2",
+   "label": {
+    "en": "Reuters · 31 Jul 2024",
+    "zh": "路透社 · 2024年7月31日"
+   }
+  },
+  {
+   "src": "q240731",
+   "label": {
+    "en": "10-Q Q3 FY2024 (June quarter) · 31 Jul 2024",
+    "zh": "10-Q 2024 财年三季度（6 月季度）· 2024年7月31日"
+   }
+  },
+  {
+   "src": "c_sec",
+   "label": {
+    "en": "Cencora reply to SEC staff comment (CORRESP) · 20 Jun 2024",
+    "zh": "Cencora 回复 SEC 审阅意见（CORRESP）· 2024年6月20日"
+   }
+  }
+ ],
+ "price": {
+  "win": [
+   "2024-01-12",
+   "2024-08-19"
+  ],
+  "base": "2024-02-27",
+  "peers": [
+   "SPY",
+   "XLV"
+  ],
+  "nodes": [
+   {
+    "d": "2024-01-31",
+    "kind": "earn",
+    "src": "e_q1",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q1 FY2024 results (before the open)",
+     "zh": "2024 财年一季度业绩（开盘前）"
+    },
+    "note": {
+     "en": "Released before the open, three weeks before the incident; full-year adjusted EPS guidance raised. COR closed +5.5% (SPY −1.6%, XLV −0.1%), the largest daily move in the window.",
+     "zh": "开盘前发布，早于事件三周；上调全年调整后每股收益指引。当日 COR 收涨 5.5%（SPY −1.6%，XLV −0.1%），为窗口内最大单日波动。"
+    }
+   },
+   {
+    "d": "2024-02-22",
+    "kind": "conf",
+    "src": "x_unh",
+    "by": "SEC 8-K (UnitedHealth)",
+    "label": {
+     "en": "Change Healthcare attack disclosed",
+     "zh": "Change Healthcare 遭攻击披露"
+    },
+    "note": {
+     "en": "UnitedHealth’s 8-K disclosed the attack on its Change Healthcare unit, a separate incident detected on 21 February. Cencora’s 10-Q later attributed about $600 million of delayed customer collections to it. COR +0.4% that day (XLV +1.2%). Concurrent news, not part of Cencora’s incident.",
+     "zh": "联合健康集团提交 8-K，披露其 Change Healthcare 子公司遭攻击；这是另一起事件，2月21日被发现。Cencora 之后的 10-Q 把约 6 亿美元客户回款延迟归因于它。当日 COR 上涨 0.4%（XLV +1.2%）。属同期消息，不是 Cencora 自身的事件。"
+    }
+   },
+   {
+    "d": "2024-02-27",
+    "kind": "sec",
+    "src": "k8_1",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Item 1.05 8-K (after the close)",
+     "zh": "Item 1.05 8-K（收盘后提交）"
+    },
+    "note": {
+     "en": "Filed after the close: data exfiltrated, learned on 21 February; operations not materially affected; materiality not yet determined. Reuters reported the filing (dateline 27 February). COR −0.2% on 28 February (SPY −0.1%, XLV −0.5%).",
+     "zh": "收盘后提交：数据被窃取，2月21日得知；运营未受重大影响；重大性尚未确定。路透社报道了这份申报（电头日期 2月27日）。2月28日 COR 下跌 0.2%（SPY −0.1%，XLV −0.5%）。"
+    },
+    "src2": "rt_cor",
+    "by2": "Reuters"
+   },
+   {
+    "d": "2024-03-12",
+    "kind": "ev",
+    "src": "x_ceo",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "CEO succession announced",
+     "zh": "宣布首席执行官继任"
+    },
+    "note": {
+     "en": "Before the open: CEO Steven Collis to retire and Robert Mauch to succeed him on 1 October 2024; guidance reaffirmed. COR −0.1% (XLV +0.5%). Not part of the incident.",
+     "zh": "开盘前宣布：首席执行官 Steven Collis 将退休，Robert Mauch 于 2024年10月1日 接任；重申业绩指引。当日 COR 下跌 0.1%（XLV +0.5%）。与网络事件无关。"
+    }
+   },
+   {
+    "d": "2024-05-01",
+    "kind": "earn",
+    "src": "e_q2",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q2 FY2024 results (before the open)",
+     "zh": "2024 财年二季度业绩（开盘前）"
+    },
+    "note": {
+     "en": "Released before the open; the low end of guidance raised; the release does not mention the incident. COR −4.1% (SPY −0.3%, XLV +0.2%). The 10-Q filed that evening put incident costs in “Other, net”.",
+     "zh": "开盘前发布；上调指引下限；新闻稿未提及网络事件。当日 COR 下跌 4.1%（SPY −0.3%，XLV +0.2%）。当晚提交的 10-Q 把事件成本计入“其他净额”。"
+    }
+   },
+   {
+    "d": "2024-07-31",
+    "kind": "earn",
+    "src": "e_q3",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q3 FY2024 results (before the open)",
+     "zh": "2024 财年三季度业绩（开盘前）"
+    },
+    "note": {
+     "en": "Released before the open; full-year guidance raised; no mention of the incident. COR +3.0% (SPY +1.6%, XLV −0.4%).",
+     "zh": "开盘前发布；上调全年指引；未提及网络事件。当日 COR 上涨 3.0%（SPY +1.6%，XLV −0.4%）。"
+    }
+   },
+   {
+    "d": "2024-07-31",
+    "kind": "sec",
+    "src": "x8_1",
+    "by": "SEC 8-K/A",
+    "label": {
+     "en": "8-K/A after the close: more data taken",
+     "zh": "8-K/A（收盘后）：被窃数据更多"
+    },
+    "note": {
+     "en": "Filed after the close: more data exfiltrated than first identified, mostly patient data held by a patient-support subsidiary; not reasonably likely to be material. Reuters reported it. COR +2.8% on 1 August (SPY −1.4%, XLV +1.0%).",
+     "zh": "收盘后提交：被窃数据比最初识别的更多，大部分是一家患者支持子公司保存的患者数据；不太可能产生重大影响。路透社作了报道。8月1日 COR 上涨 2.8%（SPY −1.4%，XLV +1.0%）。"
+    },
+    "src2": "rt_cor2",
+    "by2": "Reuters"
+   }
+  ]
+ },
+ "notes": {
+  "en": "Facts come from the linked filings and dated news reports. Share prices are descriptive context only: no abnormal returns or statistical tests. Filing times are EDGAR acceptance times.",
+  "zh": "事实来自所链接的申报文件和有日期的新闻报道。股价仅作描述性背景，不计算超额收益，不做统计检验。申报时间按 EDGAR 受理时间。"
+ },
+ "zoom": [
+  "2024-02-10",
+  "2024-05-10"
+ ]
+}

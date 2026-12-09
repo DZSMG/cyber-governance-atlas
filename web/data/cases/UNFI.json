@@ -1,0 +1,1106 @@
+{
+ "id": "UNFI",
+ "ticker": "UNFI",
+ "deep": true,
+ "company": "UNITED NATURAL FOODS INC",
+ "cik": "0001020859",
+ "short": {
+  "en": "United Natural Foods",
+  "zh": "United Natural Foods"
+ },
+ "sector": "Consumer Staples",
+ "sp500": false,
+ "day0": "2025-06-05",
+ "day0_is_filing": false,
+ "filed": "2025-06-26",
+ "src": {
+  "k8_1": "https://www.sec.gov/Archives/edgar/data/1020859/000102085925000036/unfi-20250621.htm",
+  "x8_1": "https://www.sec.gov/Archives/edgar/data/1020859/000102085925000038/unfi-20250716.htm",
+  "x8_9": "https://www.sec.gov/Archives/edgar/data/1020859/000102085925000021/unfi-20250605.htm",
+  "k241001": "https://www.sec.gov/Archives/edgar/data/1020859/000102085924000045/unfi-20240803.htm",
+  "k251001": "https://www.sec.gov/Archives/edgar/data/1020859/000102085925000054/unfi-20250802.htm",
+  "q251202": "https://www.sec.gov/Archives/edgar/data/1020859/000102085925000065/unfi-20251101.htm",
+  "q260310": "https://www.sec.gov/Archives/edgar/data/1020859/000102085926000006/unfi-20260131.htm",
+  "q260609": "https://www.sec.gov/Archives/edgar/data/1020859/000102085926000015/unfi-20260502.htm",
+  "k260914": "https://www.sec.gov/Archives/edgar/data/1020859/000102085926000025/unfi-20260801.htm",
+  "e_q3": "https://www.sec.gov/Archives/edgar/data/1020859/000102085925000025/q3fy25-earningsrelease.htm",
+  "e_jul": "https://www.sec.gov/Archives/edgar/data/1020859/000102085925000038/julyfy25-earningsreleasefo.htm",
+  "e_q4": "https://www.sec.gov/Archives/edgar/data/1020859/000102085925000050/f25q4earningsrelease.htm",
+  "rt_unfi": "https://www.claimsjournal.com/news/west/2025/07/16/331832.htm"
+ },
+ "eyebrow": {
+  "en": "Case · Item 1.05 incident · Consumer Staples",
+  "zh": "案例 · Item 1.05 事件 · 日常消费"
+ },
+ "h1": {
+  "en": "United Natural Foods: a grocery distributor offline, $400 million of lost sales",
+  "zh": "United Natural Foods：食品分销商系统下线，销售损失约 4 亿美元"
+ },
+ "dek": {
+  "en": "UNFI took systems offline after finding intruders, which stopped it from fulfilling customer orders. It filed under Item 8.01 four days later and under Item 1.05 after three weeks, saying the incident was reasonably likely to be material to the fiscal fourth quarter. The 10-K later put lost sales at about $400 million.",
+  "zh": "UNFI 发现入侵后让部分系统下线，导致无法履行客户订单。它在四天后按 Item 8.01 申报，三周后按 Item 1.05 申报，称事件很可能对第四财季产生重大影响。之后的 10-K 估计销售损失约 4 亿美元。"
+ },
+ "ex": {
+  "timeline": {
+   "title": {
+    "en": "An Item 8.01 filing first, then an Item 1.05 8-K 21 days after awareness that called the quarter’s hit material; insurance later paid $45 million",
+    "zh": "先提交 Item 8.01，发现后 21 天才提交 Item 1.05 8-K，称对当季影响重大；之后保险赔付 4,500 万美元"
+   },
+   "src": {
+    "en": "Source: SEC EDGAR, UNFI 8-K (Item 8.01) of 9 Jun 2025, 8-K (Item 1.05) of 26 Jun 2025, 8-K (Item 7.01) of 16 Jul 2025, 10-Q filings for Q1–Q3 fiscal 2026 and 10-K filings for fiscal 2024–2026. No 8-K/A was filed. The left panel zooms into Jun – early Aug 2025.",
+    "zh": "来源：SEC EDGAR，UNFI 2025年6月9日 8-K（Item 8.01）、2025年6月26日 8-K（Item 1.05）、2025年7月16日 8-K（Item 7.01）、2026 财年一至三季度 10-Q、2024 至 2026 财年 10-K。没有提交 8-K/A。左侧面板放大显示 2025年6月至8月上旬。"
+   }
+  },
+  "matrix": {
+   "title": {
+    "en": "Item 1C names the incident in fiscal 2025 and 2026, yet the rule-coded “prior incident” row stays off",
+    "zh": "2025 和 2026 财年的 Item 1C 都点名了事件，但规则编码的“提及过往事件”一行始终为否"
+   },
+   "src": {
+    "en": "Source: Item 1C of the 10-K for fiscal 2024 (filed before the incident), 2025 and 2026. Rows are rule-coded by this project’s pipeline; the incident sentences were read by hand (see the text).",
+    "zh": "来源：2024 财年（事发前提交）、2025、2026 财年 10-K 的 Item 1C。各行由本项目的规则编码得出；涉及事件的句子为人工阅读原文（见正文）。"
+   }
+  },
+  "price": {
+   "title": {
+    "en": "UNFI fell 6.9% on the Item 8.01 filing and 22.9% over the outage weeks; it rose after the Item 1.05 8-K and on each later update",
+    "zh": "Item 8.01 申报当天 UNFI 下跌 6.9%，停运几周累计下跌 22.9%；Item 1.05 8-K 之后及此后每次更新都上涨"
+   },
+   "src": {
+    "en": "Prices: Tiingo, daily adjusted close, rebased to 100 at the close on 26 Jun 2025 (the 8-K was filed after that close); SPY = S&amp;P 500 ETF, XLP = consumer-staples ETF. Window: 30 trading days before to 120 after. Events: SEC EDGAR, Reuters; each marker links to its source. Descriptive only; no abnormal returns.",
+    "zh": "股价：Tiingo 日调整收盘价，以 2025年6月26日收盘为 100（8-K 在当日收盘后提交）；SPY 为标普 500 ETF，XLP 为必需消费 ETF。窗口：前 30 至后 120 个交易日。事件：SEC EDGAR、路透社；每个标记都链接到出处。仅作描述，不计算超额收益。"
+   }
+  },
+  "cost": {
+   "title": {
+    "en": "Incremental incident costs and charges of $26 million in the quarter of the attack, then $14, $7 and $1 million; insurance paid $10, $10 and $20 million over the same three quarters",
+    "zh": "事件增量成本和费用：发生当季 2,600 万美元，之后 1,400 万、700 万和 100 万美元；同期三个季度保险分别赔付 1,000 万、1,000 万和 2,000 万美元"
+   },
+   "src": {
+    "en": "Source: UNFI 10-K for fiscal 2025 and 10-Q filings for Q1–Q3 fiscal 2026, $ millions; the basis differs by company, as each discloses it. One basis: “incremental costs and charges related to the Cybersecurity Incident”, mostly shrink in gross profit plus outside experts in operating expenses. Q4 fiscal 2026 is not shown because the fiscal 2026 10-K gives only the full-year figure ($24 million). Insurance proceeds are a separate line and are not netted.",
+    "zh": "来源：UNFI 2025 财年 10-K 及 2026 财年一至三季度 10-Q，单位百万美元；口径因公司披露而异。单一口径：“与网络安全事件相关的增量成本和费用”，主要是计入毛利的损耗，加上计入营业费用的外部专家费用。2026 财年四季度不单列，因为 2026 财年 10-K 只给出全年数字（2,400 万美元）。保险赔付是另一行，不相抵。"
+   }
+  }
+ },
+ "timeline": [
+  {
+   "d": "2024-10-01",
+   "lane": 1,
+   "src": "k241001",
+   "label": {
+    "en": "10-K FY2024",
+    "zh": "10-K 2024 财年"
+   },
+   "short": "10-K 2024",
+   "desc": {
+    "en": "Last annual report before the incident (Item 1C)",
+    "zh": "事发前最后一份年报（Item 1C）"
+   },
+   "mat": false
+  },
+  {
+   "d": "2025-06-09",
+   "lane": 0,
+   "src": "x8_9",
+   "label": "8-K",
+   "desc": {
+    "en": "Item 8.01 8-K: systems offline; orders affected; no materiality statement",
+    "zh": "Item 8.01 8-K：系统下线；订单受影响；无重大性表述"
+   }
+  },
+  {
+   "d": "2025-06-26",
+   "lane": 0,
+   "src": "k8_1",
+   "label": "8-K",
+   "desc": {
+    "en": "Item 1.05 8-K: reasonably likely material to fiscal Q4 2025",
+    "zh": "Item 1.05 8-K：很可能对 2025 财年 Q4 重大"
+   },
+   "mat": true
+  },
+  {
+   "d": "2025-07-16",
+   "lane": 0,
+   "src": "x8_1",
+   "label": "8-K",
+   "desc": {
+    "en": "Item 7.01 8-K: outlook update including the incident",
+    "zh": "Item 7.01 8-K：包含事件影响的业绩展望更新"
+   }
+  },
+  {
+   "d": "2025-10-01",
+   "lane": 1,
+   "src": "k251001",
+   "label": {
+    "en": "10-K FY2025",
+    "zh": "10-K 2025 财年"
+   },
+   "short": "10-K 2025",
+   "desc": {
+    "en": "10-K: ≈ $400M lost sales; ≈ $26M costs; XBRL material flag set",
+    "zh": "10-K：销售损失约 4 亿美元；成本约 2,600 万美元；XBRL 重大标记为是"
+   },
+   "mat": false
+  },
+  {
+   "d": "2025-12-02",
+   "lane": 1,
+   "src": "q251202",
+   "label": {
+    "en": "10-Q Q4 2025",
+    "zh": "10-Q 2025 年 Q4"
+   },
+   "short": "10-Q Q4",
+   "desc": {
+    "en": "10-Q: $14M costs; $10M insurance proceeds",
+    "zh": "10-Q：成本 1,400 万美元；保险赔款 1,000 万美元"
+   },
+   "mat": false
+  },
+  {
+   "d": "2026-03-10",
+   "lane": 1,
+   "src": "q260310",
+   "label": {
+    "en": "10-Q Q1 2026",
+    "zh": "10-Q 2026 年 Q1"
+   },
+   "short": "10-Q Q1",
+   "desc": {
+    "en": "10-Q: $20M insurance year to date",
+    "zh": "10-Q：年初至今保险赔款 2,000 万美元"
+   },
+   "mat": false
+  },
+  {
+   "d": "2026-06-09",
+   "lane": 1,
+   "src": "q260609",
+   "label": {
+    "en": "10-Q Q2 2026",
+    "zh": "10-Q 2026 年 Q2"
+   },
+   "short": "10-Q Q2",
+   "desc": {
+    "en": "10-Q: $40M insurance year to date",
+    "zh": "10-Q：年初至今保险赔款 4,000 万美元"
+   },
+   "mat": false
+  },
+  {
+   "d": "2026-09-14",
+   "lane": 1,
+   "src": "k260914",
+   "label": {
+    "en": "10-K FY2026",
+    "zh": "10-K 2026 财年"
+   },
+   "short": "10-K 2026",
+   "desc": {
+    "en": "10-K: $45M recoveries against $24M costs in fiscal 2026",
+    "zh": "10-K：2026 财年赔款 4,500 万美元，成本 2,400 万美元"
+   },
+   "mat": false
+  }
+ ],
+ "materiality": [
+  {
+   "from": "2025-06-09",
+   "to": "2025-06-26",
+   "text": {
+    "en": "No statement (Item 8.01)",
+    "zh": "无表述（Item 8.01）"
+   }
+  },
+  {
+   "from": "2025-06-26",
+   "to": "2025-10-01",
+   "text": {
+    "en": "Reasonably likely material to fiscal Q4 2025",
+    "zh": "很可能对 2025 财年 Q4 重大"
+   },
+   "tone": "material"
+  },
+  {
+   "from": "2025-10-01",
+   "to": "2026-09-14",
+   "text": {
+    "en": "10-K: Q4 results negatively impacted",
+    "zh": "10-K：四季度业绩受负面影响"
+   },
+   "tone": "material"
+  }
+ ],
+ "item1c": {
+  "years": [
+   {
+    "fy": "2024",
+    "filed": "2024-10-01",
+    "words": 821,
+    "src": "k241001"
+   },
+   {
+    "fy": "2025",
+    "filed": "2025-10-01",
+    "words": 928,
+    "src": "k251001"
+   },
+   {
+    "fy": "2026",
+    "filed": "2026-09-14",
+    "words": 857,
+    "src": "k260914"
+   }
+  ],
+  "rows": [
+   {
+    "k": "m_lead",
+    "v": [
+     "CISO",
+     "CISO",
+     "CISO"
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_rep",
+    "v": [
+     "v_board",
+     "v_board",
+     "v_board"
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_ciso",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_comm",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_q",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_nist",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_assess",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_pen",
+    "v": [
+     false,
+     false,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_table",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_irp",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_vendor",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_train",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_ins",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_prior",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_nomat",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   }
+  ],
+  "empty": {
+   "en": "No Item 1C in the data for this company.",
+   "zh": "数据中没有该公司的 Item 1C。"
+  }
+ },
+ "story": [
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "Background",
+    "zh": "背景"
+   },
+   "h": {
+    "en": "A wholesale grocery distributor",
+    "zh": "食品杂货批发分销商"
+   },
+   "ps": [
+    {
+     "en": "United Natural Foods is in the Consumer Staples sector. Its last annual report before the incident, the 10-K filed on 1 Oct 2024, gave Item 1C 821 words; the security lead it named was CISO. <a data-src=\"k241001\"></a>",
+     "zh": "United Natural Foods 属于日常消费行业。事发前最后一份年报（2024年10月1日 提交的 10-K）的 Item 1C 共 821 词，指明的安全负责人为CISO。<a data-src=\"k241001\"></a>"
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "What happened",
+    "zh": "经过"
+   },
+   "h": {
+    "en": "Orders could not be filled",
+    "zh": "订单无法履行"
+   },
+   "ps": [
+    {
+     "en": "On 5 June 2025 UNFI became aware of unauthorized activity on some IT systems. It took certain systems offline, which temporarily affected its ability to fulfill and distribute customer orders, brought in outside cybersecurity professionals and notified law enforcement. It reported this in an Item 8.01 8-K on 9 June. <a data-src='x8_9'></a>",
+     "zh": "2025 年 6 月 5 日，UNFI 发现部分 IT 系统存在未经授权的活动。公司让部分系统下线，暂时影响了其履行和配送客户订单的能力；公司聘请了外部网络安全专业人员并通知了执法部门。6 月 9 日，公司以 Item 8.01 8-K 披露了这些情况。<a data-src='x8_9'></a>"
+    },
+    {
+     "en": "By the Item 1.05 8-K of 26 June the activity was contained, products were shipping again and the core ordering and invoicing systems were restored. The company said no personal information or protected health information was involved. <a data-src='k8_1'></a>",
+     "zh": "到 6 月 26 日的 Item 1.05 8-K 时，入侵活动已被遏制，产品恢复发货，核心订货和开票系统已恢复。公司称事件不涉及个人信息或受保护的健康信息。<a data-src='k8_1'></a>"
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "focus": "mat",
+   "k": {
+    "en": "Materiality wording",
+    "zh": "重大性措辞"
+   },
+   "h": {
+    "en": "Material to one quarter against internal projections",
+    "zh": "相对内部预测，对一个季度重大"
+   },
+   "ps": [
+    {
+     "en": "The 8.01 filing did not discuss materiality. The Item 1.05 8-K said the incident was reasonably likely to have a material impact on net income and adjusted EBITDA for the fourth fiscal quarter of 2025 compared with internal projections, but not on financial condition or longer-term objectives. It expected cyber insurance to be adequate. No 8-K/A followed; an outlook update was furnished on 16 July.",
+     "zh": "8.01 申报没有讨论重大性。Item 1.05 8-K 称，相对于事件前的内部预测，事件很可能对 2025 财年第四季度的净利润和调整后 EBITDA 产生重大影响，但不会对财务状况或长期目标产生重大影响。公司预计网络安全保险足以覆盖。此后没有 8-K/A；7 月 16 日公司提供了业绩展望更新。"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "k8_1",
+     "text": "…management believes that the incident is reasonably likely to have a material impact on the Company’s net income/(loss) and adjusted EBITDA for the fourth fiscal quarter of 2025 compared to its internal projections prior to the incident.",
+     "gl": {
+      "en": "Material measured against internal projections.",
+      "zh": "以内部预测为基准判断重大。"
+     },
+     "cite": {
+      "en": "8-K · 26 Jun 2025",
+      "zh": "8-K · 2025年6月26日"
+     }
+    },
+    {
+     "src": "k8_1",
+     "text": "As of the date hereof, the Company does not expect that the incident described above in Item 1.05 will have a material impact on its financial condition or its ability to achieve its previously disclosed longer-term strategic and financial objectives.",
+     "gl": {
+      "en": "",
+      "zh": "截至本报告日，公司预计上述 Item 1.05 所述事件不会对其财务状况或实现此前披露的长期战略和财务目标的能力产生重大影响。"
+     },
+     "cite": {
+      "en": "8-K (Item 1.05) · 26 Jun 2025",
+      "zh": "8-K（Item 1.05）· 2025年6月26日"
+     }
+    }
+   ],
+   "after": []
+  },
+  {
+   "ex": "cost",
+   "k": {
+    "en": "Outcome",
+    "zh": "结果"
+   },
+   "h": {
+    "en": "Lost sales, costs and $45 million of insurance",
+    "zh": "销售损失、成本和 4,500 万美元保险赔款"
+   },
+   "ps": [
+    {
+     "en": "The 10-K for fiscal 2025 estimated about $400 million of lost sales, about $50 million less adjusted EBITDA from reduced volume, and about $26 million of incremental costs in the fourth quarter. <a data-src='k251001'></a>",
+     "zh": "2025 财年 10-K 估计销售损失约 4 亿美元，销量下降使调整后 EBITDA 减少约 5,000 万美元，第四季度增量成本约 2,600 万美元。<a data-src='k251001'></a>"
+    },
+    {
+     "en": "In fiscal 2026 the company recorded $45 million of insurance recoveries, partly offset by $24 million of further incident costs and charges, according to the 10-K for that year. <a data-src='q251202'></a> <a data-src='q260310'></a> <a data-src='k260914'></a>",
+     "zh": "据 2026 财年 10-K，公司当年确认了 4,500 万美元保险赔款，部分被另外 2,400 万美元的事件成本和费用抵消。<a data-src='q251202'></a> <a data-src='q260310'></a> <a data-src='k260914'></a>"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "k251001",
+     "text": "Net sales were adversely impacted by an estimated $400 million in lost sales related to the Cybersecurity Incident in fiscal 2025.",
+     "gl": {
+      "en": "",
+      "zh": "2025 财年净销售额受到网络安全事件的不利影响，估计损失销售额约 4 亿美元。"
+     },
+     "cite": {
+      "en": "10-K FY2025 · MD&amp;A",
+      "zh": "10-K 2025 财年 · MD&amp;A"
+     }
+    },
+    {
+     "src": "q260609",
+     "text": "The Company received insurance proceeds of $ 20 million in the third quarter of fiscal 2026 and $ 40 million in fiscal 2026 year-to-date, related to the Cybersecurity Incident the Company experienced in the fourth quarter of fiscal 2025, which were recognized as a reduction to Operating expenses in the Condensed Consolidated Statements of Operations.",
+     "gl": {
+      "en": "",
+      "zh": "公司在 2026 财年第三季度收到与 2025 财年第四季度网络安全事件相关的保险赔付 2,000 万美元，本财年累计 4,000 万美元，计入营业费用的减项。"
+     },
+     "cite": {
+      "en": "10-Q Q3 FY2026 · notes",
+      "zh": "10-Q 2026 财年 Q3 · 附注"
+     }
+    }
+   ]
+  },
+  {
+   "ex": "price",
+   "nodes": true,
+   "k": {
+    "en": "Share price",
+    "zh": "股价"
+   },
+   "h": {
+    "en": "The fall came with the outage, before the Item 1.05 filing",
+    "zh": "跌幅出现在停运期间、Item 1.05 申报之前"
+   },
+   "ps": [
+    {
+     "en": "UNFI became aware of the intrusion on Thursday 5 June and filed an Item 8.01 8-K before the open on Monday 9 June; the shares fell 6.9% that day, with the consumer-staples ETF flat. Third-quarter results the next morning did not mention the incident, and UNFI fell another 10.2%. From the close on 6 June to the close on 26 June, while orders were disrupted and then restored, UNFI lost 22.9%, against +2.4% for SPY and −1.2% for XLP. <a data-src='x8_9'></a> <a data-src='e_q3'></a>",
+     "zh": "UNFI 于 6月5日（周四）发现入侵，6月9日（周一）开盘前提交 Item 8.01 8-K；当天股价下跌 6.9%，必需消费 ETF 持平。次日上午发布的三季度业绩没有提到事件，UNFI 再跌 10.2%。从 6月6日 收盘到 6月26日 收盘，订单先受阻后恢复，UNFI 累计下跌 22.9%，SPY 上涨 2.4%，XLP 下跌 1.2%。 <a data-src='x8_9'></a> <a data-src='e_q3'></a>"
+    },
+    {
+     "en": "The Item 1.05 8-K came after the close on 26 June, with the materiality statement and the news that shipping had resumed; UNFI rose 6.0% the next day. On 16 July the outlook update put the incident at about $350–400 million of lost sales but slightly raised the sales outlook; Reuters (Neil J Kanatt) reported the shares up nearly 8% premarket, and they closed 12.3% higher. Fourth-quarter results on 30 September added 18.5%. From the close on 26 June to 16 December UNFI gained 53.0%, against +11.3% for SPY and −0.4% for XLP. <a data-src='k8_1'></a> <a data-src='e_jul'></a> <a data-src='rt_unfi'></a> <a data-src='e_q4'></a>",
+     "zh": "Item 1.05 8-K 于 6月26日 收盘后提交，同时给出重大性表述和恢复发货的消息；次日 UNFI 上涨 6.0%。7月16日 的展望更新估计事件造成约 3.5 亿至 4 亿美元销售损失，但略微上调了销售展望；路透社（Neil J Kanatt）报道盘前上涨近 8%，收盘上涨 12.3%。9月30日 四季度业绩当天再涨 18.5%。从 6月26日收盘到 12月16日，UNFI 上涨 53.0%，SPY 上涨 11.3%，XLP 下跌 0.4%。 <a data-src='k8_1'></a> <a data-src='e_jul'></a> <a data-src='rt_unfi'></a> <a data-src='e_q4'></a>"
+    },
+    {
+     "en": "All moves are computed from daily adjusted closes (Tiingo). The Reuters figure for 16 July is premarket; the close-to-close move was +12.3%. Reports of the 9 June fall found online could not be checked against a bylined repost from this project’s outlet list, so they are not used.",
+     "zh": "所有涨跌幅均按 Tiingo 的日调整收盘价计算。路透社 7月16日 的数字是盘前数；当天收盘对收盘涨幅为 12.3%。网上找到的 6月9日 跌幅报道无法通过本项目名单内媒体的署名转载核对，因此不采用。"
+    },
+    {
+     "en": "Dated events in Exhibit C3 (numbers match the chart):",
+     "zh": "图表 C3 中的事件（编号与图中一致）："
+    }
+   ]
+  },
+  {
+   "ex": "matrix",
+   "k": {
+    "en": "Item 1C before and after",
+    "zh": "事发前后的 Item 1C"
+   },
+   "h": {
+    "en": "What the annual report said about governance",
+    "zh": "年报里的治理表述"
+   },
+   "ps": [
+    {
+     "en": "The fiscal 2024 Item 1C was filed in October 2024, before the incident, with a CISO leading a dedicated security team. The fiscal 2025 Item 1C describes the incident, the systems taken offline and the effect on fourth-quarter results, and says that, other than this incident, none has materially impacted the company; the fiscal 2026 version keeps a shorter account. The rule-coded “prior incident” row is off in both later years although the incident is named.",
+     "zh": "2024 财年 Item 1C 于 2024 年 10 月、事发前提交，由 CISO 领导专门的安全团队。2025 财年 Item 1C 描述了事件、系统下线和对四季度业绩的影响，并称除这次事件外，没有其他事件对公司产生重大影响；2026 财年版本保留了较短的描述。规则编码的“提及过往事件”一行在之后两年都为否，但事件已被点名。"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "k251001",
+     "text": "Other than the Cybersecurity Incident, we have not experienced any cybersecurity incidents that have materially impacted or are likely to materially impact our business strategy, results of operations or financial condition.",
+     "gl": {
+      "en": "",
+      "zh": "除这次网络安全事件外，我们没有遭遇过对业务战略、经营成果或财务状况产生或可能产生重大影响的网络安全事件。"
+     },
+     "cite": {
+      "en": "10-K FY2025 · Item 1C",
+      "zh": "10-K 2025 财年 · Item 1C"
+     }
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "focus": "mat",
+   "k": {
+    "en": "Observations",
+    "zh": "观察"
+   },
+   "h": {
+    "en": "What the filings show, without a verdict",
+    "zh": "申报文件呈现了什么（不作评判）"
+   },
+   "list": [
+    {
+     "en": "<strong>Timing.</strong> Aware on 5 June; an Item 8.01 8-K four days later, before the open; the Item 1.05 8-K came 21 days after awareness, after the close and after systems were restored. No 8-K/A followed; the estimate came in an Item 7.01 update on 16 July.",
+     "zh": "<strong>节奏。</strong>6月5日 发现；四天后开盘前提交 Item 8.01 8-K；发现后 21 天、系统恢复后才在收盘后提交 Item 1.05 8-K。此后没有 8-K/A；估计数字在 7月16日 的 Item 7.01 更新中给出。"
+    },
+    {
+     "en": "<strong>Wording.</strong> Material in a narrow sense: reasonably likely material to one quarter’s net income and adjusted EBITDA “compared to its internal projections”, not to financial condition or longer-term objectives. The 8.01 filing said nothing about materiality.",
+     "zh": "<strong>措辞。</strong>范围很窄的重大：与内部预测相比，很可能对一个季度的净利润和调整后 EBITDA 重大，但对财务状况和长期目标不重大。8.01 申报没有任何重大性表述。"
+    },
+    {
+     "en": "<strong>Cost channel.</strong> Lost sales (about $400 million) dwarf the booked costs ($26 million in the quarter, $24 million in the next year); insurance then paid $45 million, more than the second year’s costs.",
+     "zh": "<strong>成本渠道。</strong>销售损失（约 4 亿美元）远大于入账成本（当季 2,600 万美元，次年 2,400 万美元）；之后保险赔付 4,500 万美元，超过次年成本。"
+    },
+    {
+     "en": "<strong>Item 1C.</strong> Both later Item 1C sections name the incident; the rule-coded “prior incident” row misses it. The law-enforcement and outside-expert flags were missed too, because they appear only in the Item 8.01 filing (corrected in flags_manual_v2).",
+     "zh": "<strong>Item 1C。</strong>之后两份 Item 1C 都点名了事件；规则编码的“提及过往事件”一行漏判。执法部门和外部专家两个标记也曾漏判，因为它们只出现在 Item 8.01 申报中（已在 flags_manual_v2 中更正）。"
+    },
+    {
+     "en": "<strong>Share price.</strong> The fall came during the outage: −6.9% on the 8.01 filing and −22.9% over the three weeks to the Item 1.05 8-K. After it, each update was followed by a rise: +6.0%, +12.3% and +18.5%.",
+     "zh": "<strong>股价。</strong>跌幅出现在停运期间：8.01 申报当天 −6.9%，到 Item 1.05 8-K 前三周累计 −22.9%。此后每次更新后都上涨：+6.0%、+12.3% 和 +18.5%。"
+    }
+   ]
+  }
+ ],
+ "rail": [
+  {
+   "h": {
+    "en": "Company",
+    "zh": "公司"
+   },
+   "rows": [
+    [
+     {
+      "en": "Ticker",
+      "zh": "代码"
+     },
+     "UNFI"
+    ],
+    [
+     {
+      "en": "Name",
+      "zh": "名称"
+     },
+     {
+      "en": "United Natural Foods",
+      "zh": "United Natural Foods"
+     }
+    ],
+    [
+     "CIK",
+     "0001020859"
+    ],
+    [
+     {
+      "en": "Sector",
+      "zh": "行业"
+     },
+     {
+      "en": "Consumer Staples",
+      "zh": "日常消费"
+     }
+    ],
+    [
+     {
+      "en": "S&amp;P 500",
+      "zh": "标普 500"
+     },
+     {
+      "en": "No",
+      "zh": "否"
+     }
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Incident",
+    "zh": "事件"
+   },
+   "rows": [
+    [
+     {
+      "en": "Became aware",
+      "zh": "发现日期"
+     },
+     {
+      "en": "5 Jun 2025",
+      "zh": "2025年6月5日"
+     }
+    ],
+    [
+     {
+      "en": "First Item 1.05 8-K",
+      "zh": "首份 Item 1.05 8-K"
+     },
+     {
+      "en": "26 Jun 2025",
+      "zh": "2025年6月26日"
+     }
+    ],
+    [
+     {
+      "en": "Days to Item 1.05 8-K",
+      "zh": "距 Item 1.05 8-K 天数"
+     },
+     "21"
+    ],
+    [
+     {
+      "en": "8-K/A filed",
+      "zh": "8-K/A 份数"
+     },
+     "0"
+    ],
+    [
+     {
+      "en": "Materiality (hand-coded)",
+      "zh": "重大性（人工编码）"
+     },
+     {
+      "en": "material",
+      "zh": "重大"
+     }
+    ],
+    [
+     {
+      "en": "Financial effect",
+      "zh": "财务影响"
+     },
+     {
+      "en": "material",
+      "zh": "重大"
+     }
+    ],
+    [
+     {
+      "en": "Automatic code",
+      "zh": "自动编码"
+     },
+     {
+      "en": "material",
+      "zh": "重大"
+     }
+    ],
+    [
+     {
+      "en": "Flags",
+      "zh": "标记"
+     },
+     {
+      "en": "operations disrupted",
+      "zh": "运营中断"
+     }
+    ],
+    [
+     {
+      "en": "SEC letters on the incident",
+      "zh": "SEC 就事件来函"
+     },
+     {
+      "en": "None public on EDGAR (checked 9 Dec 2026)",
+      "zh": "EDGAR 上没有公开函件（2026年12月9日 查询）"
+     }
+    ],
+    [
+     {
+      "en": "First 8-K (Item 8.01)",
+      "zh": "首份 8-K（Item 8.01）"
+     },
+     {
+      "en": "9 Jun 2025, before the open",
+      "zh": "2025年6月9日 开盘前"
+     }
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Key figures",
+    "zh": "关键数字"
+   },
+   "rows": [
+    [
+     {
+      "en": "Lost sales, fiscal 2025 (estimate)",
+      "zh": "2025 财年销售损失（估计）"
+     },
+     [
+      {
+       "en": "≈ $400 million",
+       "zh": "约 4 亿美元"
+      },
+      "k251001"
+     ]
+    ],
+    [
+     {
+      "en": "Adjusted EBITDA effect, fiscal 2025 (estimate)",
+      "zh": "2025 财年调整后 EBITDA 影响（估计）"
+     },
+     [
+      {
+       "en": "≈ −$50 million",
+       "zh": "约 −5,000 万美元"
+      },
+      "k251001"
+     ]
+    ],
+    [
+     {
+      "en": "Insurance recoveries, fiscal 2026",
+      "zh": "2026 财年保险赔款"
+     },
+     [
+      {
+       "en": "$45 million",
+       "zh": "4,500 万美元"
+      },
+      "k260914"
+     ]
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Item 1C before the incident",
+    "zh": "事发前的 Item 1C"
+   },
+   "rows": [
+    [
+     {
+      "en": "Security lead",
+      "zh": "安全负责人"
+     },
+     "CISO"
+    ],
+    [
+     {
+      "en": "Reports to",
+      "zh": "汇报对象"
+     },
+     {
+      "en": "the board",
+      "zh": "董事会"
+     }
+    ],
+    [
+     {
+      "en": "Words",
+      "zh": "词数"
+     },
+     "821"
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "src": "k241001",
+   "label": {
+    "en": "10-K FY2024",
+    "zh": "10-K 2024 财年"
+   }
+  },
+  {
+   "src": "x8_9",
+   "label": {
+    "en": "8-K (Item 8.01) · 9 Jun 2025",
+    "zh": "8-K（Item 8.01）· 2025年6月9日"
+   }
+  },
+  {
+   "src": "k8_1",
+   "label": {
+    "en": "8-K · 26 Jun 2025",
+    "zh": "8-K · 2025年6月26日"
+   }
+  },
+  {
+   "src": "x8_1",
+   "label": {
+    "en": "8-K (Item 7.01) · 16 Jul 2025",
+    "zh": "8-K（Item 7.01）· 2025年7月16日"
+   }
+  },
+  {
+   "src": "k251001",
+   "label": {
+    "en": "10-K FY2025",
+    "zh": "10-K 2025 财年"
+   }
+  },
+  {
+   "src": "q251202",
+   "label": {
+    "en": "10-Q Q4 2025",
+    "zh": "10-Q 2025 年 Q4"
+   }
+  },
+  {
+   "src": "q260310",
+   "label": {
+    "en": "10-Q Q1 2026",
+    "zh": "10-Q 2026 年 Q1"
+   }
+  },
+  {
+   "src": "q260609",
+   "label": {
+    "en": "10-Q Q2 2026",
+    "zh": "10-Q 2026 年 Q2"
+   }
+  },
+  {
+   "src": "k260914",
+   "label": {
+    "en": "10-K FY2026",
+    "zh": "10-K 2026 财年"
+   }
+  },
+  {
+   "src": "rt_unfi",
+   "label": {
+    "en": "Reuters (Neil J Kanatt), repost by Claims Journal · 16 Jul 2025",
+    "zh": "路透社（Neil J Kanatt），Claims Journal 转载 · 2025年7月16日"
+   }
+  },
+  {
+   "src": "e_q3",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q3 fiscal 2025 results) · 10 Jun 2025",
+    "zh": "8-K 附件 99.1（2025 财年三季度业绩）· 2025年6月10日"
+   }
+  },
+  {
+   "src": "e_jul",
+   "label": {
+    "en": "8-K Ex. 99.1 (business update and revised outlook) · 16 Jul 2025",
+    "zh": "8-K 附件 99.1（业务更新及修订展望）· 2025年7月16日"
+   }
+  },
+  {
+   "src": "e_q4",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q4 fiscal 2025 results) · 30 Sep 2025",
+    "zh": "8-K 附件 99.1（2025 财年四季度业绩）· 2025年9月30日"
+   }
+  }
+ ],
+ "price": {
+  "win": [
+   "2025-05-13",
+   "2025-12-16"
+  ],
+  "base": "2025-06-26",
+  "peers": [
+   "SPY",
+   "XLP"
+  ],
+  "nodes": [
+   {
+    "d": "2025-06-09",
+    "kind": "sec",
+    "src": "x8_9",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Item 8.01 8-K (before the open)",
+     "zh": "Item 8.01 8-K（开盘前提交）"
+    },
+    "note": {
+     "en": "Filed before the open: aware of unauthorised activity on 5 June; some systems taken offline, which temporarily affected order fulfilment; no statement on materiality. UNFI −6.9% that day (SPY +0.1%, XLP −0.1%).",
+     "zh": "开盘前提交：6月5日 发现未经授权活动；部分系统下线，暂时影响订单履行；没有重大性表述。当天 UNFI 下跌 6.9%（SPY +0.1%，XLP −0.1%）。"
+    }
+   },
+   {
+    "d": "2025-06-10",
+    "kind": "earn",
+    "src": "e_q3",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q3 fiscal 2025 results (before the open)",
+     "zh": "2025 财年三季度业绩（开盘前）"
+    },
+    "note": {
+     "en": "Released before the open, the day after the 8.01 filing; the release does not mention the incident, and the outlook change it describes concerns a customer contract exit. UNFI −10.2% (XLP +0.2%).",
+     "zh": "开盘前发布，在 8.01 申报次日；新闻稿没有提到事件，其中的展望调整涉及退出一份客户合同。UNFI 下跌 10.2%（XLP +0.2%）。"
+    }
+   },
+   {
+    "d": "2025-06-26",
+    "kind": "sec",
+    "src": "k8_1",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Item 1.05 8-K (after the close)",
+     "zh": "Item 1.05 8-K（收盘后提交）"
+    },
+    "note": {
+     "en": "Filed after the close: activity contained, products shipping again; reasonably likely material to fourth-quarter net income and adjusted EBITDA against internal projections, not to financial condition. UNFI +6.0% on 27 June (XLP +0.5%).",
+     "zh": "收盘后提交：入侵已控制，产品恢复发货；与内部预测相比，很可能对四季度净利润和调整后 EBITDA 重大，但对财务状况不重大。6月27日 UNFI 上涨 6.0%（XLP +0.5%）。"
+    }
+   },
+   {
+    "d": "2025-07-16",
+    "kind": "earn",
+    "src": "e_jul",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Outlook update with incident estimate (before the open)",
+     "zh": "含事件估计的展望更新（开盘前）"
+    },
+    "note": {
+     "en": "Furnished before the open: the incident estimated to cut fiscal 2025 net sales by about $350–400 million and adjusted EBITDA by about $40–50 million; full-year sales outlook slightly raised. Reuters reported the shares up nearly 8% premarket; UNFI closed +12.3% (XLP +0.4%).",
+     "zh": "开盘前提供：估计事件使 2025 财年净销售额减少约 3.5 亿至 4 亿美元、调整后 EBITDA 减少约 4,000 万至 5,000 万美元；全年销售展望略微上调。路透社报道盘前上涨近 8%；UNFI 收盘上涨 12.3%（XLP +0.4%）。"
+    },
+    "src2": "rt_unfi",
+    "by2": "Reuters"
+   },
+   {
+    "d": "2025-09-30",
+    "kind": "earn",
+    "src": "e_q4",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q4 fiscal 2025 results and fiscal 2026 guidance (before the open)",
+     "zh": "2025 财年四季度业绩及 2026 财年指引（开盘前）"
+    },
+    "note": {
+     "en": "Released before the open: fourth quarter included $15 million of incident costs in gross profit; fiscal 2026 guidance introduced. UNFI +18.5% (XLP +0.3%). The 10-K followed that evening.",
+     "zh": "开盘前发布：四季度毛利中含 1,500 万美元事件成本；发布 2026 财年指引。UNFI 上涨 18.5%（XLP +0.3%）。10-K 于当晚提交。"
+    }
+   }
+  ]
+ },
+ "notes": {
+  "en": "Facts come from the linked filings and dated news reports. Share prices are descriptive context only: no abnormal returns or statistical tests. Filing times are EDGAR acceptance times.",
+  "zh": "事实来自所链接的申报文件和有日期的新闻报道。股价仅作描述性背景，不计算超额收益，不做统计检验。申报时间按 EDGAR 受理时间。"
+ },
+ "zoom": [
+  "2025-06-01",
+  "2025-08-05"
+ ],
+ "cost": {
+  "label": {
+   "en": "Incremental costs",
+   "zh": "增量成本"
+  },
+  "series": [
+   {
+    "k": "cost",
+    "label": {
+     "en": "Incremental costs and charges",
+     "zh": "增量成本和费用"
+    },
+    "color": "primary"
+   }
+  ],
+  "bars": [
+   {
+    "label": {
+     "en": "Q4 FY25",
+     "zh": "2025 财年 Q4"
+    },
+    "src": "k251001",
+    "vals": {
+     "cost": 26
+    }
+   },
+   {
+    "label": {
+     "en": "Q1 FY26",
+     "zh": "2026 财年 Q1"
+    },
+    "src": "q251202",
+    "vals": {
+     "cost": 14
+    }
+   },
+   {
+    "label": {
+     "en": "Q2 FY26",
+     "zh": "2026 财年 Q2"
+    },
+    "src": "q260310",
+    "vals": {
+     "cost": 7
+    }
+   },
+   {
+    "label": {
+     "en": "Q3 FY26",
+     "zh": "2026 财年 Q3"
+    },
+    "src": "q260609",
+    "vals": {
+     "cost": 1
+    }
+   }
+  ],
+  "note": {
+   "en": "Other figures, not on the chart because the basis differs: lost sales of about <strong>$400 million</strong> and about $50 million less adjusted EBITDA in fiscal 2025 (estimates); insurance proceeds of $10, $10 and $20 million in Q1–Q3 fiscal 2026 and <strong>$45 million</strong> for the year, against $24 million of costs. <a data-src='k251001'>10-K FY2025 ↗</a> <a data-src='q260609'>10-Q Q3 FY26 ↗</a> <a data-src='k260914'>10-K FY2026 ↗</a>",
+   "zh": "未放入图中的其他数字（口径不同）：2025 财年销售损失约 <strong>4 亿美元</strong>、调整后 EBITDA 减少约 5,000 万美元（均为估计）；2026 财年一至三季度保险赔付 1,000 万、1,000 万和 2,000 万美元，全年 <strong>4,500 万美元</strong>，同年成本 2,400 万美元。<a data-src='k251001'>2025 财年 10-K ↗</a> <a data-src='q260609'>2026 财年 Q3 10-Q ↗</a> <a data-src='k260914'>2026 财年 10-K ↗</a>"
+  }
+ }
+}

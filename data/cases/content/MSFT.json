@@ -1,0 +1,31 @@
+{
+"short": ["Microsoft", "微软"],
+"day0": "2024-01-12", "day0_label": ["Detected", "发现日期"],
+"h1": ["Microsoft: an attack still under way when the amendment was filed", "微软：提交修订时攻击仍在继续"],
+"dek": ["A nation-state actor read the email of senior leaders and security staff, then used what it found to go after source code repositories. Microsoft filed within a week and amended in March; both filings left the financial question open.", "一个国家级攻击者读取了高管和安全人员的邮件，随后利用所得信息试图进入源代码仓库。微软在一周内提交 8-K，3 月提交修订；两份申报都没有对财务影响下结论。"],
+"bg_h": ["A software company whose fiscal year ends in June", "财年截至 6 月的软件公司"],
+"bg": [["Microsoft’s first annual report with Item 1C was the 10-K for fiscal 2024, filed in July 2024, after the incident.", "微软第一份包含 Item 1C 的年报是 2024 年 7 月提交的 2024 财年 10-K，晚于事件发生。"]],
+"what_h": ["Executive mailboxes, then source code", "高管邮箱，然后是源代码"],
+"what": [
+ ["On 12 January 2024 Microsoft detected that from late November 2023 a nation-state actor had accessed and taken information from a very small share of employee email accounts, including senior leaders and people in cybersecurity and legal. Access was removed around 13 January and the 8-K was filed on 19 January. <a data-src='k8_1'></a>",
+  "2024 年 1 月 12 日，微软发现自 2023 年 11 月底起，一个国家级攻击者访问并窃取了极少部分员工邮箱中的信息，涉及高管以及网络安全和法务人员。攻击者的访问在 1 月 13 日前后被清除，8-K 于 1 月 19 日提交。<a data-src='k8_1'></a>"],
+ ["The amendment of 8 March said the actor had used, and was still using, what it took to try to get into source code repositories and internal systems, in a sustained and well-resourced campaign. The 10-Q for the quarter explained that the actor had used a password spray attack on a legacy test account. <a data-src='k8_2'></a> <a data-src='q240130'></a>",
+  "3 月 8 日的修订称，攻击者正在利用所窃信息持续尝试进入源代码仓库和内部系统，这是一场投入大量资源、协调严密的持续攻击。当季 10-Q 说明攻击者通过密码喷洒攻击攻破了一个遗留测试账户。<a data-src='k8_2'></a> <a data-src='q240130'></a>"]
+],
+"mat_h": ["Not yet determined, twice", "两次“尚未确定”"],
+"mat_ps": [["Both filings said the incident had not had a material impact on operations and that Microsoft had not yet determined whether it was reasonably likely to materially affect financial condition or results. The pipeline coded both as “not material”; the text says “not yet determined”.",
+  "两份申报都称事件未对运营产生重大影响，微软尚未确定其是否可能对财务状况或经营成果产生重大影响。流水线把两份都编码为“不重大”，但原文是“尚未确定”。"]],
+"quotes": [
+ {"src": "k8_2", "text": "…the threat actor used and continues to use information it obtained to gain, or attempt to gain, unauthorized access to some of the Company’s source code repositories and internal systems.", "gl": ["The amendment described an attack still in progress.", "修订描述的是一场仍在进行的攻击。"]}
+],
+"out_h": ["No later conclusion on materiality", "此后再没有重大性结论"],
+"out": [["No further amendment was filed. The 10-K for fiscal 2026 still cites the incident, by its two 8-Ks, as an example in its risk factors. <a data-src='k260729'></a>",
+  "微软没有再提交修订。2026 财年 10-K 仍在风险因素中援引这两份 8-K，把此次事件作为例子。<a data-src='k260729'></a>"]],
+"i1c": [["The fiscal 2024 column should be read with care: the pipeline captured only 4 words of Item 1C from that 10-K, so its coded rows are empty rather than negative.", "解读 2024 财年一列时需谨慎：流水线只从该 10-K 中提取到 4 个词的 Item 1C，因此该列各行是空缺，而非“未提及”。"]],
+"tl": {"k8_1": ["Item 1.05 8-K: executive email accessed; financial impact not yet determined", "Item 1.05 8-K：高管邮箱遭访问；财务影响尚未确定"],
+       "k8_2": ["8-K/A: actor targeting source code repositories; still not determined", "8-K/A：攻击者瞄准源代码仓库；仍未确定"],
+       "q240130": ["10-Q: password spray on a legacy test account", "10-Q：针对遗留测试账户的密码喷洒攻击"],
+       "k260729": ["10-K FY2026 still cites the incident", "2026 财年 10-K 仍援引此次事件"]},
+"mat": {"k8_1": {"text": ["Not yet determined", "尚未确定"]}, "k8_2": {"text": ["Still not determined", "仍未确定"]}},
+"issues": ["pipeline materiality code not_material for both filings, but the text says not yet determined; review", "FY2024 Item 1C extracted as 4 words (extraction failure)", "no pre-incident Item 1C (fiscal year ends June; FY2023 10-K predates the rule)"]
+}

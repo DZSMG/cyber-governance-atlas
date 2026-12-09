@@ -1,0 +1,197 @@
+{
+ "_about": "Share-price module content for the SSB case page (2026-12-08, batch 1). Merged into web/data/cases/SSB.json by scripts/cases/merge_price.py. Moves computed from Tiingo daily adjusted closes (scripts/cases/price_stats.py -> data/cases/price_stats_SSB.json); filing times from EDGAR acceptance timestamps. Concurrent news is kind=conf and is not attributed to the incident; press figures are quoted only from the linked sources, differences noted.",
+ "src": {
+  "e_q1": "https://www.sec.gov/Archives/edgar/data/764038/000155837024005776/ssb-20240425xex99d1.htm",
+  "e_q2": "https://www.sec.gov/Archives/edgar/data/764038/000155837024010040/ssb-20240724xex99d1.htm",
+  "x_ibtx": "https://www.sec.gov/Archives/edgar/data/764038/000155837024008442/ssb-20240517xex99d1.htm",
+  "rt_ibtx": "https://www.investing.com/news/stock-market-news/regional-lender-southstate-to-buy-independent-bank-for-about-2-billion-3447822",
+  "rt_nycb": "https://investing.com/news/stock-market-news/nycb-shares-drop-as-rate-worries-add-to-cre-exposure-risk-3302145"
+ },
+ "price": {
+  "win": [
+   "2023-12-27",
+   "2024-08-02"
+  ],
+  "base": "2024-02-09",
+  "peers": [
+   "SPY",
+   "XLF"
+  ],
+  "nodes": [
+   {
+    "d": "2024-02-09",
+    "kind": "sec",
+    "src": "k8_1",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Item 1.05 8-K (after the close)",
+     "zh": "Item 1.05 8-K（收盘后提交）"
+    },
+    "note": {
+     "en": "Filed after the close on a Friday; operations continued in all material respects. SSB +1.4% on 12 February (XLF +0.5%).",
+     "zh": "周五收盘后提交；各项运营在所有重大方面持续进行。2月12日 SSB 上涨 1.4%（XLF +0.5%）。"
+    }
+   },
+   {
+    "d": "2024-02-13",
+    "kind": "conf",
+    "src": "rt_nycb",
+    "by": "Reuters",
+    "label": {
+     "en": "Hot January CPI; regional banks fall",
+     "zh": "1 月 CPI 高于预期，地区银行股下跌"
+    },
+    "note": {
+     "en": "Reuters reported the KBW Regional Banking index down 3.3% after a hotter inflation reading. SSB −5.5%, XLF −1.4%. Concurrent news, not part of the incident.",
+     "zh": "路透社报道通胀数据高于预期后 KBW 地区银行指数下跌 3.3%。当日 SSB 下跌 5.5%，XLF 下跌 1.4%。属同期消息，与网络事件无关。"
+    }
+   },
+   {
+    "d": "2024-03-29",
+    "kind": "sec",
+    "src": "k8_2",
+    "by": "SEC 8-K/A",
+    "label": {
+     "en": "8-K/A: contained, not material",
+     "zh": "8-K/A：已控制，不重大"
+    },
+    "note": {
+     "en": "Filed after the close (Good Friday, market closed): incident contained and not reasonably likely to be material to finances. SSB −2.1% on 1 April (XLF −0.6%).",
+     "zh": "收盘后提交（耶稣受难日休市）：事件已控制，对财务不太可能产生重大影响。4月1日 SSB 下跌 2.1%（XLF −0.6%）。"
+    }
+   },
+   {
+    "d": "2024-04-25",
+    "kind": "earn",
+    "src": "e_q1",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q1 results: $4.4m cyber costs",
+     "zh": "一季度业绩：网络事件成本 440 万美元"
+    },
+    "note": {
+     "en": "Released after the close; a footnote shows $4.4 million of pre-tax cyber incident costs. SSB −1.3% the next day (XLF −0.2%).",
+     "zh": "收盘后发布；脚注列出税前网络事件成本 440 万美元。次日 SSB 下跌 1.3%（XLF −0.2%）。"
+    }
+   },
+   {
+    "d": "2024-05-20",
+    "kind": "ev",
+    "src": "x_ibtx",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Deal to buy Independent Bank Group",
+     "zh": "收购 Independent Bank Group"
+    },
+    "note": {
+     "en": "All-stock deal valued at about $2 billion (Reuters). SSB −1.2% that day (XLF −1.4%).",
+     "zh": "全股票交易，估值约 20 亿美元（路透社）。当日 SSB 下跌 1.2%（XLF −1.4%）。"
+    },
+    "src2": "rt_ibtx",
+    "by2": "Reuters"
+   },
+   {
+    "d": "2024-07-24",
+    "kind": "earn",
+    "src": "e_q2",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q2 results: $3.5m more",
+     "zh": "二季度业绩：再计 350 万美元"
+    },
+    "note": {
+     "en": "Released after the close; $3.5 million of cyber incident costs in the quarter, $7.9 million for the half-year. SSB +6.1% the next day (XLF +0.4%).",
+     "zh": "收盘后发布；当季网络事件成本 350 万美元，上半年合计 790 万美元。次日 SSB 上涨 6.1%（XLF +0.4%）。"
+    }
+   }
+  ]
+ },
+ "ex": {
+  "title": {
+   "en": "SouthState barely moved on the 8-K; its larger moves came with inflation data and results",
+   "zh": "SouthState 在 8-K 后几乎没有波动；更大的波动来自通胀数据和业绩"
+  },
+  "src": {
+   "en": "Prices: Tiingo, daily adjusted close, rebased to 100 at the close on 9 Feb 2024 (the 8-K was filed after that close); SPY = S&amp;P 500 ETF, XLF = financials ETF. Window: 30 trading days before to 120 after. Events: SEC EDGAR and Reuters; each marker links to its source. Descriptive only; no abnormal returns.",
+   "zh": "股价：Tiingo 日调整收盘价，以 2024年2月9日收盘为 100（8-K 在当日收盘后提交）；SPY 为标普 500 ETF，XLF 为金融 ETF。窗口：前 30 至后 120 个交易日。事件：SEC EDGAR 和路透社；每个标记都链接到出处。仅作描述，不计算超额收益。"
+  }
+ },
+ "story": {
+  "after": "Outcome",
+  "ex": "price",
+  "nodes": true,
+  "k": {
+   "en": "Share price",
+   "zh": "股价"
+  },
+  "h": {
+   "en": "The 8-K drew little reaction; costs arrived in small instalments with the quarterly results",
+   "zh": "8-K 几乎没有引起反应；成本随季度业绩分次公布"
+  },
+  "ps": [
+   {
+    "en": "The 8-K was filed after the close on Friday 9 February. On 12 February SSB rose 1.4%, while the S&amp;P 500 ETF was flat and the financials ETF rose 0.5%. The next day a hotter inflation reading hit regional lenders: Reuters reported the KBW Regional Banking index down 3.3%, and SSB fell 5.5% (XLF −1.4%). After the 8-K/A of 29 March said the incident was contained and not reasonably likely to be material, SSB fell 2.1% on 1 April (XLF −0.6%). <a data-src='k8_1'></a> <a data-src='rt_nycb'></a> <a data-src='k8_2'></a>",
+    "zh": "8-K 于 2月9日（周五）收盘后提交。2月12日 SSB 上涨 1.4%，标普 500 ETF 持平，金融 ETF 上涨 0.5%。次日通胀数据高于预期，地区银行股承压：路透社报道 KBW 地区银行指数下跌 3.3%，SSB 下跌 5.5%（XLF −1.4%）。3月29日的 8-K/A 称事件已控制、不太可能产生重大影响，4月1日 SSB 下跌 2.1%（XLF −0.6%）。 <a data-src='k8_1'></a> <a data-src='rt_nycb'></a> <a data-src='k8_2'></a>"
+   },
+   {
+    "en": "The costs reached investors in footnotes to the earnings releases: $4.4 million before tax in the first quarter (released 25 April; SSB −1.3% the next day) and $3.5 million in the second ($7.9 million for the half-year; released 24 July; SSB +6.1% the next day, XLF +0.4%). <a data-src='e_q1'></a> <a data-src='e_q2'></a>",
+    "zh": "成本通过业绩新闻稿的脚注传达给投资者：一季度税前 440 万美元（4月25日发布，次日 SSB 下跌 1.3%），二季度 350 万美元（上半年合计 790 万美元；7月24日发布，次日 SSB 上涨 6.1%，XLF +0.4%）。 <a data-src='e_q1'></a> <a data-src='e_q2'></a>"
+   },
+   {
+    "en": "Other news in the window is not part of the incident. On 20 May SouthState agreed to buy Independent Bank Group in an all-stock deal of about $2 billion; SSB fell 1.2% (XLF −1.4%). On 11 July SSB rose 5.6% with no company filing. Over the whole window, from 9 February to 2 August, SSB rose 11.0%, against 7.0% for SPY and 8.5% for XLF. These comparisons are descriptive only. <a data-src='x_ibtx'></a> <a data-src='rt_ibtx'></a>",
+    "zh": "窗口内的其他消息与网络事件无关：5月20日 SouthState 同意以约 20 亿美元的全股票交易收购 Independent Bank Group，当日 SSB 下跌 1.2%（XLF −1.4%）；7月11日 SSB 上涨 5.6%，当天公司没有申报。整个窗口（2月9日至8月2日）SSB 上涨 11.0%，SPY 上涨 7.0%，XLF 上涨 8.5%。以上对比仅作描述。 <a data-src='x_ibtx'></a> <a data-src='rt_ibtx'></a>"
+   },
+   {
+    "en": "All moves are computed from daily adjusted closes (Tiingo). I found no Reuters, AP, Bloomberg or CNBC report giving SouthState’s share move on the 8-K, so there is no press figure to compare.",
+    "zh": "所有涨跌幅均按 Tiingo 的日调整收盘价计算。未找到路透社、美联社、彭博或 CNBC 对 8-K 后 SouthState 股价的报道，因此没有媒体数字可供对照。"
+   }
+  ],
+  "after_ps": [
+   {
+    "en": "Dated events in Exhibit C3 (numbers match the chart; grey rings are concurrent news):",
+    "zh": "图表 C3 中的事件（编号与图中一致；灰色空心圈为同期其他消息）："
+   }
+  ]
+ },
+ "sources": [
+  {
+   "src": "e_q1",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q1 2024 results) · 25 Apr 2024",
+    "zh": "8-K 附件 99.1（2024 年一季度业绩）· 2024年4月25日"
+   }
+  },
+  {
+   "src": "e_q2",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q2 2024 results) · 24 Jul 2024",
+    "zh": "8-K 附件 99.1（2024 年二季度业绩）· 2024年7月24日"
+   }
+  },
+  {
+   "src": "x_ibtx",
+   "label": {
+    "en": "8-K Ex. 99.1 (Independent Bank Group) · 20 May 2024",
+    "zh": "8-K 附件 99.1（收购 Independent Bank Group）· 2024年5月20日"
+   }
+  },
+  {
+   "src": "rt_ibtx",
+   "label": {
+    "en": "Reuters · 20 May 2024",
+    "zh": "路透社 · 2024年5月20日"
+   }
+  },
+  {
+   "src": "rt_nycb",
+   "label": {
+    "en": "Reuters · 13 Feb 2024",
+    "zh": "路透社 · 2024年2月13日"
+   }
+  }
+ ],
+ "notes": {
+  "en": "Facts come from the linked filings and dated news reports. Share prices are descriptive context only: no abnormal returns or statistical tests. Filing times are EDGAR acceptance times.",
+  "zh": "事实来自所链接的申报文件和有日期的新闻报道。股价仅作描述性背景，不计算超额收益，不做统计检验。申报时间按 EDGAR 受理时间。"
+ }
+}

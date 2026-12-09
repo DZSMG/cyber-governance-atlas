@@ -1,0 +1,33 @@
+data/raw/
+data/interim/
+__pycache__/
+.pytest_cache/
+
+# secrets: keys live only in .env (see .env.example, which IS committed)
+.env
+*.env.local
+.env.*.local
+sec api.txt
+*api*key*.txt
+*api*.txt
+*apikey*
+*.key
+
+# large or generated local artefacts
+data/raw/cache/
+web/shots/
+web/_backup/
+*.log
+
+# kept out of the repository (see docs/REPO_PLAN.md)
+data/logs/
+data/item1c.sqlite
+data/output/russell3000/full_8k_scan_*/
+web/data_v2_*/
+web/index_v1.html
+web/dev.html
+web/dev-case.html
+web/annotation_inventory_*
+_site/
+_trash/
+data/labels/snapshots/

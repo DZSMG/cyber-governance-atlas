@@ -1,0 +1,1067 @@
+{
+ "id": "COIN",
+ "ticker": "COIN",
+ "deep": true,
+ "company": "Coinbase Global, Inc.",
+ "cik": "0001679788",
+ "short": {
+  "en": "Coinbase",
+  "zh": "Coinbase"
+ },
+ "sector": "Financials",
+ "sp500": true,
+ "day0": "2025-05-11",
+ "day0_is_filing": false,
+ "filed": "2025-05-15",
+ "src": {
+  "k8_1": "https://www.sec.gov/Archives/edgar/data/1679788/000167978825000094/coin-20250514.htm",
+  "k250213": "https://www.sec.gov/Archives/edgar/data/1679788/000167978825000022/coin-20241231.htm",
+  "q250731": "https://www.sec.gov/Archives/edgar/data/1679788/000167978825000154/coin-20250630.htm",
+  "q251030": "https://www.sec.gov/Archives/edgar/data/1679788/000167978825000208/coin-20250930.htm",
+  "k260212": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000015/coin-20251231.htm",
+  "q260507": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000054/coin-20260331.htm",
+  "q260730": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000088/coin-20260630.htm",
+  "q261029": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/coin-20260930.htm",
+  "k240215": "https://www.sec.gov/Archives/edgar/data/1679788/000167978824000022/coin-20231231.htm",
+  "e_q1": "https://www.sec.gov/Archives/edgar/data/1679788/000167978825000088/q125shareholderletter.htm",
+  "e_q2": "https://www.sec.gov/Archives/edgar/data/1679788/000167978825000153/q225shareholderletter.htm",
+  "sp_coin": "https://press.spglobal.com/2025-05-12-Coinbase-Global-Set-to-Join-S-P-500",
+  "rt_coin": "https://www.thestar.com.my/tech/tech-news/2025/05/15/coinbase-says-cyber-criminals-stole-account-data-for-some-customers",
+  "bb_coin": "https://www.insurancejournal.com/news/national/2025/05/15/823862.htm",
+  "cn_coin": "https://www.cnbc.com/2025/05/15/coinbase-says-hackers-bribed-staff-to-steal-customer-data-and-are-demanding-20-million-ransom.html",
+  "cn_sec": "https://www.cnbc.com/2025/05/15/coinbase-shares-dive-on-new-york-times-report-of-sec-investigation.html"
+ },
+ "eyebrow": {
+  "en": "Case · Item 1.05 incident · Financials",
+  "zh": "案例 · Item 1.05 事件 · 金融"
+ },
+ "h1": {
+  "en": "Coinbase: paid insiders, an extortion email and a cost estimate in the 8-K",
+  "zh": "Coinbase：被收买的内部人员、勒索邮件和 8-K 中的成本估计"
+ },
+ "dek": {
+  "en": "A threat actor paid support staff outside the US to pull customer data, then demanded money not to publish it. Coinbase refused, filed four days later and gave a cost range of about $180–400 million; it paid $311 million in 2025.",
+  "zh": "攻击者收买美国境外的客服人员窃取客户数据，然后索要钱财以换取不公开。Coinbase 拒绝付款，四天后提交 8-K，给出约 1.8 亿至 4 亿美元的成本区间；2025 年实际支付 3.11 亿美元。"
+ },
+ "ex": {
+  "timeline": {
+   "title": {
+    "en": "A cost range in the first filing, no materiality conclusion in any filing; the fiscal 2025 Item 1C names the incident",
+    "zh": "首份申报就给出成本区间，但没有任何申报给出重大性结论；2025 财年 Item 1C 点名了事件"
+   },
+   "src": {
+    "en": "Source: SEC EDGAR, Coinbase 8-K (Item 1.05) of 15 May 2025, 10-Q filings for Q2 2025 – Q3 2026 and 10-K filings for fiscal 2024–2025. No 8-K/A was filed. The left panel zooms into May – early Aug 2025.",
+    "zh": "来源：SEC EDGAR，Coinbase 2025年5月15日 8-K（Item 1.05）、2025 年二季度至 2026 年三季度 10-Q、2024 至 2025 财年 10-K。没有提交 8-K/A。左侧面板放大显示 2025年5月至8月上旬。"
+   }
+  },
+  "matrix": {
+   "title": {
+    "en": "The fiscal 2025 Item 1C names the incident and the $311.2 million paid, yet the rule-coded “prior incident” row stays off",
+    "zh": "2025 财年 Item 1C 点名事件和已付的 3.112 亿美元，但规则编码的“提及过往事件”一行仍为否"
+   },
+   "src": {
+    "en": "Source: Item 1C of the 10-K for fiscal 2024 (filed before the incident) and 2025. Rows are rule-coded by this project’s pipeline; the incident sentences were read by hand (see the text).",
+    "zh": "来源：2024 财年（事发前提交）和 2025 财年 10-K 的 Item 1C。各行由本项目的规则编码得出；涉及事件的句子为人工阅读原文（见正文）。"
+   }
+  },
+  "cost": {
+   "title": {
+    "en": "Incident losses of $306.7 million in the second quarter of 2025, then $48.0 million and $8.6 million; the full year 2025 came to $345.2 million, inside the 8-K range",
+    "zh": "事件损失 2025 年二季度 3.067 亿美元，此后 4,800 万和 860 万美元；2025 全年 3.452 亿美元，落在 8-K 的估计区间内"
+   },
+   "src": {
+    "en": "Source: Coinbase 10-Q filings for Q2 2025, Q3 2025 and Q1 2026, $ millions; the basis differs by company, as each discloses it. One basis: “Data Theft Incident losses”, the line Coinbase adds back in its Adjusted EBITDA reconciliation (voluntary customer reimbursements and direct legal costs; “net” of recoveries from Q1 2026). Q4 2025 is not shown because the 10-K gives only the full-year figure.",
+    "zh": "来源：Coinbase 2025 年二季度、三季度和 2026 年一季度 10-Q，单位百万美元；口径因公司披露而异。单一口径：Coinbase 在调整后 EBITDA 调节表中加回的“数据窃取事件损失”（自愿补偿客户和直接法律费用；2026 年一季度起为扣除追回款后的“净额”）。2025 年四季度不单列，因为 10-K 只给出全年数字。"
+   }
+  },
+  "price": {
+   "title": {
+    "en": "COIN fell 7.2% on the day of the Item 1.05 8-K, which was also the day an SEC inquiry into its user figures was reported; two days earlier it had jumped 24% on its S&amp;P 500 addition",
+    "zh": "Item 1.05 8-K 当天 COIN 下跌 7.2%，同一天还有 SEC 调查其用户数字的报道；两天前它因纳入标普 500 上涨 24%"
+   },
+   "src": {
+    "en": "Prices: Tiingo, daily adjusted close, rebased to 100 at the close on 15 May 2025; SPY = S&amp;P 500 ETF, XLF = financials ETF. Window: 30 trading days before to 120 after. Events: SEC EDGAR, S&amp;P Dow Jones Indices, Reuters, Bloomberg, CNBC; each marker links to its source. Descriptive only; no abnormal returns.",
+    "zh": "股价：Tiingo 日调整收盘价，以 2025年5月15日收盘为 100；SPY 为标普 500 ETF，XLF 为金融 ETF。窗口：前 30 至后 120 个交易日。事件：SEC EDGAR、标普道琼斯指数、路透社、彭博社、CNBC；每个标记都链接到出处。仅作描述，不计算超额收益。"
+   }
+  }
+ },
+ "timeline": [
+  {
+   "d": "2025-02-13",
+   "lane": 1,
+   "src": "k250213",
+   "label": {
+    "en": "10-K FY2024",
+    "zh": "10-K 2024 财年"
+   },
+   "short": "10-K 2024",
+   "desc": {
+    "en": "Last annual report before the incident (Item 1C)",
+    "zh": "事发前最后一份年报（Item 1C）"
+   },
+   "mat": false
+  },
+  {
+   "d": "2025-05-15",
+   "lane": 0,
+   "src": "k8_1",
+   "label": "8-K",
+   "desc": {
+    "en": "Item 1.05 8-K: extortion refused; cost estimated at $180–400 million",
+    "zh": "Item 1.05 8-K：拒绝勒索；成本估计 1.8 亿至 4 亿美元"
+   },
+   "mat": true
+  },
+  {
+   "d": "2025-07-31",
+   "lane": 1,
+   "src": "q250731",
+   "label": {
+    "en": "10-Q Q2 2025",
+    "zh": "10-Q 2025 年 Q2"
+   },
+   "short": "10-Q Q2",
+   "desc": {
+    "en": "10-Q: $253.4 million of cash used in the first half",
+    "zh": "10-Q：上半年使用现金 2.534 亿美元"
+   },
+   "mat": false
+  },
+  {
+   "d": "2025-10-30",
+   "lane": 1,
+   "src": "q251030",
+   "label": {
+    "en": "10-Q Q3 2025",
+    "zh": "10-Q 2025 年 Q3"
+   },
+   "short": "10-Q Q3",
+   "desc": {
+    "en": "10-Q: $48.0 million of incident losses in the quarter",
+    "zh": "10-Q：本季度事件损失 4,800 万美元"
+   },
+   "mat": false
+  },
+  {
+   "d": "2026-02-12",
+   "lane": 1,
+   "src": "k260212",
+   "label": {
+    "en": "10-K FY2025",
+    "zh": "10-K 2025 财年"
+   },
+   "short": "10-K 2025",
+   "desc": {
+    "en": "10-K: Item 1C names the incident; $311.2 million paid in 2025",
+    "zh": "10-K：Item 1C 点名事件；2025 年已付 3.112 亿美元"
+   },
+   "mat": false
+  },
+  {
+   "d": "2026-05-07",
+   "lane": 1,
+   "src": "q260507",
+   "label": {
+    "en": "10-Q Q1 2026",
+    "zh": "10-Q 2026 年 Q1"
+   },
+   "short": "10-Q Q1",
+   "desc": {
+    "en": "10-Q: $8.6 million of incident losses, net",
+    "zh": "10-Q：事件损失净额 860 万美元"
+   },
+   "mat": false
+  },
+  {
+   "d": "2026-07-30",
+   "lane": 1,
+   "src": "q260730",
+   "label": {
+    "en": "10-Q Q2 2026",
+    "zh": "10-Q 2026 年 Q2"
+   },
+   "short": "10-Q Q2",
+   "desc": {
+    "en": "10-Q: net recovery of $33.9 million",
+    "zh": "10-Q：净追回 3,390 万美元"
+   },
+   "mat": false
+  },
+  {
+   "d": "2026-10-29",
+   "lane": 1,
+   "src": "q261029",
+   "label": {
+    "en": "10-Q Q3 2026",
+    "zh": "10-Q 2026 年 Q3"
+   },
+   "short": "10-Q Q3",
+   "desc": {
+    "en": "Quarterly report for the period ended 30 Sep 2026",
+    "zh": "截至 2026年9月30日 的季度报告"
+   },
+   "mat": false
+  }
+ ],
+ "materiality": [
+  {
+   "from": "2025-05-15",
+   "to": "2026-02-12",
+   "text": {
+    "en": "No material operational impact so far; financial impact being assessed; cost range given",
+    "zh": "截至当时运营未受重大影响；财务影响在评估；给出成本区间"
+   }
+  },
+  {
+   "from": "2026-02-12",
+   "to": "2026-10-29",
+   "text": {
+    "en": "10-K: no other risk material, “except as set forth herein”",
+    "zh": "10-K：“除本文所述外”无其他重大风险"
+   }
+  }
+ ],
+ "item1c": {
+  "years": [
+   {
+    "fy": "2023",
+    "filed": "2024-02-15",
+    "words": 962,
+    "src": "k240215"
+   },
+   {
+    "fy": "2024",
+    "filed": "2025-02-13",
+    "words": 970,
+    "src": "k250213"
+   },
+   {
+    "fy": "2025",
+    "filed": "2026-02-12",
+    "words": 999,
+    "src": "k260212"
+   }
+  ],
+  "rows": [
+   {
+    "k": "m_lead",
+    "v": [
+     "CISO",
+     "CISO",
+     "CISO"
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_rep",
+    "v": [
+     "v_unspec",
+     "v_unspec",
+     "v_unspec"
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_ciso",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_comm",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_q",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_nist",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_assess",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_pen",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_table",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_irp",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_vendor",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_train",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_ins",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_prior",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_nomat",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   }
+  ],
+  "empty": {
+   "en": "No Item 1C in the data for this company.",
+   "zh": "数据中没有该公司的 Item 1C。"
+  }
+ },
+ "story": [
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "Background",
+    "zh": "背景"
+   },
+   "h": {
+    "en": "A crypto exchange with outsourced customer support",
+    "zh": "客服外包的加密资产交易平台"
+   },
+   "ps": [
+    {
+     "en": "Coinbase is in the Financials sector and in the S&amp;P 500. Its last annual report before the incident, the 10-K filed on 13 Feb 2025, gave Item 1C 970 words; the security lead it named was CISO. <a data-src=\"k250213\"></a>",
+     "zh": "Coinbase 属于金融行业，是标普 500 成分股。事发前最后一份年报（2025年2月13日 提交的 10-K）的 Item 1C 共 970 词，指明的安全负责人为CISO。<a data-src=\"k250213\"></a>"
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "What happened",
+    "zh": "经过"
+   },
+   "h": {
+    "en": "Support staff paid to collect customer data",
+    "zh": "客服人员被收买收集客户数据"
+   },
+   "ps": [
+    {
+     "en": "On 11 May 2025 Coinbase received an email from an unknown actor claiming to hold customer account data and internal documents, and demanding money. The actor appears to have paid several contractors or employees in support roles outside the US to collect data they could see for their jobs. Coinbase had detected the improper access in earlier months and fired the people involved. <a data-src='k8_1'></a>",
+     "zh": "2025 年 5 月 11 日，Coinbase 收到不明人士的邮件，对方声称掌握客户账户数据和内部文件并索要钱财。攻击者似乎收买了美国境外多名从事客服工作的承包商或员工，让他们收集工作中可见的数据。Coinbase 在此前几个月已发现这些不当访问并解雇了相关人员。<a data-src='k8_1'></a>"
+    },
+    {
+     "en": "The data included names, addresses, masked Social Security and bank numbers, government ID images and account data. Passwords and private keys were not taken and customer funds were not reached. Coinbase did not pay and said it would reimburse retail customers who had sent funds to the actor as a result. <a data-src='k8_1'></a>",
+     "zh": "被窃数据包括姓名、地址、部分遮蔽的社会安全号码和银行账号、政府证件图像以及账户数据。密码和私钥未被窃取，客户资金未被触及。Coinbase 拒绝付款，并表示将补偿因此向攻击者转账的零售客户。<a data-src='k8_1'></a>"
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "focus": "mat",
+   "k": {
+    "en": "Materiality wording",
+    "zh": "重大性措辞"
+   },
+   "h": {
+    "en": "No materiality conclusion, but a cost range up front",
+    "zh": "没有重大性结论，却提前给出成本区间"
+   },
+   "ps": [
+    {
+     "en": "The 8-K said there was no material operational impact so far and that the full financial impact was still being assessed. Unusually, it gave a preliminary range of about $180 million to $400 million for remediation and voluntary reimbursements.",
+     "zh": "8-K 称截至当时运营未受重大影响，全部财务影响仍在评估中。不同寻常的是，它为修复和自愿补偿给出了约 1.8 亿至 4 亿美元的初步估计区间。"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "k8_1",
+     "text": "While Coinbase has not experienced material operational impacts from these events as of the date hereof, the full financial impact of the Incident on the Company is still in the process of being assessed.",
+     "gl": {
+      "en": "",
+      "zh": "虽然截至本报告日 Coinbase 没有因这些事件遭受重大运营影响，但事件对公司的全部财务影响仍在评估中。"
+     },
+     "cite": {
+      "en": "8-K (Item 1.05) · 15 May 2025",
+      "zh": "8-K（Item 1.05）· 2025年5月15日"
+     }
+    },
+    {
+     "src": "k8_1",
+     "text": "…the Company has preliminarily estimated expenses to be within the range of approximately $180 million to $400 million relating to remediation costs and voluntary customer reimbursements…",
+     "gl": {
+      "en": "A preliminary cost range was given in the first filing.",
+      "zh": "首份申报就给出了初步成本区间。"
+     },
+     "cite": {
+      "en": "8-K · 15 May 2025",
+      "zh": "8-K · 2025年5月15日"
+     }
+    },
+    {
+     "src": "k8_1",
+     "text": "Since receipt of the email, the Company has assessed the email to be credible, and has concluded that these prior instances of improper data access were part of a single campaign (the “Incident”) that succeeded in taking data from internal systems.",
+     "gl": {
+      "en": "",
+      "zh": "收到邮件后，公司评估认为邮件可信，并认定此前几次不当数据访问属于同一场攻击（“事件”），该攻击成功从内部系统中获取了数据。"
+     },
+     "cite": {
+      "en": "8-K (Item 1.05) · 15 May 2025",
+      "zh": "8-K（Item 1.05）· 2025年5月15日"
+     }
+    }
+   ],
+   "after": []
+  },
+  {
+   "ex": "cost",
+   "k": {
+    "en": "Outcome",
+    "zh": "结果"
+   },
+   "h": {
+    "en": "$311 million paid in 2025, excluded from adjusted results",
+    "zh": "2025 年支付 3.11 亿美元，并从调整后指标中剔除"
+   },
+   "ps": [
+    {
+     "en": "The 10-Q for the second quarter of 2025 reported $253.4 million of cash used on the incident in the first half, mostly customer reimbursements. The 10-K for 2025 put the year’s cash paid at $311.2 million, covering reimbursements and direct legal costs. Coinbase excludes these losses from its non-GAAP measures. <a data-src='q250731'></a> <a data-src='k260212'></a>",
+     "zh": "2025 年第二季度 10-Q 显示，上半年因该事件使用现金 2.534 亿美元，主要用于补偿客户。2025 财年 10-K 称全年支付现金 3.112 亿美元，包括补偿款和直接法律费用。Coinbase 在非 GAAP 指标中剔除这些损失。<a data-src='q250731'></a> <a data-src='k260212'></a>"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "k260212",
+     "text": "During the year ended December 31, 2025, we paid $311.2 million of cash related to the Data Theft Incident, comprising voluntary customer reimbursements and direct legal costs.",
+     "gl": {
+      "en": "",
+      "zh": "截至 2025年12月31日 的年度内，我们支付了与数据窃取事件相关的现金 3.112 亿美元，包括自愿补偿客户和直接法律费用。"
+     },
+     "cite": {
+      "en": "10-K FY2025 · Item 1C",
+      "zh": "10-K 2025 财年 · Item 1C"
+     }
+    }
+   ]
+  },
+  {
+   "ex": "price",
+   "nodes": true,
+   "k": {
+    "en": "Share price",
+    "zh": "股价"
+   },
+   "h": {
+    "en": "Three pieces of news in four days",
+    "zh": "四天里的三条消息"
+   },
+   "ps": [
+    {
+     "en": "The extortion email came on Sunday 11 May. After the close the next day S&amp;P Dow Jones Indices said Coinbase would join the S&amp;P 500, and COIN rose 24.0% on 13 May. The 8-K came before the open on Thursday 15 May. Bloomberg (Emily Nicolle) reported the shares down more than 3% premarket; CNBC (Tanaya Macheel) down more than 6% in morning trading; Reuters (Niket Nishant and Chris Prentice) last down 6.5%. COIN closed 7.2% lower, while SPY rose 0.5% and the financials ETF 0.7%. <a data-src='sp_coin'></a> <a data-src='k8_1'></a> <a data-src='bb_coin'></a> <a data-src='cn_coin'></a> <a data-src='rt_coin'></a>",
+     "zh": "勒索邮件于 5月11日（周日）到达。次日收盘后，标普道琼斯指数公司宣布 Coinbase 将纳入标普 500，5月13日 COIN 上涨 24.0%。8-K 在 5月15日（周四）开盘前提交。彭博社（Emily Nicolle）报道盘前下跌逾 3%；CNBC（Tanaya Macheel）报道早盘下跌逾 6%；路透社（Niket Nishant 和 Chris Prentice）报道最新下跌 6.5%。COIN 收盘下跌 7.2%，SPY 上涨 0.5%，金融 ETF 上涨 0.7%。 <a data-src='sp_coin'></a> <a data-src='k8_1'></a> <a data-src='bb_coin'></a> <a data-src='cn_coin'></a> <a data-src='rt_coin'></a>"
+    },
+    {
+     "en": "The 15 May fall cannot be put on the incident alone. That afternoon Coinbase confirmed a reported SEC inquiry into whether it had misstated its user numbers, and CNBC tied the move to that report as well as to the breach. COIN rose 9.0% the next day and closed 0.9% lower on 19 May, its first day in the index. Its largest fall in the window, −16.7% on 1 August, came after second-quarter results that carried $307 million of incident expenses, on a day SPY fell 1.6%. From the close on 15 May to 5 November COIN gained 30.6%, against +15.4% for SPY and +3.3% for XLF. <a data-src='cn_sec'></a> <a data-src='e_q2'></a>",
+     "zh": "5月15日 的跌幅不能只归因于事件。当天下午 Coinbase 证实了有关 SEC 调查其是否误报用户数字的报道，CNBC 把股价下跌同时归因于这篇报道和数据泄露。次日 COIN 上涨 9.0%；5月19日（纳入指数首日）下跌 0.9%。窗口内最大跌幅是 8月1日 的 −16.7%，出现在含 3.07 亿美元事件费用的二季度业绩之后，当天 SPY 下跌 1.6%。从 5月15日收盘到 11月5日，COIN 上涨 30.6%，SPY 上涨 15.4%，XLF 上涨 3.3%。 <a data-src='cn_sec'></a> <a data-src='e_q2'></a>"
+    },
+    {
+     "en": "All moves are computed from daily adjusted closes (Tiingo). The three press figures for 15 May are intraday (premarket, morning and afternoon); the close-to-close move that day was −7.2%.",
+     "zh": "所有涨跌幅均按 Tiingo 的日调整收盘价计算。5月15日 三家媒体的数字都是盘中数（盘前、早盘、午后）；当天收盘对收盘的跌幅为 7.2%。"
+    },
+    {
+     "en": "Dated events in Exhibit C3 (numbers match the chart; grey rings are concurrent news):",
+     "zh": "图表 C3 中的事件（编号与图中一致；灰色空心圈为同期其他消息）："
+    }
+   ]
+  },
+  {
+   "ex": "matrix",
+   "k": {
+    "en": "Item 1C before and after",
+    "zh": "事发前后的 Item 1C"
+   },
+   "h": {
+    "en": "What the annual report said about governance",
+    "zh": "年报里的治理表述"
+   },
+   "ps": [
+    {
+     "en": "The fiscal 2024 Item 1C was filed in February 2025, before the incident. Read by hand, it has a Chief Security Officer who, with the CISO, leads a cybersecurity group of the enterprise risk working group. The fiscal 2025 version describes the incident, says no passwords or private keys were compromised and gives the $311.2 million paid in 2025, then states that, “except as set forth herein”, no cyber risk has materially impacted the company. The rule-coded “prior incident” row is off although the incident is named.",
+     "zh": "2024 财年 Item 1C 于 2025 年 2 月、事发前提交。人工阅读原文：首席安全官（CSO）与 CISO 一起领导企业风险工作组下的网络安全小组。2025 财年版本描述了事件，称没有密码或私钥泄露，并给出 2025 年已付的 3.112 亿美元，然后称“除本文所述外”，没有网络风险对公司产生重大影响。规则编码的“提及过往事件”一行为否，但事件已被点名。"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "k260212",
+     "text": "Over the past fiscal year, except as set forth herein, we have not identified any cybersecurity-related risks that have materially impacted our operations, business strategy, operating results, or financial condition.",
+     "gl": {
+      "en": "",
+      "zh": "过去一个财年，除本文所述外，我们没有发现任何对我们的运营、业务战略、经营成果或财务状况产生重大影响的网络安全相关风险。"
+     },
+     "cite": {
+      "en": "10-K FY2025 · Item 1C",
+      "zh": "10-K 2025 财年 · Item 1C"
+     }
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "focus": "mat",
+   "k": {
+    "en": "Observations",
+    "zh": "观察"
+   },
+   "h": {
+    "en": "What the filings show, without a verdict",
+    "zh": "申报文件呈现了什么（不作评判）"
+   },
+   "list": [
+    {
+     "en": "<strong>Timing.</strong> The extortion email came on Sunday 11 May and the 8-K before the open four days later; Coinbase says it had detected the improper access in earlier months and fired those involved. No 8-K/A followed; the figures came in 10-Q and 10-K filings.",
+     "zh": "<strong>节奏。</strong>勒索邮件于 5月11日（周日）到达，四天后开盘前提交 8-K；公司称此前几个月已发现不当访问并解雇了相关人员。此后没有 8-K/A；数字都在 10-Q 和 10-K 中披露。"
+    },
+    {
+     "en": "<strong>Wording.</strong> No materiality conclusion in any filing: no material operational impact “as of the date hereof”, financial impact “still in the process of being assessed”, yet a cost range of about $180–400 million. This page keeps the hand code “not yet determined”; the range is a number, not a conclusion.",
+     "zh": "<strong>措辞。</strong>没有任何申报给出重大性结论：截至报告日运营未受重大影响，财务影响“仍在评估中”，但同时给出约 1.8 亿至 4 亿美元的成本区间。本页保留人工编码“尚未确定”；区间是数字，不是结论。"
+    },
+    {
+     "en": "<strong>Cost channel.</strong> Mostly voluntary reimbursement of customers who were tricked into sending funds, plus legal costs: $306.7 million in the first quarter after the 8-K, $345.2 million net for 2025, within the 8-K range; recoveries outweighed new losses in Q2 2026.",
+     "zh": "<strong>成本渠道。</strong>主要是自愿补偿被骗转出资金的客户，以及法律费用：8-K 后第一个季度 3.067 亿美元，2025 全年净额 3.452 亿美元，落在 8-K 区间内；2026 年二季度追回款超过新增损失。"
+    },
+    {
+     "en": "<strong>Item 1C.</strong> The fiscal 2025 Item 1C names the incident and the cash paid; the rule-coded “prior incident” row misses it.",
+     "zh": "<strong>Item 1C。</strong>2025 财年 Item 1C 点名事件和已付现金；规则编码的“提及过往事件”一行漏判。"
+    },
+    {
+     "en": "<strong>Share price.</strong> The −7.2% on the 8-K day shares the day with a reported SEC inquiry into user figures, and follows a 24% jump on the S&amp;P 500 news; it is not attributed to the incident alone.",
+     "zh": "<strong>股价。</strong>8-K 当天的 −7.2% 同时伴随 SEC 调查用户数字的报道，且紧接在因纳入标普 500 而上涨 24% 之后；不把它只归因于事件。"
+    }
+   ]
+  }
+ ],
+ "rail": [
+  {
+   "h": {
+    "en": "Company",
+    "zh": "公司"
+   },
+   "rows": [
+    [
+     {
+      "en": "Ticker",
+      "zh": "代码"
+     },
+     "COIN"
+    ],
+    [
+     {
+      "en": "Name",
+      "zh": "名称"
+     },
+     {
+      "en": "Coinbase",
+      "zh": "Coinbase"
+     }
+    ],
+    [
+     "CIK",
+     "0001679788"
+    ],
+    [
+     {
+      "en": "Sector",
+      "zh": "行业"
+     },
+     {
+      "en": "Financials",
+      "zh": "金融"
+     }
+    ],
+    [
+     {
+      "en": "S&amp;P 500",
+      "zh": "标普 500"
+     },
+     {
+      "en": "Yes",
+      "zh": "是"
+     }
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Incident",
+    "zh": "事件"
+   },
+   "rows": [
+    [
+     {
+      "en": "Extortion email",
+      "zh": "收到勒索邮件"
+     },
+     {
+      "en": "11 May 2025",
+      "zh": "2025年5月11日"
+     }
+    ],
+    [
+     {
+      "en": "First 8-K",
+      "zh": "首份 8-K"
+     },
+     {
+      "en": "15 May 2025",
+      "zh": "2025年5月15日"
+     }
+    ],
+    [
+     {
+      "en": "Days to 8-K",
+      "zh": "提交用时（天）"
+     },
+     "4"
+    ],
+    [
+     {
+      "en": "8-K/A filed",
+      "zh": "8-K/A 份数"
+     },
+     "0"
+    ],
+    [
+     {
+      "en": "Materiality (hand-coded)",
+      "zh": "重大性（人工编码）"
+     },
+     {
+      "en": "not yet determined",
+      "zh": "尚未确定"
+     }
+    ],
+    [
+     {
+      "en": "Financial effect",
+      "zh": "财务影响"
+     },
+     {
+      "en": "not yet determined",
+      "zh": "尚未确定"
+     }
+    ],
+    [
+     {
+      "en": "Automatic code",
+      "zh": "自动编码"
+     },
+     {
+      "en": "not material",
+      "zh": "不重大"
+     }
+    ],
+    [
+     {
+      "en": "Flags",
+      "zh": "标记"
+     },
+     {
+      "en": "data taken",
+      "zh": "数据被窃取"
+     }
+    ],
+    [
+     {
+      "en": "SEC letters on the incident",
+      "zh": "SEC 就事件来函"
+     },
+     {
+      "en": "None public on EDGAR (checked 9 Dec 2026); the last exchange of letters ended in March 2025, before the incident",
+      "zh": "EDGAR 上没有公开函件（2026年12月9日 查询）；最近一轮函件往来于 2025 年 3 月、事发前结束"
+     }
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Key figures",
+    "zh": "关键数字"
+   },
+   "rows": [
+    [
+     {
+      "en": "8-K cost estimate",
+      "zh": "8-K 成本估计"
+     },
+     [
+      {
+       "en": "$180–400 million",
+       "zh": "1.8 亿至 4 亿美元"
+      },
+      "k8_1"
+     ]
+    ],
+    [
+     {
+      "en": "Cash paid in 2025",
+      "zh": "2025 年已付现金"
+     },
+     [
+      {
+       "en": "$311.2 million",
+       "zh": "3.112 亿美元"
+      },
+      "k260212"
+     ]
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Item 1C before the incident",
+    "zh": "事发前的 Item 1C"
+   },
+   "rows": [
+    [
+     {
+      "en": "Security lead",
+      "zh": "安全负责人"
+     },
+     {
+      "en": "CISO (with a Chief Security Officer)",
+      "zh": "CISO（另有首席安全官）"
+     }
+    ],
+    [
+     {
+      "en": "Reports to",
+      "zh": "汇报对象"
+     },
+     {
+      "en": "not stated",
+      "zh": "未说明"
+     }
+    ],
+    [
+     {
+      "en": "Words",
+      "zh": "词数"
+     },
+     "970"
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "src": "k240215",
+   "label": {
+    "en": "10-K FY2023",
+    "zh": "10-K 2023 财年"
+   }
+  },
+  {
+   "src": "k250213",
+   "label": {
+    "en": "10-K FY2024",
+    "zh": "10-K 2024 财年"
+   }
+  },
+  {
+   "src": "k8_1",
+   "label": {
+    "en": "8-K · 15 May 2025",
+    "zh": "8-K · 2025年5月15日"
+   }
+  },
+  {
+   "src": "q250731",
+   "label": {
+    "en": "10-Q Q2 2025",
+    "zh": "10-Q 2025 年 Q2"
+   }
+  },
+  {
+   "src": "q251030",
+   "label": {
+    "en": "10-Q Q3 2025",
+    "zh": "10-Q 2025 年 Q3"
+   }
+  },
+  {
+   "src": "k260212",
+   "label": {
+    "en": "10-K FY2025",
+    "zh": "10-K 2025 财年"
+   }
+  },
+  {
+   "src": "q260507",
+   "label": {
+    "en": "10-Q Q1 2026",
+    "zh": "10-Q 2026 年 Q1"
+   }
+  },
+  {
+   "src": "q260730",
+   "label": {
+    "en": "10-Q Q2 2026",
+    "zh": "10-Q 2026 年 Q2"
+   }
+  },
+  {
+   "src": "q261029",
+   "label": {
+    "en": "10-Q Q3 2026",
+    "zh": "10-Q 2026 年 Q3"
+   }
+  },
+  {
+   "src": "rt_coin",
+   "label": {
+    "en": "Reuters (Niket Nishant, Chris Prentice), repost by The Star · 15 May 2025",
+    "zh": "路透社（Niket Nishant、Chris Prentice），The Star 转载 · 2025年5月15日"
+   }
+  },
+  {
+   "src": "bb_coin",
+   "label": {
+    "en": "Bloomberg (Emily Nicolle), repost by Insurance Journal · 15 May 2025",
+    "zh": "彭博社（Emily Nicolle），Insurance Journal 转载 · 2025年5月15日"
+   }
+  },
+  {
+   "src": "cn_coin",
+   "label": {
+    "en": "CNBC (Tanaya Macheel), on the breach · 15 May 2025",
+    "zh": "CNBC（Tanaya Macheel），关于数据泄露 · 2025年5月15日"
+   }
+  },
+  {
+   "src": "cn_sec",
+   "label": {
+    "en": "CNBC (Tanaya Macheel), on the SEC user-metric inquiry · 15 May 2025",
+    "zh": "CNBC（Tanaya Macheel），关于 SEC 用户数字调查 · 2025年5月15日"
+   }
+  },
+  {
+   "src": "sp_coin",
+   "label": {
+    "en": "S&amp;P Dow Jones Indices, “Coinbase Global Set to Join S&amp;P 500” · 12 May 2025",
+    "zh": "标普道琼斯指数《Coinbase Global 将纳入标普 500》· 2025年5月12日"
+   }
+  },
+  {
+   "src": "e_q1",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q1 2025 shareholder letter) · 8 May 2025",
+    "zh": "8-K 附件 99.1（2025 年一季度股东信）· 2025年5月8日"
+   }
+  },
+  {
+   "src": "e_q2",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q2 2025 shareholder letter) · 31 Jul 2025",
+    "zh": "8-K 附件 99.1（2025 年二季度股东信）· 2025年7月31日"
+   }
+  }
+ ],
+ "cost": {
+  "label": {
+   "en": "Incident losses",
+   "zh": "事件损失"
+  },
+  "series": [
+   {
+    "k": "loss",
+    "label": {
+     "en": "Data Theft Incident losses (Adjusted EBITDA add-back)",
+     "zh": "数据窃取事件损失（调整后 EBITDA 加回项）"
+    },
+    "color": "primary"
+   }
+  ],
+  "bars": [
+   {
+    "label": {
+     "en": "Q2 2025",
+     "zh": "2025 年 Q2"
+    },
+    "src": "q250731",
+    "vals": {
+     "loss": 306.7
+    }
+   },
+   {
+    "label": {
+     "en": "Q3 2025",
+     "zh": "2025 年 Q3"
+    },
+    "src": "q251030",
+    "vals": {
+     "loss": 48.0
+    }
+   },
+   {
+    "label": {
+     "en": "Q1 2026",
+     "zh": "2026 年 Q1"
+    },
+    "src": "q260507",
+    "vals": {
+     "loss": 8.6
+    }
+   }
+  ],
+  "note": {
+   "en": "Other figures, not on the chart: the 8-K estimated about <strong>$180–400 million</strong>; the 10-K gives <strong>$345.2 million</strong> net for 2025, and cash paid of $253.4 million in the first half and $311.2 million for the year. In Q2 2026 the same line was a net recovery of $33.9 million; the Q3 2026 10-Q no longer shows it. <a data-src='k8_1'>8-K ↗</a> <a data-src='k260212'>10-K FY2025 ↗</a> <a data-src='q260730'>10-Q Q2 2026 ↗</a>",
+   "zh": "未放入图中的其他数字：8-K 估计约 <strong>1.8 亿至 4 亿美元</strong>；10-K 披露 2025 全年净额 <strong>3.452 亿美元</strong>，上半年已付现金 2.534 亿美元，全年 3.112 亿美元。2026 年二季度同一行为净追回 3,390 万美元；2026 年三季度 10-Q 不再列示。<a data-src='k8_1'>8-K ↗</a> <a data-src='k260212'>2025 财年 10-K ↗</a> <a data-src='q260730'>2026 年 Q2 10-Q ↗</a>"
+  }
+ },
+ "price": {
+  "win": [
+   "2025-04-02",
+   "2025-11-05"
+  ],
+  "base": "2025-05-15",
+  "peers": [
+   "SPY",
+   "XLF"
+  ],
+  "nodes": [
+   {
+    "d": "2025-05-08",
+    "kind": "earn",
+    "src": "e_q1",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q1 2025 results and Deribit deal (after the close)",
+     "zh": "2025 年一季度业绩及收购 Deribit（收盘后）"
+    },
+    "note": {
+     "en": "Released after the close, three days before the extortion email: revenue down 10% on the quarter and an agreement to buy Deribit for about $2.9 billion. COIN −3.5% on 9 May (XLF flat).",
+     "zh": "收盘后发布，比勒索邮件早三天：营收环比下降 10%，并宣布以约 29 亿美元收购 Deribit。5月9日 COIN 下跌 3.5%（XLF 持平）。"
+    }
+   },
+   {
+    "d": "2025-05-12",
+    "kind": "conf",
+    "src": "sp_coin",
+    "by": "S&P Dow Jones Indices",
+    "label": {
+     "en": "S&P 500 addition announced (after the close)",
+     "zh": "宣布纳入标普 500（收盘后）"
+    },
+    "note": {
+     "en": "Concurrent news: S&P Dow Jones Indices said Coinbase would replace Discover Financial in the S&P 500 before the open on 19 May. COIN +24.0% on 13 May (XLF +0.4%); −0.9% on 19 May, the day it joined.",
+     "zh": "同期其他消息：标普道琼斯指数公司宣布 Coinbase 将于 5月19日开盘前取代 Discover Financial 纳入标普 500。5月13日 COIN 上涨 24.0%（XLF +0.4%）；纳入当天 5月19日 下跌 0.9%。"
+    }
+   },
+   {
+    "d": "2025-05-15",
+    "kind": "sec",
+    "src": "k8_1",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Item 1.05 8-K (before the open)",
+     "zh": "Item 1.05 8-K（开盘前提交）"
+    },
+    "note": {
+     "en": "Filed before the open: extortion email of 11 May; support staff outside the US paid to take customer data; demand refused; cost estimated at about $180–400 million. The same day a report of an SEC inquiry into Coinbase’s user figures also hit the shares. COIN −7.2% (SPY +0.5%, XLF +0.7%), then +9.0% on 16 May.",
+     "zh": "开盘前提交：5月11日 收到勒索邮件；美国境外的客服人员被收买窃取客户数据；拒绝付款；成本估计约 1.8 亿至 4 亿美元。同一天，SEC 调查 Coinbase 用户数字的报道也压低了股价。COIN 下跌 7.2%（SPY +0.5%，XLF +0.7%），5月16日 上涨 9.0%。"
+    },
+    "src2": "rt_coin",
+    "by2": "Reuters"
+   },
+   {
+    "d": "2025-07-31",
+    "kind": "earn",
+    "src": "e_q2",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q2 2025 results (after the close)",
+     "zh": "2025 年二季度业绩（收盘后）"
+    },
+    "note": {
+     "en": "Released after the close: operating expenses included $307 million related to the data theft incident. COIN −16.7% on 1 August (SPY −1.6%, XLF −1.9%), a day the whole market fell.",
+     "zh": "收盘后发布：营业费用中有 3.07 亿美元与数据窃取事件有关。8月1日 COIN 下跌 16.7%（SPY −1.6%，XLF −1.9%），当天大盘普遍下跌。"
+    }
+   }
+  ]
+ },
+ "notes": {
+  "en": "Facts come from the linked filings and dated news reports. Share prices are descriptive context only: no abnormal returns or statistical tests. Filing times are EDGAR acceptance times.",
+  "zh": "事实来自所链接的申报文件和有日期的新闻报道。股价仅作描述性背景，不计算超额收益，不做统计检验。申报时间按 EDGAR 受理时间。"
+ },
+ "zoom": [
+  "2025-05-01",
+  "2025-08-08"
+ ]
+}

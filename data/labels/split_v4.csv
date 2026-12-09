@@ -1,0 +1,151 @@
+﻿filing_id,ticker,stratum,split
+F001,AMAT,Large (top 200) | Y1,dev
+F002,AMZN,Large (top 200) | Y1,dev
+F003,BSX,Large (top 200) | Y1,dev
+F004,CVX,Large (top 200) | Y1,dev
+F005,DE,Large (top 200) | Y1,test
+F006,ELV,Large (top 200) | Y1,dev
+F007,GOOG,Large (top 200) | Y1,dev
+F008,HPE,Large (top 200) | Y1,dev
+F009,KKR,Large (top 200) | Y1,dev
+F010,MDLZ,Large (top 200) | Y1,test
+F011,MSI,Large (top 200) | Y1,test
+F012,NEM,Large (top 200) | Y1,dev
+F013,PNC,Large (top 200) | Y1,test
+F014,SPG,Large (top 200) | Y1,test
+F015,TT,Large (top 200) | Y1,dev
+F016,UNP,Large (top 200) | Y1,dev
+F017,APD,Large (top 200) | Y2,test
+F018,AVGO,Large (top 200) | Y2,dev
+F019,BMY,Large (top 200) | Y2,test
+F020,BX,Large (top 200) | Y2,test
+F021,C,Large (top 200) | Y2,dev
+F022,CAH,Large (top 200) | Y2,dev
+F023,FTNT,Large (top 200) | Y2,dev
+F024,HWM,Large (top 200) | Y2,dev
+F025,KO,Large (top 200) | Y2,dev
+F026,LOW,Large (top 200) | Y2,test
+F027,MRVL,Large (top 200) | Y2,dev
+F028,NFLX,Large (top 200) | Y2,dev
+F029,UPS,Large (top 200) | Y2,test
+F030,URI,Large (top 200) | Y2,dev
+F031,WELL,Large (top 200) | Y2,dev
+F032,WMB,Large (top 200) | Y2,dev
+F033,ADP,Large (top 200) | Y3,test
+F034,ANET,Large (top 200) | Y3,dev
+F035,AON,Large (top 200) | Y3,dev
+F036,CMCSA,Large (top 200) | Y3,test
+F037,COR,Large (top 200) | Y3,dev
+F038,DASH,Large (top 200) | Y3,dev
+F039,DUK,Large (top 200) | Y3,dev
+F040,ECL,Large (top 200) | Y3,dev
+F041,GD,Large (top 200) | Y3,dev
+F042,ISRG,Large (top 200) | Y3,test
+F043,KLAC,Large (top 200) | Y3,dev
+F044,MPC,Large (top 200) | Y3,test
+F045,MRSH,Large (top 200) | Y3,dev
+F046,NOW,Large (top 200) | Y3,test
+F047,VRT,Large (top 200) | Y3,dev
+F048,WMT,Large (top 200) | Y3,dev
+F049,BURL,Mid (201-1000) | Y1,dev
+F050,CIEN,Mid (201-1000) | Y1,test
+F051,CVLT,Mid (201-1000) | Y1,dev
+F052,CW,Mid (201-1000) | Y1,test
+F053,DOC,Mid (201-1000) | Y1,dev
+F054,GAP,Mid (201-1000) | Y1,dev
+F055,INGR,Mid (201-1000) | Y1,test
+F056,IVZ,Mid (201-1000) | Y1,dev
+F057,JEF,Mid (201-1000) | Y1,dev
+F058,PPG,Mid (201-1000) | Y1,dev
+F059,PR,Mid (201-1000) | Y1,dev
+F060,PRU,Mid (201-1000) | Y1,test
+F061,RKLB,Mid (201-1000) | Y1,dev
+F062,SAIC,Mid (201-1000) | Y1,dev
+F063,STE,Mid (201-1000) | Y1,dev
+F064,UGI,Mid (201-1000) | Y1,test
+F065,WST,Mid (201-1000) | Y1,dev
+F066,AAON,Mid (201-1000) | Y2,dev
+F067,CE,Mid (201-1000) | Y2,dev
+F068,CFR,Mid (201-1000) | Y2,test
+F069,CMS,Mid (201-1000) | Y2,dev
+F070,COKE,Mid (201-1000) | Y2,dev
+F071,DD,Mid (201-1000) | Y2,dev
+F072,HOMB,Mid (201-1000) | Y2,dev
+F073,IDCC,Mid (201-1000) | Y2,dev
+F074,INSM,Mid (201-1000) | Y2,dev
+F075,JBL,Mid (201-1000) | Y2,test
+F076,LEN,Mid (201-1000) | Y2,test
+F077,LPX,Mid (201-1000) | Y2,test
+F078,MHK,Mid (201-1000) | Y2,dev
+F079,PEN,Mid (201-1000) | Y2,test
+F080,THG,Mid (201-1000) | Y2,dev
+F081,TRNO,Mid (201-1000) | Y2,test
+F082,WFRD,Mid (201-1000) | Y2,dev
+F083,AIG,Mid (201-1000) | Y3,test
+F084,ALB,Mid (201-1000) | Y3,test
+F085,AMH,Mid (201-1000) | Y3,dev
+F086,AXON,Mid (201-1000) | Y3,dev
+F087,BAX,Mid (201-1000) | Y3,dev
+F088,CNX,Mid (201-1000) | Y3,test
+F089,ELF,Mid (201-1000) | Y3,dev
+F090,EPAM,Mid (201-1000) | Y3,dev
+F091,GBCI,Mid (201-1000) | Y3,dev
+F092,GNRC,Mid (201-1000) | Y3,test
+F093,NFG,Mid (201-1000) | Y3,dev
+F094,ONB,Mid (201-1000) | Y3,dev
+F095,PAYC,Mid (201-1000) | Y3,dev
+F096,POOL,Mid (201-1000) | Y3,test
+F097,SITM,Mid (201-1000) | Y3,dev
+F098,VSXY,Mid (201-1000) | Y3,dev
+F099,VTRS,Mid (201-1000) | Y3,test
+F100,AMTB,Small (1001+) | Y1,dev
+F101,ASO,Small (1001+) | Y1,dev
+F102,AVO,Small (1001+) | Y1,test
+F103,BBT,Small (1001+) | Y1,test
+F104,BLZE,Small (1001+) | Y1,test
+F105,BXC,Small (1001+) | Y1,test
+F106,CC,Small (1001+) | Y1,dev
+F107,CPF,Small (1001+) | Y1,dev
+F108,CXW,Small (1001+) | Y1,dev
+F109,GOGO,Small (1001+) | Y1,test
+F110,LBRT,Small (1001+) | Y1,dev
+F111,OLMA,Small (1001+) | Y1,dev
+F112,SHAK,Small (1001+) | Y1,dev
+F113,SMMT,Small (1001+) | Y1,test
+F114,SPT,Small (1001+) | Y1,dev
+F115,TRC,Small (1001+) | Y1,dev
+F116,UTMD,Small (1001+) | Y1,dev
+F117,ADMA,Small (1001+) | Y2,test
+F118,ARCB,Small (1001+) | Y2,dev
+F119,FIP,Small (1001+) | Y2,dev
+F120,HVT,Small (1001+) | Y2,dev
+F121,JBSS,Small (1001+) | Y2,dev
+F122,JRVR,Small (1001+) | Y2,dev
+F123,KMPR,Small (1001+) | Y2,dev
+F124,KRUS,Small (1001+) | Y2,test
+F125,MCHB,Small (1001+) | Y2,test
+F126,PDFS,Small (1001+) | Y2,dev
+F127,RLAY,Small (1001+) | Y2,dev
+F128,SAIL,Small (1001+) | Y2,test
+F129,SLVM,Small (1001+) | Y2,dev
+F130,SPHR,Small (1001+) | Y2,dev
+F131,UE,Small (1001+) | Y2,test
+F132,WTI,Small (1001+) | Y2,dev
+F133,XERS,Small (1001+) | Y2,test
+F134,ALTG,Small (1001+) | Y3,test
+F135,AMRX,Small (1001+) | Y3,dev
+F136,ARHS,Small (1001+) | Y3,test
+F137,AVR,Small (1001+) | Y3,dev
+F138,BFST,Small (1001+) | Y3,test
+F139,BKE,Small (1001+) | Y3,dev
+F140,CRK,Small (1001+) | Y3,test
+F141,CTS,Small (1001+) | Y3,dev
+F142,CUBI,Small (1001+) | Y3,dev
+F143,EYPT,Small (1001+) | Y3,test
+F144,INFQ,Small (1001+) | Y3,dev
+F145,IRT,Small (1001+) | Y3,dev
+F146,KOP,Small (1001+) | Y3,test
+F147,PFIS,Small (1001+) | Y3,dev
+F148,RUN,Small (1001+) | Y3,dev
+F149,STRZ,Small (1001+) | Y3,dev
+F150,UVV,Small (1001+) | Y3,dev

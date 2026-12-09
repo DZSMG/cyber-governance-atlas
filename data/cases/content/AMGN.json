@@ -1,0 +1,29 @@
+{
+"short": ["Amgen", "安进"],
+"h1": ["Amgen: data taken from third-party clouds, declared material", "安进：第三方云环境中的数据被窃取，事件被认定重大"],
+"dek": ["Amgen found unauthorised activity in data stored with outside cloud providers and learned that proprietary and patient data had been taken. It called the incident material because of the volume and sensitivity of the files, but not reasonably likely to hurt its financial results.", "安进发现存放在外部云服务商处的数据出现未经授权的活动，随后确认部分专有数据和患者数据被窃取。公司因文件数量及其敏感性认定事件重大，但认为不太可能对财务状况产生重大影响。"],
+"bg_h": ["Data kept in cloud environments run by outside providers", "存放在外部服务商云环境中的数据"],
+"what_h": ["Unauthorised activity in third-party cloud environments", "第三方云环境中的未经授权活动"],
+"what": [
+ ["In July 2026 Amgen identified unauthorised activity involving data stored in cloud environments hosted by third-party providers. It activated its response plan, contained the activity and engaged outside forensic experts. It then learned that some data, including proprietary data and patients’ protected health information, had been exfiltrated. <a data-src='k8_1'></a>",
+  "2026 年 7 月，安进发现由第三方服务商托管的云环境中的数据出现未经授权的活动。公司启动响应计划、采取遏制措施并聘请外部取证专家，随后确认部分数据被窃取，包括专有数据和患者的受保护健康信息。<a data-src='k8_1'></a>"],
+ ["The 8-K said there was no impact found on products, manufacturing, financial reporting systems or the ability to meet patient needs. The 10-Q filed a week later described the case as one where credentials, keys or tokens for cloud services were compromised without a prior breach of the corporate network. <a data-src='q260805'></a>",
+  "8-K 称未发现对产品、生产、财务报告系统或满足患者需求的能力造成影响。一周后提交的 10-Q 将此次事件描述为云服务的凭证、密钥或令牌被攻破，而事先并未入侵公司网络的情形。<a data-src='q260805'></a>"]
+],
+"mat_h": ["Material incident, no material financial effect expected", "事件重大，但预计不会产生重大财务影响"],
+"mat_ps": [["Amgen determined on 29 July 2026 that the incident was material, citing the volume of affected files and how sensitive their contents might be. In the same paragraph it said the incident was not reasonably likely to have a material impact on its financial condition or results. The pipeline coded the filing as “not yet determined”; the text reads as “material”, so that code needs review.",
+  "安进于 2026 年 7 月 29 日认定事件重大，理由是受影响文件的数量及其内容可能具有的敏感性。同一段落又称事件不太可能对财务状况或经营成果产生重大影响。流水线把这份申报编码为“尚未确定”，但原文应读作“重大”，该编码需要复核。"]],
+"quotes": [
+ {"src": "k8_1", "text": "On July 29, 2026, in connection with our evaluation of the volume of the files that appear to have been impacted and the potential that the types of information in such files could be sensitive, the Company determined that this incident is material.", "gl": ["Amgen called the incident material because of the volume and possible sensitivity of the files.", "安进因受影响文件的数量及可能的敏感性认定事件重大。"]},
+ {"src": "k8_1", "text": "…the incident is not reasonably likely to have a material impact on the Company's financial condition or results of operations.", "gl": ["No material financial effect was expected.", "预计不会对财务产生重大影响。"]}
+],
+"out_h": ["No amendment; the 10-Q folds it into the risk factors", "没有修订；10-Q 把它写入风险因素"],
+"out": [["No 8-K/A was found in the filings gathered. The 10-Q for the second quarter of 2026 cited the incident as an example in its cloud-security risk factor; the third-quarter 10-Q did not add new facts. <a data-src='q260805'></a>",
+  "收集到的申报中没有 8-K/A。2026 年第二季度 10-Q 在云安全风险因素中以此次事件为例；第三季度 10-Q 没有补充新的事实。<a data-src='q260805'></a>"]],
+"figs": [[["Declared material", "认定重大"], ["29 Jul 2026", "2026年7月29日"], "k8_1"]],
+"tl": {"k8_1": ["Item 1.05 8-K: incident declared material; no material financial effect expected", "Item 1.05 8-K：认定事件重大；预计无重大财务影响"],
+       "q260805": ["10-Q cites the incident in its cloud-security risk factor", "10-Q 在云安全风险因素中引用此次事件"]},
+"mat": {"k8_1": {"text": ["Material (data); no material financial effect expected", "重大（数据）；预计无重大财务影响"], "tone": "material"}},
+"drop": ["x8_1"],
+"issues": ["pipeline materiality code undetermined, but the 8-K says the incident is material (data); review", "the 7.01 8-K of 24 Nov 2026 found by the keyword search is unrelated boilerplate and is left out"]
+}

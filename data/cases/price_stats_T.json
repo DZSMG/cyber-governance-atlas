@@ -1,0 +1,99 @@
+{
+ "source": "Tiingo adjClose (cache)",
+ "peers": [
+  "SPY",
+  "XLC"
+ ],
+ "rows": [
+  {
+   "label": "8-K day (12 Jul, filed before the open)",
+   "from": "2024-07-11",
+   "to": "2024-07-12",
+   "T": -0.27,
+   "SPY": 0.63,
+   "T-SPY": -0.9,
+   "XLC": -0.32,
+   "T-XLC": 0.05
+  },
+  {
+   "label": "Next trading day (15 Jul)",
+   "from": "2024-07-12",
+   "to": "2024-07-15",
+   "T": -1.22,
+   "SPY": 0.28,
+   "T-SPY": -1.5,
+   "XLC": 0.36,
+   "T-XLC": -1.58
+  },
+  {
+   "label": "Verizon results day (22 Jul)",
+   "from": "2024-07-19",
+   "to": "2024-07-22",
+   "T": -2.98,
+   "SPY": 1.03,
+   "T-SPY": -4.01,
+   "XLC": 0.42,
+   "T-XLC": -3.4
+  },
+  {
+   "label": "8-K to eve of Q2 results: 11 Jul -> 23 Jul",
+   "from": "2024-07-11",
+   "to": "2024-07-23",
+   "T": -3.45,
+   "SPY": -0.49,
+   "T-SPY": -2.96,
+   "XLC": -1.43,
+   "T-XLC": -2.02
+  },
+  {
+   "label": "Q2 results day (24 Jul)",
+   "from": "2024-07-23",
+   "to": "2024-07-24",
+   "T": 5.22,
+   "SPY": -2.27,
+   "T-SPY": 7.49,
+   "XLC": -2.61,
+   "T-XLC": 7.83
+  },
+  {
+   "label": "Day after the Q2 10-Q (26 Jul)",
+   "from": "2024-07-25",
+   "to": "2024-07-26",
+   "T": -0.94,
+   "SPY": 1.12,
+   "T-SPY": -2.06,
+   "XLC": 1.87,
+   "T-XLC": -2.81
+  },
+  {
+   "label": "Q3 results day (23 Oct)",
+   "from": "2024-10-22",
+   "to": "2024-10-23",
+   "T": 4.6,
+   "SPY": -0.91,
+   "T-SPY": 5.51,
+   "XLC": -0.76,
+   "T-XLC": 5.36
+  },
+  {
+   "label": "Analyst & Investor Day (3 Dec)",
+   "from": "2024-12-02",
+   "to": "2024-12-03",
+   "T": 4.58,
+   "SPY": 0.05,
+   "T-SPY": 4.53,
+   "XLC": 0.81,
+   "T-XLC": 3.77
+  },
+  {
+   "label": "Whole window: close 12 Jul -> close 2 Jan",
+   "from": "2024-07-12",
+   "to": "2025-01-02",
+   "T": 22.96,
+   "SPY": 5.07,
+   "T-SPY": 17.89,
+   "XLC": 13.34,
+   "T-XLC": 9.62
+  }
+ ]
+}

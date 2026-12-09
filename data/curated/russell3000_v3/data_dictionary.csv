@@ -1,0 +1,61 @@
+table,field,definition,null_share
+companies,cik,SEC Central Index Key (10 digits),0.0
+companies,company,Company name from IWV holdings,0.0
+companies,gics_sector,GICS sector from IWV holdings,0.0
+companies,tickers / ticker,All share-class tickers (| separated) / primary ticker,0.0
+companies,in_sp500,S&P 500 member (Wikipedia constituents list),0.0
+companies,iwv_market_value_usd,IWV position market value summed over share classes; proxy for float-adjusted market cap,0.0
+companies,iwv_weight_pct,IWV index weight (%) summed over share classes,0.0
+companies,size_rank,Rank by iwv_market_value_usd within the universe (1 = largest),0.0
+companies,size_bucket,Large (rank 1-200) / Mid (201-1000) / Small (1001+); mirrors Russell Top 200 / Midcap / 2000,0.0
+companies,size_quintile,"Size quintile, 1 = largest",0.0
+companies,sic / sic_description,SEC SIC code from the latest filing in filings_index,0.003
+companies,sub_industry,Sub-industry grouped from SIC ranges (src/curate.py SIC_GROUPS); finer than GICS sector,0.0
+companies,regulatory_regime,"Sector cyber rules beyond SEC disclosure, approximated from sub_industry (GLBA/NYDFS, HIPAA/FDA, NERC CIP, TSA, DFARS/CMMC, FCC)",0.0
+companies,cyber_regulated,regulatory_regime is not 'None (SEC disclosure only)',0.0
+companies,cohorts_present,Disclosure years with an original 10-K (Y1|Y2|Y3),0.0
+companies,n_10k_years,Number of disclosure years present,0.0
+companies,in_balanced_panel,Has all three years; use for year-over-year analysis,0.0
+companies,sample_status,"balanced_panel / partial_years / excluded_no_10k (e.g. 20-F filers, recent IPOs)",0.0
+companies,latest_cohort,Most recent disclosure year available; cross-section uses this row,0.039
+companies,n_cyber_incidents,Distinct cyber incidents from 8-K (120-day merge),0.0
+companies,first_incident_date,Filing date of the first 8-K for the first incident,0.987
+companies,latest_*,Selected fields from the company's latest disclosure,
+disclosures,"cik, ticker, accession, form, cohort","Filing keys; cohort = fiscal-year-end band (Y1 FYE 2023-12-15..2024-12-14, Y2 next year, Y3 after)",0.0
+disclosures,report_date / filing_date,Fiscal year end / SEC filing date,0.0
+disclosures,url,Primary document on SEC EDGAR (link target for the benchmark page),0.0
+disclosures,status,Item 1C extraction status from the pipeline,0.0
+disclosures,words,Words in the extracted Item 1C,0.0
+disclosures,disclosure_minimal,words < 150 (e.g. cross-reference only); kept as a finding,0.0
+disclosures,cyber_term_density,"Mentions of cyber / information security / security incident per 1,000 words",0.0
+disclosures,extraction_suspect,words >= 150 but cyber_term_density < 10.0: extractor likely captured the wrong section (e.g. followed a cross-reference); fix upstream,0.0
+disclosures,text_usable,"status usable AND words >= 150 AND not extraction_suspect; filter for feature shares, scores and similarity",0.0
+disclosures,xbrl_*Flag,Inline XBRL CYD boolean tags (Y2+ only),
+disclosures,has_ciso ... prior_incident_mentioned,"Rule-coded binary features: curated/<scope>/ = src/features.py (v2); curated/<scope>_v3/ = src/features_v3.py (rules-v3 750621f, scored once on the labelled test set: data/labels/label_scores_test_v3.csv, tiers in feature_tiers_v3_rev1.csv)",
+disclosures,lead_role / reports_to,Rule-coded top cyber role / reporting line; Other/Unspecified and Unspecified mean not stated,0.003
+disclosures,lead_role_disclosed / reports_to_disclosed,Lead role / reporting line explicitly stated,0.0
+disclosures,board_reporting_freq,Mutually exclusive: quarterly_or_more / annual / periodic_unspecified / not_mentioned. v2: judged on board/committee reporting sentences only (replaces freq_quarterly/freq_annual for charts). v3: quarterly / annual from the validated freq_quarterly / freq_annual; board reporting mentioned without either = periodic_unspecified,0.0
+disclosures,board_reporting_mentioned,board_reporting_freq is not not_mentioned (text proxy for the XBRL report-to-board flag),0.0
+disclosures,text_erm_integration,Text says cyber risk is part of enterprise risk management (text proxy for the XBRL integrated-processes flag),0.0
+disclosures,discloses_leader_experience,Years of experience of the cyber leader stated (replaces the 72%-missing numeric field),0.0
+disclosures,any_board_committee,Any of audit / risk / technology / governance committee named,0.0
+disclosures,"n_frameworks, specificity_per_1k, numbers_per_1k_words",From src/features.py,0.003
+disclosures,in_balanced_panel,Company has all three years,0.0
+disclosures,is_latest,Company's most recent year; use for cross-sectional charts (one row per company),0.0
+disclosures,yoy_similarity / peer_mean_similarity,TF-IDF cosine vs. same company prior year / sector peers (blank if text not usable),0.193
+disclosures,sector_peer_similarity,"Mean unigram TF-IDF cosine vs. same-GICS-sector companies in the same cohort (readable scale; use this, not peer_mean_similarity, for peer charts)",0.021
+disclosures,max_peer_similarity / max_peer_ticker,"Highest cosine vs. any other company in the same cohort, and which company (shared template or adviser)",0.021
+disclosures,score_organization / score_process / score_transparency / maturity_score,"Provisional 0-100 scores, equal weights (see src/curate.py maturity_scores); blank if text not usable",0.021
+disclosures,disclosure_type,not_found / minimal / boilerplate (yoy > 0.95 and specificity below cohort median) / specific (top quartile specificity) / changing (yoy < 0.8) / standard; boilerplate and changing need the balanced panel,0.0
+disclosures,"gics_sector, sub_industry, regulatory_regime, cyber_regulated, in_sp500, size_bucket, size_quintile",Company dimensions copied for slicing,0.0
+disclosures,had_incident_after,Company filed a cyber-incident 8-K after this 10-K's filing date,0.0
+events,incident_id,Pipeline incident id (8-Ks from the same company within 120 days merged),0.0
+events,first_filing_date / last_filing_date,First / last 8-K filing date in the incident,0.0
+events,n_filings,8-K and 8-K/A filings in the incident,0.0
+events,disclosure_items,8-K items used (1.05 / 8.01 / 7.01),0.0
+events,has_amendment,Incident includes an 8-K/A,0.0
+events,materiality_first / materiality_last,"Materiality wording in first / last filing (material, not_material, undetermined, none)",0.0
+events,mentions_ransomware ... external_experts_engaged,Any filing in the incident mentions it,
+events,earnings_8k_within_7d,An earnings 8-K (Item 2.02) filed within 7 days; flag on timelines,0.0
+events,first_disclosure_year,Year of first filing,0.0
+events,"gics_sector, sub_industry, regulatory_regime, cyber_regulated, in_sp500, size_bucket, size_quintile",Company dimensions,0.0

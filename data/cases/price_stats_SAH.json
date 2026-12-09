@@ -1,0 +1,179 @@
+{
+ "source": "Tiingo adjClose (cache)",
+ "peers": [
+  "SPY",
+  "XLY"
+ ],
+ "rows": [
+  {
+   "label": "First trading day after CDK outage (20 Jun)",
+   "from": "2024-06-18",
+   "to": "2024-06-20",
+   "SAH": -2.77,
+   "SPY": -0.27,
+   "SAH-SPY": -2.5,
+   "XLY": 0.13,
+   "SAH-XLY": -2.9
+  },
+  {
+   "label": "8.01 8-K day, filed after the close (21 Jun)",
+   "from": "2024-06-20",
+   "to": "2024-06-21",
+   "SAH": -1.26,
+   "SPY": -0.13,
+   "SAH-SPY": -1.13,
+   "XLY": 0.84,
+   "SAH-XLY": -2.1
+  },
+  {
+   "label": "First trading day after the 8.01 8-K (24 Jun)",
+   "from": "2024-06-21",
+   "to": "2024-06-24",
+   "SAH": 1.24,
+   "SPY": -0.33,
+   "SAH-SPY": 1.57,
+   "XLY": -0.43,
+   "SAH-XLY": 1.67
+  },
+  {
+   "label": "1.05 8-K day, filed after the close (5 Jul)",
+   "from": "2024-07-03",
+   "to": "2024-07-05",
+   "SAH": -2.81,
+   "SPY": 0.58,
+   "SAH-SPY": -3.39,
+   "XLY": 0.81,
+   "SAH-XLY": -3.62
+  },
+  {
+   "label": "First trading day after the 1.05 8-K (8 Jul)",
+   "from": "2024-07-05",
+   "to": "2024-07-08",
+   "SAH": 0.96,
+   "SPY": 0.12,
+   "SAH-SPY": 0.84,
+   "XLY": 0.05,
+   "SAH-XLY": 0.91
+  },
+  {
+   "label": "Q2 results before the open; 8-K/A after the close (5 Aug)",
+   "from": "2024-08-02",
+   "to": "2024-08-05",
+   "SAH": 3.38,
+   "SPY": -2.91,
+   "SAH-SPY": 6.29,
+   "XLY": -2.83,
+   "SAH-XLY": 6.21
+  },
+  {
+   "label": "First trading day after the 8-K/A (6 Aug)",
+   "from": "2024-08-05",
+   "to": "2024-08-06",
+   "SAH": -0.36,
+   "SPY": 0.92,
+   "SAH-SPY": -1.28,
+   "XLY": 1.1,
+   "SAH-XLY": -1.46
+  },
+  {
+   "label": "Day after the 10-Q (9 Aug)",
+   "from": "2024-08-08",
+   "to": "2024-08-09",
+   "SAH": -0.13,
+   "SPY": 0.44,
+   "SAH-SPY": -0.57,
+   "XLY": 0.33,
+   "SAH-XLY": -0.46
+  },
+  {
+   "label": "Q3 results before the open (24 Oct)",
+   "from": "2024-10-23",
+   "to": "2024-10-24",
+   "SAH": 3.55,
+   "SPY": 0.22,
+   "SAH-SPY": 3.33,
+   "XLY": 3.15,
+   "SAH-XLY": 0.4
+  },
+  {
+   "label": "Outage to 1.05 8-K: close 18 Jun -> close 5 Jul",
+   "from": "2024-06-18",
+   "to": "2024-07-05",
+   "SAH": -8.42,
+   "SPY": 1.45,
+   "SAH-SPY": -9.87,
+   "XLY": 4.9,
+   "SAH-XLY": -13.32
+  },
+  {
+   "label": "Whole window: close 5 Jul -> close 24 Dec",
+   "from": "2024-07-05",
+   "to": "2024-12-24",
+   "SAH": 24.17,
+   "SPY": 9.11,
+   "SAH-SPY": 15.06,
+   "XLY": 24.35,
+   "SAH-XLY": -0.18
+  },
+  {
+   "label": "Top daily move (2024-07-11)",
+   "from": "2024-07-10",
+   "to": "2024-07-11",
+   "SAH": 5.9,
+   "SPY": -0.86,
+   "SAH-SPY": 6.76,
+   "XLY": -1.27,
+   "SAH-XLY": 7.17
+  },
+  {
+   "label": "Top daily move (2024-08-23)",
+   "from": "2024-08-22",
+   "to": "2024-08-23",
+   "SAH": 4.63,
+   "SPY": 1.06,
+   "SAH-SPY": 3.57,
+   "XLY": 1.93,
+   "SAH-XLY": 2.7
+  },
+  {
+   "label": "Top daily move (2024-09-10)",
+   "from": "2024-09-09",
+   "to": "2024-09-10",
+   "SAH": -5.72,
+   "SPY": 0.44,
+   "SAH-SPY": -6.16,
+   "XLY": 1.15,
+   "SAH-XLY": -6.87
+  },
+  {
+   "label": "Top daily move (2024-10-28)",
+   "from": "2024-10-25",
+   "to": "2024-10-28",
+   "SAH": 4.91,
+   "SPY": 0.31,
+   "SAH-SPY": 4.6,
+   "XLY": 0.23,
+   "SAH-XLY": 4.68
+  },
+  {
+   "label": "Top daily move (2024-11-06)",
+   "from": "2024-11-05",
+   "to": "2024-11-06",
+   "SAH": 10.64,
+   "SPY": 2.49,
+   "SAH-SPY": 8.15,
+   "XLY": 3.2,
+   "SAH-XLY": 7.44
+  },
+  {
+   "label": "Top daily move (2024-11-22)",
+   "from": "2024-11-21",
+   "to": "2024-11-22",
+   "SAH": 5.33,
+   "SPY": 0.31,
+   "SAH-SPY": 5.02,
+   "XLY": 1.44,
+   "SAH-XLY": 3.89
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+"short": ["AT&T", "AT&T"],
+"day0": "2024-04-19", "day0_label": ["Learned of the claim", "获悉攻击者声称"],
+"h1": ["AT&T: call records of nearly every wireless customer, filed after two DOJ delays", "AT&T：几乎所有无线客户的通话记录，两次获司法部准许延迟后才申报"],
+"dek": ["Attackers copied AT&T’s records of customer calls and texts from a workspace on a third-party cloud platform. The Justice Department twice allowed AT&T to delay disclosure; the 8-K came 84 days after AT&T learned of the claim and said the incident was not reasonably likely to be material.", "攻击者从 AT&T 在第三方云平台上的一个工作空间复制了客户通话和短信记录。美国司法部两次准许 AT&T 延迟披露；8-K 在 AT&T 获悉攻击者声称后 84 天才提交，并称事件不太可能产生重大影响。"],
+"bg_h": ["A US telecom carrier", "一家美国电信运营商"],
+"what_h": ["Metadata, not content", "元数据，而非通话内容"],
+"what": [
+ ["On 19 April 2024 AT&T learned that a threat actor claimed to have accessed and copied its call logs. Its investigation found that attackers had accessed an AT&T workspace on a third-party cloud platform and, between 14 and 25 April 2024, exfiltrated records of customer calls and texts from roughly May to October 2022 and from 2 January 2023. <a data-src='k8_1'></a>",
+  "2024 年 4 月 19 日，AT&T 获悉一名攻击者声称访问并复制了其通话记录。调查发现，攻击者访问了 AT&T 在第三方云平台上的一个工作空间，并于 2024 年 4 月 14 日至 25 日窃取了约 2022 年 5 月至 10 月以及 2023 年 1 月 2 日的客户通话和短信记录。<a data-src='k8_1'></a>"],
+ ["The records covered nearly all AT&T wireless customers and customers of mobile virtual network operators on its network: the numbers they interacted with, counts and aggregate durations, and for some records cell site identifiers. They did not include the content of calls or texts, Social Security numbers or dates of birth. AT&T said at least one person had been apprehended. <a data-src='k8_1'></a>",
+  "这些记录覆盖了几乎所有 AT&T 无线客户以及使用其网络的移动虚拟运营商客户：包括与之交互的电话号码、交互次数和累计时长，部分记录还包含基站识别号。记录不包括通话或短信内容、社会安全号码或出生日期。AT&T 称至少已有一人被捕。<a data-src='k8_1'></a>"]
+],
+"mat_h": ["A delayed filing that says “not material”", "延迟提交，结论为“不重大”"],
+"mat_ps": [["The Department of Justice determined on 9 May and again on 5 June 2024 that a delay in public disclosure was warranted under Item 1.05(c), and AT&T filed on 12 July. The 8-K said the incident had not had a material impact on operations and was not reasonably likely to materially affect financial condition or results. No amendment followed, and the XBRL material-effect flag in the next two 10-K filings is false.",
+  "美国司法部于 2024 年 5 月 9 日和 6 月 5 日两次根据 Item 1.05(c) 认定有理由延迟公开披露，AT&T 于 7 月 12 日提交 8-K。8-K 称事件没有对运营产生重大影响，也不太可能对财务状况或经营成果产生重大影响。此后没有修订，之后两份 10-K 中的 XBRL 重大影响标记均为“否”。"]],
+"quotes": [
+ {"src": "k8_1", "text": "On May 9, 2024, and again on June 5, 2024, the U.S. Department of Justice determined that, under Item 1.05(c) of Form 8-K, a delay in providing public disclosure was warranted.", "gl": ["One of the few uses of the national-security delay.", "少数动用国家安全延迟条款的案例之一。"]}
+],
+"out_h": ["One sentence in each later report", "之后的报告各只有一句话"],
+"out": [["The 10-Q for the second quarter of 2024 and the 10-K filings for 2024 and 2025 cite the incident once, as an example in a risk factor about cyberattacks. No cost figure, litigation detail or Item 1C change tied to the incident was found in them. <a data-src='q240725'></a> <a data-src='k250212'></a> <a data-src='k260209'></a>",
+  "2024 年第二季度 10-Q 以及 2024、2025 财年 10-K 都只在关于网络攻击的风险因素中把此次事件作为例子提及一次。其中没有找到与事件相关的成本数字、诉讼细节或 Item 1C 变化。<a data-src='q240725'></a> <a data-src='k250212'></a> <a data-src='k260209'></a>"]],
+"figs": [[["DOJ delay determinations", "司法部延迟认定"], ["2 (9 May, 5 Jun 2024)", "2 次（2024 年 5 月 9 日、6 月 5 日）"], "k8_1"]],
+"tl": {"k8_1": ["Item 1.05 8-K after two DOJ delays: not reasonably likely to be material", "两次司法部延迟后提交 Item 1.05 8-K：不太可能重大"],
+       "q240725": ["10-Q: the incident cited as a risk-factor example", "10-Q：在风险因素中举例提及"],
+       "k250212": ["10-K: the incident cited as a risk-factor example", "10-K：在风险因素中举例提及"],
+       "k260209": ["10-K: cited again; “have caused” in the risk factor", "10-K：再次提及；风险因素改为“已经造成”"]},
+"mat": {"k8_1": {"text": ["Not reasonably likely to be material", "不太可能重大"]}},
+"issues": ["8-K filed 84 days after AT&T learned of the claim, under two DOJ delay determinations", "third_party_involved flag is false, although the data was taken from a workspace on a third-party cloud platform; review"]
+}

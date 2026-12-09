@@ -1,0 +1,33 @@
+{
+"short": ["VF Corporation", "VF 集团"],
+"day0": "2023-12-13", "day0_label": ["Detected", "发现日期"],
+"h1": ["VF Corporation: material to operations, not to results, and 35.5 million consumers", "VF 集团：对运营重大、对业绩不重大，涉及 3,550 万消费者"],
+"dek": ["One of the first Item 1.05 filings. Attackers encrypted some of VF’s systems during the holiday season and stole personal data; the company said the hit to operations was material but had not determined the financial effect. A month later it said the financial effect was not material.", "最早的 Item 1.05 申报之一。攻击者在假日季加密了 VF 的部分系统并窃取个人数据；公司称对运营的影响重大，但尚未确定财务影响。一个月后，公司称财务影响不重大。"],
+"bg_h": ["An apparel and footwear company with retail stores and e-commerce", "拥有零售门店和电商业务的服装鞋履公司"],
+"what_h": ["Encrypted systems before the holidays", "节前系统被加密"],
+"what": [
+ ["On 13 December 2023 VF detected unauthorized activity on part of its IT systems. It shut some systems down; the attacker had encrypted some systems and stolen data, including personal data. Stores stayed open and most e-commerce sites took orders, but VF’s ability to fulfill orders was affected. <a data-src='k8_1'></a>",
+  "2023 年 12 月 13 日，VF 发现部分 IT 系统存在未经授权的活动，随即关闭了部分系统；攻击者已加密部分系统并窃取了包括个人数据在内的数据。门店继续营业，多数电商网站仍可下单，但 VF 的订单履行能力受到影响。<a data-src='k8_1'></a>"],
+ ["The amendment of 18 January 2024 said the attacker had been ejected on 15 December, that cancelled orders, reduced e-commerce demand and delayed wholesale shipments had followed, and that VF had caught up on delayed orders. It estimated that personal data of about 35.5 million consumers had been stolen, without Social Security numbers, bank or payment card data. <a data-src='k8_2'></a>",
+  "2024 年 1 月 18 日的修订称，攻击者已于 12 月 15 日被清除；事件导致订单取消、电商需求下降和批发发货延迟，VF 已补齐延迟的订单。公司估计约 3,550 万消费者的个人数据被窃取，但不涉及社会安全号码、银行账户或支付卡信息。<a data-src='k8_2'></a>"]
+],
+"mat_h": ["Material to operations; not material to results", "对运营重大；对业绩不重大"],
+"mat_ps": [["The first 8-K said the incident had had, and was reasonably likely to continue to have, a material impact on business operations, and that the effect on financial condition and results had not been determined. The amendment said the material impact was limited to those operational effects, which were no longer ongoing, and that the incident was not material to financial condition and results. The pipeline coded the first filing “undetermined” and the amendment as “no statement”.",
+  "首份 8-K 称事件已经并很可能继续对业务运营产生重大影响，对财务状况和经营成果的影响尚未确定。修订称重大影响仅限于上述运营影响，且这些影响已不再持续，事件对财务状况和经营成果不重大。流水线把首份申报编码为“未确定”，把修订编码为“无表述”。"]],
+"quotes": [
+ {"src": "k8_1", "text": "…the incident has had and is reasonably likely to continue to have a material impact on the Company’s business operations until recovery efforts are completed.", "gl": ["Material, but to operations.", "重大，但针对运营。"]},
+ {"src": "k8_2", "text": "…VF also believes the impacts of the cyber incident are not material and are not reasonably likely to be material to its financial condition and results of operations.", "gl": ["Not material to results.", "对业绩不重大。"]}
+],
+"out_h": ["Investigation closed; no cost figure", "调查结束；没有成本数字"],
+"out": [["An 8-K of 26 April 2024 said the investigation had concluded. The 10-Q for the December 2023 quarter and the 10-K for fiscal 2024 repeat the facts, say VF is seeking reimbursement from its cyber insurers, and warn of possible investigations and litigation; no cost figure was found in them. <a data-src='x8_2'></a> <a data-src='q240207'></a> <a data-src='k240523'></a>",
+  "2024 年 4 月 26 日的 8-K 称调查已经结束。2023 年 12 月季度 10-Q 和 2024 财年 10-K 重述了事实，表示 VF 正向网络安全保险公司申请赔付，并提示可能面临调查和诉讼；其中没有找到成本数字。<a data-src='x8_2'></a> <a data-src='q240207'></a> <a data-src='k240523'></a>"]],
+"figs": [[["Consumers whose data was stolen (estimate)", "个人数据被窃的消费者（估计）"], ["≈ 35.5 million", "约 3,550 万"], "k8_2"]],
+"drop": ["x8_1"],
+"tl": {"k8_1": ["Item 1.05 8-K: material to operations; financial effect not determined", "Item 1.05 8-K：对运营重大；财务影响未确定"],
+       "k8_2": ["8-K/A: about 35.5M consumers; not material to results", "8-K/A：约 3,550 万消费者；对业绩不重大"],
+       "q240207": ["10-Q: minor residual impacts; insurance claims", "10-Q：少量残余影响；申请保险赔付"],
+       "x8_2": ["Item 7.01 8-K: investigation concluded", "Item 7.01 8-K：调查结束"],
+       "k240523": ["10-K: incident named in risk factors", "10-K：在风险因素中提及事件"]},
+"mat": {"k8_1": {"text": ["Material to operations; financial effect not determined", "对运营重大；财务影响未确定"], "tone": "material"}, "k8_2": {"text": ["Not material to financial condition and results", "对财务状况和业绩不重大"]}},
+"issues": ["pipeline codes first undetermined / last none; the first 8-K says material to operations, the 8-K/A says not material to results", "no pre-incident Item 1C (the FY2023 10-K predates the Item 1C rule)", "the 17 Jul 2024 8-K mentions the incident only in forward-looking boilerplate; dropped"]
+}

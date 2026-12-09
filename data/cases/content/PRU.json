@@ -1,0 +1,29 @@
+{
+"short": ["Prudential Financial", "保德信金融"],
+"day0": "2024-02-05", "day0_label": ["Detected", "发现日期"],
+"h1": ["Prudential: client data found in the amendment", "保德信：修订中发现客户数据被窃"],
+"dek": ["Prudential detected a cybercrime group in its systems a day after it got in. The first 8-K found no customer data taken; the amendment eight days later said some client information and personal data had been exfiltrated. Both left the financial question open.", "保德信在网络犯罪团伙入侵一天后就发现了它。首份 8-K 称未发现客户数据被窃；八天后的修订称部分客户信息和个人数据已被窃取。两份申报都没有对财务影响下结论。"],
+"bg_h": ["A life insurer and asset manager", "寿险和资产管理公司"],
+"what_h": ["Administrative data first, client data later", "先是管理数据，后是客户数据"],
+"what": [
+ ["On 5 February 2024 Prudential detected that a threat actor, suspected to be a cybercrime group, had been in some systems since the previous day. It had accessed administrative and user data and a small share of employee and contractor accounts; at that point there was no evidence that customer data had been taken. <a data-src='k8_1'></a>",
+  "2024 年 2 月 5 日，保德信发现一个疑似网络犯罪团伙的攻击者自前一天起进入了部分系统，访问了管理和用户数据以及少量员工和承包商账户；当时没有证据显示客户数据被窃。<a data-src='k8_1'></a>"],
+ ["The amendment of 21 February said the group had exfiltrated limited data from a platform, including some client information and personally identifiable information. Prudential found no evidence of malware, ransomware or data destruction. <a data-src='k8_2'></a>",
+  "2 月 21 日的修订称，该团伙从一个平台窃取了少量数据，其中包括部分客户信息和个人身份信息。保德信没有发现恶意软件、勒索软件或数据被破坏的证据。<a data-src='k8_2'></a>"]
+],
+"mat_h": ["Not determined, in both filings", "两份申报都未确定"],
+"mat_ps": [["Both filings said operations were not materially affected and that Prudential had not determined that the incident was reasonably likely to materially affect financial condition or results. The pipeline coded both as “not material”; the text says “not determined”. The pipeline also sets the ransomware flag, because the amendment uses the word to say none was found.",
+  "两份申报都称运营未受重大影响，保德信尚未确定事件是否可能对财务状况或经营成果产生重大影响。流水线把两份都编码为“不重大”，但原文是“尚未确定”。流水线还标记了勒索软件，原因是修订中用这个词说明“未发现”勒索软件。"]],
+"quotes": [
+ {"src": "k8_2", "text": "…the group accessed and exfiltrated from a platform limited data that includes some client information and personally identifiable information.", "gl": ["The amendment widened the scope to client data.", "修订把范围扩大到客户数据。"]}
+],
+"out_h": ["The next 10-K notes the incident; no costs disclosed", "下一份 10-K 提及事件；没有披露成本"],
+"out": [["The 10-K for 2023, filed the same day as the amendment, says the company disclosed a cybersecurity incident on 13 February, as amended on 21 February. No cost figures or further amendments were found in the filings gathered. <a data-src='k240221'></a>",
+  "与修订同日提交的 2023 财年 10-K 称公司已于 2 月 13 日披露一起网络安全事件，并于 2 月 21 日修订。在收集到的申报中没有找到成本数字或进一步的修订。<a data-src='k240221'></a>"]],
+"tl": {"k8_1": ["Item 1.05 8-K: administrative data accessed; no evidence customer data taken", "Item 1.05 8-K：管理数据遭访问；无证据显示客户数据被窃"],
+       "k8_2": ["8-K/A: some client information and personal data exfiltrated", "8-K/A：部分客户信息和个人数据被窃"],
+       "k240221": ["10-K FY2023: first Item 1C; refers to the incident", "2023 财年 10-K：首份 Item 1C；提及此次事件"]},
+"mat": {"k8_1": {"text": ["Not determined", "尚未确定"]}, "k8_2": {"text": ["Still not determined", "仍未确定"]}},
+"horizon_days": 400,
+"issues": ["pipeline materiality code not_material for both filings, but the text says not determined; review", "ransomware flag is a false positive (the amendment says no ransomware was found)", "no pre-incident Item 1C (the FY2023 10-K was filed after the 8-K)"]
+}

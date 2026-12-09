@@ -1,0 +1,1 @@
+{"note": "Per-case price windows rebased to 100 on the first-disclosure day. Built by scripts/fetch_prices.py.", "source": "Tiingo", "as_of": "2026-12-09", "series": [], "cases": ["BDN", "CNDT", "COIN", "COR", "CPNG", "DBX", "DNUT", "FAF", "FFIV", "HAL", "MSFT", "NUE", "PRU", "SAH", "SSB", "T", "UNFI", "UNH", "VFC"]}

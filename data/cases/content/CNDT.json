@@ -1,0 +1,35 @@
+{
+"short": ["Conduent", "Conduent"],
+"day0": "2025-01-13",
+"h1": ["Conduent: three months from the disruption to the Item 1.05 filing", "Conduent：从业务中断到 Item 1.05 申报用了三个月"],
+"dek": ["A threat actor briefly disrupted operations in January 2025 and took client files. Conduent filed its Item 1.05 8-K in April, once data-mining experts had confirmed that the files held personal information on a significant number of people.", "2025 年 1 月，攻击者短暂干扰了 Conduent 的运营并窃取了客户文件。直到 4 月数据挖掘专家确认文件中含有大量个人信息后，公司才提交 Item 1.05 8-K。"],
+"bg_h": ["A business-process outsourcer holding its clients’ end-user data", "掌握客户终端用户数据的业务流程外包商"],
+"what_h": ["A short outage, then a slow read of the stolen files", "短暂中断，随后是对被窃文件的漫长分析"],
+"what": [
+ ["On 13 January 2025 Conduent had an operational disruption and learned that a threat actor had reached a limited part of its environment. Systems were restored within days, in some cases hours. The actor took a set of files tied to a limited number of clients. <a data-src='k8_1'></a>",
+  "2025 年 1 月 13 日，Conduent 出现运营中断，并得知攻击者进入了其环境中的有限部分。系统在几天内恢复，部分仅用数小时。攻击者窃取了与少数客户相关的一批文件。<a data-src='k8_1'></a>"],
+ ["Because the files were complex, Conduent hired data-mining experts, who confirmed that they held personal information on a significant number of its clients’ end-users. The 8-K followed on 14 April, 91 days after the disruption. <a data-src='k8_1'></a>",
+  "由于文件结构复杂，Conduent 聘请了数据挖掘专家，后者确认文件中包含大量客户终端用户的个人信息。8-K 于 4 月 14 日提交，距离中断发生 91 天。<a data-src='k8_1'></a>"]
+],
+"mat_h": ["No material operational impact, but material expenses", "运营影响不重大，费用却是重大的"],
+"mat_ps": [["The 8-K did not call the incident itself material. It said the disruption had no material impact on operations, but that the company had incurred and accrued material non-recurring expenses in the first quarter for possible notification requirements. The pipeline coded the filing as “no statement”.",
+  "8-K 没有认定事件本身重大，称中断对运营没有重大影响，但公司已在第一季度为可能的通知义务发生并计提了重大的非经常性费用。流水线把这份申报编码为“无表述”。"]],
+"quotes": [
+ {"src": "k8_1", "text": "…the Company has incurred and accrued material non-recurring expenses in the first quarter related to the event based on potential notification requirements.", "gl": ["Notification costs were material, though the incident’s operational effect was not.", "通知相关费用是重大的，尽管事件对运营的影响并不重大。"]}
+],
+"out_h": ["$25 million of response costs, lawsuits and a class settlement", "2,500 万美元应对成本、诉讼和集体和解"],
+"out": [
+ ["The 10-Q for the first quarter of 2025 booked $25 million of direct response costs for the cyber event; later quarters added nothing to that line. <a data-src='q250507'></a> <a data-src='q250806'></a>",
+  "2025 年第一季度 10-Q 为此次网络事件计入 2,500 万美元直接应对成本，之后各季度没有再增加。<a data-src='q250507'></a> <a data-src='q250806'></a>"],
+ ["The 10-K for 2025 reported several US lawsuits by people who received notification letters. On 16 October 2026 Conduent signed a class action settlement agreement, pending preliminary approval by the federal court in New Jersey. <a data-src='k260219'></a> <a data-src='q261105'></a>",
+  "2025 财年 10-K 披露，收到通知信的个人在美国提起了多起诉讼。2026 年 10 月 16 日，Conduent 签署集体诉讼和解协议，尚待新泽西联邦法院初步批准。<a data-src='k260219'></a> <a data-src='q261105'></a>"]
+],
+"figs": [[["Days from disruption to 8-K", "中断至 8-K 天数"], ["91", "91"], "k8_1"], [["Direct response costs, Q1 2025", "2025 年 Q1 直接应对成本"], ["$25 million", "2,500 万美元"], "q250507"], [["Class settlement signed", "签署集体和解"], ["16 Oct 2026", "2026年10月16日"], "q261105"]],
+"tl": {"k8_1": ["Item 1.05 8-K, 91 days after the disruption; material notification expenses", "Item 1.05 8-K，中断后 91 天；通知费用重大"],
+       "q250507": ["10-Q: $25 million of direct response costs", "10-Q：直接应对成本 2,500 万美元"],
+       "k260219": ["10-K: lawsuits by people who received notification letters", "10-K：收到通知信的个人提起诉讼"],
+       "q261105": ["10-Q: class action settlement signed on 16 October 2026", "10-Q：2026 年 10 月 16 日签署集体诉讼和解协议"]},
+"mat": {"k8_1": {"text": ["Operations not materially affected; material notification expenses", "运营未受重大影响；通知费用重大"]}},
+"drop": ["x8_1", "x8_2"],
+"issues": ["8-K filed 91 days after the disruption (the filing explains the wait as time to analyse the stolen files)", "pipeline materiality code none, though the 8-K reports material non-recurring expenses"]
+}

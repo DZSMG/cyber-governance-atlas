@@ -1,0 +1,179 @@
+{
+ "source": "Tiingo adjClose (cache)",
+ "peers": [
+  "SPY",
+  "XLK"
+ ],
+ "rows": [
+  {
+   "label": "1.05 8-K before the open (15 Oct)",
+   "from": "2025-10-14",
+   "to": "2025-10-15",
+   "FFIV": -3.62,
+   "SPY": 0.44,
+   "FFIV-SPY": -4.06,
+   "XLK": 0.99,
+   "FFIV-XLK": -4.61
+  },
+  {
+   "label": "Day after the 8-K (16 Oct)",
+   "from": "2025-10-15",
+   "to": "2025-10-16",
+   "FFIV": -10.7,
+   "SPY": -0.68,
+   "FFIV-SPY": -10.02,
+   "XLK": 0.07,
+   "FFIV-XLK": -10.77
+  },
+  {
+   "label": "Day after Q4 FY25 results (28 Oct)",
+   "from": "2025-10-27",
+   "to": "2025-10-28",
+   "FFIV": -7.86,
+   "SPY": 0.27,
+   "FFIV-SPY": -8.13,
+   "XLK": 0.99,
+   "FFIV-XLK": -8.85
+  },
+  {
+   "label": "Day after the 10-K (26 Nov)",
+   "from": "2025-11-25",
+   "to": "2025-11-26",
+   "FFIV": -0.75,
+   "SPY": 0.69,
+   "FFIV-SPY": -1.44,
+   "XLK": 1.18,
+   "FFIV-XLK": -1.93
+  },
+  {
+   "label": "Day after Q1 FY26 results (28 Jan)",
+   "from": "2026-01-27",
+   "to": "2026-01-28",
+   "FFIV": 8.09,
+   "SPY": -0.01,
+   "FFIV-SPY": 8.1,
+   "XLK": 0.8,
+   "FFIV-XLK": 7.29
+  },
+  {
+   "label": "Two days around the 8-K: close 14 Oct -> close 16 Oct",
+   "from": "2025-10-14",
+   "to": "2025-10-16",
+   "FFIV": -13.93,
+   "SPY": -0.24,
+   "FFIV-SPY": -13.69,
+   "XLK": 1.07,
+   "FFIV-XLK": -15.0
+  },
+  {
+   "label": "8-K to results eve: close 14 Oct -> close 27 Oct",
+   "from": "2025-10-14",
+   "to": "2025-10-27",
+   "FFIV": -15.37,
+   "SPY": 3.47,
+   "FFIV-SPY": -18.84,
+   "XLK": 6.21,
+   "FFIV-XLK": -21.58
+  },
+  {
+   "label": "DOJ delay to eve of 8-K: close 12 Sep -> close 14 Oct",
+   "from": "2025-09-12",
+   "to": "2025-10-14",
+   "FFIV": 6.68,
+   "SPY": 1.01,
+   "FFIV-SPY": 5.67,
+   "XLK": 4.06,
+   "FFIV-XLK": 2.62
+  },
+  {
+   "label": "Whole window: close 15 Oct -> close 9 Apr",
+   "from": "2025-10-15",
+   "to": "2026-04-09",
+   "FFIV": -10.93,
+   "SPY": 2.8,
+   "FFIV-SPY": -13.73,
+   "XLK": 0.22,
+   "FFIV-XLK": -11.15
+  },
+  {
+   "label": "Top daily move (2025-09-12)",
+   "from": "2025-09-11",
+   "to": "2025-09-12",
+   "FFIV": -3.86,
+   "SPY": -0.03,
+   "FFIV-SPY": -3.83,
+   "XLK": -0.07,
+   "FFIV-XLK": -3.79
+  },
+  {
+   "label": "Top daily move (2025-10-16)",
+   "from": "2025-10-15",
+   "to": "2025-10-16",
+   "FFIV": -10.7,
+   "SPY": -0.68,
+   "FFIV-SPY": -10.02,
+   "XLK": 0.07,
+   "FFIV-XLK": -10.77
+  },
+  {
+   "label": "Top daily move (2025-10-28)",
+   "from": "2025-10-27",
+   "to": "2025-10-28",
+   "FFIV": -7.86,
+   "SPY": 0.27,
+   "FFIV-SPY": -8.13,
+   "XLK": 0.99,
+   "FFIV-XLK": -8.85
+  },
+  {
+   "label": "Top daily move (2025-12-09)",
+   "from": "2025-12-08",
+   "to": "2025-12-09",
+   "FFIV": 3.94,
+   "SPY": -0.09,
+   "FFIV-SPY": 4.03,
+   "XLK": 0.26,
+   "FFIV-XLK": 3.68
+  },
+  {
+   "label": "Top daily move (2026-01-05)",
+   "from": "2026-01-02",
+   "to": "2026-01-05",
+   "FFIV": 6.01,
+   "SPY": 0.67,
+   "FFIV-SPY": 5.34,
+   "XLK": 0.22,
+   "FFIV-XLK": 5.79
+  },
+  {
+   "label": "Top daily move (2026-01-28)",
+   "from": "2026-01-27",
+   "to": "2026-01-28",
+   "FFIV": 8.09,
+   "SPY": -0.01,
+   "FFIV-SPY": 8.1,
+   "XLK": 0.8,
+   "FFIV-XLK": 7.29
+  },
+  {
+   "label": "Top daily move (2026-02-12)",
+   "from": "2026-02-11",
+   "to": "2026-02-12",
+   "FFIV": -7.31,
+   "SPY": -1.54,
+   "FFIV-SPY": -5.77,
+   "XLK": -2.63,
+   "FFIV-XLK": -4.68
+  },
+  {
+   "label": "Top daily move (2026-02-13)",
+   "from": "2026-02-12",
+   "to": "2026-02-13",
+   "FFIV": 4.55,
+   "SPY": 0.07,
+   "FFIV-SPY": 4.48,
+   "XLK": 0.25,
+   "FFIV-XLK": 4.3
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+"short": ["Boston Scientific", "波士顿科学"],
+"day0": "2026-08-25",
+"h1": ["Boston Scientific: a global outage that hit the quarter’s results", "波士顿科学：全球停摆冲击当季业绩"],
+"dek": ["A network outage stopped manufacturing and order shipping worldwide. The day after, an Item 8.01 8-K said materiality was not yet determined; two weeks later the Item 1.05 8-K said the incident was likely to have a material impact on third-quarter and full-year 2026 results.", "网络中断导致全球生产和订单发货停摆。次日的 Item 8.01 8-K 称重大性尚未确定；两周后的 Item 1.05 8-K 表示事件很可能对 2026 年第三季度和全年业绩产生重大影响。"],
+"bg_h": ["A medical device maker with global manufacturing and distribution", "拥有全球生产和分销网络的医疗器械公司"],
+"what_h": ["Outage, restoration and a guidance warning", "停摆、恢复与业绩指引预警"],
+"what": [
+ ["On 25 August 2026 Boston Scientific identified a cybersecurity incident that caused a global disruption to its operations. It filed an Item 8.01 8-K the next day saying the scope and impact were not yet known. <a data-src='x8_1'></a>",
+  "2026 年 8 月 25 日，波士顿科学发现一起导致全球运营中断的网络安全事件，次日提交 Item 8.01 8-K，称事件范围和影响尚不清楚。<a data-src='x8_1'></a>"],
+ ["The Item 1.05 8-K of 8 September said unauthorised activity had caused a network outage that affected manufacturing and the processing and shipping of orders. By then major distribution centres were shipping at or above normal levels, sterilisation facilities were running and manufacturing had resumed at most sites. <a data-src='k8_1'></a>",
+  "9 月 8 日的 Item 1.05 8-K 称，未经授权的活动造成网络中断，影响了生产以及订单处理和发货。截至申报时，主要配送中心的发货已达到或超过正常水平，灭菌设施恢复运转，大部分工厂已复产。<a data-src='k8_1'></a>"]
+],
+"mat_h": ["From “not yet determined” to “likely material” for the year", "从“尚未确定”到“对全年很可能重大”"],
+"mat_ps": [["The Item 8.01 filing left materiality open. The Item 1.05 filing said the incident was likely to have a material impact on results for the third quarter and full year 2026, and that the company was unlikely to meet the sales and EPS guidance it gave on 29 July. It did not expect a material impact on long-term financial condition. The pipeline coded this filing as “no statement”; the text reads as “material”.",
+  "Item 8.01 申报对重大性未作结论。Item 1.05 申报称事件很可能对 2026 年第三季度和全年业绩产生重大影响，公司不太可能实现 7 月 29 日给出的销售额和每股收益指引，但预计不会对长期财务状况产生重大影响。流水线把这份申报编码为“无表述”，但原文应读作“重大”。"]],
+"quotes": [
+ {"src": "k8_1", "text": "…the Company has determined that the incident is likely to have a material impact on the Company’s results of operations for the third quarter and full year 2026.", "gl": ["A material impact on 2026 results was expected.", "预计对 2026 年业绩产生重大影响。"]}
+],
+"out_h": ["Gross margin down 1.7 points in the quarter from the incident", "当季毛利率因事件下降 1.7 个百分点"],
+"out": [["The 10-Q for the third quarter of 2026 attributed the fall in net income partly to disrupted manufacturing and order fulfilment and to idle production time. In its gross margin bridge, abnormal production variances from the incident cut the quarter’s margin by 1.7 points, from 69.9% a year earlier to 66.7% overall. <a data-src='q261102'></a>",
+  "2026 年第三季度 10-Q 将净利润下降部分归因于生产和订单履约受阻以及停工造成的成本。在毛利率变动分析中，事件导致的异常生产差异使当季毛利率下降 1.7 个百分点（整体从上年同期的 69.9% 降至 66.7%）。<a data-src='q261102'></a>"]],
+"figs": [[["Gross margin effect, Q3 2026", "2026 年 Q3 毛利率影响"], ["−1.7 points", "−1.7 个百分点"], "q261102"], [["Days from detection to Item 1.05 8-K", "发现至 Item 1.05 8-K 天数"], ["14", "14"], "k8_1"]],
+"tl": {"x8_1": ["Item 8.01 8-K: global disruption; materiality not yet determined", "Item 8.01 8-K：全球运营中断；重大性尚未确定"],
+       "k8_1": ["Item 1.05 8-K: likely material impact on Q3 and full-year 2026 results", "Item 1.05 8-K：很可能对 2026 年 Q3 和全年业绩产生重大影响"],
+       "q261102": ["10-Q: gross margin cut by 1.7 points from abnormal production variances", "10-Q：异常生产差异使毛利率下降 1.7 个百分点"]},
+"mat": {"k8_1": {"text": ["Likely material to Q3 and FY2026 results", "很可能对 2026 年 Q3 和全年业绩重大"], "tone": "material"}},
+"issues": ["pipeline materiality code none, but the Item 1.05 8-K says the incident is likely to have a material impact on Q3/FY2026 results; review", "the first filing was an Item 8.01 8-K (26 Aug 2026) that the pipeline does not count as an Item 1.05 filing"]
+}

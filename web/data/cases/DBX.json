@@ -1,0 +1,939 @@
+{
+ "id": "DBX",
+ "ticker": "DBX",
+ "deep": true,
+ "company": "DROPBOX, INC.",
+ "cik": "0001467623",
+ "short": {
+  "en": "Dropbox",
+  "zh": "Dropbox"
+ },
+ "sector": "Information Technology",
+ "sp500": false,
+ "day0": "2024-04-24",
+ "day0_is_filing": false,
+ "filed": "2024-05-01",
+ "src": {
+  "k8_1": "https://www.sec.gov/Archives/edgar/data/1467623/000146762324000024/dbx-20240429.htm",
+  "k240216": "https://www.sec.gov/Archives/edgar/data/1467623/000146762324000008/dbx-20231231.htm",
+  "q240510": "https://www.sec.gov/Archives/edgar/data/1467623/000146762324000030/dbx-20240331.htm",
+  "q240809": "https://www.sec.gov/Archives/edgar/data/1467623/000146762324000041/dbx-20240630.htm",
+  "q241108": "https://www.sec.gov/Archives/edgar/data/1467623/000146762324000051/dbx-20240930.htm",
+  "k250221": "https://www.sec.gov/Archives/edgar/data/1467623/000146762325000011/dbx-20241231.htm",
+  "k260220": "https://www.sec.gov/Archives/edgar/data/1467623/000146762326000008/dbx-20251231.htm",
+  "e_q1": "https://www.sec.gov/Archives/edgar/data/1467623/000146762324000027/q12024er-exhibit991q1only.htm",
+  "e_q2": "https://www.sec.gov/Archives/edgar/data/1467623/000146762324000039/q22024er-exhibit991q2xq4.htm",
+  "c_sec": "https://www.sec.gov/Archives/edgar/data/1467623/000146762324000036/filename1.htm"
+ },
+ "eyebrow": {
+  "en": "Case · Item 1.05 incident · Information Technology",
+  "zh": "案例 · Item 1.05 事件 · 信息技术"
+ },
+ "h1": {
+  "en": "Dropbox: a breach confined to Dropbox Sign",
+  "zh": "Dropbox：仅限于 Dropbox Sign 的入侵"
+ },
+ "dek": {
+  "en": "An intruder reached the production environment of Dropbox Sign and took account data for all its users, plus keys and tokens for some. Dropbox filed a week later, said the business was not materially affected, and left the financial question open.",
+  "zh": "入侵者进入 Dropbox Sign 的生产环境，取得了全部用户的账户数据，以及部分用户的密钥和令牌。Dropbox 一周后提交 8-K，称业务未受重大影响，但对财务影响未作结论。"
+ },
+ "ex": {
+  "timeline": {
+   "title": {
+    "en": "Operations “not material”, finances “not determined”, and never updated: no 8-K/A and no cost figure",
+    "zh": "运营“不重大”、财务“尚未确定”，此后再未更新：没有 8-K/A，也没有成本数字"
+   },
+   "src": {
+    "en": "Source: SEC EDGAR, Dropbox 8-K (Item 1.05) of 1 May 2024, 10-Q filings for Q1–Q3 2024, 10-K filings for fiscal 2023–2024, and Dropbox’s reply of 14 Jun 2024 to an SEC staff comment. The left panel zooms into mid-Apr – late Jun 2024.",
+    "zh": "来源：SEC EDGAR，Dropbox 2024年5月1日 8-K（Item 1.05）、2024 年一至三季度 10-Q、2023 至 2024 财年 10-K，以及 Dropbox 2024年6月14日 对 SEC 审阅意见的回复。左侧面板放大显示 2024年4月中旬至6月下旬。"
+   }
+  },
+  "matrix": {
+   "title": {
+    "en": "Item 1C never names the incident; it points to a risk factor whose heading changed from “if there is any unauthorized access” to “we have in the past”",
+    "zh": "Item 1C 从未点名事件；它指向的风险因素标题从“如果发生未经授权访问”改为“我们过去曾经遭遇”"
+   },
+   "src": {
+    "en": "Source: Item 1C of the 10-K for fiscal 2023 (filed before the incident), 2024 and 2025. Rows are rule-coded by this project’s pipeline; the cross-reference and the risk factor were read by hand (see the text).",
+    "zh": "来源：2023 财年（事发前提交）、2024、2025 财年 10-K 的 Item 1C。各行由本项目的规则编码得出；交叉引用和风险因素为人工阅读原文（见正文）。"
+   }
+  },
+  "price": {
+   "title": {
+    "en": "DBX rose 0.4% after the 8-K while the tech ETF rose 1.4%; over the window it lagged both ETFs",
+    "zh": "8-K 后 DBX 上涨 0.4%，科技 ETF 上涨 1.4%；整个窗口内 DBX 落后于两只 ETF"
+   },
+   "src": {
+    "en": "Prices: Tiingo, daily adjusted close, rebased to 100 at the close on 1 May 2024 (the 8-K was filed after that close); SPY = S&amp;P 500 ETF, XLK = technology ETF. Window: 30 trading days before to 120 after. Events: SEC EDGAR; each marker links to its source. Descriptive only; no abnormal returns.",
+    "zh": "股价：Tiingo 日调整收盘价，以 2024年5月1日收盘为 100（8-K 在当日收盘后提交）；SPY 为标普 500 ETF，XLK 为科技 ETF。窗口：前 30 至后 120 个交易日。事件：SEC EDGAR；每个标记都链接到出处。仅作描述，不计算超额收益。"
+   }
+  }
+ },
+ "timeline": [
+  {
+   "d": "2024-02-16",
+   "lane": 1,
+   "src": "k240216",
+   "label": {
+    "en": "10-K FY2023",
+    "zh": "10-K 2023 财年"
+   },
+   "short": "10-K 2023",
+   "desc": {
+    "en": "Last annual report before the incident (Item 1C)",
+    "zh": "事发前最后一份年报（Item 1C）"
+   },
+   "mat": false
+  },
+  {
+   "d": "2024-05-01",
+   "lane": 0,
+   "src": "k8_1",
+   "label": "8-K",
+   "desc": {
+    "en": "Item 1.05 8-K: Dropbox Sign breach; financial impact not determined",
+    "zh": "Item 1.05 8-K：Dropbox Sign 被入侵；财务影响尚未确定"
+   },
+   "mat": true
+  },
+  {
+   "d": "2024-05-10",
+   "lane": 1,
+   "src": "q240510",
+   "label": {
+    "en": "10-Q Q1 2024",
+    "zh": "10-Q 2024 年 Q1"
+   },
+   "short": "10-Q Q1",
+   "desc": {
+    "en": "10-Q refers to the Dropbox Sign incident",
+    "zh": "10-Q 提及 Dropbox Sign 事件"
+   },
+   "mat": false
+  },
+  {
+   "d": "2024-08-09",
+   "lane": 1,
+   "src": "q240809",
+   "label": {
+    "en": "10-Q Q2 2024",
+    "zh": "10-Q 2024 年 Q2"
+   },
+   "short": "10-Q Q2",
+   "desc": {
+    "en": "10-Q repeats the Dropbox Sign paragraph; no cost figure",
+    "zh": "10-Q 重复 Dropbox Sign 一段；没有成本数字"
+   },
+   "mat": false
+  },
+  {
+   "d": "2024-11-08",
+   "lane": 1,
+   "src": "q241108",
+   "label": {
+    "en": "10-Q Q3 2024",
+    "zh": "10-Q 2024 年 Q3"
+   },
+   "short": "10-Q Q3",
+   "desc": {
+    "en": "10-Q repeats the Dropbox Sign paragraph; no cost figure",
+    "zh": "10-Q 重复 Dropbox Sign 一段；没有成本数字"
+   },
+   "mat": false
+  },
+  {
+   "d": "2025-02-21",
+   "lane": 1,
+   "src": "k250221",
+   "label": {
+    "en": "10-K FY2024",
+    "zh": "10-K 2024 财年"
+   },
+   "short": "10-K 2024",
+   "desc": {
+    "en": "10-K: risk factor names the incident, a class action and regulatory scrutiny",
+    "zh": "10-K：风险因素点名事件、集体诉讼和监管审查"
+   },
+   "mat": false
+  }
+ ],
+ "materiality": [
+  {
+   "from": "2024-05-01",
+   "to": "2025-02-21",
+   "text": {
+    "en": "Operations not material; financial impact not determined",
+    "zh": "运营不重大；财务影响尚未确定"
+   }
+  }
+ ],
+ "item1c": {
+  "years": [
+   {
+    "fy": "2023",
+    "filed": "2024-02-16",
+    "words": 931,
+    "src": "k240216"
+   },
+   {
+    "fy": "2024",
+    "filed": "2025-02-21",
+    "words": 875,
+    "src": "k250221"
+   },
+   {
+    "fy": "2025",
+    "filed": "2026-02-20",
+    "words": 882,
+    "src": "k260220"
+   }
+  ],
+  "rows": [
+   {
+    "k": "m_lead",
+    "v": [
+     "v_unspec",
+     "v_unspec",
+     "CTO"
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_rep",
+    "v": [
+     "v_unspec",
+     "v_unspec",
+     "v_unspec"
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_ciso",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_comm",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_q",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_nist",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_assess",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_pen",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_table",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_irp",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_vendor",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_train",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_ins",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_prior",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_nomat",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   }
+  ],
+  "empty": {
+   "en": "No Item 1C in the data for this company.",
+   "zh": "数据中没有该公司的 Item 1C。"
+  }
+ },
+ "story": [
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "Background",
+    "zh": "背景"
+   },
+   "h": {
+    "en": "A file-sharing company with a separate e-signature product",
+    "zh": "拥有独立电子签名产品的文件共享公司"
+   },
+   "ps": [
+    {
+     "en": "Dropbox is in the Information Technology sector. Its last annual report before the incident, the 10-K filed on 16 Feb 2024, gave Item 1C 931 words; by the rule coding it named no security lead. <a data-src=\"k240216\"></a>",
+     "zh": "Dropbox 属于信息技术行业。事发前最后一份年报（2024年2月16日 提交的 10-K）的 Item 1C 共 931 词，按规则编码未指明安全负责人。<a data-src=\"k240216\"></a>"
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "What happened",
+    "zh": "经过"
+   },
+   "h": {
+    "en": "Account data, keys and tokens for an e-signature product",
+    "zh": "电子签名产品的账户数据、密钥和令牌"
+   },
+   "ps": [
+    {
+     "en": "On 24 April 2024 Dropbox became aware of unauthorised access to the production environment of Dropbox Sign, formerly HelloSign. The actor accessed emails, usernames and account settings for all Dropbox Sign users, and for some, phone numbers, hashed passwords, API keys, OAuth tokens and multi-factor authentication data. <a data-src='k8_1'></a>",
+     "zh": "2024 年 4 月 24 日，Dropbox 发现 Dropbox Sign（原 HelloSign）的生产环境遭未经授权访问。攻击者取得了全部 Dropbox Sign 用户的电子邮件、用户名和账户设置，以及部分用户的电话号码、哈希密码、API 密钥、OAuth 令牌和多因素认证信息。<a data-src='k8_1'></a>"
+    },
+    {
+     "en": "Dropbox said there was no evidence that document contents, payment information or other Dropbox products were accessed. It notified law enforcement and, as appropriate, regulators and users. <a data-src='k8_1'></a>",
+     "zh": "Dropbox 表示没有证据显示文档内容、支付信息或其他 Dropbox 产品遭访问，并已通知执法部门，视情况通知监管机构和用户。<a data-src='k8_1'></a>"
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "focus": "mat",
+   "k": {
+    "en": "Materiality wording",
+    "zh": "重大性措辞"
+   },
+   "h": {
+    "en": "Operations: not material. Finances: not determined.",
+    "zh": "运营：不重大；财务：尚未确定"
+   },
+   "ps": [
+    {
+     "en": "The 8-K split the two questions. It said the incident had not had, and was not reasonably likely to have, a material impact on overall business operations, but that Dropbox had not determined that it was reasonably likely to materially affect financial condition or results.",
+     "zh": "8-K 把两个问题分开处理：称事件没有也不太可能对整体业务运营产生重大影响，但尚未确定是否可能对财务状况或经营成果产生重大影响。"
+    },
+    {
+     "en": "The SEC staff asked in a letter of 3 June 2024 why Dropbox had filed under Item 1.05 given these statements. Dropbox replied on 14 June that Dropbox Sign is a low single-digit percentage of revenue and largely separate from its other services, that qualitative factors made the incident possibly important to investors, and that, in light of a statement of 21 May 2024 by the director of the SEC’s Division of Corporation Finance, published after its 8-K, it might have chosen a different item. SEC correspondence is made public only after a review ends, so investors could not see this exchange at the time. <a data-src='c_sec'></a>",
+     "zh": "SEC 工作人员在 2024年6月3日 的信中询问，既然有上述表述，Dropbox 为何按 Item 1.05 申报。Dropbox 于 6月14日 回复：Dropbox Sign 只占营收的个位数低段百分比，且与其他服务基本分离；考虑到定性因素，投资者可能认为事件重要；鉴于 SEC 公司财务部主任在其 8-K 之后于 2024年5月21日 发表的声明，它可能会选择别的条目。SEC 往来函件要在审阅结束后才公开，所以投资者当时看不到这次往来。<a data-src='c_sec'></a>"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "k8_1",
+     "text": "We have not determined that the incident is reasonably likely to materially impact our financial condition or results of operations.",
+     "gl": {
+      "en": "The financial question was left open.",
+      "zh": "财务影响问题未作结论。"
+     },
+     "cite": {
+      "en": "8-K · 1 May 2024",
+      "zh": "8-K · 2024年5月1日"
+     }
+    },
+    {
+     "src": "k8_1",
+     "text": "As of the date of this filing, the incident has not had, and we do not believe it is reasonably likely to have, a material impact on our overall business operations, given our current understanding that this incident is limited to the Dropbox Sign infrastructure.",
+     "gl": {
+      "en": "",
+      "zh": "截至提交日，事件没有、我们也不认为它合理可能对整体业务运营产生重大影响，因为目前我们了解到事件仅限于 Dropbox Sign 的基础设施。"
+     },
+     "cite": {
+      "en": "8-K · 1 May 2024",
+      "zh": "8-K · 2024年5月1日"
+     }
+    },
+    {
+     "src": "c_sec",
+     "text": "Please advise us as to why you determined to file under Item 1.05 of Form 8-K given your statement that the incident has not had a material impact on your business operations, you do not believe it is likely to have a material impact on your overall business operations and you have not determined whether the incident is reasonably likely to material impact financial condition or results of operations.",
+     "gl": {
+      "en": "",
+      "zh": "请说明：既然你们声明事件未对业务运营产生重大影响、认为不太可能对整体业务运营产生重大影响，且尚未确定事件是否合理可能对财务状况或经营成果产生重大影响，为何决定按 8-K 的 Item 1.05 申报。"
+     },
+     "cite": {
+      "en": "SEC staff comment, quoted in Dropbox’s reply · 14 Jun 2024",
+      "zh": "SEC 工作人员意见（引自 Dropbox 回复）· 2024年6月14日"
+     }
+    },
+    {
+     "src": "c_sec",
+     "text": "Dropbox Sign represents a low single-digit percentage of our total revenue, its infrastructure is largely separate from other Dropbox services, and the unauthorized access did not impact our operations or the operations of our users outside of Dropbox Sign.",
+     "gl": {
+      "en": "",
+      "zh": "Dropbox Sign 占我们总营收的个位数低段百分比，其基础设施与其他 Dropbox 服务基本分离，未经授权的访问没有影响 Dropbox Sign 以外我们自身或用户的运营。"
+     },
+     "cite": {
+      "en": "Dropbox reply to SEC staff (CORRESP) · 14 Jun 2024",
+      "zh": "Dropbox 回复 SEC 工作人员（CORRESP）· 2024年6月14日"
+     }
+    },
+    {
+     "src": "c_sec",
+     "text": "In light of this statement, we may have made a different decision with regard to the item number under which we filed our disclosure.",
+     "gl": {
+      "en": "",
+      "zh": "鉴于这一声明，我们在选择披露所依据的条目时可能会作出不同的决定。"
+     },
+     "cite": {
+      "en": "Dropbox reply to SEC staff (CORRESP) · 14 Jun 2024",
+      "zh": "Dropbox 回复 SEC 工作人员（CORRESP）· 2024年6月14日"
+     }
+    }
+   ],
+   "after": []
+  },
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "Outcome",
+    "zh": "结果"
+   },
+   "h": {
+    "en": "No amendment; later reports cite it as an example",
+    "zh": "没有修订；之后的报告把它当作例子"
+   },
+   "ps": [
+    {
+     "en": "No 8-K/A was filed. The 10-Q for the first quarter of 2024 and the 10-K for 2024 refer back to the 8-K of 1 May 2024 in their cybersecurity disclosures, without giving costs. <a data-src='q240510'></a> <a data-src='k250221'></a>",
+     "zh": "Dropbox 没有提交 8-K/A。2024 年第一季度 10-Q 和 2024 财年 10-K 在网络安全披露中援引了 2024 年 5 月 1 日的 8-K，但没有披露成本。<a data-src='q240510'></a> <a data-src='k250221'></a>"
+    },
+    {
+     "en": "Every 10-Q for 2024 repeats a short paragraph on the incident; the first adds that the investigation is ongoing. The 10-K for 2024 says, in a risk factor, that Dropbox faces a consolidated class action in federal court in Northern California and regulatory scrutiny over the incident. No filing gives a cost figure, so this page has no cost chart. <a data-src='q240510'></a> <a data-src='q240809'></a> <a data-src='q241108'></a> <a data-src='k250221'></a>",
+     "zh": "2024 年的每份 10-Q 都重复一小段关于事件的说明；第一份还说调查仍在进行。2024 财年 10-K 在风险因素中称，Dropbox 因事件面临北加州联邦法院的合并集体诉讼和监管审查。没有任何申报给出成本数字，因此本页不画成本图。<a data-src='q240510'></a> <a data-src='q240809'></a> <a data-src='q241108'></a> <a data-src='k250221'></a>"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "q240510",
+     "text": "Our investigation of this incident is ongoing and we may discover other impacts or new events related to this incident may occur that could affect our business operations, financial condition or results of operation.",
+     "gl": {
+      "en": "",
+      "zh": "我们对事件的调查仍在进行，可能会发现其他影响，或发生与事件相关的新情况，进而影响业务运营、财务状况或经营成果。"
+     },
+     "cite": {
+      "en": "10-Q Q1 2024",
+      "zh": "10-Q 2024 年一季度"
+     }
+    },
+    {
+     "src": "k250221",
+     "text": "We continue to face risks relating to this incident, including harm to our reputation and customer relationships, and ongoing litigation, in the form of a consolidated class action lawsuit that has been filed in federal court in the Northern District of California, and regulatory scrutiny related to this incident…",
+     "gl": {
+      "en": "",
+      "zh": "我们仍面临与事件相关的风险，包括声誉和客户关系受损、正在进行的诉讼（已在北加州联邦法院提起的合并集体诉讼），以及与事件相关的监管审查。"
+     },
+     "cite": {
+      "en": "10-K FY2024 · Item 1A",
+      "zh": "10-K 2024 财年 · 第 1A 项"
+     }
+    }
+   ]
+  },
+  {
+   "ex": "price",
+   "nodes": true,
+   "k": {
+    "en": "Share price",
+    "zh": "股价"
+   },
+   "h": {
+    "en": "No visible reaction to the filing; the shares trailed the market over the window",
+    "zh": "申报没有引起明显反应；整个窗口内股价落后于大盘"
+   },
+   "ps": [
+    {
+     "en": "The 8-K came out after the close on 1 May. On 2 May DBX rose 0.4%, less than SPY (+0.9%) and the technology ETF (+1.4%). From the close on 23 April, the day before Dropbox became aware of the access, to the close on 1 May, DBX was flat (+0.1%) while SPY fell 1.0% and XLK 1.5%. The largest fall in that week, −4.3% on 30 April, came on a day when SPY fell 1.6% and XLK 2.2%, before anything was public. <a data-src='k8_1'></a>",
+     "zh": "8-K 于 5月1日收盘后发布。5月2日 DBX 上涨 0.4%，低于 SPY（+0.9%）和科技 ETF（+1.4%）。从 Dropbox 得知遭访问前一天的 4月23日收盘到 5月1日收盘，DBX 基本持平（+0.1%），SPY 下跌 1.0%，XLK 下跌 1.5%。这一周最大的跌幅是 4月30日的 −4.3%，当天 SPY 下跌 1.6%，XLK 下跌 2.2%，那时事件尚未公开。 <a data-src='k8_1'></a>"
+    },
+    {
+     "en": "Neither results release mentions the incident. DBX was flat the day after first-quarter results and rose 2.9% on 13 May, after the 10-Q said the investigation was ongoing; it rose 3.3% the day after second-quarter results. Over the whole window, from the close on 1 May to 22 October, DBX gained 11.9%, against +17.3% for SPY and +19.7% for XLK. <a data-src='e_q1'></a> <a data-src='q240510'></a> <a data-src='e_q2'></a>",
+     "zh": "两份业绩新闻稿都没有提到网络事件。一季度业绩次日 DBX 基本持平；10-Q 称调查仍在进行，之后的 5月13日 DBX 上涨 2.9%；二季度业绩次日上涨 3.3%。整个窗口（5月1日收盘至 10月22日）DBX 上涨 11.9%，SPY 上涨 17.3%，XLK 上涨 19.7%。 <a data-src='e_q1'></a> <a data-src='q240510'></a> <a data-src='e_q2'></a>"
+    },
+    {
+     "en": "All moves are computed from daily adjusted closes (Tiingo). No Reuters, AP, WSJ, CNBC or verifiable Bloomberg report of the filing was found, so the chart has no press markers and no press figure to compare with.",
+     "zh": "所有涨跌幅均按 Tiingo 的日调整收盘价计算。没有找到路透社、美联社、华尔街日报、CNBC 或可核实的彭博社对这份申报的报道，因此图中没有媒体标记，也没有可对照的媒体数字。"
+    },
+    {
+     "en": "Dated events in Exhibit C2 (numbers match the chart):",
+     "zh": "图表 C2 中的事件（编号与图中一致）："
+    }
+   ]
+  },
+  {
+   "ex": "matrix",
+   "k": {
+    "en": "Item 1C before and after",
+    "zh": "事发前后的 Item 1C"
+   },
+   "h": {
+    "en": "What the annual report said about governance",
+    "zh": "年报里的治理表述"
+   },
+   "ps": [
+    {
+     "en": "The fiscal 2023 Item 1C was filed before the incident, so here there is a before-and-after comparison. Read by hand, none of the three Item 1C sections names the incident. Each says that the effect of past incidents is described in a risk factor, and the heading of that risk factor changed: from “Our business could be damaged … if there is any unauthorized access” in fiscal 2023 to “We have in the past and may continue to experience privacy and data security breaches or incidents” from fiscal 2024. The risk factor itself names the April 2024 incident. The rule-coded “prior incident” row is off in all three years, which is right for the Item 1C text itself. The rule-coded security lead changes from not stated to CTO in fiscal 2025; that change was not checked by hand. Item 1C went from 931 to 875 and then 882 words.",
+     "zh": "2023 财年 Item 1C 在事发前提交，所以本案可以做事发前后对比。人工阅读原文：三份 Item 1C 都没有点名事件。每份都说过往事件的影响写在一条风险因素里，而这条风险因素的标题变了：2023 财年是“如果发生未经授权访问……我们的业务可能受损”，2024 财年起改为“我们过去曾经并可能继续遭遇隐私和数据安全事件”。风险因素正文点名了 2024 年 4 月的事件。规则编码的“提及过往事件”一行三年都为否，就 Item 1C 正文而言是对的。规则编码的安全负责人在 2025 财年从未说明变为 CTO，这一变化未经人工核对。Item 1C 篇幅从 931 词变为 875 词，再到 882 词。"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "k240216",
+     "text": "…under the heading “Our business could be damaged, and we could be subject to liability, if there is any unauthorized access to our data or our users’ content, including through privacy and data security breaches or incidents,” included as part of our risk factor disclosures at Item 1A…",
+     "gl": {
+      "en": "",
+      "zh": "……见风险因素中题为“如果我们的数据或用户内容遭未经授权访问（包括通过隐私和数据安全事件），我们的业务可能受损，我们可能承担责任”的一条。"
+     },
+     "cite": {
+      "en": "10-K FY2023 · Item 1C (before the incident)",
+      "zh": "10-K 2023 财年 · Item 1C（事发前）"
+     }
+    },
+    {
+     "src": "k250221",
+     "text": "…under the heading “We have in the past and may continue to experience privacy and data security breaches or incidents” included as part of our risk factor disclosures at Item 1A…",
+     "gl": {
+      "en": "",
+      "zh": "……见风险因素中题为“我们过去曾经并可能继续遭遇隐私和数据安全事件”的一条。"
+     },
+     "cite": {
+      "en": "10-K FY2024 · Item 1C",
+      "zh": "10-K 2024 财年 · Item 1C"
+     }
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "focus": "mat",
+   "k": {
+    "en": "Observations",
+    "zh": "观察"
+   },
+   "h": {
+    "en": "What the filings show, without a verdict",
+    "zh": "申报文件呈现了什么（不作评判）"
+   },
+   "list": [
+    {
+     "en": "<strong>Timing.</strong> The 8-K came seven days after Dropbox became aware of the access, after the close on 1 May. No 8-K/A followed. In June 2024 the SEC staff asked why the company had used Item 1.05; Dropbox replied that, in light of a later statement by the SEC’s Division of Corporation Finance, it might have chosen a different item.",
+     "zh": "<strong>节奏。</strong>8-K 在 Dropbox 得知遭访问 7 天后、于 5月1日收盘后提交，此后没有 8-K/A。2024 年 6 月 SEC 工作人员询问公司为何使用 Item 1.05；Dropbox 回复称，鉴于 SEC 公司财务部之后发表的声明，它可能会选择别的条目。"
+    },
+    {
+     "en": "<strong>Wording.</strong> The 8-K split the question: not material to overall operations, financial effect not determined. The reply to the SEC adds the reason: Dropbox Sign is a low single-digit share of revenue and largely separate from other services.",
+     "zh": "<strong>措辞。</strong>8-K 把问题分开：对整体运营不重大，财务影响尚未确定。给 SEC 的回复补充了理由：Dropbox Sign 只占营收的个位数低段百分比，且与其他服务基本分离。"
+    },
+    {
+     "en": "<strong>Cost channel.</strong> No filing gives a cost figure. The later channel is legal: the 10-K for 2024 reports a consolidated class action and regulatory scrutiny.",
+     "zh": "<strong>成本渠道。</strong>没有任何申报给出成本数字。之后的渠道是法律层面的：2024 财年 10-K 披露了合并集体诉讼和监管审查。"
+    },
+    {
+     "en": "<strong>Item 1C.</strong> Item 1C never names the incident; it points to a risk factor, whose heading moved from a hypothetical (“if there is any unauthorized access”) to a past fact (“we have in the past”).",
+     "zh": "<strong>Item 1C。</strong>Item 1C 从未点名事件；它指向一条风险因素，其标题从假设（“如果发生未经授权访问”）变为既成事实（“我们过去曾经”）。"
+    },
+    {
+     "en": "<strong>Share price.</strong> DBX rose 0.4% the day after the 8-K, less than the tech ETF (+1.4%). Over the window it gained 11.9% against +19.7% for XLK.",
+     "zh": "<strong>股价。</strong>8-K 次日 DBX 上涨 0.4%，低于科技 ETF（+1.4%）。整个窗口 DBX 上涨 11.9%，XLK 上涨 19.7%。"
+    }
+   ]
+  }
+ ],
+ "rail": [
+  {
+   "h": {
+    "en": "Company",
+    "zh": "公司"
+   },
+   "rows": [
+    [
+     {
+      "en": "Ticker",
+      "zh": "代码"
+     },
+     "DBX"
+    ],
+    [
+     {
+      "en": "Name",
+      "zh": "名称"
+     },
+     {
+      "en": "Dropbox",
+      "zh": "Dropbox"
+     }
+    ],
+    [
+     "CIK",
+     "0001467623"
+    ],
+    [
+     {
+      "en": "Sector",
+      "zh": "行业"
+     },
+     {
+      "en": "Information Technology",
+      "zh": "信息技术"
+     }
+    ],
+    [
+     {
+      "en": "S&amp;P 500",
+      "zh": "标普 500"
+     },
+     {
+      "en": "No",
+      "zh": "否"
+     }
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Incident",
+    "zh": "事件"
+   },
+   "rows": [
+    [
+     {
+      "en": "Became aware",
+      "zh": "获悉日期"
+     },
+     {
+      "en": "24 Apr 2024",
+      "zh": "2024年4月24日"
+     }
+    ],
+    [
+     {
+      "en": "First 8-K",
+      "zh": "首份 8-K"
+     },
+     {
+      "en": "1 May 2024",
+      "zh": "2024年5月1日"
+     }
+    ],
+    [
+     {
+      "en": "Days to 8-K",
+      "zh": "提交用时（天）"
+     },
+     "7"
+    ],
+    [
+     {
+      "en": "8-K/A filed",
+      "zh": "8-K/A 份数"
+     },
+     "0"
+    ],
+    [
+     {
+      "en": "Materiality (hand-coded)",
+      "zh": "重大性（人工编码）"
+     },
+     {
+      "en": "not yet determined",
+      "zh": "尚未确定"
+     }
+    ],
+    [
+     {
+      "en": "Financial effect",
+      "zh": "财务影响"
+     },
+     {
+      "en": "not yet determined",
+      "zh": "尚未确定"
+     }
+    ],
+    [
+     {
+      "en": "Automatic code",
+      "zh": "自动编码"
+     },
+     {
+      "en": "not yet determined",
+      "zh": "尚未确定"
+     }
+    ],
+    [
+     {
+      "en": "Flags",
+      "zh": "标记"
+     },
+     {
+      "en": "operations disrupted*, data taken",
+      "zh": "运营中断*、数据被窃取"
+     }
+    ],
+    [
+     {
+      "en": "* Note",
+      "zh": "* 注"
+     },
+     {
+      "en": "Operations disrupted: only the Dropbox Sign business; the filings say operations outside it were not affected.",
+      "zh": "运营中断：仅限 Dropbox Sign 业务；申报称其他业务的运营未受影响。"
+     }
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Item 1C before the incident",
+    "zh": "事发前的 Item 1C"
+   },
+   "rows": [
+    [
+     {
+      "en": "Security lead",
+      "zh": "安全负责人"
+     },
+     {
+      "en": "not stated",
+      "zh": "未说明"
+     }
+    ],
+    [
+     {
+      "en": "Reports to",
+      "zh": "汇报对象"
+     },
+     {
+      "en": "not stated",
+      "zh": "未说明"
+     }
+    ],
+    [
+     {
+      "en": "Words",
+      "zh": "词数"
+     },
+     "931"
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "src": "k240216",
+   "label": {
+    "en": "10-K FY2023",
+    "zh": "10-K 2023 财年"
+   }
+  },
+  {
+   "src": "k8_1",
+   "label": {
+    "en": "8-K · 1 May 2024",
+    "zh": "8-K · 2024年5月1日"
+   }
+  },
+  {
+   "src": "q240510",
+   "label": {
+    "en": "10-Q Q1 2024",
+    "zh": "10-Q 2024 年 Q1"
+   }
+  },
+  {
+   "src": "q240809",
+   "label": {
+    "en": "10-Q Q2 2024",
+    "zh": "10-Q 2024 年 Q2"
+   }
+  },
+  {
+   "src": "q241108",
+   "label": {
+    "en": "10-Q Q3 2024",
+    "zh": "10-Q 2024 年 Q3"
+   }
+  },
+  {
+   "src": "k250221",
+   "label": {
+    "en": "10-K FY2024",
+    "zh": "10-K 2024 财年"
+   }
+  },
+  {
+   "src": "k260220",
+   "label": {
+    "en": "10-K FY2025",
+    "zh": "10-K 2025 财年"
+   }
+  },
+  {
+   "src": "e_q1",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q1 2024 results) · 9 May 2024",
+    "zh": "8-K 附件 99.1（2024 年一季度业绩）· 2024年5月9日"
+   }
+  },
+  {
+   "src": "e_q2",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q2 2024 results) · 8 Aug 2024",
+    "zh": "8-K 附件 99.1（2024 年二季度业绩）· 2024年8月8日"
+   }
+  },
+  {
+   "src": "c_sec",
+   "label": {
+    "en": "Dropbox reply to SEC staff comment (CORRESP) · 14 Jun 2024",
+    "zh": "Dropbox 回复 SEC 审阅意见（CORRESP）· 2024年6月14日"
+   }
+  }
+ ],
+ "price": {
+  "win": [
+   "2024-03-19",
+   "2024-10-22"
+  ],
+  "base": "2024-05-01",
+  "peers": [
+   "SPY",
+   "XLK"
+  ],
+  "nodes": [
+   {
+    "d": "2024-05-01",
+    "kind": "sec",
+    "src": "k8_1",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Item 1.05 8-K (after the close)",
+     "zh": "Item 1.05 8-K（收盘后提交）"
+    },
+    "note": {
+     "en": "Filed after the close: unauthorised access to Dropbox Sign, found on 24 April; not material to overall operations; financial effect not determined. DBX +0.4% on 2 May (SPY +0.9%, XLK +1.4%).",
+     "zh": "收盘后提交：4月24日发现 Dropbox Sign 遭未经授权访问；对整体运营不重大；财务影响尚未确定。5月2日 DBX 上涨 0.4%（SPY +0.9%，XLK +1.4%）。"
+    }
+   },
+   {
+    "d": "2024-05-09",
+    "kind": "earn",
+    "src": "e_q1",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q1 2024 results (after the close)",
+     "zh": "2024 年一季度业绩（收盘后）"
+    },
+    "note": {
+     "en": "Released after the close; revenue up 3.3% year on year; the release does not mention the incident. DBX −0.0% on 10 May (XLK +0.4%).",
+     "zh": "收盘后发布；营收同比增长 3.3%；新闻稿未提及网络事件。5月10日 DBX 基本持平（−0.0%，XLK +0.4%）。"
+    }
+   },
+   {
+    "d": "2024-05-10",
+    "kind": "sec",
+    "src": "q240510",
+    "by": "SEC 10-Q",
+    "label": {
+     "en": "10-Q (after the close): investigation ongoing",
+     "zh": "10-Q（收盘后）：调查仍在进行"
+    },
+    "note": {
+     "en": "Filed after the close: the investigation is ongoing and new impacts could still affect operations, financial condition or results; no cost figure. DBX +2.9% on 13 May (SPY +0.0%, XLK +0.5%).",
+     "zh": "收盘后提交：调查仍在进行，可能发现新的影响，进而影响运营、财务状况或经营成果；没有成本数字。5月13日 DBX 上涨 2.9%（SPY +0.0%，XLK +0.5%）。"
+    }
+   },
+   {
+    "d": "2024-08-08",
+    "kind": "earn",
+    "src": "e_q2",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q2 2024 results (after the close)",
+     "zh": "2024 年二季度业绩（收盘后）"
+    },
+    "note": {
+     "en": "Released after the close; revenue up 1.9% year on year; no mention of the incident. DBX +3.3% on 9 August (SPY +0.4%, XLK +0.5%).",
+     "zh": "收盘后发布；营收同比增长 1.9%；未提及网络事件。8月9日 DBX 上涨 3.3%（SPY +0.4%，XLK +0.5%）。"
+    }
+   }
+  ]
+ },
+ "notes": {
+  "en": "Facts come from the linked filings and dated news reports. Share prices are descriptive context only: no abnormal returns or statistical tests. Filing times are EDGAR acceptance times.",
+  "zh": "事实来自所链接的申报文件和有日期的新闻报道。股价仅作描述性背景，不计算超额收益，不做统计检验。申报时间按 EDGAR 受理时间。"
+ },
+ "zoom": [
+  "2024-04-10",
+  "2024-06-20"
+ ]
+}

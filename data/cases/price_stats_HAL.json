@@ -1,0 +1,149 @@
+{
+ "source": "Tiingo adjClose (cache)",
+ "peers": [
+  "SPY",
+  "XLE"
+ ],
+ "rows": [
+  {
+   "label": "Aware, not yet public (21 Aug)",
+   "from": "2024-08-20",
+   "to": "2024-08-21",
+   "HAL": 0.42,
+   "SPY": 0.34,
+   "HAL-SPY": 0.08,
+   "XLE": 0.17,
+   "HAL-XLE": 0.25
+  },
+  {
+   "label": "8.01 8-K day, filed after the close (22 Aug)",
+   "from": "2024-08-21",
+   "to": "2024-08-22",
+   "HAL": -0.19,
+   "SPY": -0.78,
+   "HAL-SPY": 0.59,
+   "XLE": 0.26,
+   "HAL-XLE": -0.45
+  },
+  {
+   "label": "First trading day after the 8.01 8-K (23 Aug)",
+   "from": "2024-08-22",
+   "to": "2024-08-23",
+   "HAL": 1.96,
+   "SPY": 1.06,
+   "HAL-SPY": 0.9,
+   "XLE": 1.49,
+   "HAL-XLE": 0.47
+  },
+  {
+   "label": "1.05 8-K before the open (3 Sep)",
+   "from": "2024-08-30",
+   "to": "2024-09-03",
+   "HAL": -3.99,
+   "SPY": -2.06,
+   "HAL-SPY": -1.93,
+   "XLE": -2.49,
+   "HAL-XLE": -1.5
+  },
+  {
+   "label": "Q3 results before the open (7 Nov)",
+   "from": "2024-11-06",
+   "to": "2024-11-07",
+   "HAL": -3.11,
+   "SPY": 0.77,
+   "HAL-SPY": -3.88,
+   "XLE": -0.46,
+   "HAL-XLE": -2.65
+  },
+  {
+   "label": "Q4 results before the open (22 Jan)",
+   "from": "2025-01-21",
+   "to": "2025-01-22",
+   "HAL": -3.56,
+   "SPY": 0.56,
+   "HAL-SPY": -4.12,
+   "XLE": -1.82,
+   "HAL-XLE": -1.74
+  },
+  {
+   "label": "Aware to 1.05 8-K: close 20 Aug -> close 3 Sep",
+   "from": "2024-08-20",
+   "to": "2024-09-03",
+   "HAL": -3.96,
+   "SPY": -1.18,
+   "HAL-SPY": -2.78,
+   "XLE": 0.37,
+   "HAL-XLE": -4.33
+  },
+  {
+   "label": "Whole window: close 3 Sep -> close 26 Feb",
+   "from": "2024-09-03",
+   "to": "2025-02-26",
+   "HAL": -12.18,
+   "SPY": 8.38,
+   "HAL-SPY": -20.56,
+   "XLE": 1.79,
+   "HAL-XLE": -13.97
+  },
+  {
+   "label": "Top daily move (2024-08-01)",
+   "from": "2024-07-31",
+   "to": "2024-08-01",
+   "HAL": -4.15,
+   "SPY": -1.42,
+   "HAL-SPY": -2.73,
+   "XLE": -2.65,
+   "HAL-XLE": -1.5
+  },
+  {
+   "label": "Top daily move (2024-08-02)",
+   "from": "2024-08-01",
+   "to": "2024-08-02",
+   "HAL": -4.27,
+   "SPY": -1.86,
+   "HAL-SPY": -2.41,
+   "XLE": -2.58,
+   "HAL-XLE": -1.69
+  },
+  {
+   "label": "Top daily move (2024-09-03)",
+   "from": "2024-08-30",
+   "to": "2024-09-03",
+   "HAL": -3.99,
+   "SPY": -2.06,
+   "HAL-SPY": -1.93,
+   "XLE": -2.49,
+   "HAL-XLE": -1.5
+  },
+  {
+   "label": "Top daily move (2024-10-15)",
+   "from": "2024-10-14",
+   "to": "2024-10-15",
+   "HAL": -4.41,
+   "SPY": -0.78,
+   "HAL-SPY": -3.63,
+   "XLE": -3.22,
+   "HAL-XLE": -1.19
+  },
+  {
+   "label": "Top daily move (2024-11-06)",
+   "from": "2024-11-05",
+   "to": "2024-11-06",
+   "HAL": 6.91,
+   "SPY": 2.49,
+   "HAL-SPY": 4.42,
+   "XLE": 3.76,
+   "HAL-XLE": 3.15
+  },
+  {
+   "label": "Top daily move (2024-12-06)",
+   "from": "2024-12-05",
+   "to": "2024-12-06",
+   "HAL": -4.13,
+   "SPY": 0.19,
+   "HAL-SPY": -4.32,
+   "XLE": -1.7,
+   "HAL-XLE": -2.43
+  }
+ ]
+}

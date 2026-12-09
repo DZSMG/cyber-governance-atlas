@@ -1,0 +1,31 @@
+{
+"short": ["West Pharmaceutical", "West Pharmaceutical"],
+"day0": "2026-05-04", "day0_label": ["Intrusion detected", "发现入侵"],
+"h1": ["West Pharmaceutical: a “material cybersecurity attack” that did not move guidance", "West Pharmaceutical：一次“重大网络攻击”，却没有影响业绩指引"],
+"dek": ["West took systems offline worldwide after an intrusion that encrypted systems and took data. Its 8-K called it a material cybersecurity attack but left the financial effect undetermined; nine days later it said guidance was not affected. The 10-Q later put the revenue hit at about $7 million.", "West 发现入侵后在全球范围内让系统下线；攻击者加密了系统并窃取数据。8-K 称其为一次重大网络攻击，但财务影响尚未确定；九天后公司称业绩指引不受影响。之后的 10-Q 估计收入影响约 700 万美元。"],
+"bg_h": ["A maker of injectable drug packaging and delivery components", "注射药物包装与给药组件制造商"],
+"what_h": ["Systems offline globally, production restarted site by site", "全球系统下线，工厂逐个恢复生产"],
+"what": [
+ ["West detected an intrusion on 4 May 2026 and took systems offline globally, notified law enforcement and engaged forensic experts. On 7 May it determined it had experienced a material cybersecurity attack in which data was exfiltrated and systems were encrypted. By the 8-K of 11 May core enterprise systems were restored and shipping, receiving and manufacturing had restarted at some sites. <a data-src='k8_1'></a>",
+  "West 于 2026 年 5 月 4 日发现入侵，随即在全球范围内让系统下线，通知执法部门并聘请取证专家。5 月 7 日，公司认定遭遇了一次重大网络攻击，数据被窃取，部分系统被加密。到 5 月 11 日的 8-K 时，核心企业系统已恢复，部分工厂的发货、收货和生产已重启。<a data-src='k8_1'></a>"],
+ ["By the amendment of 20 May every site had restarted and the company was fully operational; no unauthorized activity had been seen since 5 May. <a data-src='k8_2'></a>",
+  "到 5 月 20 日的修订时，所有工厂均已复产，公司全面恢复运营；自 5 月 5 日以来未再发现未经授权的活动。<a data-src='k8_2'></a>"]
+],
+"mat_h": ["“Material attack”, undetermined impact, then guidance intact", "“重大攻击”、影响未定，再到指引不变"],
+"mat_ps": [["The first 8-K used the word in its determination — a “material cybersecurity attack” — while saying the material impact on financial condition and results, if any, had not been determined. The amendment said the incident had not had, and was not reasonably likely to have, a material impact on second-quarter and full-year 2026 guidance. The pipeline coded both filings as “no statement”.",
+  "首份 8-K 在认定中直接使用了这个词——“重大网络攻击”，同时称对财务状况和经营成果的重大影响（如有）尚未确定。修订称事件没有也不太可能对 2026 年第二季度和全年业绩指引产生重大影响。流水线把两份申报都编码为“无表述”。"]],
+"quotes": [
+ {"src": "k8_1", "text": "On May 7, 2026, West Pharmaceutical Services, Inc. (the “Company”) determined that the Company has experienced a material cybersecurity attack…", "gl": ["The determination itself says material.", "认定本身就使用了“重大”。"]},
+ {"src": "k8_2", "text": "…the Company believes that the incident has not had, and is not reasonably likely to have, a material impact on the Company’s 2026 second-quarter and full-year financial guidance.", "gl": ["Measured against guidance.", "以业绩指引为基准。"]}
+],
+"out_h": ["About $7 million of revenue and a weaker West Vantage quarter", "约 700 万美元收入影响，West Vantage 分部季度走弱"],
+"out": [["The 10-Q for the second quarter of 2026 says production downtime from the incident reduced revenue growth by about $7 million and cut West Vantage gross margin; that segment’s operating profit fell $4.9 million, or 27.5%, in the quarter, mainly for that reason and plant inflation. Non-recurring professional fees, including for the incident, are reported together with other legal matters. <a data-src='q260723'></a> <a data-src='q261029'></a>",
+  "2026 年第二季度 10-Q 称，事件导致的停产使收入增长减少约 700 万美元，并拉低了 West Vantage 的毛利率；该分部当季营业利润下降 490 万美元（27.5%），主要原因是停产和工厂成本通胀。包括此次事件在内的非经常性专业服务费与其他法律事项合并披露。<a data-src='q260723'></a> <a data-src='q261029'></a>"]],
+"figs": [[["Revenue effect of downtime, Q2 2026 (estimate)", "停产对收入的影响，2026 年 Q2（估计）"], ["≈ $7 million", "约 700 万美元"], "q260723"], [["West Vantage operating profit, Q2 2026", "West Vantage 营业利润，2026 年 Q2"], ["−$4.9 million (−27.5%)", "−490 万美元（−27.5%）"], "q260723"]],
+"tl": {"k8_1": ["Item 1.05 8-K: “material cybersecurity attack”; financial impact not determined", "Item 1.05 8-K：“重大网络攻击”；财务影响未确定"],
+       "k8_2": ["8-K/A: fully operational; not material to guidance", "8-K/A：全面恢复运营；对指引不重大"],
+       "q260723": ["10-Q: ≈ $7M revenue effect; West Vantage profit −27.5%", "10-Q：收入影响约 700 万美元；West Vantage 利润 −27.5%"],
+       "q261029": ["10-Q: West Vantage nine-month profit down; fees bundled", "10-Q：West Vantage 九个月利润下降；费用合并披露"]},
+"mat": {"k8_1": {"text": ["“Material attack”; financial impact not determined", "“重大攻击”；财务影响未确定"], "tone": "material"}, "k8_2": {"text": ["Not material to Q2 and full-year guidance", "对 Q2 和全年指引不重大"]}},
+"issues": ["pipeline materiality code none for both filings, but the 8-K determines a “material cybersecurity attack” and the 8-K/A says not material to guidance", "Item 1C shrank from 659 to 406 words in the FY2025 10-K, filed before the incident"]
+}

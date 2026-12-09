@@ -1,0 +1,26 @@
+{
+"short": ["OraSure Technologies", "OraSure Technologies"],
+"day0": "2024-03-27", "day0_label": ["Became aware", "获悉日期"],
+"h1": ["OraSure: files taken, guidance reaffirmed in the same 8-K", "OraSure：文件被窃，同一份 8-K 重申业绩指引"],
+"dek": ["OraSure found that files had been taken from some systems and filed about two weeks later. In the same 8-K it reaffirmed its first-quarter revenue guidance and said it did not expect a material impact.", "OraSure 发现部分系统中的文件被窃取，约两周后提交 8-K。在同一份 8-K 中，公司重申第一季度收入指引，并表示预计不会产生重大影响。"],
+"bg_h": ["A diagnostics company", "一家诊断检测公司"],
+"what_h": ["Data taken; core systems intact", "数据被窃；核心系统完好"],
+"what": [
+ ["On or about 27 March 2024 OraSure became aware that an unauthorised third party had gained access to company data in some information systems. It contained the incident, notified law enforcement and believed the integrity of its core financial and operational systems was preserved. Some files had been exfiltrated, and it was still checking whether they held personal information. <a data-src='k8_1'></a>",
+  "2024 年 3 月 27 日前后，OraSure 得知未经授权的第三方进入了部分信息系统中的公司数据。公司遏制了事件并通知执法部门，认为核心财务和运营系统的完整性未受影响。部分文件已被窃取，公司仍在核查其中是否含有个人信息。<a data-src='k8_1'></a>"]
+],
+"mat_h": ["Not material so far, not expected to be", "目前不重大，预计也不会重大"],
+"mat_ps": [["The 8-K said the incident had not had a material impact on operations, financial systems or financial condition, and that OraSure did not anticipate a material impact going forward. Under Item 7.01 the same filing reaffirmed first-quarter revenue guidance.",
+  "8-K 称事件没有对运营、财务系统或财务状况产生重大影响，OraSure 预计今后也不会产生重大影响。同一份申报还在 Item 7.01 下重申了第一季度收入指引。"]],
+"quotes": [
+ {"src": "k8_1", "text": "The Company’s information systems are operational, and it does not anticipate that this incident will have a material impact on its financial condition and results of operations moving forward.", "gl": ["No material impact expected.", "预计不会产生重大影响。"]}
+],
+"out_h": ["No amendment and no follow-up detail", "没有修订，也没有后续细节"],
+"out": [["No 8-K/A was filed and the 10-Q filings for 2024 do not mention the incident. The 10-K for 2024 says only that the company has experienced cybersecurity incidents in the past. <a data-src='q240509'></a> <a data-src='k250307'></a>",
+  "OraSure 没有提交 8-K/A，2024 年的 10-Q 也没有提及此次事件。2024 财年 10-K 只说公司过去曾经历网络安全事件。<a data-src='q240509'></a> <a data-src='k250307'></a>"]],
+"tl": {"k8_1": ["Item 1.05 8-K: files exfiltrated; no material impact expected; guidance reaffirmed", "Item 1.05 8-K：文件被窃；预计无重大影响；重申指引"],
+       "q240509": ["10-Q: no mention of the incident", "10-Q：未提及该事件"],
+       "k250307": ["10-K: “has in the past … experience[d] cybersecurity incidents”", "10-K：称公司过去曾经历网络安全事件"]},
+"mat": {"k8_1": {"text": ["Not material; not expected to be", "不重大；预计也不会重大"]}},
+"issues": ["no FY2023 Item 1C row in governance_features_v2 for OSUR although the FY2023 10-K (11 Mar 2024) predates the incident"]
+}

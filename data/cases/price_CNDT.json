@@ -1,0 +1,219 @@
+{
+ "_about": "Share-price module content for the CNDT case page (2026-12-08, batch 1). Merged into web/data/cases/CNDT.json by scripts/cases/merge_price.py. Moves computed from Tiingo daily adjusted closes (scripts/cases/price_stats.py -> data/cases/price_stats_CNDT.json); filing times from EDGAR acceptance timestamps. Concurrent news is kind=conf and is not attributed to the incident; press figures are quoted only from the linked sources, differences noted.",
+ "src": {
+  "e_q1": "https://www.sec.gov/Archives/edgar/data/1677703/000167770325000075/cndtq12025ex991-pressrelea.htm",
+  "e_q2": "https://www.sec.gov/Archives/edgar/data/1677703/000167770325000125/cndtq22025ex991-pressrelea.htm",
+  "x_buy": "https://www.sec.gov/Archives/edgar/data/1677703/000167770325000095/cndt-20250520.htm",
+  "x_chair": "https://www.sec.gov/Archives/edgar/data/1677703/000167770325000103/cndt-20250625.htm",
+  "x_credit": "https://www.sec.gov/Archives/edgar/data/1677703/000167770325000130/cndt-20250826.htm",
+  "ap_tariff": "https://www.pbs.org/newshour/economy/u-s-stocks-shoot-to-historic-gains-after-trump-pauses-most-of-his-tariffs"
+ },
+ "price": {
+  "win": [
+   "2025-03-03",
+   "2025-10-06"
+  ],
+  "base": "2025-04-14",
+  "peers": [
+   "SPY",
+   "XLI"
+  ],
+  "nodes": [
+   {
+    "d": "2025-04-09",
+    "kind": "conf",
+    "src": "ap_tariff",
+    "by": "AP",
+    "label": {
+     "en": "Tariff pause: market rally",
+     "zh": "暂停关税：大盘反弹"
+    },
+    "note": {
+     "en": "AP reported the S&amp;P 500 up 9.5% after most new tariffs were paused; SPY closed +10.5% and XLI +8.9%, CNDT +1.4%. Concurrent news, not part of the incident.",
+     "zh": "美联社报道，多数新关税暂停后标普 500 上涨 9.5%；当日 SPY 收涨 10.5%，XLI 收涨 8.9%，CNDT 收涨 1.4%。属同期消息，与网络事件无关。"
+    }
+   },
+   {
+    "d": "2025-04-14",
+    "kind": "sec",
+    "src": "k8_1",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Item 1.05 8-K (after the close)",
+     "zh": "Item 1.05 8-K（收盘后提交）"
+    },
+    "note": {
+     "en": "Filed after the close; material notification expenses incurred and accrued, no figure. CNDT had closed +3.9% that day; on 15 April it fell 2.8% (SPY −0.3%, XLI −0.5%).",
+     "zh": "收盘后提交；称已发生并计提重大的通知费用，未给数字。当日 CNDT 收涨 3.9%；4月15日下跌 2.8%（SPY −0.3%，XLI −0.5%）。"
+    }
+   },
+   {
+    "d": "2025-05-07",
+    "kind": "earn",
+    "src": "e_q1",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q1 results: $25m cyber costs",
+     "zh": "一季度业绩：网络事件成本 2,500 万美元"
+    },
+    "note": {
+     "en": "Released before the open with the 10-Q: $25 million of “direct response costs – cyber event” in the quarter. CNDT −3.4% that day (SPY +0.4%), +11.1% on 8 May, a day with no Conduent filing.",
+     "zh": "开盘前与 10-Q 一同发布：当季“直接应对成本——网络事件”2,500 万美元。当日 CNDT 下跌 3.4%（SPY +0.4%）；5月8日上涨 11.1%，当天 Conduent 没有申报。"
+    },
+    "src2": "q250507",
+    "by2": "SEC 10-Q"
+   },
+   {
+    "d": "2025-05-27",
+    "kind": "ev",
+    "src": "x_buy",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "8-K: $50m buyback",
+     "zh": "8-K：5,000 万美元回购"
+    },
+    "note": {
+     "en": "Board authorised a three-year buyback of up to $50 million on 20 May; the 8-K was filed after the close on 27 May. On 23 May, before it, CNDT fell 9.2% with no company filing.",
+     "zh": "董事会于 5月20日批准最多 5,000 万美元、为期三年的回购；8-K 于 5月27日收盘后提交。此前 5月23日 CNDT 下跌 9.2%，当天没有公司申报。"
+    }
+   },
+   {
+    "d": "2025-06-26",
+    "kind": "ev",
+    "src": "x_chair",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "New board chair",
+     "zh": "更换董事会主席"
+    },
+    "note": {
+     "en": "Harsha V. Agadi succeeded Scott Letier as chair (board refreshment). CNDT +3.5% that day (XLI +1.1%).",
+     "zh": "Harsha V. Agadi 接替 Scott Letier 任董事会主席（董事会例行更替）。当日 CNDT 上涨 3.5%（XLI +1.1%）。"
+    }
+   },
+   {
+    "d": "2025-08-06",
+    "kind": "earn",
+    "src": "e_q2",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q2 results: no new cyber cost",
+     "zh": "二季度业绩：无新增网络事件成本"
+    },
+    "note": {
+     "en": "The “direct response costs – cyber event” line was zero for the quarter ($25 million for the half-year). CNDT −0.4% that day.",
+     "zh": "“直接应对成本——网络事件”一行当季为零（上半年合计 2,500 万美元）。当日 CNDT 下跌 0.4%。"
+    }
+   },
+   {
+    "d": "2025-08-27",
+    "kind": "ev",
+    "src": "x_credit",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Credit agreement amended",
+     "zh": "修订信贷协议"
+    },
+    "note": {
+     "en": "Amendment No. 3 to the credit agreement, announced after the close. CNDT −1.8% the next day. Five days earlier, on 22 August, CNDT rose 10.7% with no company filing.",
+     "zh": "收盘后公布信贷协议第 3 号修订。次日 CNDT 下跌 1.8%。此前 8月22日 CNDT 上涨 10.7%，当天没有公司申报。"
+    }
+   }
+  ]
+ },
+ "ex": {
+  "title": {
+   "en": "Most of Conduent’s fall came before the 8-K; the largest later moves fell on days without a company filing",
+   "zh": "Conduent 的大部分跌幅出现在 8-K 之前；此后最大的几次波动都在没有公司申报的日子"
+  },
+  "src": {
+   "en": "Prices: Tiingo, daily adjusted close, rebased to 100 at the close on 14 Apr 2025 (the 8-K was filed after that close); SPY = S&amp;P 500 ETF, XLI = industrials ETF. Window: 30 trading days before to 120 after. Events: SEC EDGAR and AP; each marker links to its source. Descriptive only; no abnormal returns.",
+   "zh": "股价：Tiingo 日调整收盘价，以 2025年4月14日收盘为 100（8-K 在当日收盘后提交）；SPY 为标普 500 ETF，XLI 为工业 ETF。窗口：前 30 至后 120 个交易日。事件：SEC EDGAR 和美联社；每个标记都链接到出处。仅作描述，不计算超额收益。"
+  }
+ },
+ "story": {
+  "after": "Outcome",
+  "ex": "price",
+  "nodes": true,
+  "k": {
+   "en": "Share price",
+   "zh": "股价"
+  },
+  "h": {
+   "en": "The cost figure came with the first-quarter results; the biggest moves came on days with no filing",
+   "zh": "成本数字随一季度业绩公布；最大的波动出现在没有申报的日子"
+  },
+  "ps": [
+   {
+    "en": "The 8-K was filed after the close on 14 April, so the first trading reaction came on 15 April: CNDT fell 2.8%, against −0.3% for the S&amp;P 500 ETF and −0.5% for the industrials ETF. The 8-K said only that material notification expenses had been incurred and accrued. The figure, $25 million of direct response costs, came before the open on 7 May with the first-quarter results and 10-Q; CNDT fell 3.4% that day and rose 11.1% the next, when Conduent filed nothing. <a data-src='k8_1'></a> <a data-src='e_q1'></a> <a data-src='q250507'></a>",
+    "zh": "8-K 于 4月14日收盘后提交，因此市场的第一个交易日反应在 4月15日：CNDT 下跌 2.8%，标普 500 ETF 下跌 0.3%，工业 ETF 下跌 0.5%。8-K 只说已发生并计提重大的通知费用。具体数字（直接应对成本 2,500 万美元）在 5月7日开盘前随一季度业绩和 10-Q 公布；当日 CNDT 下跌 3.4%，次日上涨 11.1%，而次日 Conduent 没有任何申报。 <a data-src='k8_1'></a> <a data-src='e_q1'></a> <a data-src='q250507'></a>"
+   },
+   {
+    "en": "The window opens during the April 2025 tariff sell-off. From 3 March to 14 April CNDT lost 36.7%, against −7.4% for SPY and −5.2% for XLI, so most of the fall came before the 8-K. On 9 April, when AP reported the S&amp;P 500 up 9.5% after most new tariffs were paused, CNDT rose only 1.4%. Other company news in the window: a $50 million buyback authorised on 20 May, a new board chair on 25 June and a credit-agreement amendment on 26 August. <a data-src='ap_tariff'></a> <a data-src='x_buy'></a> <a data-src='x_chair'></a> <a data-src='x_credit'></a>",
+    "zh": "窗口开始时正值 2025 年 4 月的关税抛售。从 3月3日到 4月14日，CNDT 下跌 36.7%，SPY 下跌 7.4%，XLI 下跌 5.2%，即大部分跌幅出现在 8-K 之前。4月9日美联社报道多数新关税暂停、标普 500 上涨 9.5%，当日 CNDT 只涨 1.4%。窗口内的其他公司消息：5月20日批准 5,000 万美元回购，6月25日更换董事会主席，8月26日修订信贷协议。 <a data-src='ap_tariff'></a> <a data-src='x_buy'></a> <a data-src='x_chair'></a> <a data-src='x_credit'></a>"
+   },
+   {
+    "en": "None of these moves can be assigned to the incident alone. The three largest daily moves after the 8-K, +11.1% on 8 May, −9.2% on 23 May and +10.7% on 22 August, all came on days when Conduent filed nothing with the SEC. Over the whole window, from 14 April to 6 October, CNDT rose 28.8%, against 25.3% for SPY and 23.0% for XLI. These comparisons are descriptive only.",
+    "zh": "这些波动都不能单独归因于网络事件。8-K 之后最大的三次单日波动（5月8日 +11.1%、5月23日 −9.2%、8月22日 +10.7%）都发生在 Conduent 没有向 SEC 申报的日子。整个窗口（4月14日至10月6日）CNDT 上涨 28.8%，SPY 上涨 25.3%，XLI 上涨 23.0%。以上对比仅作描述。"
+   },
+   {
+    "en": "All moves are computed from daily adjusted closes (Tiingo). I found no Reuters, AP, Bloomberg or CNBC report giving Conduent’s share move on the 8-K, so there is no press figure to compare.",
+    "zh": "所有涨跌幅均按 Tiingo 的日调整收盘价计算。未找到路透社、美联社、彭博或 CNBC 对 8-K 当日 Conduent 股价的报道，因此没有媒体数字可供对照。"
+   }
+  ],
+  "after_ps": [
+   {
+    "en": "Dated events in Exhibit C3 (numbers match the chart; grey rings are concurrent news):",
+    "zh": "图表 C3 中的事件（编号与图中一致；灰色空心圈为同期其他消息）："
+   }
+  ]
+ },
+ "sources": [
+  {
+   "src": "e_q1",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q1 2025 results) · 7 May 2025",
+    "zh": "8-K 附件 99.1（2025 年一季度业绩）· 2025年5月7日"
+   }
+  },
+  {
+   "src": "e_q2",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q2 2025 results) · 6 Aug 2025",
+    "zh": "8-K 附件 99.1（2025 年二季度业绩）· 2025年8月6日"
+   }
+  },
+  {
+   "src": "x_buy",
+   "label": {
+    "en": "8-K (buyback) · 27 May 2025",
+    "zh": "8-K（回购）· 2025年5月27日"
+   }
+  },
+  {
+   "src": "x_chair",
+   "label": {
+    "en": "8-K (board chair) · 26 Jun 2025",
+    "zh": "8-K（董事会主席）· 2025年6月26日"
+   }
+  },
+  {
+   "src": "x_credit",
+   "label": {
+    "en": "8-K (credit agreement) · 27 Aug 2025",
+    "zh": "8-K（信贷协议）· 2025年8月27日"
+   }
+  },
+  {
+   "src": "ap_tariff",
+   "label": {
+    "en": "AP (via PBS) · 9 Apr 2025",
+    "zh": "美联社（PBS 转载）· 2025年4月9日"
+   }
+  }
+ ],
+ "notes": {
+  "en": "Facts come from the linked filings and dated news reports. Share prices are descriptive context only: no abnormal returns or statistical tests. Filing times are EDGAR acceptance times.",
+  "zh": "事实来自所链接的申报文件和有日期的新闻报道。股价仅作描述性背景，不计算超额收益，不做统计检验。申报时间按 EDGAR 受理时间。"
+ }
+}

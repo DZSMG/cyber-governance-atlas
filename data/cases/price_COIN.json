@@ -1,0 +1,181 @@
+{
+ "_about": "Share-price module content for the COIN case page (2026-12-09, batch 3). Merged into web/data/cases/COIN.json by scripts/cases/merge_price.py. Moves computed from Tiingo daily adjusted closes (scripts/cases/price_stats.py -> data/cases/price_stats_COIN.json); filing times from EDGAR acceptance timestamps. Concurrent news is kind=conf and is not attributed to the incident; press figures are quoted only from the linked sources, differences noted.",
+ "src": {
+  "e_q1": "https://www.sec.gov/Archives/edgar/data/1679788/000167978825000088/q125shareholderletter.htm",
+  "e_q2": "https://www.sec.gov/Archives/edgar/data/1679788/000167978825000153/q225shareholderletter.htm",
+  "sp_coin": "https://press.spglobal.com/2025-05-12-Coinbase-Global-Set-to-Join-S-P-500",
+  "rt_coin": "https://www.thestar.com.my/tech/tech-news/2025/05/15/coinbase-says-cyber-criminals-stole-account-data-for-some-customers",
+  "bb_coin": "https://www.insurancejournal.com/news/national/2025/05/15/823862.htm",
+  "cn_coin": "https://www.cnbc.com/2025/05/15/coinbase-says-hackers-bribed-staff-to-steal-customer-data-and-are-demanding-20-million-ransom.html",
+  "cn_sec": "https://www.cnbc.com/2025/05/15/coinbase-shares-dive-on-new-york-times-report-of-sec-investigation.html"
+ },
+ "price": {
+  "win": [
+   "2025-04-02",
+   "2025-11-05"
+  ],
+  "base": "2025-05-15",
+  "peers": [
+   "SPY",
+   "XLF"
+  ],
+  "nodes": [
+   {
+    "d": "2025-05-08",
+    "kind": "earn",
+    "src": "e_q1",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q1 2025 results and Deribit deal (after the close)",
+     "zh": "2025 年一季度业绩及收购 Deribit（收盘后）"
+    },
+    "note": {
+     "en": "Released after the close, three days before the extortion email: revenue down 10% on the quarter and an agreement to buy Deribit for about $2.9 billion. COIN −3.5% on 9 May (XLF flat).",
+     "zh": "收盘后发布，比勒索邮件早三天：营收环比下降 10%，并宣布以约 29 亿美元收购 Deribit。5月9日 COIN 下跌 3.5%（XLF 持平）。"
+    }
+   },
+   {
+    "d": "2025-05-12",
+    "kind": "conf",
+    "src": "sp_coin",
+    "by": "S&P Dow Jones Indices",
+    "label": {
+     "en": "S&P 500 addition announced (after the close)",
+     "zh": "宣布纳入标普 500（收盘后）"
+    },
+    "note": {
+     "en": "Concurrent news: S&P Dow Jones Indices said Coinbase would replace Discover Financial in the S&P 500 before the open on 19 May. COIN +24.0% on 13 May (XLF +0.4%); −0.9% on 19 May, the day it joined.",
+     "zh": "同期其他消息：标普道琼斯指数公司宣布 Coinbase 将于 5月19日开盘前取代 Discover Financial 纳入标普 500。5月13日 COIN 上涨 24.0%（XLF +0.4%）；纳入当天 5月19日 下跌 0.9%。"
+    }
+   },
+   {
+    "d": "2025-05-15",
+    "kind": "sec",
+    "src": "k8_1",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Item 1.05 8-K (before the open)",
+     "zh": "Item 1.05 8-K（开盘前提交）"
+    },
+    "note": {
+     "en": "Filed before the open: extortion email of 11 May; support staff outside the US paid to take customer data; demand refused; cost estimated at about $180–400 million. The same day a report of an SEC inquiry into Coinbase’s user figures also hit the shares. COIN −7.2% (SPY +0.5%, XLF +0.7%), then +9.0% on 16 May.",
+     "zh": "开盘前提交：5月11日 收到勒索邮件；美国境外的客服人员被收买窃取客户数据；拒绝付款；成本估计约 1.8 亿至 4 亿美元。同一天，SEC 调查 Coinbase 用户数字的报道也压低了股价。COIN 下跌 7.2%（SPY +0.5%，XLF +0.7%），5月16日 上涨 9.0%。"
+    },
+    "src2": "rt_coin",
+    "by2": "Reuters"
+   },
+   {
+    "d": "2025-07-31",
+    "kind": "earn",
+    "src": "e_q2",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q2 2025 results (after the close)",
+     "zh": "2025 年二季度业绩（收盘后）"
+    },
+    "note": {
+     "en": "Released after the close: operating expenses included $307 million related to the data theft incident. COIN −16.7% on 1 August (SPY −1.6%, XLF −1.9%), a day the whole market fell.",
+     "zh": "收盘后发布：营业费用中有 3.07 亿美元与数据窃取事件有关。8月1日 COIN 下跌 16.7%（SPY −1.6%，XLF −1.9%），当天大盘普遍下跌。"
+    }
+   }
+  ]
+ },
+ "ex": {
+  "title": {
+   "en": "COIN fell 7.2% on the day of the Item 1.05 8-K, which was also the day an SEC inquiry into its user figures was reported; two days earlier it had jumped 24% on its S&amp;P 500 addition",
+   "zh": "Item 1.05 8-K 当天 COIN 下跌 7.2%，同一天还有 SEC 调查其用户数字的报道；两天前它因纳入标普 500 上涨 24%"
+  },
+  "src": {
+   "en": "Prices: Tiingo, daily adjusted close, rebased to 100 at the close on 15 May 2025; SPY = S&amp;P 500 ETF, XLF = financials ETF. Window: 30 trading days before to 120 after. Events: SEC EDGAR, S&amp;P Dow Jones Indices, Reuters, Bloomberg, CNBC; each marker links to its source. Descriptive only; no abnormal returns.",
+   "zh": "股价：Tiingo 日调整收盘价，以 2025年5月15日收盘为 100；SPY 为标普 500 ETF，XLF 为金融 ETF。窗口：前 30 至后 120 个交易日。事件：SEC EDGAR、标普道琼斯指数、路透社、彭博社、CNBC；每个标记都链接到出处。仅作描述，不计算超额收益。"
+  }
+ },
+ "story": {
+  "after": "Outcome",
+  "ex": "price",
+  "nodes": true,
+  "k": {
+   "en": "Share price",
+   "zh": "股价"
+  },
+  "h": {
+   "en": "Three pieces of news in four days",
+   "zh": "四天里的三条消息"
+  },
+  "ps": [
+   {
+    "en": "The extortion email came on Sunday 11 May. After the close the next day S&amp;P Dow Jones Indices said Coinbase would join the S&amp;P 500, and COIN rose 24.0% on 13 May. The 8-K came before the open on Thursday 15 May. Bloomberg (Emily Nicolle) reported the shares down more than 3% premarket; CNBC (Tanaya Macheel) down more than 6% in morning trading; Reuters (Niket Nishant and Chris Prentice) last down 6.5%. COIN closed 7.2% lower, while SPY rose 0.5% and the financials ETF 0.7%. <a data-src='sp_coin'></a> <a data-src='k8_1'></a> <a data-src='bb_coin'></a> <a data-src='cn_coin'></a> <a data-src='rt_coin'></a>",
+    "zh": "勒索邮件于 5月11日（周日）到达。次日收盘后，标普道琼斯指数公司宣布 Coinbase 将纳入标普 500，5月13日 COIN 上涨 24.0%。8-K 在 5月15日（周四）开盘前提交。彭博社（Emily Nicolle）报道盘前下跌逾 3%；CNBC（Tanaya Macheel）报道早盘下跌逾 6%；路透社（Niket Nishant 和 Chris Prentice）报道最新下跌 6.5%。COIN 收盘下跌 7.2%，SPY 上涨 0.5%，金融 ETF 上涨 0.7%。 <a data-src='sp_coin'></a> <a data-src='k8_1'></a> <a data-src='bb_coin'></a> <a data-src='cn_coin'></a> <a data-src='rt_coin'></a>"
+   },
+   {
+    "en": "The 15 May fall cannot be put on the incident alone. That afternoon Coinbase confirmed a reported SEC inquiry into whether it had misstated its user numbers, and CNBC tied the move to that report as well as to the breach. COIN rose 9.0% the next day and closed 0.9% lower on 19 May, its first day in the index. Its largest fall in the window, −16.7% on 1 August, came after second-quarter results that carried $307 million of incident expenses, on a day SPY fell 1.6%. From the close on 15 May to 5 November COIN gained 30.6%, against +15.4% for SPY and +3.3% for XLF. <a data-src='cn_sec'></a> <a data-src='e_q2'></a>",
+    "zh": "5月15日 的跌幅不能只归因于事件。当天下午 Coinbase 证实了有关 SEC 调查其是否误报用户数字的报道，CNBC 把股价下跌同时归因于这篇报道和数据泄露。次日 COIN 上涨 9.0%；5月19日（纳入指数首日）下跌 0.9%。窗口内最大跌幅是 8月1日 的 −16.7%，出现在含 3.07 亿美元事件费用的二季度业绩之后，当天 SPY 下跌 1.6%。从 5月15日收盘到 11月5日，COIN 上涨 30.6%，SPY 上涨 15.4%，XLF 上涨 3.3%。 <a data-src='cn_sec'></a> <a data-src='e_q2'></a>"
+   },
+   {
+    "en": "All moves are computed from daily adjusted closes (Tiingo). The three press figures for 15 May are intraday (premarket, morning and afternoon); the close-to-close move that day was −7.2%.",
+    "zh": "所有涨跌幅均按 Tiingo 的日调整收盘价计算。5月15日 三家媒体的数字都是盘中数（盘前、早盘、午后）；当天收盘对收盘的跌幅为 7.2%。"
+   }
+  ],
+  "after_ps": [
+   {
+    "en": "Dated events in Exhibit C3 (numbers match the chart; grey rings are concurrent news):",
+    "zh": "图表 C3 中的事件（编号与图中一致；灰色空心圈为同期其他消息）："
+   }
+  ]
+ },
+ "sources": [
+  {
+   "src": "rt_coin",
+   "label": {
+    "en": "Reuters (Niket Nishant, Chris Prentice), repost by The Star · 15 May 2025",
+    "zh": "路透社（Niket Nishant、Chris Prentice），The Star 转载 · 2025年5月15日"
+   }
+  },
+  {
+   "src": "bb_coin",
+   "label": {
+    "en": "Bloomberg (Emily Nicolle), repost by Insurance Journal · 15 May 2025",
+    "zh": "彭博社（Emily Nicolle），Insurance Journal 转载 · 2025年5月15日"
+   }
+  },
+  {
+   "src": "cn_coin",
+   "label": {
+    "en": "CNBC (Tanaya Macheel), on the breach · 15 May 2025",
+    "zh": "CNBC（Tanaya Macheel），关于数据泄露 · 2025年5月15日"
+   }
+  },
+  {
+   "src": "cn_sec",
+   "label": {
+    "en": "CNBC (Tanaya Macheel), on the SEC user-metric inquiry · 15 May 2025",
+    "zh": "CNBC（Tanaya Macheel），关于 SEC 用户数字调查 · 2025年5月15日"
+   }
+  },
+  {
+   "src": "sp_coin",
+   "label": {
+    "en": "S&amp;P Dow Jones Indices, “Coinbase Global Set to Join S&amp;P 500” · 12 May 2025",
+    "zh": "标普道琼斯指数《Coinbase Global 将纳入标普 500》· 2025年5月12日"
+   }
+  },
+  {
+   "src": "e_q1",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q1 2025 shareholder letter) · 8 May 2025",
+    "zh": "8-K 附件 99.1（2025 年一季度股东信）· 2025年5月8日"
+   }
+  },
+  {
+   "src": "e_q2",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q2 2025 shareholder letter) · 31 Jul 2025",
+    "zh": "8-K 附件 99.1（2025 年二季度股东信）· 2025年7月31日"
+   }
+  }
+ ],
+ "notes": {
+  "en": "Facts come from the linked filings and dated news reports. Share prices are descriptive context only: no abnormal returns or statistical tests. Filing times are EDGAR acceptance times.",
+  "zh": "事实来自所链接的申报文件和有日期的新闻报道。股价仅作描述性背景，不计算超额收益，不做统计检验。申报时间按 EDGAR 受理时间。"
+ }
+}

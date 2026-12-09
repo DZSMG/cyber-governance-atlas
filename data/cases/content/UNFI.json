@@ -1,0 +1,39 @@
+{
+"short": ["United Natural Foods", "United Natural Foods"],
+"day0": "2025-06-05", "day0_label": ["Became aware", "发现日期"],
+"h1": ["United Natural Foods: a grocery distributor offline, $400 million of lost sales", "United Natural Foods：食品分销商系统下线，销售损失约 4 亿美元"],
+"dek": ["UNFI took systems offline after finding intruders, which stopped it from fulfilling customer orders. It filed under Item 8.01 four days later and under Item 1.05 after three weeks, saying the incident was reasonably likely to be material to the fiscal fourth quarter. The 10-K later put lost sales at about $400 million.", "UNFI 发现入侵后让部分系统下线，导致无法履行客户订单。它在四天后按 Item 8.01 申报，三周后按 Item 1.05 申报，称事件很可能对第四财季产生重大影响。之后的 10-K 估计销售损失约 4 亿美元。"],
+"bg_h": ["A wholesale grocery distributor", "食品杂货批发分销商"],
+"what_h": ["Orders could not be filled", "订单无法履行"],
+"what": [
+ ["On 5 June 2025 UNFI became aware of unauthorized activity on some IT systems. It took certain systems offline, which temporarily affected its ability to fulfill and distribute customer orders, brought in outside cybersecurity professionals and notified law enforcement. It reported this in an Item 8.01 8-K on 9 June. <a data-src='x8_9'></a>",
+  "2025 年 6 月 5 日，UNFI 发现部分 IT 系统存在未经授权的活动。公司让部分系统下线，暂时影响了其履行和配送客户订单的能力；公司聘请了外部网络安全专业人员并通知了执法部门。6 月 9 日，公司以 Item 8.01 8-K 披露了这些情况。<a data-src='x8_9'></a>"],
+ ["By the Item 1.05 8-K of 26 June the activity was contained, products were shipping again and the core ordering and invoicing systems were restored. The company said no personal information or protected health information was involved. <a data-src='k8_1'></a>",
+  "到 6 月 26 日的 Item 1.05 8-K 时，入侵活动已被遏制，产品恢复发货，核心订货和开票系统已恢复。公司称事件不涉及个人信息或受保护的健康信息。<a data-src='k8_1'></a>"]
+],
+"mat_h": ["Material to one quarter against internal projections", "相对内部预测，对一个季度重大"],
+"mat_ps": [["The 8.01 filing did not discuss materiality. The Item 1.05 8-K said the incident was reasonably likely to have a material impact on net income and adjusted EBITDA for the fourth fiscal quarter of 2025 compared with internal projections, but not on financial condition or longer-term objectives. It expected cyber insurance to be adequate. No 8-K/A followed; an outlook update was furnished on 16 July.",
+  "8.01 申报没有讨论重大性。Item 1.05 8-K 称，相对于事件前的内部预测，事件很可能对 2025 财年第四季度的净利润和调整后 EBITDA 产生重大影响，但不会对财务状况或长期目标产生重大影响。公司预计网络安全保险足以覆盖。此后没有 8-K/A；7 月 16 日公司提供了业绩展望更新。"]],
+"quotes": [
+ {"src": "k8_1", "text": "…management believes that the incident is reasonably likely to have a material impact on the Company’s net income/(loss) and adjusted EBITDA for the fourth fiscal quarter of 2025 compared to its internal projections prior to the incident.", "gl": ["Material measured against internal projections.", "以内部预测为基准判断重大。"]}
+],
+"out_h": ["Lost sales, costs and $45 million of insurance", "销售损失、成本和 4,500 万美元保险赔款"],
+"out": [
+ ["The 10-K for fiscal 2025 estimated about $400 million of lost sales, about $50 million less adjusted EBITDA from reduced volume, and about $26 million of incremental costs in the fourth quarter. <a data-src='k251001'></a>",
+  "2025 财年 10-K 估计销售损失约 4 亿美元，销量下降使调整后 EBITDA 减少约 5,000 万美元，第四季度增量成本约 2,600 万美元。<a data-src='k251001'></a>"],
+ ["In fiscal 2026 the company recorded $45 million of insurance recoveries, partly offset by $24 million of further incident costs and charges, according to the 10-K for that year. <a data-src='q251202'></a> <a data-src='q260310'></a> <a data-src='k260914'></a>",
+  "据 2026 财年 10-K，公司当年确认了 4,500 万美元保险赔款，部分被另外 2,400 万美元的事件成本和费用抵消。<a data-src='q251202'></a> <a data-src='q260310'></a> <a data-src='k260914'></a>"]
+],
+"figs": [[["Lost sales, fiscal 2025 (estimate)", "2025 财年销售损失（估计）"], ["≈ $400 million", "约 4 亿美元"], "k251001"], [["Adjusted EBITDA effect, fiscal 2025 (estimate)", "2025 财年调整后 EBITDA 影响（估计）"], ["≈ −$50 million", "约 −5,000 万美元"], "k251001"], [["Insurance recoveries, fiscal 2026", "2026 财年保险赔款"], ["$45 million", "4,500 万美元"], "k260914"]],
+"extra_8k": [{"key": "x8_9", "date": "2025-06-09", "items": "8.01", "url": "https://www.sec.gov/Archives/edgar/data/1020859/000102085925000021/unfi-20250605.htm",
+              "desc": ["Item 8.01 8-K: systems offline; orders affected; no materiality statement", "Item 8.01 8-K：系统下线；订单受影响；无重大性表述"]}],
+"tl": {"k8_1": ["Item 1.05 8-K: reasonably likely material to fiscal Q4 2025", "Item 1.05 8-K：很可能对 2025 财年 Q4 重大"],
+       "x8_1": ["Item 7.01 8-K: outlook update including the incident", "Item 7.01 8-K：包含事件影响的业绩展望更新"],
+       "k251001": ["10-K: ≈ $400M lost sales; ≈ $26M costs; XBRL material flag set", "10-K：销售损失约 4 亿美元；成本约 2,600 万美元；XBRL 重大标记为是"],
+       "q251202": ["10-Q: $14M costs; $10M insurance proceeds", "10-Q：成本 1,400 万美元；保险赔款 1,000 万美元"],
+       "q260310": ["10-Q: $20M insurance year to date", "10-Q：年初至今保险赔款 2,000 万美元"],
+       "q260609": ["10-Q: $40M insurance year to date", "10-Q：年初至今保险赔款 4,000 万美元"],
+       "k260914": ["10-K: $45M recoveries against $24M costs in fiscal 2026", "10-K：2026 财年赔款 4,500 万美元，成本 2,400 万美元"]},
+"mat": {"k8_1": {"text": ["Reasonably likely material to fiscal Q4 2025", "很可能对 2025 财年 Q4 重大"], "tone": "material"}},
+"issues": ["broken chain: the first report was an Item 8.01 8-K on 9 Jun 2025, outside the pipeline; added by hand", "law_enforcement_notified and external_experts_engaged are false, but the 9 Jun 8.01 filing says both; the flags read only the Item 1.05 text"]
+}

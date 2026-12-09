@@ -1,0 +1,29 @@
+{
+"short": ["Dropbox", "Dropbox"],
+"day0": "2024-04-24", "day0_label": ["Became aware", "获悉日期"],
+"h1": ["Dropbox: a breach confined to Dropbox Sign", "Dropbox：仅限于 Dropbox Sign 的入侵"],
+"dek": ["An intruder reached the production environment of Dropbox Sign and took account data for all its users, plus keys and tokens for some. Dropbox filed a week later, said the business was not materially affected, and left the financial question open.", "入侵者进入 Dropbox Sign 的生产环境，取得了全部用户的账户数据，以及部分用户的密钥和令牌。Dropbox 一周后提交 8-K，称业务未受重大影响，但对财务影响未作结论。"],
+"bg_h": ["A file-sharing company with a separate e-signature product", "拥有独立电子签名产品的文件共享公司"],
+"what_h": ["Account data, keys and tokens for an e-signature product", "电子签名产品的账户数据、密钥和令牌"],
+"what": [
+ ["On 24 April 2024 Dropbox became aware of unauthorised access to the production environment of Dropbox Sign, formerly HelloSign. The actor accessed emails, usernames and account settings for all Dropbox Sign users, and for some, phone numbers, hashed passwords, API keys, OAuth tokens and multi-factor authentication data. <a data-src='k8_1'></a>",
+  "2024 年 4 月 24 日，Dropbox 发现 Dropbox Sign（原 HelloSign）的生产环境遭未经授权访问。攻击者取得了全部 Dropbox Sign 用户的电子邮件、用户名和账户设置，以及部分用户的电话号码、哈希密码、API 密钥、OAuth 令牌和多因素认证信息。<a data-src='k8_1'></a>"],
+ ["Dropbox said there was no evidence that document contents, payment information or other Dropbox products were accessed. It notified law enforcement and, as appropriate, regulators and users. <a data-src='k8_1'></a>",
+  "Dropbox 表示没有证据显示文档内容、支付信息或其他 Dropbox 产品遭访问，并已通知执法部门，视情况通知监管机构和用户。<a data-src='k8_1'></a>"]
+],
+"mat_h": ["Operations: not material. Finances: not determined.", "运营：不重大；财务：尚未确定"],
+"mat_ps": [["The 8-K split the two questions. It said the incident had not had, and was not reasonably likely to have, a material impact on overall business operations, but that Dropbox had not determined that it was reasonably likely to materially affect financial condition or results.",
+  "8-K 把两个问题分开处理：称事件没有也不太可能对整体业务运营产生重大影响，但尚未确定是否可能对财务状况或经营成果产生重大影响。"]],
+"quotes": [
+ {"src": "k8_1", "text": "We have not determined that the incident is reasonably likely to materially impact our financial condition or results of operations.", "gl": ["The financial question was left open.", "财务影响问题未作结论。"]}
+],
+"out_h": ["No amendment; later reports cite it as an example", "没有修订；之后的报告把它当作例子"],
+"out": [["No 8-K/A was filed. The 10-Q for the first quarter of 2024 and the 10-K for 2024 refer back to the 8-K of 1 May 2024 in their cybersecurity disclosures, without giving costs. <a data-src='q240510'></a> <a data-src='k250221'></a>",
+  "Dropbox 没有提交 8-K/A。2024 年第一季度 10-Q 和 2024 财年 10-K 在网络安全披露中援引了 2024 年 5 月 1 日的 8-K，但没有披露成本。<a data-src='q240510'></a> <a data-src='k250221'></a>"]],
+"figs": [[["Days to 8-K", "提交用时（天）"], ["7", "7"], "k8_1"]],
+"tl": {"k8_1": ["Item 1.05 8-K: Dropbox Sign breach; financial impact not determined", "Item 1.05 8-K：Dropbox Sign 被入侵；财务影响尚未确定"],
+       "q240510": ["10-Q refers to the Dropbox Sign incident", "10-Q 提及 Dropbox Sign 事件"],
+       "k250221": ["10-K: cites the incident as an example", "10-K：以此事件为例"]},
+"mat": {"k8_1": {"text": ["Operations not material; financial impact not determined", "运营不重大；财务影响尚未确定"]}},
+"horizon_days": 300
+}

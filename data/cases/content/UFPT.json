@@ -1,0 +1,29 @@
+{
+"short": ["UFP Technologies", "UFP Technologies"],
+"day0": "2026-02-14", "day0_label": ["Detected", "发现日期"],
+"h1": ["UFP Technologies: “not material” in the 8-K, “a material IT systems incident” in the 10-K", "UFP Technologies：8-K 称“不重大”，10-K 称“重大 IT 系统事件”"],
+"dek": ["A medical device component maker detected intruders in many of its IT systems; billing and shipping labels were affected and data was stolen or destroyed. The 8-K said it was not reasonably likely to be material. Three days later, the 10-K’s risk factors called it a material IT systems incident.", "这家医疗器械零部件制造商发现入侵者进入了其多数 IT 系统；开票和发货标签功能受到影响，部分数据被窃取或毁坏。8-K 称事件不太可能重大。三天后，10-K 的风险因素却把它称为一起重大 IT 系统事件。"],
+"bg_h": ["A small-cap maker of medical device components", "小盘医疗器械零部件制造商"],
+"what_h": ["Many systems hit, operations kept going", "多数系统受影响，运营仍在继续"],
+"what": [
+ ["On or about 14 February 2026 UFP Technologies detected suspicious activity in its IT systems. It isolated affected systems and investigated with outside advisors. The incident affected many but not all systems, including billing and label making for customer deliveries, and some data appeared to have been stolen or destroyed. Contingency plans and backups kept operations going in all material respects. <a data-src='k8_1'></a>",
+  "2026 年 2 月 14 日前后，UFP Technologies 发现其 IT 系统存在可疑活动。公司隔离了受影响系统，并与外部顾问一起开展调查。事件影响了多数（但非全部）系统，包括开票和客户发货标签制作；部分数据似乎遭窃取或毁坏。凭借应急预案和数据备份，运营在所有重大方面得以继续。<a data-src='k8_1'></a>"],
+ ["The company said the intruder had been removed, that files had been exfiltrated and that it was still checking whether personal information was among them. It expected insurance to reimburse a significant portion of direct costs. <a data-src='k8_1'></a>",
+  "公司称入侵者已被清除，确有文件被窃取，仍在核查其中是否包含个人信息。公司预计保险将覆盖相当大部分的直接成本。<a data-src='k8_1'></a>"]
+],
+"mat_h": ["Two words for the same incident", "同一事件的两种说法"],
+"mat_ps": [["The 8-K of 24 February said the incident had not had a material impact and was not reasonably likely to materially affect financial condition or results. The 10-K filed on 27 February repeated that statement but added a risk factor headed “We experienced a material information technology (‘IT’) systems incident in February 2026”. The first-quarter 10-Q refers back to the same heading.",
+  "2 月 24 日的 8-K 称事件没有产生重大影响，也不太可能对财务状况或经营成果产生重大影响。2 月 27 日提交的 10-K 重复了这一表述，却新增了一条风险因素，标题为“我们于 2026 年 2 月经历了一起重大信息技术（IT）系统事件”。第一季度 10-Q 也引用了同一标题。"]],
+"quotes": [
+ {"src": "k260227", "text": "We experienced a material information technology (“IT”) systems incident in February 2026, which could result in a number of potentially unknown outcomes…", "gl": ["The risk factor calls it material.", "风险因素称其为“重大”。"]}
+],
+"out_h": ["Item 1C nearly doubles; no cost figure yet", "Item 1C 篇幅几乎翻倍；尚无成本数字"],
+"out": [["The 10-K for 2025 defines the “Cyber Incident” in Item 1C, which grew from 512 to 979 words, and repeats the insurance expectation. The 10-Q for the first quarter of 2026 refers back to it and warns there is no assurance of no future material impact; no cost figure was found in the 10-Q filings for 2026. <a data-src='k260227'></a> <a data-src='q260508'></a>",
+  "2025 财年 10-K 在 Item 1C 中定义了“网络事件”（Item 1C 从 512 词增至 979 词），并重申了保险覆盖的预期。2026 年第一季度 10-Q 引用了这一定义，并提示无法保证未来不会产生重大影响；在 2026 年的 10-Q 中没有找到成本数字。<a data-src='k260227'></a> <a data-src='q260508'></a>"]],
+"figs": [[["Item 1C length, FY2024 → FY2025", "Item 1C 篇幅（2024 → 2025 财年）"], ["512 → 979 words", "512 → 979 词"], "k260227"]],
+"tl": {"k8_1": ["Item 1.05 8-K: data stolen; not reasonably likely to be material", "Item 1.05 8-K：数据遭窃；不太可能重大"],
+       "k260227": ["10-K: risk factor calls it “a material IT systems incident”", "10-K：风险因素称其为“重大 IT 系统事件”"],
+       "q260508": ["10-Q: refers back to the incident; no cost figure", "10-Q：回溯提及事件；无成本数字"]},
+"mat": {"k8_1": {"text": ["Not reasonably likely to be material", "不太可能重大"]}},
+"issues": ["contradiction: 8-K says not reasonably likely to be material; the 10-K risk factor three days later calls it a material IT systems incident", "FY2025 Item 1C defines the incident, but prior_incident_mentioned is false"]
+}

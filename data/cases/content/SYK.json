@@ -1,0 +1,31 @@
+{
+"short": ["Stryker", "史赛克"],
+"day0": "2026-03-11", "day0_label": ["Identified", "发现日期"],
+"h1": ["Stryker: four filings in a month, ending in “material to the quarter”", "史赛克：一个月四份申报，最终认定“对当季重大”"],
+"dek": ["An attack on Stryker’s Microsoft environment disrupted ordering, manufacturing and shipping worldwide. Stryker reported it the same day under Item 8.01, posted two updates, and four weeks later amended under Item 1.05: material to operations and first-quarter results, not to full-year guidance.", "针对史赛克微软环境的攻击导致全球订单、生产和发货中断。史赛克当天按 Item 8.01 披露，随后发布两次更新，四周后按 Item 1.05 提交修订：对运营和第一季度业绩重大，但不影响全年指引。"],
+"bg_h": ["A medical technology company with a global manufacturing network", "拥有全球制造网络的医疗科技公司"],
+"what_h": ["A global disruption to the Microsoft environment", "微软环境遭遇全球性中断"],
+"what": [
+ ["On 11 March 2026 Stryker identified an incident that caused a global disruption to its Microsoft environment, and filed an Item 8.01 8-K the same day saying it had no indication of ransomware or malware. The next day its chief information security officer briefed customers: order processing, manufacturing and shipping were disrupted, while patient services and connected products were not affected. <a data-src='x8_3'></a> <a data-src='x8_2'></a>",
+  "2026 年 3 月 11 日，史赛克发现一起导致其微软环境全球性中断的事件，并于当天提交 Item 8.01 8-K，称没有勒索软件或恶意软件的迹象。次日，首席信息安全官向客户通报：订单处理、生产和发货受到干扰，患者服务和联网产品未受影响。<a data-src='x8_3'></a> <a data-src='x8_2'></a>"],
+ ["An update on 23 March said the investigation with Palo Alto Networks’ Unit 42 had found that the actor used a malicious file to hide its activity, though the file could not spread. By the amendment of 9 April, Stryker was fully operational and ordering and distribution systems were restored. <a data-src='x8_1'></a> <a data-src='k8_1'></a>",
+  "3 月 23 日的更新称，与 Palo Alto Networks Unit 42 的联合调查发现，攻击者使用了一个恶意文件来隐藏活动，但该文件无法传播。到 4 月 9 日的修订时，史赛克已全面恢复运营，订单和分销系统均已恢复。<a data-src='x8_1'></a> <a data-src='k8_1'></a>"]
+],
+"mat_h": ["Material to operations and the first quarter, not to the year", "对运营和第一季度重大，对全年不重大"],
+"mat_ps": [["The first filing said materiality had not yet been determined. The Item 1.05 amendment said that, weighing the scope and duration of the disruption, the systems affected and possible customer and regulatory effects, the incident had a material impact on operations and on first-quarter 2026 results, but not on full-year guidance. The amended 8-K is the only Item 1.05 filing in this case; the original was filed under Item 8.01.",
+  "首份申报称重大性尚未确定。Item 1.05 修订称，综合考虑中断的范围和时长、受影响系统以及可能的客户和监管影响，事件对运营和 2026 年第一季度业绩产生了重大影响，但不影响全年指引。在本案中，修订后的 8-K 是唯一一份 Item 1.05 申报，原始申报是按 Item 8.01 提交的。"]],
+"quotes": [
+ {"src": "k8_1", "text": "…the Company has determined that the incident had a material impact on its operations, with resulting impact to the Company’s financial results for the first quarter of 2026.", "gl": ["Material to operations and the quarter’s results.", "对运营和当季业绩重大。"]}
+],
+"out_h": ["Idle production time in the first-quarter margins", "停工成本体现在第一季度利润率中"],
+"out": [["The 10-Q for the first quarter of 2026 attributes lower operating margins in both segments mainly to higher manufacturing and supply chain costs from idle production time related to the incident; in MedSurg and Neurotechnology those costs took 220 basis points off the margin. It describes the incident as one “which we determined to be material”. <a data-src='q260511'></a>",
+  "2026 年第一季度 10-Q 将两个业务分部营业利润率下降主要归因于与事件相关的停工所带来的制造和供应链成本上升；在 MedSurg 和神经科技分部，这些成本使利润率下降 220 个基点。10-Q 把此次事件描述为“我们认定为重大”的事件。<a data-src='q260511'></a>"]],
+"figs": [[["MedSurg & Neurotech margin: manufacturing and supply chain costs, Q1 2026", "MedSurg 与神经科技分部：2026 年 Q1 制造与供应链成本影响"], ["−220 bps", "−220 个基点"], "q260511"], [["Filings in the first month", "首月申报份数"], ["4 (8.01, 7.01, 7.01, 1.05)", "4 份（8.01、7.01、7.01、1.05）"], "k8_1"]],
+"tl": {"x8_3": ["Item 8.01 8-K: global disruption; materiality not determined", "Item 8.01 8-K：全球性中断；重大性尚未确定"],
+       "x8_2": ["Item 7.01 8-K: ordering, manufacturing and shipping disrupted", "Item 7.01 8-K：订单、生产和发货中断"],
+       "x8_1": ["Item 7.01 8-K: malicious file found; could not spread", "Item 7.01 8-K：发现恶意文件；无法传播"],
+       "k8_1": ["8-K/A under Item 1.05: material to operations and Q1 2026 results", "按 Item 1.05 提交的 8-K/A：对运营和 2026 年 Q1 业绩重大"],
+       "q260511": ["10-Q: idle production time cut segment margins", "10-Q：停工拉低分部利润率"]},
+"mat": {"k8_1": {"text": ["Material to operations and Q1 2026", "对运营和 2026 年 Q1 重大"], "tone": "material"}},
+"issues": ["the original report (11 Mar 2026) was an Item 8.01 8-K; the pipeline's only Item 1.05 filing is the 8-K/A", "MedSurg margin figure is the manufacturing/supply chain line, which the 10-Q attributes primarily (not only) to idle production time"]
+}

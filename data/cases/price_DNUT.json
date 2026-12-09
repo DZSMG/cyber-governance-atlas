@@ -1,0 +1,179 @@
+{
+ "_about": "Share-price module content for the DNUT case page (2026-12-09, batch 3). Merged into web/data/cases/DNUT.json by scripts/cases/merge_price.py. Moves computed from Tiingo daily adjusted closes (scripts/cases/price_stats.py -> data/cases/price_stats_DNUT.json); filing times from EDGAR acceptance timestamps. Concurrent news is kind=conf and is not attributed to the incident; press figures are quoted only from the linked sources, differences noted.",
+ "src": {
+  "e_q3": "https://www.sec.gov/Archives/edgar/data/1857154/000185715424000110/exh991q3pressrelease2024.htm",
+  "e_q4": "https://www.sec.gov/Archives/edgar/data/1857154/000185715425000009/exh991q4pressrelease2024.htm",
+  "e_q1": "https://www.sec.gov/Archives/edgar/data/1857154/000119312525115450/d129226dex991.htm",
+  "rt_dnut": "https://www.thestar.com.my/tech/tech-news/2024/12/11/krispy-kreme-says-cybersecurity-incident-is-impacting-online-orders-in-us",
+  "bb_dnut": "https://www.insurancejournal.com/news/national/2024/12/11/804373.htm"
+ },
+ "price": {
+  "win": [
+   "2024-10-29",
+   "2025-06-06"
+  ],
+  "base": "2024-12-11",
+  "peers": [
+   "SPY",
+   "XLY"
+  ],
+  "nodes": [
+   {
+    "d": "2024-11-07",
+    "kind": "earn",
+    "src": "e_q3",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q3 2024 results (before the open)",
+     "zh": "2024 年三季度业绩（开盘前）"
+    },
+    "note": {
+     "en": "Released before the open, three weeks before the incident; the first quarter without most of Insomnia Cookies. DNUT −4.6% on 7 November (SPY +0.8%, XLY +1.3%).",
+     "zh": "开盘前发布，比事件早三周；这是出售 Insomnia Cookies 多数股权后的首个季度。11月7日 DNUT 下跌 4.6%（SPY +0.8%，XLY +1.3%）。"
+    }
+   },
+   {
+    "d": "2024-12-11",
+    "kind": "sec",
+    "src": "k8_1",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Item 1.05 8-K (before the open)",
+     "zh": "Item 1.05 8-K（开盘前提交）"
+    },
+    "note": {
+     "en": "Filed before the open: notified on 29 November; online ordering disrupted in parts of the US; material to operations until recovery; costs reasonably likely material to results. Reuters reported the shares down about 2% premarket, Bloomberg down 2.13% at 9:34 a.m.; DNUT closed −0.8% (SPY +0.8%, XLY +1.8%) and rose 0.4% on 12 December.",
+     "zh": "开盘前提交：11月29日 接到通知；美国部分地区网上订购受阻；在恢复前对运营重大；成本很可能对经营成果重大。路透社报道盘前下跌约 2%，彭博社报道上午 9:34 下跌 2.13%；DNUT 收盘下跌 0.8%（SPY +0.8%，XLY +1.8%），12月12日 上涨 0.4%。"
+    },
+    "src2": "rt_dnut",
+    "by2": "Reuters"
+   },
+   {
+    "d": "2025-02-25",
+    "kind": "earn",
+    "src": "e_q4",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q4 2024 results and 2025 guidance (before the open)",
+     "zh": "2024 年四季度业绩及 2025 年指引（开盘前）"
+    },
+    "note": {
+     "en": "Released before the open: the incident cut fourth-quarter adjusted EBITDA by an estimated $10 million and adjusted EPS by $0.04; 2025 guidance introduced. DNUT −21.9% on 25 February and −16.3% on 26 February (XLY −0.5%, −0.4%).",
+     "zh": "开盘前发布：事件估计使四季度调整后 EBITDA 减少约 1,000 万美元，调整后每股收益减少 0.04 美元；同时发布 2025 年指引。2月25日 DNUT 下跌 21.9%，2月26日 下跌 16.3%（XLY −0.5%、−0.4%）。"
+    }
+   },
+   {
+    "d": "2025-02-27",
+    "kind": "sec",
+    "src": "k250227",
+    "by": "SEC 10-K",
+    "label": {
+     "en": "10-K (after the close)",
+     "zh": "10-K（收盘后提交）"
+    },
+    "note": {
+     "en": "Filed after the close: the incident materially affected operations; $3.1 million of remediation; a material weakness found in evaluations after the incident, which the company says the incident did not cause. DNUT +0.2% on 28 February (XLY +1.7%).",
+     "zh": "收盘后提交：事件对运营产生重大影响；修复成本 310 万美元；事件后的评估发现一项重大缺陷，公司称并非由事件造成。2月28日 DNUT 上涨 0.2%（XLY +1.7%）。"
+    }
+   },
+   {
+    "d": "2025-05-08",
+    "kind": "earn",
+    "src": "e_q1",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q1 2025 results (before the open)",
+     "zh": "2025 年一季度业绩（开盘前）"
+    },
+    "note": {
+     "en": "Released before the open: full-year outlook withdrawn, dividend ended, McDonald’s rollout under review; the incident cost $4.4 million of remediation and an estimated $5 million of US inefficiencies early in the quarter. DNUT −24.7% on 8 May and −16.3% on 9 May (XLY +1.2%, +0.5%).",
+     "zh": "开盘前发布：撤回全年展望，停止派息，与麦当劳的铺货计划重新评估；事件带来 440 万美元修复成本，并估计在季初造成约 500 万美元美国业务效率损失。5月8日 DNUT 下跌 24.7%，5月9日 下跌 16.3%（XLY +1.2%、+0.5%）。"
+    }
+   }
+  ]
+ },
+ "ex": {
+  "title": {
+   "en": "DNUT closed 0.8% lower on the day of the Item 1.05 8-K; its two largest falls came with results, the first of which carried an estimated $10 million incident hit",
+   "zh": "Item 1.05 8-K 当天 DNUT 收盘下跌 0.8%；两次最大跌幅都出现在业绩日，其中第一次业绩含事件约 1,000 万美元的估计影响"
+  },
+  "src": {
+   "en": "Prices: Tiingo, daily adjusted close, rebased to 100 at the close on 11 Dec 2024; SPY = S&amp;P 500 ETF, XLY = consumer-discretionary ETF. Window: 30 trading days before to 120 after. Events: SEC EDGAR, Reuters, Bloomberg; each marker links to its source. Descriptive only; no abnormal returns.",
+   "zh": "股价：Tiingo 日调整收盘价，以 2024年12月11日收盘为 100；SPY 为标普 500 ETF，XLY 为可选消费 ETF。窗口：前 30 至后 120 个交易日。事件：SEC EDGAR、路透社、彭博社；每个标记都链接到出处。仅作描述，不计算超额收益。"
+  }
+ },
+ "story": {
+  "after": "Outcome",
+  "ex": "price",
+  "nodes": true,
+  "k": {
+   "en": "Share price",
+   "zh": "股价"
+  },
+  "h": {
+   "en": "A small move on the filing; the large falls came with results and guidance",
+   "zh": "申报当天波动很小；大幅下跌出现在业绩和指引发布时"
+  },
+  "ps": [
+   {
+    "en": "Krispy Kreme was notified on 29 November, the day after Thanksgiving, and filed before the open on 11 December. Between the close on 27 November and the close on 10 December, before anything was public, DNUT fell 8.0% while the consumer-discretionary ETF rose 5.6%. On the filing day Reuters reported the shares down about 2% premarket and Bloomberg down 2.13% shortly after the open; DNUT closed 0.8% lower, while SPY rose 0.8% and XLY 1.8%. <a data-src='k8_1'></a> <a data-src='rt_dnut'></a> <a data-src='bb_dnut'></a>",
+    "zh": "Krispy Kreme 于感恩节次日 11月29日 接到通知，12月11日开盘前提交 8-K。从 11月27日收盘到 12月10日收盘，在事件尚未公开时，DNUT 下跌 8.0%，可选消费 ETF 上涨 5.6%。申报当天，路透社报道盘前下跌约 2%，彭博社报道开盘后不久下跌 2.13%；DNUT 收盘下跌 0.8%，SPY 上涨 0.8%，XLY 上涨 1.8%。 <a data-src='k8_1'></a> <a data-src='rt_dnut'></a> <a data-src='bb_dnut'></a>"
+   },
+   {
+    "en": "The largest moves in the window came with results. Fourth-quarter results on 25 February put the incident’s cost at an estimated $10 million of adjusted EBITDA and $0.04 of adjusted EPS and introduced 2025 guidance; DNUT fell 21.9% that day and 16.3% the next. First-quarter results on 8 May withdrew the outlook and ended the dividend; DNUT fell 24.7% and then 16.3%. Both releases also carried other news, so these falls are not attributed to the incident. Over the whole window, from the close on 11 December to 6 June 2025, DNUT lost 70.5%, against −0.7% for SPY and −9.9% for XLY. <a data-src='e_q4'></a> <a data-src='e_q1'></a>",
+    "zh": "窗口内最大的波动都出现在业绩日。2月25日 的四季度业绩估计事件使调整后 EBITDA 减少约 1,000 万美元、调整后每股收益减少 0.04 美元，并发布 2025 年指引；DNUT 当天下跌 21.9%，次日再跌 16.3%。5月8日 的一季度业绩撤回展望并停止派息；DNUT 先跌 24.7%，次日再跌 16.3%。两份新闻稿都包含其他消息，因此不把这些跌幅归因于事件。整个窗口（12月11日收盘至 2025年6月6日）DNUT 下跌 70.5%，SPY 下跌 0.7%，XLY 下跌 9.9%。 <a data-src='e_q4'></a> <a data-src='e_q1'></a>"
+   },
+   {
+    "en": "All moves are computed from daily adjusted closes (Tiingo). Both press figures for 11 December are intraday (premarket and 9:34 a.m.); the close-to-close move that day was −0.8%. Reports of the February results-day fall found online are from outlets outside this project’s list, so they are not used.",
+    "zh": "所有涨跌幅均按 Tiingo 的日调整收盘价计算。两家媒体 12月11日 的数字都是盘中数字（盘前和上午 9:34）；当天收盘对收盘的跌幅为 0.8%。网上找到的 2 月业绩日跌幅报道都来自本项目名单以外的媒体，因此不采用。"
+   }
+  ],
+  "after_ps": [
+   {
+    "en": "Dated events in Exhibit C3 (numbers match the chart):",
+    "zh": "图表 C3 中的事件（编号与图中一致）："
+   }
+  ]
+ },
+ "sources": [
+  {
+   "src": "rt_dnut",
+   "label": {
+    "en": "Reuters (Neil J Kanatt), repost by The Star · 11 Dec 2024",
+    "zh": "路透社（Neil J Kanatt），The Star 转载 · 2024年12月11日"
+   }
+  },
+  {
+   "src": "bb_dnut",
+   "label": {
+    "en": "Bloomberg (Andrew Martin), repost by Insurance Journal · 11 Dec 2024",
+    "zh": "彭博社（Andrew Martin），Insurance Journal 转载 · 2024年12月11日"
+   }
+  },
+  {
+   "src": "e_q3",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q3 2024 results) · 7 Nov 2024",
+    "zh": "8-K 附件 99.1（2024 年三季度业绩）· 2024年11月7日"
+   }
+  },
+  {
+   "src": "e_q4",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q4 2024 results) · 25 Feb 2025",
+    "zh": "8-K 附件 99.1（2024 年四季度业绩）· 2025年2月25日"
+   }
+  },
+  {
+   "src": "e_q1",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q1 2025 results) · 8 May 2025",
+    "zh": "8-K 附件 99.1（2025 年一季度业绩）· 2025年5月8日"
+   }
+  }
+ ],
+ "notes": {
+  "en": "Facts come from the linked filings and dated news reports. Share prices are descriptive context only: no abnormal returns or statistical tests. Filing times are EDGAR acceptance times.",
+  "zh": "事实来自所链接的申报文件和有日期的新闻报道。股价仅作描述性背景，不计算超额收益，不做统计检验。申报时间按 EDGAR 受理时间。"
+ }
+}

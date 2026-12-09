@@ -1,0 +1,157 @@
+{
+ "_about": "Share-price module content for the HAL case page (2026-12-08, batch 2). Merged into web/data/cases/HAL.json by scripts/cases/merge_price.py. Moves computed from Tiingo daily adjusted closes (scripts/cases/price_stats.py -> data/cases/price_stats_HAL.json); filing times from EDGAR acceptance timestamps. Concurrent news is kind=conf and is not attributed to the incident; press figures are quoted only from the linked sources, differences noted.",
+ "src": {
+  "e_q3": "https://www.sec.gov/Archives/edgar/data/45012/000004501224000061/hal_09302024-erex99.htm",
+  "e_q4": "https://www.sec.gov/Archives/edgar/data/45012/000004501225000007/hal_12312024-erex99.htm",
+  "rt_hal": "https://www.thestar.com.my/tech/tech-news/2024/08/22/top-us-oilfield-firm-halliburton-hit-by-cyberattack-source-says",
+  "bb_hal": "https://worldoil.com/news/2024/8/23/halliburton-alerts-oil-clients-after-cybersecurity-breach-activates-response-plan/"
+ },
+ "price": {
+  "win": [
+   "2024-07-22",
+   "2025-02-26"
+  ],
+  "base": "2024-09-03",
+  "peers": [
+   "SPY",
+   "XLE"
+  ],
+  "nodes": [
+   {
+    "d": "2024-08-22",
+    "kind": "sec",
+    "src": "x8_1",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Item 8.01 8-K (after the close)",
+     "zh": "Item 8.01 8-K（收盘后提交）"
+    },
+    "note": {
+     "en": "Filed after the close: unauthorised access found on 21 August; some systems taken offline; materiality being assessed. Reuters had reported the attack, citing a source, on the evening of 21 August; HAL −0.2% on 22 August. HAL +2.0% on 23 August (SPY +1.1%, XLE +1.5%); Bloomberg reported the shares up 1.96% at 12:38 p.m. that day.",
+     "zh": "收盘后提交：8月21日发现未经授权访问；部分系统下线；正在评估重大性。路透社已于 8月21日 晚间援引消息人士报道攻击；8月22日 HAL 下跌 0.2%。8月23日 HAL 上涨 2.0%（SPY +1.1%，XLE +1.5%）；彭博社报道当天中午 12:38 股价上涨 1.96%。"
+    },
+    "src2": "bb_hal",
+    "by2": "Bloomberg"
+   },
+   {
+    "d": "2024-09-03",
+    "kind": "sec",
+    "src": "k8_1",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Item 1.05 8-K (before the open)",
+     "zh": "Item 1.05 8-K（开盘前提交）"
+    },
+    "note": {
+     "en": "Filed before the open: data exfiltrated, business applications disrupted; not reasonably likely to have a material impact on financial condition or results. HAL −4.0% on 3 September, when SPY fell 2.1% and XLE 2.5%.",
+     "zh": "开盘前提交：数据被窃取，业务应用受干扰；认为不太可能对财务状况或经营成果产生重大影响。9月3日 HAL 下跌 4.0%，当天 SPY 下跌 2.1%，XLE 下跌 2.5%。"
+    }
+   },
+   {
+    "d": "2024-11-07",
+    "kind": "earn",
+    "src": "e_q3",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q3 2024 results (before the open)",
+     "zh": "2024 年三季度业绩（开盘前）"
+    },
+    "note": {
+     "en": "Released before the open: a $35 million pre-tax charge for the incident within $116 million of impairments and other charges; lost or delayed revenue from the incident and Gulf of Mexico storms cut adjusted EPS by $0.02. HAL −3.1% on 7 November (SPY +0.8%, XLE −0.5%).",
+     "zh": "开盘前发布：1.16 亿美元减值及其他费用中有 3,500 万美元税前费用与事件相关；事件和墨西哥湾风暴造成的收入损失或延迟使调整后每股收益减少 0.02 美元。11月7日 HAL 下跌 3.1%（SPY +0.8%，XLE −0.5%）。"
+    }
+   },
+   {
+    "d": "2025-01-22",
+    "kind": "earn",
+    "src": "e_q4",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q4 2024 results (before the open)",
+     "zh": "2024 年四季度业绩（开盘前）"
+    },
+    "note": {
+     "en": "Released before the open; no new incident charge in the fourth quarter. HAL −3.6% on 22 January (SPY +0.6%, XLE −1.8%).",
+     "zh": "开盘前发布；四季度没有新的事件费用。1月22日 HAL 下跌 3.6%（SPY +0.6%，XLE −1.8%）。"
+    }
+   }
+  ]
+ },
+ "ex": {
+  "title": {
+   "en": "HAL fell 4.0% on the day of the Item 1.05 8-K, with the energy ETF down 2.5%; over the window it lagged the ETF by 14 points",
+   "zh": "Item 1.05 8-K 当天 HAL 下跌 4.0%，能源 ETF 下跌 2.5%；整个窗口内落后该 ETF 14 个百分点"
+  },
+  "src": {
+   "en": "Prices: Tiingo, daily adjusted close, rebased to 100 at the close on 3 Sep 2024; SPY = S&amp;P 500 ETF, XLE = energy ETF. Window: 30 trading days before to 120 after. Events: SEC EDGAR, Reuters, Bloomberg; each marker links to its source. Descriptive only; no abnormal returns.",
+   "zh": "股价：Tiingo 日调整收盘价，以 2024年9月3日收盘为 100；SPY 为标普 500 ETF，XLE 为能源 ETF。窗口：前 30 至后 120 个交易日。事件：SEC EDGAR、路透社、彭博社；每个标记都链接到出处。仅作描述，不计算超额收益。"
+  }
+ },
+ "story": {
+  "after": "Outcome",
+  "ex": "price",
+  "nodes": true,
+  "k": {
+   "en": "Share price",
+   "zh": "股价"
+  },
+  "h": {
+   "en": "The news came out first through Reuters; the Item 1.05 day fell with the sector",
+   "zh": "消息先由路透社报道；Item 1.05 申报当天随板块下跌"
+  },
+  "ps": [
+   {
+    "en": "Reuters reported the attack on 21 August, citing a source, before any filing; HAL moved little the next day (−0.2%). The Item 8.01 8-K came after the close on 22 August, and HAL rose 2.0% on 23 August with the market; Bloomberg reported a 1.96% rise at midday. The Item 1.05 8-K came before the open on 3 September; HAL fell 4.0% that day, against −2.1% for SPY and −2.5% for the energy ETF. From the close on 20 August to the close on 3 September, HAL fell 4.0% while XLE rose 0.4%. <a data-src='rt_hal'></a> <a data-src='x8_1'></a> <a data-src='bb_hal'></a> <a data-src='k8_1'></a>",
+    "zh": "8月21日 路透社援引消息人士报道了这次攻击，早于任何申报；次日 HAL 波动很小（−0.2%）。Item 8.01 8-K 于 8月22日收盘后提交，8月23日 HAL 随大盘上涨 2.0%；彭博社报道当天中午上涨 1.96%。Item 1.05 8-K 于 9月3日开盘前提交，当天 HAL 下跌 4.0%，SPY 下跌 2.1%，能源 ETF 下跌 2.5%。从 8月20日收盘到 9月3日收盘，HAL 下跌 4.0%，XLE 上涨 0.4%。 <a data-src='rt_hal'></a> <a data-src='x8_1'></a> <a data-src='bb_hal'></a> <a data-src='k8_1'></a>"
+   },
+   {
+    "en": "Third-quarter results on 7 November carried the $35 million charge; HAL fell 3.1% that day. Over the whole window, from the close on 3 September to 26 February 2025, HAL lost 12.2%, against +8.4% for SPY and +1.8% for XLE. <a data-src='e_q3'></a> <a data-src='e_q4'></a>",
+    "zh": "11月7日 的三季度业绩计入 3,500 万美元费用，当天 HAL 下跌 3.1%。整个窗口（9月3日收盘至 2025年2月26日）HAL 下跌 12.2%，SPY 上涨 8.4%，XLE 上涨 1.8%。 <a data-src='e_q3'></a> <a data-src='e_q4'></a>"
+   },
+   {
+    "en": "All moves are computed from daily adjusted closes (Tiingo). Bloomberg’s 1.96% was an intraday figure at 12:38 p.m.; the close-to-close move that day was also 2.0%. A Reuters report on the results day gave a late-morning fall of 5.3%, but the repost found shows no byline, so it is not used.",
+    "zh": "所有涨跌幅均按 Tiingo 的日调整收盘价计算。彭博社的 1.96% 是中午 12:38 的盘中数字；当天收盘对收盘的涨幅也是 2.0%。一篇路透社业绩日报道称上午晚些时候下跌 5.3%，但找到的转载没有署名，因此不采用。"
+   }
+  ],
+  "after_ps": [
+   {
+    "en": "Dated events in Exhibit C2 (numbers match the chart):",
+    "zh": "图表 C2 中的事件（编号与图中一致）："
+   }
+  ]
+ },
+ "sources": [
+  {
+   "src": "rt_hal",
+   "label": {
+    "en": "Reuters (Liz Hampton), repost by The Star · 21 Aug 2024",
+    "zh": "路透社（Liz Hampton），The Star 转载 · 2024年8月21日"
+   }
+  },
+  {
+   "src": "bb_hal",
+   "label": {
+    "en": "Bloomberg (David Wethe, Katrina Manson), repost by World Oil · 23 Aug 2024",
+    "zh": "彭博社（David Wethe、Katrina Manson），World Oil 转载 · 2024年8月23日"
+   }
+  },
+  {
+   "src": "e_q3",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q3 2024 results) · 7 Nov 2024",
+    "zh": "8-K 附件 99.1（2024 年三季度业绩）· 2024年11月7日"
+   }
+  },
+  {
+   "src": "e_q4",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q4 2024 results) · 22 Jan 2025",
+    "zh": "8-K 附件 99.1（2024 年四季度业绩）· 2025年1月22日"
+   }
+  }
+ ],
+ "notes": {
+  "en": "Facts come from the linked filings and dated news reports. Share prices are descriptive context only: no abnormal returns or statistical tests. Filing times are EDGAR acceptance times.",
+  "zh": "事实来自所链接的申报文件和有日期的新闻报道。股价仅作描述性背景，不计算超额收益，不做统计检验。申报时间按 EDGAR 受理时间。"
+ }
+}

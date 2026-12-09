@@ -1,0 +1,179 @@
+{
+ "_about": "Share-price module content for the NUE case page (2026-12-09, batch 3). Merged into web/data/cases/NUE.json by scripts/cases/merge_price.py. Moves computed from Tiingo daily adjusted closes (scripts/cases/price_stats.py -> data/cases/price_stats_NUE.json); filing times from EDGAR acceptance timestamps. Concurrent news is kind=conf and is not attributed to the incident; press figures are quoted only from the linked sources, differences noted.",
+ "src": {
+  "e_q1": "https://www.sec.gov/Archives/edgar/data/73309/000119312525100774/d809255dex991.htm",
+  "e_q2": "https://www.sec.gov/Archives/edgar/data/73309/000119312525166550/d82440dex991.htm",
+  "rt_nue": "https://www.aol.com/news/steelmaker-nucor-halts-production-cyber-105657389.html",
+  "bb_nue": "https://www.insurancejournal.com/news/southeast/2025/05/14/823663.htm",
+  "wh_tariff": "https://www.federalregister.gov/documents/2025/06/09/2025-10524/adjusting-imports-of-aluminum-and-steel-into-the-united-states"
+ },
+ "price": {
+  "win": [
+   "2025-04-01",
+   "2025-11-04"
+  ],
+  "base": "2025-05-14",
+  "peers": [
+   "SPY",
+   "XLB"
+  ],
+  "nodes": [
+   {
+    "d": "2025-04-28",
+    "kind": "earn",
+    "src": "e_q1",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q1 2025 results (after the close)",
+     "zh": "2025 年一季度业绩（收盘后）"
+    },
+    "note": {
+     "en": "Released after the close, two weeks before the incident filing, with an outlook for higher second-quarter earnings. NUE +1.9% on 29 April (SPY +0.6%, XLB +0.8%).",
+     "zh": "收盘后发布，比事件申报早两周，并预计二季度盈利上升。4月29日 NUE 上涨 1.9%（SPY +0.6%，XLB +0.8%）。"
+    }
+   },
+   {
+    "d": "2025-05-14",
+    "kind": "sec",
+    "src": "k8_1",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Item 1.05 8-K (before the open)",
+     "zh": "Item 1.05 8-K（开盘前提交）"
+    },
+    "note": {
+     "en": "Filed before the open: unauthorised access to some IT systems; certain production halted as a precaution and being restarted; materiality still being monitored. Reuters and Bloomberg reported the halt the same morning, without share-price figures. NUE −1.6% that day (SPY +0.1%, XLB −0.9%) and −1.4% on 15 May (XLB +1.0%).",
+     "zh": "开盘前提交：部分 IT 系统遭未经授权访问；作为预防措施暂停部分生产，正在恢复；重大性仍在关注。路透社和彭博社当天上午报道了停产，没有给出股价数字。当天 NUE 下跌 1.6%（SPY +0.1%，XLB −0.9%），5月15日 再跌 1.4%（XLB +1.0%）。"
+    },
+    "src2": "rt_nue",
+    "by2": "Reuters"
+   },
+   {
+    "d": "2025-06-03",
+    "kind": "conf",
+    "src": "wh_tariff",
+    "by": "Federal Register",
+    "label": {
+     "en": "Steel tariff raised to 50% (proclamation)",
+     "zh": "钢铁关税提高到 50%（总统公告）"
+    },
+    "note": {
+     "en": "Concurrent news: a proclamation of 3 June raised the tariff on steel imports from 25% to 50% from 4 June. NUE rose 10.1% on 2 June, the trading day before (XLB +0.6%).",
+     "zh": "同期其他消息：6月3日 的总统公告把进口钢铁关税从 25% 提高到 50%，6月4日 起生效。前一个交易日 6月2日 NUE 上涨 10.1%（XLB +0.6%）。"
+    }
+   },
+   {
+    "d": "2025-06-20",
+    "kind": "sec",
+    "src": "k8_2",
+    "by": "SEC 8-K/A",
+    "label": {
+     "en": "8-K/A (before the open)",
+     "zh": "8-K/A（开盘前提交）"
+    },
+    "note": {
+     "en": "Filed before the open: a threat actor exfiltrated limited data; production and applications restored; not material to operations, financial condition or results. Markets were closed on 19 June; from the close on 18 June NUE fell 1.5% (SPY −0.2%, XLB −0.7%).",
+     "zh": "开盘前提交：攻击者窃取了有限数据；生产和应用已恢复；对运营、财务状况和经营成果都不重大。6月19日 休市；从 6月18日收盘算起 NUE 下跌 1.5%（SPY −0.2%，XLB −0.7%）。"
+    }
+   },
+   {
+    "d": "2025-07-28",
+    "kind": "earn",
+    "src": "e_q2",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q2 2025 results (after the close)",
+     "zh": "2025 年二季度业绩（收盘后）"
+    },
+    "note": {
+     "en": "Released after the close; the release does not mention the incident. NUE −2.7% on 29 July (XLB −0.4%).",
+     "zh": "收盘后发布；新闻稿没有提到事件。7月29日 NUE 下跌 2.7%（XLB −0.4%）。"
+    }
+   }
+  ]
+ },
+ "ex": {
+  "title": {
+   "en": "NUE fell 1.6% on the day of the Item 1.05 8-K and 1.4% the next; the largest rise in the weeks after came with a steel-tariff increase",
+   "zh": "Item 1.05 8-K 当天 NUE 下跌 1.6%，次日再跌 1.4%；之后几周最大的涨幅出现在钢铁关税上调时"
+  },
+  "src": {
+   "en": "Prices: Tiingo, daily adjusted close, rebased to 100 at the close on 14 May 2025; SPY = S&amp;P 500 ETF, XLB = materials ETF. Window: 30 trading days before to 120 after. Events: SEC EDGAR, Reuters, Bloomberg, Federal Register; each marker links to its source. Descriptive only; no abnormal returns.",
+   "zh": "股价：Tiingo 日调整收盘价，以 2025年5月14日收盘为 100；SPY 为标普 500 ETF，XLB 为原材料 ETF。窗口：前 30 至后 120 个交易日。事件：SEC EDGAR、路透社、彭博社、联邦公报；每个标记都链接到出处。仅作描述，不计算超额收益。"
+  }
+ },
+ "story": {
+  "after": "Outcome",
+  "ex": "price",
+  "nodes": true,
+  "k": {
+   "en": "Share price",
+   "zh": "股价"
+  },
+  "h": {
+   "en": "Two down days on the filing, then a tariff rally",
+   "zh": "申报后连跌两天，随后关税带动上涨"
+  },
+  "ps": [
+   {
+    "en": "Nucor filed the Item 1.05 8-K before the open on 14 May. Reuters (Aatreyee Dasgupta) and Bloomberg (Ryan Gallagher) reported the production halt that morning; neither gave a share-price figure. NUE closed 1.6% lower that day, while SPY rose 0.1% and the materials ETF fell 0.9%, and lost another 1.4% on 15 May as XLB rose 1.0%. Over the two days NUE fell 2.9%, against +0.1% for XLB. <a data-src='k8_1'></a> <a data-src='rt_nue'></a> <a data-src='bb_nue'></a>",
+    "zh": "纽柯于 5月14日开盘前提交 Item 1.05 8-K。路透社（Aatreyee Dasgupta）和彭博社（Ryan Gallagher）当天上午报道了停产，都没有给出股价数字。当天 NUE 收盘下跌 1.6%，SPY 上涨 0.1%，原材料 ETF 下跌 0.9%；5月15日 NUE 再跌 1.4%，XLB 上涨 1.0%。两天合计 NUE 下跌 2.9%，XLB 上涨 0.1%。 <a data-src='k8_1'></a> <a data-src='rt_nue'></a> <a data-src='bb_nue'></a>"
+   },
+   {
+    "en": "Between the 8-K and the 8-K/A the largest move was policy, not the incident: on 2 June NUE rose 10.1% while XLB rose 0.6%, the trading day before a proclamation raised the steel import tariff from 25% to 50%. The 8-K/A came before the open on 20 June, after the 19 June market holiday; from the close on 18 June NUE fell 1.5%, XLB 0.7%. From the close on 14 May to 4 November NUE gained 24.3%, against +15.6% for SPY and +0.3% for XLB; the tariff and steel prices weigh on that figure, so it is not attributed to the incident. <a data-src='wh_tariff'></a> <a data-src='k8_2'></a>",
+    "zh": "从 8-K 到 8-K/A 之间最大的波动来自政策，而不是事件：6月2日 NUE 上涨 10.1%，XLB 上涨 0.6%，次日总统公告把进口钢铁关税从 25% 提高到 50%。8-K/A 在 6月19日 休市后、6月20日 开盘前提交；从 6月18日 收盘算起 NUE 下跌 1.5%，XLB 下跌 0.7%。从 5月14日收盘到 11月4日，NUE 上涨 24.3%，SPY 上涨 15.6%，XLB 上涨 0.3%；关税和钢价对这一数字影响很大，因此不归因于事件。 <a data-src='wh_tariff'></a> <a data-src='k8_2'></a>"
+   },
+   {
+    "en": "All moves are computed from daily adjusted closes (Tiingo). Neither news report on 14 May gives a share-price figure, so there is nothing to compare with the close.",
+    "zh": "所有涨跌幅均按 Tiingo 的日调整收盘价计算。5月14日 的两篇报道都没有给出股价数字，所以无法与收盘价对照。"
+   }
+  ],
+  "after_ps": [
+   {
+    "en": "Dated events in Exhibit C2 (numbers match the chart; grey rings are concurrent news):",
+    "zh": "图表 C2 中的事件（编号与图中一致；灰色空心圈为同期其他消息）："
+   }
+  ]
+ },
+ "sources": [
+  {
+   "src": "rt_nue",
+   "label": {
+    "en": "Reuters (Aatreyee Dasgupta), repost by AOL · 14 May 2025",
+    "zh": "路透社（Aatreyee Dasgupta），AOL 转载 · 2025年5月14日"
+   }
+  },
+  {
+   "src": "bb_nue",
+   "label": {
+    "en": "Bloomberg (Ryan Gallagher), repost by Insurance Journal · 14 May 2025",
+    "zh": "彭博社（Ryan Gallagher），Insurance Journal 转载 · 2025年5月14日"
+   }
+  },
+  {
+   "src": "wh_tariff",
+   "label": {
+    "en": "Proclamation 10947, Adjusting Imports of Aluminum and Steel (Federal Register) · signed 3 Jun 2025",
+    "zh": "第 10947 号总统公告《调整铝和钢铁进口》（联邦公报）· 2025年6月3日 签署"
+   }
+  },
+  {
+   "src": "e_q1",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q1 2025 results) · 28 Apr 2025",
+    "zh": "8-K 附件 99.1（2025 年一季度业绩）· 2025年4月28日"
+   }
+  },
+  {
+   "src": "e_q2",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q2 2025 results) · 28 Jul 2025",
+    "zh": "8-K 附件 99.1（2025 年二季度业绩）· 2025年7月28日"
+   }
+  }
+ ],
+ "notes": {
+  "en": "Facts come from the linked filings and dated news reports. Share prices are descriptive context only: no abnormal returns or statistical tests. Filing times are EDGAR acceptance times.",
+  "zh": "事实来自所链接的申报文件和有日期的新闻报道。股价仅作描述性背景，不计算超额收益，不做统计检验。申报时间按 EDGAR 受理时间。"
+ }
+}

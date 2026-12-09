@@ -1,0 +1,932 @@
+{
+ "id": "T",
+ "ticker": "T",
+ "deep": true,
+ "company": "AT&T INC.",
+ "cik": "0000732717",
+ "short": {
+  "en": "AT&T",
+  "zh": "AT&T"
+ },
+ "sector": "Communication",
+ "sp500": true,
+ "day0": "2024-04-19",
+ "day0_is_filing": false,
+ "filed": "2024-07-12",
+ "src": {
+  "k8_1": "https://www.sec.gov/Archives/edgar/data/732717/000073271724000046/t-20240506.htm",
+  "k240223": "https://www.sec.gov/Archives/edgar/data/732717/000073271724000009/t-20231231.htm",
+  "q240725": "https://www.sec.gov/Archives/edgar/data/732717/000073271724000053/t-20240630.htm",
+  "k250212": "https://www.sec.gov/Archives/edgar/data/732717/000073271725000013/t-20241231.htm",
+  "k260209": "https://www.sec.gov/Archives/edgar/data/732717/000073271726000120/t-20251231.htm",
+  "e_q2": "https://www.sec.gov/Archives/edgar/data/732717/000073271724000050/t-2q2024exhibit991.htm",
+  "e_q3": "https://www.sec.gov/Archives/edgar/data/732717/000073271724000056/t3q2024exhibit991.htm",
+  "x_aid": "https://www.sec.gov/Archives/edgar/data/732717/000073271724000062/ex991pressreleasedateddece.htm",
+  "rt_t": "https://investing.com/news/stock-market-news/att-says-data-from-around-109-million-us-customer-accounts-illegally-downloaded-3517157",
+  "ap_t": "https://www.news4jax.com/business/2024/07/12/att-2022-security-breach-hits-nearly-all-cellular-customers-and-landline-accounts-with-contact/",
+  "bb_vz": "https://ca.finance.yahoo.com/news/verizon-revenue-misses-estimates-lower-135321977.html",
+  "rt_aid": "https://ca.investing.com/news/stock-market-news/att-expects-over-18-billion-in-free-cash-flow-in-2027-driven-by-5g-fiber-expansion-3733581"
+ },
+ "eyebrow": {
+  "en": "Case · Item 1.05 incident · Communication",
+  "zh": "案例 · Item 1.05 事件 · Communication"
+ },
+ "h1": {
+  "en": "AT&T: call records of nearly every wireless customer, filed after two DOJ delays",
+  "zh": "AT&T：几乎所有无线客户的通话记录，两次获司法部准许延迟后才申报"
+ },
+ "dek": {
+  "en": "Attackers copied AT&T’s records of customer calls and texts from a workspace on a third-party cloud platform. The Justice Department twice allowed AT&T to delay disclosure; the 8-K came 84 days after AT&T learned of the claim and said the incident was not reasonably likely to be material.",
+  "zh": "攻击者从 AT&T 在第三方云平台上的一个工作空间复制了客户通话和短信记录。美国司法部两次准许 AT&T 延迟披露；8-K 在 AT&T 获悉攻击者声称后 84 天才提交，并称事件不太可能产生重大影响。"
+ },
+ "ex": {
+  "timeline": {
+   "title": {
+    "en": "84 days from the threat actor’s claim to the 8-K, after two Justice Department delay findings; no amendment followed",
+    "zh": "从攻击者声称得手到 8-K 用了 84 天，其间司法部两次认定可推迟披露；此后没有修订"
+   },
+   "src": {
+    "en": "Source: SEC EDGAR, AT&amp;T 8-K (Item 1.05) of 12 Jul 2024, 10-Q for Q2 2024 and 10-K filings for fiscal 2023–2025. The left panel zooms into Apr–Aug 2024.",
+    "zh": "来源：SEC EDGAR，AT&amp;T 2024年7月12日 8-K（Item 1.05）、2024 年 Q2 的 10-Q、2023 至 2025 财年 10-K。左侧面板放大显示 2024年4–8月。"
+   }
+  },
+  "matrix": {
+   "title": {
+    "en": "Item 1C’s practices did not change; its “no material effect” sentence was reworded to cover previous incidents",
+    "zh": "Item 1C 的各项做法没有变化；“无重大影响”一句改写为涵盖以往事件"
+   },
+   "src": {
+    "en": "Source: Item 1C of the 10-K for fiscal 2023, 2024 and 2025. Rows are rule-coded by this project’s pipeline. The “no material effect” row turns off after fiscal 2023 because the rule did not match the reworded sentence, which is still there (see the text).",
+    "zh": "来源：2023、2024、2025 财年 10-K 的 Item 1C。各行由本项目的规则编码得出。“无重大影响”一行在 2023 财年之后变为未提及，是因为规则没有匹配到改写后的句子，原文中这句仍在（见正文）。"
+   }
+  },
+  "price": {
+   "title": {
+    "en": "AT&amp;T’s biggest gains in the window came with its own results and investor day, not with the Item 1.05 filing",
+    "zh": "AT&amp;T 窗口内最大的涨幅出现在自己的业绩发布和投资者日，而不在 Item 1.05 申报日"
+   },
+   "src": {
+    "en": "Prices: Tiingo, daily adjusted close, rebased to 100 at the close on 12 Jul 2024; SPY = S&amp;P 500 ETF, XLC = communication-services ETF. Window: 30 trading days before to 120 after. Events: SEC EDGAR, Reuters, AP and Bloomberg; each marker links to its source. Descriptive only; no abnormal returns.",
+    "zh": "股价：Tiingo 日调整收盘价，以 2024年7月12日收盘为 100；SPY 为标普 500 ETF，XLC 为通信服务 ETF。窗口：前 30 至后 120 个交易日。事件：SEC EDGAR、路透社、美联社和彭博；每个标记都链接到出处。仅作描述，不计算超额收益。"
+   }
+  }
+ },
+ "timeline": [
+  {
+   "d": "2024-02-23",
+   "lane": 1,
+   "src": "k240223",
+   "label": {
+    "en": "10-K FY2023",
+    "zh": "10-K 2023 财年"
+   },
+   "short": "10-K 2023",
+   "desc": {
+    "en": "Last annual report before the incident (Item 1C)",
+    "zh": "事发前最后一份年报（Item 1C）"
+   },
+   "mat": false
+  },
+  {
+   "d": "2024-07-12",
+   "lane": 0,
+   "src": "k8_1",
+   "label": "8-K",
+   "desc": {
+    "en": "Item 1.05 8-K after two DOJ delays: not reasonably likely to be material",
+    "zh": "两次司法部延迟后提交 Item 1.05 8-K：不太可能重大"
+   },
+   "mat": true
+  },
+  {
+   "d": "2024-07-25",
+   "lane": 1,
+   "src": "q240725",
+   "label": {
+    "en": "10-Q Q2 2024",
+    "zh": "10-Q 2024 年 Q2"
+   },
+   "short": "10-Q Q2",
+   "desc": {
+    "en": "10-Q: the incident cited as a risk-factor example",
+    "zh": "10-Q：在风险因素中举例提及"
+   },
+   "mat": false
+  },
+  {
+   "d": "2025-02-12",
+   "lane": 1,
+   "src": "k250212",
+   "label": {
+    "en": "10-K FY2024",
+    "zh": "10-K 2024 财年"
+   },
+   "short": "10-K 2024",
+   "desc": {
+    "en": "10-K: the incident cited as a risk-factor example",
+    "zh": "10-K：在风险因素中举例提及"
+   },
+   "mat": false
+  },
+  {
+   "d": "2026-02-09",
+   "lane": 1,
+   "src": "k260209",
+   "label": {
+    "en": "10-K FY2025",
+    "zh": "10-K 2025 财年"
+   },
+   "short": "10-K 2025",
+   "desc": {
+    "en": "10-K: cited again; “have caused” in the risk factor",
+    "zh": "10-K：再次提及；风险因素改为“已经造成”"
+   },
+   "mat": false
+  }
+ ],
+ "materiality": [
+  {
+   "from": "2024-07-12",
+   "to": "2024-07-25",
+   "text": {
+    "en": "Not reasonably likely to be material",
+    "zh": "不太可能重大"
+   }
+  }
+ ],
+ "item1c": {
+  "years": [
+   {
+    "fy": "2023",
+    "filed": "2024-02-23",
+    "words": 958,
+    "src": "k240223"
+   },
+   {
+    "fy": "2024",
+    "filed": "2025-02-12",
+    "words": 1005,
+    "src": "k250212"
+   },
+   {
+    "fy": "2025",
+    "filed": "2026-02-09",
+    "words": 1005,
+    "src": "k260209"
+   }
+  ],
+  "rows": [
+   {
+    "k": "m_lead",
+    "v": [
+     "CISO",
+     "CISO",
+     "CISO"
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_rep",
+    "v": [
+     "v_unspec",
+     "v_unspec",
+     "v_unspec"
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_ciso",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_comm",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_q",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_nist",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_assess",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_pen",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_table",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_irp",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_vendor",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_train",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_ins",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_prior",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_nomat",
+    "v": [
+     true,
+     false,
+     false
+    ],
+    "how": "rule"
+   }
+  ],
+  "empty": {
+   "en": "No Item 1C in the data for this company.",
+   "zh": "数据中没有该公司的 Item 1C。"
+  }
+ },
+ "story": [
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "Background",
+    "zh": "背景"
+   },
+   "h": {
+    "en": "A US telecom carrier",
+    "zh": "一家美国电信运营商"
+   },
+   "ps": [
+    {
+     "en": "AT&T is in the Communication sector and in the S&amp;P 500. Its last annual report before the incident, the 10-K filed on 23 Feb 2024, gave Item 1C 958 words; the security lead it named was CISO. <a data-src=\"k240223\"></a>",
+     "zh": "AT&T 属于Communication行业，是标普 500 成分股。事发前最后一份年报（2024年2月23日 提交的 10-K）的 Item 1C 共 958 词，指明的安全负责人为CISO。<a data-src=\"k240223\"></a>"
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "What happened",
+    "zh": "经过"
+   },
+   "h": {
+    "en": "Metadata, not content",
+    "zh": "元数据，而非通话内容"
+   },
+   "ps": [
+    {
+     "en": "On 19 April 2024 AT&T learned that a threat actor claimed to have accessed and copied its call logs. Its investigation found that attackers had accessed an AT&T workspace on a third-party cloud platform and, between 14 and 25 April 2024, exfiltrated records of customer calls and texts from roughly May to October 2022 and from 2 January 2023. <a data-src='k8_1'></a>",
+     "zh": "2024 年 4 月 19 日，AT&T 获悉一名攻击者声称访问并复制了其通话记录。调查发现，攻击者访问了 AT&T 在第三方云平台上的一个工作空间，并于 2024 年 4 月 14 日至 25 日窃取了约 2022 年 5 月至 10 月以及 2023 年 1 月 2 日的客户通话和短信记录。<a data-src='k8_1'></a>"
+    },
+    {
+     "en": "The records covered nearly all AT&T wireless customers and customers of mobile virtual network operators on its network: the numbers they interacted with, counts and aggregate durations, and for some records cell site identifiers. They did not include the content of calls or texts, Social Security numbers or dates of birth. AT&T said at least one person had been apprehended. <a data-src='k8_1'></a>",
+     "zh": "这些记录覆盖了几乎所有 AT&T 无线客户以及使用其网络的移动虚拟运营商客户：包括与之交互的电话号码、交互次数和累计时长，部分记录还包含基站识别号。记录不包括通话或短信内容、社会安全号码或出生日期。AT&T 称至少已有一人被捕。<a data-src='k8_1'></a>"
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "focus": "mat",
+   "k": {
+    "en": "Materiality wording",
+    "zh": "重大性措辞"
+   },
+   "h": {
+    "en": "A delayed filing that says “not material”",
+    "zh": "延迟提交，结论为“不重大”"
+   },
+   "ps": [
+    {
+     "en": "The Department of Justice determined on 9 May and again on 5 June 2024 that a delay in public disclosure was warranted under Item 1.05(c), and AT&T filed on 12 July. The 8-K said the incident had not had a material impact on operations and was not reasonably likely to materially affect financial condition or results. No amendment followed, and the XBRL material-effect flag in the next two 10-K filings is false.",
+     "zh": "美国司法部于 2024 年 5 月 9 日和 6 月 5 日两次根据 Item 1.05(c) 认定有理由延迟公开披露，AT&T 于 7 月 12 日提交 8-K。8-K 称事件没有对运营产生重大影响，也不太可能对财务状况或经营成果产生重大影响。此后没有修订，之后两份 10-K 中的 XBRL 重大影响标记均为“否”。"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "k8_1",
+     "text": "As of the date of this filing, this incident has not had a material impact on AT&T’s operations, and AT&T does not believe that this incident is reasonably likely to materially impact AT&T’s financial condition or results of operations.",
+     "gl": {
+      "en": "",
+      "zh": "截至申报日，该事件未对 AT&T 的运营产生重大影响，AT&T 也认为该事件不太可能对其财务状况或经营成果产生重大影响。"
+     },
+     "cite": {
+      "en": "8-K · 12 Jul 2024",
+      "zh": "8-K · 2024年7月12日"
+     }
+    },
+    {
+     "src": "k8_1",
+     "text": "On May 9, 2024, and again on June 5, 2024, the U.S. Department of Justice determined that, under Item 1.05(c) of Form 8-K, a delay in providing public disclosure was warranted.",
+     "gl": {
+      "en": "One of the few uses of the national-security delay.",
+      "zh": "少数动用国家安全延迟条款的案例之一。"
+     },
+     "cite": {
+      "en": "8-K · 12 Jul 2024",
+      "zh": "8-K · 2024年7月12日"
+     }
+    }
+   ],
+   "after": []
+  },
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "Outcome",
+    "zh": "结果"
+   },
+   "h": {
+    "en": "One sentence in each later report",
+    "zh": "之后的报告各只有一句话"
+   },
+   "ps": [
+    {
+     "en": "The 10-Q for the second quarter of 2024 and the 10-K filings for 2024 and 2025 cite the incident once, as an example in a risk factor about cyberattacks. No cost figure, litigation detail or Item 1C change tied to the incident was found in them. <a data-src='q240725'></a> <a data-src='k250212'></a> <a data-src='k260209'></a>",
+     "zh": "2024 年第二季度 10-Q 以及 2024、2025 财年 10-K 都只在关于网络攻击的风险因素中把此次事件作为例子提及一次。其中没有找到与事件相关的成本数字、诉讼细节或 Item 1C 变化。<a data-src='q240725'></a> <a data-src='k250212'></a> <a data-src='k260209'></a>"
+    },
+    {
+     "en": "No per-period cost was disclosed in the filings, so this page has no cost chart.",
+     "zh": "申报文件未披露逐期成本，因此本页不画成本图。"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "q240725",
+     "text": "For example, in July 2024, the Company disclosed a cybersecurity incident on Item 1.05 of Form 8-K relating to the copying of mobile customer call data.",
+     "gl": {
+      "en": "",
+      "zh": "例如，公司于 2024 年 7 月按 8-K 表格 Item 1.05 披露了一起与移动客户通话数据被复制有关的网络安全事件。"
+     },
+     "cite": {
+      "en": "10-Q Q2 2024 · Risk factors",
+      "zh": "10-Q 2024 年 Q2 · 风险因素"
+     }
+    }
+   ]
+  },
+  {
+   "ex": "price",
+   "nodes": true,
+   "k": {
+    "en": "Share price",
+    "zh": "股价"
+   },
+   "h": {
+    "en": "The 8-K day was quiet; the largest moves came with results, a rival’s report and the investor day",
+    "zh": "8-K 当日波动不大；最大的波动来自业绩、同业报告和投资者日"
+   },
+   "ps": [
+    {
+     "en": "The 8-K came out before the open on 12 July. Reuters reported the shares down 1.2% in early trading and AP that they fell slightly; at the close T was down 0.3%, while the S&amp;P 500 ETF rose 0.6% and the communication-services ETF fell 0.3%. T fell another 1.2% on 15 July. The 8-K gave no cost figure, and the later reports cite the incident only as a risk-factor example. <a data-src='k8_1'></a> <a data-src='rt_t'></a> <a data-src='ap_t'></a>",
+     "zh": "8-K 于 7月12日开盘前发布。路透社报道早盘股价下跌 1.2%，美联社称小幅下跌；收盘时 T 下跌 0.3%，标普 500 ETF 上涨 0.6%，通信服务 ETF 下跌 0.3%。7月15日 T 又下跌 1.2%。8-K 没有给出成本数字，之后的定期报告也只把事件作为风险因素示例提及。 <a data-src='k8_1'></a> <a data-src='rt_t'></a> <a data-src='ap_t'></a>"
+    },
+    {
+     "en": "One piece of news in the same weeks is not part of the incident. On 22 July Bloomberg reported that Verizon’s revenue had missed estimates; T fell 3.0% that day while XLC rose 0.4%. From the close on 11 July to the eve of AT&amp;T’s own results on 23 July, T lost 3.5%, against −0.5% for SPY and −1.4% for XLC, over a span that includes that day. <a data-src='bb_vz'></a>",
+     "zh": "同期有一条与网络事件无关的消息：7月22日彭博报道 Verizon 营收不及预期，当日 T 下跌 3.0%，XLC 上涨 0.4%。从 7月11日收盘到 AT&amp;T 自己发布业绩前一天（7月23日），T 下跌 3.5%，SPY 下跌 0.5%，XLC 下跌 1.4%，而这段时间包含上述一天。 <a data-src='bb_vz'></a>"
+    },
+    {
+     "en": "The three largest up days in the window were AT&amp;T’s own events: second-quarter results on 24 July (+5.2% while SPY fell 2.3%), third-quarter results on 23 October (+4.6%) and the investor day on 3 December (+4.6%). Over the whole window, from 12 July to 2 January, T rose 23.0%, against 5.1% for SPY and 13.3% for XLC. These comparisons are descriptive only. <a data-src='e_q2'></a> <a data-src='e_q3'></a> <a data-src='x_aid'></a>",
+     "zh": "窗口内三个最大的上涨日都是 AT&amp;T 自己的事件：7月24日二季度业绩（+5.2%，同日 SPY 下跌 2.3%）、10月23日三季度业绩（+4.6%）和 12月3日投资者日（+4.6%）。整个窗口（7月12日至次年1月2日）T 上涨 23.0%，SPY 上涨 5.1%，XLC 上涨 13.3%。以上对比仅作描述。 <a data-src='e_q2'></a> <a data-src='e_q3'></a> <a data-src='x_aid'></a>"
+    },
+    {
+     "en": "All moves are computed from daily adjusted closes (Tiingo). Reuters’ −1.2% for 12 July was an early-trading figure; the close was −0.3%. Its “more than 4%” for 3 December agrees with the close (+4.6%). <a data-src='rt_aid'></a>",
+     "zh": "所有涨跌幅均按 Tiingo 的日调整收盘价计算。路透社 7月12日的 −1.2% 是早盘数字，收盘为 −0.3%；12月3日“上涨逾 4%”与收盘值（+4.6%）一致。 <a data-src='rt_aid'></a>"
+    },
+    {
+     "en": "Dated events in Exhibit C2 (numbers match the chart; grey rings are concurrent news):",
+     "zh": "图表 C2 中的事件（编号与图中一致；灰色空心圈为同期其他消息）："
+    }
+   ]
+  },
+  {
+   "ex": "matrix",
+   "k": {
+    "en": "Item 1C before and after",
+    "zh": "事发前后的 Item 1C"
+   },
+   "h": {
+    "en": "What the annual report said about governance",
+    "zh": "年报里的治理表述"
+   },
+   "ps": [
+    {
+     "en": "Between the 10-K filed on 23 Feb 2024 and the one filed on 9 Feb 2026, Item 1C went from 958 to 1,005 words, and the rule-coded practices did not change. The “no material effect” row turns off after fiscal 2023, but read by hand the sentence is still there: from fiscal 2024 it speaks of “risks from cybersecurity threats, including as a result of any previous cybersecurity incidents”. Item 1C does not name the April 2024 incident; the risk factors do.",
+     "zh": "从 2024年2月23日 提交的 10-K 到 2026年2月9日 提交的 10-K，Item 1C 从 958 词变为 1,005 词，规则编码的各项做法没有变化。“无重大影响”一行在 2023 财年之后变为未提及，但人工阅读原文，这句话仍在：从 2024 财年起改为“网络安全威胁风险，包括任何以往网络安全事件造成的风险”。Item 1C 没有点名 2024 年 4 月的事件，风险因素部分点名了。"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "k240223",
+     "text": "In 2023, we did not identify and were not aware of any cybersecurity breaches that we believe have materially affected or are reasonably likely to materially affect our business strategy, results of operations, or financial condition.",
+     "gl": {
+      "en": "",
+      "zh": "2023 年，我们没有发现、也不知道任何我们认为已经或合理可能对业务战略、经营成果或财务状况产生重大影响的网络安全入侵。"
+     },
+     "cite": {
+      "en": "10-K FY2023 · Item 1C",
+      "zh": "10-K 2023 财年 · Item 1C"
+     }
+    },
+    {
+     "src": "k250212",
+     "text": "In 2024, we did not identify and were not aware of any risks from cybersecurity threats, including as a result of any previous cybersecurity incidents, that we believe have materially affected or are reasonably likely to materially affect our business strategy, results of operations or financial condition.",
+     "gl": {
+      "en": "",
+      "zh": "2024 年，我们没有发现、也不知道任何我们认为已经或合理可能对业务战略、经营成果或财务状况产生重大影响的网络安全威胁风险，包括任何以往网络安全事件造成的风险。"
+     },
+     "cite": {
+      "en": "10-K FY2024 · Item 1C",
+      "zh": "10-K 2024 财年 · Item 1C"
+     }
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "focus": "mat",
+   "k": {
+    "en": "Observations",
+    "zh": "观察"
+   },
+   "h": {
+    "en": "What the filings show, without a verdict",
+    "zh": "申报文件呈现了什么（不作评判）"
+   },
+   "list": [
+    {
+     "en": "<strong>Timing.</strong> The 8-K came 84 days after AT&amp;T learned of the claim. It says the Justice Department found on 9 May and again on 5 June that a delay was warranted under Item 1.05(c). It is the only 8-K for the incident.",
+     "zh": "<strong>节奏。</strong>8-K 在 AT&amp;T 获悉攻击者声称后 84 天提交。8-K 称司法部在 5月9日 和 6月5日 两次认定可依 Item 1.05(c) 推迟披露。这是该事件唯一的 8-K。"
+    },
+    {
+     "en": "<strong>Wording.</strong> From the 8-K on, the stance is the same: no material impact on operations and not reasonably likely to be material to financial condition or results. The XBRL material-effect flag in the next two 10-Ks is false.",
+     "zh": "<strong>措辞。</strong>从 8-K 起立场一直相同：对运营没有重大影响，对财务状况或经营成果也不太可能重大。之后两份 10-K 的 XBRL 重大影响标记均为 false。"
+    },
+    {
+     "en": "<strong>Cost channel.</strong> No filing gives a cost figure for the incident. The later 10-Q and 10-Ks mention it once each, as an example in a risk factor.",
+     "zh": "<strong>成本渠道。</strong>没有任何申报给出该事件的成本数字。之后的 10-Q 和 10-K 各提到一次，作为风险因素中的例子。"
+    },
+    {
+     "en": "<strong>Item 1C.</strong> The “no material effect” sentence was reworded from “cybersecurity breaches” in fiscal 2023 to “risks from cybersecurity threats, including as a result of any previous cybersecurity incidents” from fiscal 2024. The rule coding reads that as the sentence disappearing.",
+     "zh": "<strong>Item 1C。</strong>“无重大影响”一句从 2023 财年的“网络安全入侵”改为 2024 财年起的“网络安全威胁风险，包括任何以往网络安全事件造成的风险”。规则编码把这一改写读成了该句消失。"
+    },
+    {
+     "en": "<strong>Share price.</strong> T closed down 0.3% on the 8-K day. The three largest up days in the window were AT&amp;T’s own results and investor day (+5.2%, +4.6%, +4.6%).",
+     "zh": "<strong>股价。</strong>8-K 当日 T 收跌 0.3%。窗口内最大的三个上涨日都是 AT&amp;T 自己的业绩发布和投资者日（+5.2%、+4.6%、+4.6%）。"
+    }
+   ]
+  }
+ ],
+ "rail": [
+  {
+   "h": {
+    "en": "Company",
+    "zh": "公司"
+   },
+   "rows": [
+    [
+     {
+      "en": "Ticker",
+      "zh": "代码"
+     },
+     "T"
+    ],
+    [
+     {
+      "en": "Name",
+      "zh": "名称"
+     },
+     {
+      "en": "AT&T",
+      "zh": "AT&T"
+     }
+    ],
+    [
+     "CIK",
+     "0000732717"
+    ],
+    [
+     {
+      "en": "Sector",
+      "zh": "行业"
+     },
+     {
+      "en": "Communication",
+      "zh": "Communication"
+     }
+    ],
+    [
+     {
+      "en": "S&amp;P 500",
+      "zh": "标普 500"
+     },
+     {
+      "en": "Yes",
+      "zh": "是"
+     }
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Incident",
+    "zh": "事件"
+   },
+   "rows": [
+    [
+     {
+      "en": "Learned of the claim",
+      "zh": "获悉攻击者声称"
+     },
+     {
+      "en": "19 Apr 2024",
+      "zh": "2024年4月19日"
+     }
+    ],
+    [
+     {
+      "en": "First 8-K",
+      "zh": "首份 8-K"
+     },
+     {
+      "en": "12 Jul 2024",
+      "zh": "2024年7月12日"
+     }
+    ],
+    [
+     {
+      "en": "Days to 8-K",
+      "zh": "提交用时（天）"
+     },
+     "84"
+    ],
+    [
+     {
+      "en": "8-K/A filed",
+      "zh": "8-K/A 份数"
+     },
+     "0"
+    ],
+    [
+     {
+      "en": "Materiality (hand-coded)",
+      "zh": "重大性（人工编码）"
+     },
+     {
+      "en": "not material",
+      "zh": "不重大"
+     }
+    ],
+    [
+     {
+      "en": "Financial effect",
+      "zh": "财务影响"
+     },
+     {
+      "en": "not material",
+      "zh": "不重大"
+     }
+    ],
+    [
+     {
+      "en": "Automatic code",
+      "zh": "自动编码"
+     },
+     {
+      "en": "not material",
+      "zh": "不重大"
+     }
+    ],
+    [
+     {
+      "en": "Flags",
+      "zh": "标记"
+     },
+     {
+      "en": "data taken, third party involved",
+      "zh": "数据被窃取、涉及第三方"
+     }
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Key figures",
+    "zh": "关键数字"
+   },
+   "rows": [
+    [
+     {
+      "en": "DOJ delay determinations",
+      "zh": "司法部延迟认定"
+     },
+     [
+      {
+       "en": "2 (9 May, 5 Jun 2024)",
+       "zh": "2 次（2024 年 5 月 9 日、6 月 5 日）"
+      },
+      "k8_1"
+     ]
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Item 1C before the incident",
+    "zh": "事发前的 Item 1C"
+   },
+   "rows": [
+    [
+     {
+      "en": "Security lead",
+      "zh": "安全负责人"
+     },
+     "CISO"
+    ],
+    [
+     {
+      "en": "Reports to",
+      "zh": "汇报对象"
+     },
+     {
+      "en": "not stated",
+      "zh": "未说明"
+     }
+    ],
+    [
+     {
+      "en": "Words",
+      "zh": "词数"
+     },
+     "958"
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "src": "k240223",
+   "label": {
+    "en": "10-K FY2023",
+    "zh": "10-K 2023 财年"
+   }
+  },
+  {
+   "src": "k8_1",
+   "label": {
+    "en": "8-K · 12 Jul 2024",
+    "zh": "8-K · 2024年7月12日"
+   }
+  },
+  {
+   "src": "q240725",
+   "label": {
+    "en": "10-Q Q2 2024",
+    "zh": "10-Q 2024 年 Q2"
+   }
+  },
+  {
+   "src": "k250212",
+   "label": {
+    "en": "10-K FY2024",
+    "zh": "10-K 2024 财年"
+   }
+  },
+  {
+   "src": "k260209",
+   "label": {
+    "en": "10-K FY2025",
+    "zh": "10-K 2025 财年"
+   }
+  },
+  {
+   "src": "e_q2",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q2 2024 results) · 24 Jul 2024",
+    "zh": "8-K 附件 99.1（2024 年二季度业绩）· 2024年7月24日"
+   }
+  },
+  {
+   "src": "e_q3",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q3 2024 results) · 23 Oct 2024",
+    "zh": "8-K 附件 99.1（2024 年三季度业绩）· 2024年10月23日"
+   }
+  },
+  {
+   "src": "x_aid",
+   "label": {
+    "en": "8-K Ex. 99.1 (Analyst &amp; Investor Day) · 3 Dec 2024",
+    "zh": "8-K 附件 99.1（分析师与投资者日）· 2024年12月3日"
+   }
+  },
+  {
+   "src": "rt_t",
+   "label": {
+    "en": "Reuters · 12 Jul 2024",
+    "zh": "路透社 · 2024年7月12日"
+   }
+  },
+  {
+   "src": "ap_t",
+   "label": {
+    "en": "AP · 12 Jul 2024",
+    "zh": "美联社 · 2024年7月12日"
+   }
+  },
+  {
+   "src": "bb_vz",
+   "label": {
+    "en": "Bloomberg · 22 Jul 2024",
+    "zh": "彭博 · 2024年7月22日"
+   }
+  },
+  {
+   "src": "rt_aid",
+   "label": {
+    "en": "Reuters · 3 Dec 2024",
+    "zh": "路透社 · 2024年12月3日"
+   }
+  }
+ ],
+ "price": {
+  "win": [
+   "2024-05-29",
+   "2025-01-02"
+  ],
+  "base": "2024-07-12",
+  "peers": [
+   "SPY",
+   "XLC"
+  ],
+  "nodes": [
+   {
+    "d": "2024-07-12",
+    "kind": "sec",
+    "src": "k8_1",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Item 1.05 8-K (before the open)",
+     "zh": "Item 1.05 8-K（开盘前提交）"
+    },
+    "note": {
+     "en": "Call and text records of nearly all wireless customers (May–Oct 2022) downloaded; disclosure had been delayed under the national-security exception. Reuters put the shares down 1.2% in early trading; T closed −0.3% (SPY +0.6%, XLC −0.3%).",
+     "zh": "几乎所有无线用户 2022 年 5–10 月的通话和短信记录被下载；披露曾依国家安全例外推迟。路透社报道早盘股价下跌 1.2%；当日 T 收跌 0.3%（SPY +0.6%，XLC −0.3%）。"
+    },
+    "src2": "rt_t",
+    "by2": "Reuters"
+   },
+   {
+    "d": "2024-07-22",
+    "kind": "conf",
+    "src": "bb_vz",
+    "by": "Bloomberg",
+    "label": {
+     "en": "Verizon results miss",
+     "zh": "Verizon 业绩不及预期"
+    },
+    "note": {
+     "en": "Bloomberg reported Verizon’s second-quarter revenue below estimates and its shares down as much as 7% that morning. T closed −3.0% while XLC rose 0.4%. Concurrent news, not part of the incident.",
+     "zh": "彭博报道 Verizon 二季度营收低于预期，其股价早盘一度下跌 7%。当日 T 收跌 3.0%，XLC 上涨 0.4%。属同期消息，与网络事件无关。"
+    }
+   },
+   {
+    "d": "2024-07-24",
+    "kind": "earn",
+    "src": "e_q2",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q2 2024 results",
+     "zh": "2024 年二季度业绩"
+    },
+    "note": {
+     "en": "Released before the open; the release does not mention the incident. T +5.2% that day while SPY fell 2.3% and XLC 2.6%.",
+     "zh": "开盘前发布；新闻稿未提及该事件。当日 T 上涨 5.2%，SPY 下跌 2.3%，XLC 下跌 2.6%。"
+    }
+   },
+   {
+    "d": "2024-07-25",
+    "kind": "sec",
+    "src": "q240725",
+    "by": "SEC 10-Q",
+    "label": {
+     "en": "10-Q: incident as a risk-factor example",
+     "zh": "10-Q：事件作为风险因素示例"
+    },
+    "note": {
+     "en": "Filed after the close; cites the incident once, as an example in a cyber risk factor, with no cost figure. T −0.9% the next day (XLC +1.9%).",
+     "zh": "收盘后提交；只在网络风险因素中把事件作为示例提及一次，没有成本数字。次日 T 下跌 0.9%（XLC +1.9%）。"
+    }
+   },
+   {
+    "d": "2024-10-23",
+    "kind": "earn",
+    "src": "e_q3",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q3 2024 results",
+     "zh": "2024 年三季度业绩"
+    },
+    "note": {
+     "en": "Released before the open. T +4.6% that day (SPY −0.9%, XLC −0.8%).",
+     "zh": "开盘前发布。当日 T 上涨 4.6%（SPY −0.9%，XLC −0.8%）。"
+    }
+   },
+   {
+    "d": "2024-12-03",
+    "kind": "ev",
+    "src": "x_aid",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Analyst &amp; Investor Day",
+     "zh": "分析师与投资者日"
+    },
+    "note": {
+     "en": "Targets for 2025–2027 and planned shareholder returns. Reuters reported the shares up more than 4% to their highest since May 2021; T closed +4.6% (XLC +0.8%).",
+     "zh": "公布 2025–2027 年目标和股东回报计划。路透社报道股价上涨逾 4%，创 2021 年 5 月以来新高；当日 T 收涨 4.6%（XLC +0.8%）。"
+    },
+    "src2": "rt_aid",
+    "by2": "Reuters"
+   }
+  ]
+ },
+ "notes": {
+  "en": "Facts come from the linked filings and dated news reports. Share prices are descriptive context only: no abnormal returns or statistical tests. Filing times are EDGAR acceptance times.",
+  "zh": "事实来自所链接的申报文件和有日期的新闻报道。股价仅作描述性背景，不计算超额收益，不做统计检验。申报时间按 EDGAR 受理时间。"
+ },
+ "zoom": [
+  "2024-04-05",
+  "2024-08-10"
+ ]
+}

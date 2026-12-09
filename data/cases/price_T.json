@@ -1,0 +1,215 @@
+{
+ "_about": "Share-price module content for the T case page (2026-12-08, batch 1). Merged into web/data/cases/T.json by scripts/cases/merge_price.py. Moves computed from Tiingo daily adjusted closes (scripts/cases/price_stats.py -> data/cases/price_stats_T.json); filing times from EDGAR acceptance timestamps. Concurrent news is kind=conf and is not attributed to the incident; press figures are quoted only from the linked sources, differences noted.",
+ "src": {
+  "e_q2": "https://www.sec.gov/Archives/edgar/data/732717/000073271724000050/t-2q2024exhibit991.htm",
+  "e_q3": "https://www.sec.gov/Archives/edgar/data/732717/000073271724000056/t3q2024exhibit991.htm",
+  "x_aid": "https://www.sec.gov/Archives/edgar/data/732717/000073271724000062/ex991pressreleasedateddece.htm",
+  "rt_t": "https://investing.com/news/stock-market-news/att-says-data-from-around-109-million-us-customer-accounts-illegally-downloaded-3517157",
+  "ap_t": "https://www.news4jax.com/business/2024/07/12/att-2022-security-breach-hits-nearly-all-cellular-customers-and-landline-accounts-with-contact/",
+  "bb_vz": "https://ca.finance.yahoo.com/news/verizon-revenue-misses-estimates-lower-135321977.html",
+  "rt_aid": "https://ca.investing.com/news/stock-market-news/att-expects-over-18-billion-in-free-cash-flow-in-2027-driven-by-5g-fiber-expansion-3733581"
+ },
+ "price": {
+  "win": [
+   "2024-05-29",
+   "2025-01-02"
+  ],
+  "base": "2024-07-12",
+  "peers": [
+   "SPY",
+   "XLC"
+  ],
+  "nodes": [
+   {
+    "d": "2024-07-12",
+    "kind": "sec",
+    "src": "k8_1",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Item 1.05 8-K (before the open)",
+     "zh": "Item 1.05 8-K（开盘前提交）"
+    },
+    "note": {
+     "en": "Call and text records of nearly all wireless customers (May–Oct 2022) downloaded; disclosure had been delayed under the national-security exception. Reuters put the shares down 1.2% in early trading; T closed −0.3% (SPY +0.6%, XLC −0.3%).",
+     "zh": "几乎所有无线用户 2022 年 5–10 月的通话和短信记录被下载；披露曾依国家安全例外推迟。路透社报道早盘股价下跌 1.2%；当日 T 收跌 0.3%（SPY +0.6%，XLC −0.3%）。"
+    },
+    "src2": "rt_t",
+    "by2": "Reuters"
+   },
+   {
+    "d": "2024-07-22",
+    "kind": "conf",
+    "src": "bb_vz",
+    "by": "Bloomberg",
+    "label": {
+     "en": "Verizon results miss",
+     "zh": "Verizon 业绩不及预期"
+    },
+    "note": {
+     "en": "Bloomberg reported Verizon’s second-quarter revenue below estimates and its shares down as much as 7% that morning. T closed −3.0% while XLC rose 0.4%. Concurrent news, not part of the incident.",
+     "zh": "彭博报道 Verizon 二季度营收低于预期，其股价早盘一度下跌 7%。当日 T 收跌 3.0%，XLC 上涨 0.4%。属同期消息，与网络事件无关。"
+    }
+   },
+   {
+    "d": "2024-07-24",
+    "kind": "earn",
+    "src": "e_q2",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q2 2024 results",
+     "zh": "2024 年二季度业绩"
+    },
+    "note": {
+     "en": "Released before the open; the release does not mention the incident. T +5.2% that day while SPY fell 2.3% and XLC 2.6%.",
+     "zh": "开盘前发布；新闻稿未提及该事件。当日 T 上涨 5.2%，SPY 下跌 2.3%，XLC 下跌 2.6%。"
+    }
+   },
+   {
+    "d": "2024-07-25",
+    "kind": "sec",
+    "src": "q240725",
+    "by": "SEC 10-Q",
+    "label": {
+     "en": "10-Q: incident as a risk-factor example",
+     "zh": "10-Q：事件作为风险因素示例"
+    },
+    "note": {
+     "en": "Filed after the close; cites the incident once, as an example in a cyber risk factor, with no cost figure. T −0.9% the next day (XLC +1.9%).",
+     "zh": "收盘后提交；只在网络风险因素中把事件作为示例提及一次，没有成本数字。次日 T 下跌 0.9%（XLC +1.9%）。"
+    }
+   },
+   {
+    "d": "2024-10-23",
+    "kind": "earn",
+    "src": "e_q3",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q3 2024 results",
+     "zh": "2024 年三季度业绩"
+    },
+    "note": {
+     "en": "Released before the open. T +4.6% that day (SPY −0.9%, XLC −0.8%).",
+     "zh": "开盘前发布。当日 T 上涨 4.6%（SPY −0.9%，XLC −0.8%）。"
+    }
+   },
+   {
+    "d": "2024-12-03",
+    "kind": "ev",
+    "src": "x_aid",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Analyst &amp; Investor Day",
+     "zh": "分析师与投资者日"
+    },
+    "note": {
+     "en": "Targets for 2025–2027 and planned shareholder returns. Reuters reported the shares up more than 4% to their highest since May 2021; T closed +4.6% (XLC +0.8%).",
+     "zh": "公布 2025–2027 年目标和股东回报计划。路透社报道股价上涨逾 4%，创 2021 年 5 月以来新高；当日 T 收涨 4.6%（XLC +0.8%）。"
+    },
+    "src2": "rt_aid",
+    "by2": "Reuters"
+   }
+  ]
+ },
+ "ex": {
+  "title": {
+   "en": "AT&amp;T’s biggest gains in the window came with its own results and investor day, not with the Item 1.05 filing",
+   "zh": "AT&amp;T 窗口内最大的涨幅出现在自己的业绩发布和投资者日，而不在 Item 1.05 申报日"
+  },
+  "src": {
+   "en": "Prices: Tiingo, daily adjusted close, rebased to 100 at the close on 12 Jul 2024; SPY = S&amp;P 500 ETF, XLC = communication-services ETF. Window: 30 trading days before to 120 after. Events: SEC EDGAR, Reuters, AP and Bloomberg; each marker links to its source. Descriptive only; no abnormal returns.",
+   "zh": "股价：Tiingo 日调整收盘价，以 2024年7月12日收盘为 100；SPY 为标普 500 ETF，XLC 为通信服务 ETF。窗口：前 30 至后 120 个交易日。事件：SEC EDGAR、路透社、美联社和彭博；每个标记都链接到出处。仅作描述，不计算超额收益。"
+  }
+ },
+ "story": {
+  "after": "Outcome",
+  "ex": "price",
+  "nodes": true,
+  "k": {
+   "en": "Share price",
+   "zh": "股价"
+  },
+  "h": {
+   "en": "The 8-K day was quiet; the largest moves came with results, a rival’s report and the investor day",
+   "zh": "8-K 当日波动不大；最大的波动来自业绩、同业报告和投资者日"
+  },
+  "ps": [
+   {
+    "en": "The 8-K came out before the open on 12 July. Reuters reported the shares down 1.2% in early trading and AP that they fell slightly; at the close T was down 0.3%, while the S&amp;P 500 ETF rose 0.6% and the communication-services ETF fell 0.3%. T fell another 1.2% on 15 July. The 8-K gave no cost figure, and the later reports cite the incident only as a risk-factor example. <a data-src='k8_1'></a> <a data-src='rt_t'></a> <a data-src='ap_t'></a>",
+    "zh": "8-K 于 7月12日开盘前发布。路透社报道早盘股价下跌 1.2%，美联社称小幅下跌；收盘时 T 下跌 0.3%，标普 500 ETF 上涨 0.6%，通信服务 ETF 下跌 0.3%。7月15日 T 又下跌 1.2%。8-K 没有给出成本数字，之后的定期报告也只把事件作为风险因素示例提及。 <a data-src='k8_1'></a> <a data-src='rt_t'></a> <a data-src='ap_t'></a>"
+   },
+   {
+    "en": "One piece of news in the same weeks is not part of the incident. On 22 July Bloomberg reported that Verizon’s revenue had missed estimates; T fell 3.0% that day while XLC rose 0.4%. From the close on 11 July to the eve of AT&amp;T’s own results on 23 July, T lost 3.5%, against −0.5% for SPY and −1.4% for XLC, over a span that includes that day. <a data-src='bb_vz'></a>",
+    "zh": "同期有一条与网络事件无关的消息：7月22日彭博报道 Verizon 营收不及预期，当日 T 下跌 3.0%，XLC 上涨 0.4%。从 7月11日收盘到 AT&amp;T 自己发布业绩前一天（7月23日），T 下跌 3.5%，SPY 下跌 0.5%，XLC 下跌 1.4%，而这段时间包含上述一天。 <a data-src='bb_vz'></a>"
+   },
+   {
+    "en": "The three largest up days in the window were AT&amp;T’s own events: second-quarter results on 24 July (+5.2% while SPY fell 2.3%), third-quarter results on 23 October (+4.6%) and the investor day on 3 December (+4.6%). Over the whole window, from 12 July to 2 January, T rose 23.0%, against 5.1% for SPY and 13.3% for XLC. These comparisons are descriptive only. <a data-src='e_q2'></a> <a data-src='e_q3'></a> <a data-src='x_aid'></a>",
+    "zh": "窗口内三个最大的上涨日都是 AT&amp;T 自己的事件：7月24日二季度业绩（+5.2%，同日 SPY 下跌 2.3%）、10月23日三季度业绩（+4.6%）和 12月3日投资者日（+4.6%）。整个窗口（7月12日至次年1月2日）T 上涨 23.0%，SPY 上涨 5.1%，XLC 上涨 13.3%。以上对比仅作描述。 <a data-src='e_q2'></a> <a data-src='e_q3'></a> <a data-src='x_aid'></a>"
+   },
+   {
+    "en": "All moves are computed from daily adjusted closes (Tiingo). Reuters’ −1.2% for 12 July was an early-trading figure; the close was −0.3%. Its “more than 4%” for 3 December agrees with the close (+4.6%). <a data-src='rt_aid'></a>",
+    "zh": "所有涨跌幅均按 Tiingo 的日调整收盘价计算。路透社 7月12日的 −1.2% 是早盘数字，收盘为 −0.3%；12月3日“上涨逾 4%”与收盘值（+4.6%）一致。 <a data-src='rt_aid'></a>"
+   }
+  ],
+  "after_ps": [
+   {
+    "en": "Dated events in Exhibit C2 (numbers match the chart; grey rings are concurrent news):",
+    "zh": "图表 C2 中的事件（编号与图中一致；灰色空心圈为同期其他消息）："
+   }
+  ]
+ },
+ "sources": [
+  {
+   "src": "e_q2",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q2 2024 results) · 24 Jul 2024",
+    "zh": "8-K 附件 99.1（2024 年二季度业绩）· 2024年7月24日"
+   }
+  },
+  {
+   "src": "e_q3",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q3 2024 results) · 23 Oct 2024",
+    "zh": "8-K 附件 99.1（2024 年三季度业绩）· 2024年10月23日"
+   }
+  },
+  {
+   "src": "x_aid",
+   "label": {
+    "en": "8-K Ex. 99.1 (Analyst &amp; Investor Day) · 3 Dec 2024",
+    "zh": "8-K 附件 99.1（分析师与投资者日）· 2024年12月3日"
+   }
+  },
+  {
+   "src": "rt_t",
+   "label": {
+    "en": "Reuters · 12 Jul 2024",
+    "zh": "路透社 · 2024年7月12日"
+   }
+  },
+  {
+   "src": "ap_t",
+   "label": {
+    "en": "AP · 12 Jul 2024",
+    "zh": "美联社 · 2024年7月12日"
+   }
+  },
+  {
+   "src": "bb_vz",
+   "label": {
+    "en": "Bloomberg · 22 Jul 2024",
+    "zh": "彭博 · 2024年7月22日"
+   }
+  },
+  {
+   "src": "rt_aid",
+   "label": {
+    "en": "Reuters · 3 Dec 2024",
+    "zh": "路透社 · 2024年12月3日"
+   }
+  }
+ ],
+ "notes": {
+  "en": "Facts come from the linked filings and dated news reports. Share prices are descriptive context only: no abnormal returns or statistical tests. Filing times are EDGAR acceptance times.",
+  "zh": "事实来自所链接的申报文件和有日期的新闻报道。股价仅作描述性背景，不计算超额收益，不做统计检验。申报时间按 EDGAR 受理时间。"
+ }
+}

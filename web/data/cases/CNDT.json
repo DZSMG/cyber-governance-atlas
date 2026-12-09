@@ -1,0 +1,1173 @@
+{
+ "id": "CNDT",
+ "ticker": "CNDT",
+ "deep": true,
+ "company": "CONDUENT Inc",
+ "cik": "0001677703",
+ "short": {
+  "en": "Conduent",
+  "zh": "Conduent"
+ },
+ "sector": "Industrials",
+ "sp500": false,
+ "day0": "2025-01-13",
+ "day0_is_filing": false,
+ "filed": "2025-04-14",
+ "src": {
+  "k8_1": "https://www.sec.gov/Archives/edgar/data/1677703/000167770325000067/cndt-20250409.htm",
+  "k250219": "https://www.sec.gov/Archives/edgar/data/1677703/000167770325000029/cndt-20241231.htm",
+  "q250507": "https://www.sec.gov/Archives/edgar/data/1677703/000167770325000076/cndt-20250331.htm",
+  "q250806": "https://www.sec.gov/Archives/edgar/data/1677703/000167770325000126/cndt-20250630.htm",
+  "q251107": "https://www.sec.gov/Archives/edgar/data/1677703/000167770325000152/cndt-20250930.htm",
+  "k260219": "https://www.sec.gov/Archives/edgar/data/1677703/000167770326000024/cndt-20251231.htm",
+  "q260511": "https://www.sec.gov/Archives/edgar/data/1677703/000167770326000059/cndt-20260331.htm",
+  "q260810": "https://www.sec.gov/Archives/edgar/data/1677703/000167770326000092/cndt-20260630.htm",
+  "q261105": "https://www.sec.gov/Archives/edgar/data/1677703/000167770326000154/cndt-20260930.htm",
+  "k240221": "https://www.sec.gov/Archives/edgar/data/1677703/000167770324000037/cndt-20231231.htm",
+  "e_q1": "https://www.sec.gov/Archives/edgar/data/1677703/000167770325000075/cndtq12025ex991-pressrelea.htm",
+  "e_q2": "https://www.sec.gov/Archives/edgar/data/1677703/000167770325000125/cndtq22025ex991-pressrelea.htm",
+  "x_buy": "https://www.sec.gov/Archives/edgar/data/1677703/000167770325000095/cndt-20250520.htm",
+  "x_chair": "https://www.sec.gov/Archives/edgar/data/1677703/000167770325000103/cndt-20250625.htm",
+  "x_credit": "https://www.sec.gov/Archives/edgar/data/1677703/000167770325000130/cndt-20250826.htm",
+  "ap_tariff": "https://www.pbs.org/newshour/economy/u-s-stocks-shoot-to-historic-gains-after-trump-pauses-most-of-his-tariffs"
+ },
+ "eyebrow": {
+  "en": "Case · Item 1.05 incident · Industrials",
+  "zh": "案例 · Item 1.05 事件 · 工业"
+ },
+ "h1": {
+  "en": "Conduent: three months from the disruption to the Item 1.05 filing",
+  "zh": "Conduent：从业务中断到 Item 1.05 申报用了三个月"
+ },
+ "dek": {
+  "en": "A threat actor briefly disrupted operations in January 2025 and took client files. Conduent filed its Item 1.05 8-K in April, once data-mining experts had confirmed that the files held personal information on a significant number of people.",
+  "zh": "2025 年 1 月，攻击者短暂干扰了 Conduent 的运营并窃取了客户文件。直到 4 月数据挖掘专家确认文件中含有大量个人信息后，公司才提交 Item 1.05 8-K。"
+ },
+ "ex": {
+  "timeline": {
+   "title": {
+    "en": "One Item 1.05 filing, 91 days after the disruption; the cost figure came three weeks later in the 10-Q",
+    "zh": "中断 91 天后才有唯一一份 Item 1.05 申报；成本数字三周后随 10-Q 公布"
+   },
+   "src": {
+    "en": "Source: SEC EDGAR, Conduent 8-K (Item 1.05) of 14 Apr 2025, 10-Q filings for Q1 2025 – Q3 2026 and 10-K filings for fiscal 2024 and 2025. The left panel zooms into Jan–May 2025.",
+    "zh": "来源：SEC EDGAR，Conduent 2025年4月14日 8-K（Item 1.05）、2025 年 Q1 至 2026 年 Q3 的 10-Q、2024 与 2025 财年 10-K。左侧面板放大显示 2025年1–5月。"
+   }
+  },
+  "matrix": {
+   "title": {
+    "en": "Item 1C’s practices did not change; the fiscal 2025 version names the January 2025 event as the exception to its “no material effect” sentence",
+    "zh": "Item 1C 的各项做法没有变化；2025 财年版本把 2025 年 1 月事件列为“无重大影响”一句的例外"
+   },
+   "src": {
+    "en": "Source: Item 1C of the 10-K for fiscal 2023, 2024 and 2025. Rows are rule-coded by this project’s pipeline; the exception sentence was read by hand (see the text).",
+    "zh": "来源：2023、2024、2025 财年 10-K 的 Item 1C。各行由本项目的规则编码得出；例外句为人工阅读原文（见正文）。"
+   }
+  },
+  "price": {
+   "title": {
+    "en": "Most of Conduent’s fall came before the 8-K; the largest later moves fell on days without a company filing",
+    "zh": "Conduent 的大部分跌幅出现在 8-K 之前；此后最大的几次波动都在没有公司申报的日子"
+   },
+   "src": {
+    "en": "Prices: Tiingo, daily adjusted close, rebased to 100 at the close on 14 Apr 2025 (the 8-K was filed after that close); SPY = S&amp;P 500 ETF, XLI = industrials ETF. Window: 30 trading days before to 120 after. Events: SEC EDGAR and AP; each marker links to its source. Descriptive only; no abnormal returns.",
+    "zh": "股价：Tiingo 日调整收盘价，以 2025年4月14日收盘为 100（8-K 在当日收盘后提交）；SPY 为标普 500 ETF，XLI 为工业 ETF。窗口：前 30 至后 120 个交易日。事件：SEC EDGAR 和美联社；每个标记都链接到出处。仅作描述，不计算超额收益。"
+   }
+  },
+  "cost": {
+   "title": {
+    "en": "The cyber-event liability fell from $22 million to nil within a year; an $80 million settlement payable appeared in September 2026",
+    "zh": "网络事件负债一年内从 2,200 万美元降为零；2026 年 9 月出现 8,000 万美元应付和解款"
+   },
+   "src": {
+    "en": "Source: Conduent 10-Q and 10-K filings, other current liabilities at each quarter end (a balance, not an expense), $ millions; the basis differs by company, as each discloses it. The bars are balances at the date, not expense for the quarter. Mar and Jun 2026: the line is still listed in the 10-Q, with a dash (nil) against $8 million at 31 Dec 2025; it is not missing and was not moved to another line.",
+    "zh": "来源：Conduent 各期 10-Q 与 10-K 中“其他流动负债”附注，各季末余额（余额，不是费用），单位百万美元；口径因公司披露而异。柱子是时点余额，不是当季费用。2026 年 3 月和 6 月：10-Q 仍列出这一行，本期为“—”（零），上年末为 800 万美元；不是缺数，也没有转入其他行。"
+   }
+  }
+ },
+ "timeline": [
+  {
+   "d": "2025-02-19",
+   "lane": 1,
+   "src": "k250219",
+   "label": {
+    "en": "10-K FY2024",
+    "zh": "10-K 2024 财年"
+   },
+   "short": "10-K 2024",
+   "desc": {
+    "en": "Last annual report before the incident (Item 1C)",
+    "zh": "事发前最后一份年报（Item 1C）"
+   },
+   "mat": false
+  },
+  {
+   "d": "2025-04-14",
+   "lane": 0,
+   "src": "k8_1",
+   "label": "8-K",
+   "desc": {
+    "en": "Item 1.05 8-K, 91 days after the disruption; material notification expenses",
+    "zh": "Item 1.05 8-K，中断后 91 天；通知费用重大"
+   },
+   "mat": true
+  },
+  {
+   "d": "2025-05-07",
+   "lane": 1,
+   "src": "q250507",
+   "label": {
+    "en": "10-Q Q1 2025",
+    "zh": "10-Q 2025 年 Q1"
+   },
+   "short": "10-Q Q1",
+   "desc": {
+    "en": "10-Q: $25 million of direct response costs",
+    "zh": "10-Q：直接应对成本 2,500 万美元"
+   },
+   "mat": false
+  },
+  {
+   "d": "2025-08-06",
+   "lane": 1,
+   "src": "q250806",
+   "label": {
+    "en": "10-Q Q2 2025",
+    "zh": "10-Q 2025 年 Q2"
+   },
+   "short": "10-Q Q2",
+   "desc": {
+    "en": "Quarterly report for the period ended 30 Jun 2025",
+    "zh": "截至 2025年6月30日 的季度报告"
+   },
+   "mat": false
+  },
+  {
+   "d": "2025-11-07",
+   "lane": 1,
+   "src": "q251107",
+   "label": {
+    "en": "10-Q Q3 2025",
+    "zh": "10-Q 2025 年 Q3"
+   },
+   "short": "10-Q Q3",
+   "desc": {
+    "en": "Quarterly report for the period ended 30 Sep 2025",
+    "zh": "截至 2025年9月30日 的季度报告"
+   },
+   "mat": false
+  },
+  {
+   "d": "2026-02-19",
+   "lane": 1,
+   "src": "k260219",
+   "label": {
+    "en": "10-K FY2025",
+    "zh": "10-K 2025 财年"
+   },
+   "short": "10-K 2025",
+   "desc": {
+    "en": "10-K: lawsuits by people who received notification letters",
+    "zh": "10-K：收到通知信的个人提起诉讼"
+   },
+   "mat": false
+  },
+  {
+   "d": "2026-05-11",
+   "lane": 1,
+   "src": "q260511",
+   "label": {
+    "en": "10-Q Q1 2026",
+    "zh": "10-Q 2026 年 Q1"
+   },
+   "short": "10-Q Q1",
+   "desc": {
+    "en": "Quarterly report for the period ended 31 Mar 2026",
+    "zh": "截至 2026年3月31日 的季度报告"
+   },
+   "mat": false
+  },
+  {
+   "d": "2026-08-10",
+   "lane": 1,
+   "src": "q260810",
+   "label": {
+    "en": "10-Q Q2 2026",
+    "zh": "10-Q 2026 年 Q2"
+   },
+   "short": "10-Q Q2",
+   "desc": {
+    "en": "Quarterly report for the period ended 30 Jun 2026",
+    "zh": "截至 2026年6月30日 的季度报告"
+   },
+   "mat": false
+  },
+  {
+   "d": "2026-11-05",
+   "lane": 1,
+   "src": "q261105",
+   "label": {
+    "en": "10-Q Q3 2026",
+    "zh": "10-Q 2026 年 Q3"
+   },
+   "short": "10-Q Q3",
+   "desc": {
+    "en": "10-Q: class action settlement signed on 16 October 2026",
+    "zh": "10-Q：2026 年 10 月 16 日签署集体诉讼和解协议"
+   },
+   "mat": false
+  }
+ ],
+ "materiality": [
+  {
+   "from": "2025-04-14",
+   "to": "2025-05-07",
+   "text": {
+    "en": "Operations not materially affected; material notification expenses",
+    "zh": "运营未受重大影响；通知费用重大"
+   },
+   "tone": "material"
+  }
+ ],
+ "item1c": {
+  "years": [
+   {
+    "fy": "2023",
+    "filed": "2024-02-21",
+    "words": 1182,
+    "src": "k240221"
+   },
+   {
+    "fy": "2024",
+    "filed": "2025-02-19",
+    "words": 1310,
+    "src": "k250219"
+   },
+   {
+    "fy": "2025",
+    "filed": "2026-02-19",
+    "words": 1381,
+    "src": "k260219"
+   }
+  ],
+  "rows": [
+   {
+    "k": "m_lead",
+    "v": [
+     "CISO",
+     "CISO",
+     "CISO"
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_rep",
+    "v": [
+     "v_oexec",
+     "v_oexec",
+     "v_oexec"
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_ciso",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_comm",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_q",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_nist",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_assess",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_pen",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_table",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_irp",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_vendor",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_train",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_ins",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_prior",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_nomat",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   }
+  ],
+  "empty": {
+   "en": "No Item 1C in the data for this company.",
+   "zh": "数据中没有该公司的 Item 1C。"
+  }
+ },
+ "story": [
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "Background",
+    "zh": "背景"
+   },
+   "h": {
+    "en": "A business-process outsourcer holding its clients’ end-user data",
+    "zh": "掌握客户终端用户数据的业务流程外包商"
+   },
+   "ps": [
+    {
+     "en": "Conduent is in the Industrials sector. Its last annual report before the incident, the 10-K filed on 19 Feb 2025, gave Item 1C 1,310 words; the security lead it named was CISO. <a data-src=\"k250219\"></a>",
+     "zh": "Conduent 属于工业行业。事发前最后一份年报（2025年2月19日 提交的 10-K）的 Item 1C 共 1,310 词，指明的安全负责人为CISO。<a data-src=\"k250219\"></a>"
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "What happened",
+    "zh": "经过"
+   },
+   "h": {
+    "en": "A short outage, then a slow read of the stolen files",
+    "zh": "短暂中断，随后是对被窃文件的漫长分析"
+   },
+   "ps": [
+    {
+     "en": "On 13 January 2025 Conduent had an operational disruption and learned that a threat actor had reached a limited part of its environment. Systems were restored within days, in some cases hours. The actor took a set of files tied to a limited number of clients. <a data-src='k8_1'></a>",
+     "zh": "2025 年 1 月 13 日，Conduent 出现运营中断，并得知攻击者进入了其环境中的有限部分。系统在几天内恢复，部分仅用数小时。攻击者窃取了与少数客户相关的一批文件。<a data-src='k8_1'></a>"
+    },
+    {
+     "en": "Because the files were complex, Conduent hired data-mining experts, who confirmed that they held personal information on a significant number of its clients’ end-users. The 8-K followed on 14 April, 91 days after the disruption. <a data-src='k8_1'></a>",
+     "zh": "由于文件结构复杂，Conduent 聘请了数据挖掘专家，后者确认文件中包含大量客户终端用户的个人信息。8-K 于 4 月 14 日提交，距离中断发生 91 天。<a data-src='k8_1'></a>"
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "focus": "mat",
+   "k": {
+    "en": "Materiality wording",
+    "zh": "重大性措辞"
+   },
+   "h": {
+    "en": "No material operational impact, but material expenses",
+    "zh": "运营影响不重大，费用却是重大的"
+   },
+   "ps": [
+    {
+     "en": "The 8-K did not call the incident itself material. It said the disruption had no material impact on operations, but that the company had incurred and accrued material non-recurring expenses in the first quarter for possible notification requirements. The pipeline coded the filing as “no statement”.",
+     "zh": "8-K 没有认定事件本身重大，称中断对运营没有重大影响，但公司已在第一季度为可能的通知义务发生并计提了重大的非经常性费用。流水线把这份申报编码为“无表述”。"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "k8_1",
+     "text": "…the Company has incurred and accrued material non-recurring expenses in the first quarter related to the event based on potential notification requirements.",
+     "gl": {
+      "en": "Notification costs were material, though the incident’s operational effect was not.",
+      "zh": "通知相关费用是重大的，尽管事件对运营的影响并不重大。"
+     },
+     "cite": {
+      "en": "8-K · 14 Apr 2025",
+      "zh": "8-K · 2025年4月14日"
+     }
+    }
+   ],
+   "after": []
+  },
+  {
+   "ex": "cost",
+   "k": {
+    "en": "Outcome",
+    "zh": "结果"
+   },
+   "h": {
+    "en": "$25 million of response costs, lawsuits and a class settlement",
+    "zh": "2,500 万美元应对成本、诉讼和集体和解"
+   },
+   "ps": [
+    {
+     "en": "The 10-Q for the first quarter of 2025 booked $25 million of direct response costs for the cyber event; later quarters added nothing to that line. <a data-src='q250507'></a> <a data-src='q250806'></a>",
+     "zh": "2025 年第一季度 10-Q 为此次网络事件计入 2,500 万美元直接应对成本，之后各季度没有再增加。<a data-src='q250507'></a> <a data-src='q250806'></a>"
+    },
+    {
+     "en": "The 10-K for 2025 reported several US lawsuits by people who received notification letters. On 16 October 2026 Conduent signed a class action settlement agreement, pending preliminary approval by the federal court in New Jersey. <a data-src='k260219'></a> <a data-src='q261105'></a>",
+     "zh": "2025 财年 10-K 披露，收到通知信的个人在美国提起了多起诉讼。2026 年 10 月 16 日，Conduent 签署集体诉讼和解协议，尚待新泽西联邦法院初步批准。<a data-src='k260219'></a> <a data-src='q261105'></a>"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "q250507",
+     "text": "…primarily driven by $25 million of direct response costs related to the cyber event.",
+     "gl": {
+      "en": "",
+      "zh": "（一季度销售及管理费用上升）主要由于与网络事件相关的 2,500 万美元直接应对成本。"
+     },
+     "cite": {
+      "en": "10-Q Q1 2025 · MD&amp;A",
+      "zh": "10-Q 2025 年 Q1 · MD&amp;A"
+     }
+    },
+    {
+     "src": "q261105",
+     "text": "Conduent's insurers will fund the settlement of $80 million into a non-reversionary settlement fund…",
+     "gl": {
+      "en": "",
+      "zh": "Conduent 的保险公司将把 8,000 万美元和解款注入一个不可返还的和解基金。"
+     },
+     "cite": {
+      "en": "10-Q Q3 2026",
+      "zh": "10-Q 2026 年 Q3"
+     }
+    }
+   ]
+  },
+  {
+   "ex": "price",
+   "nodes": true,
+   "k": {
+    "en": "Share price",
+    "zh": "股价"
+   },
+   "h": {
+    "en": "The cost figure came with the first-quarter results; the biggest moves came on days with no filing",
+    "zh": "成本数字随一季度业绩公布；最大的波动出现在没有申报的日子"
+   },
+   "ps": [
+    {
+     "en": "The 8-K was filed after the close on 14 April, so the first trading reaction came on 15 April: CNDT fell 2.8%, against −0.3% for the S&amp;P 500 ETF and −0.5% for the industrials ETF. The 8-K said only that material notification expenses had been incurred and accrued. The figure, $25 million of direct response costs, came before the open on 7 May with the first-quarter results and 10-Q; CNDT fell 3.4% that day and rose 11.1% the next, when Conduent filed nothing. <a data-src='k8_1'></a> <a data-src='e_q1'></a> <a data-src='q250507'></a>",
+     "zh": "8-K 于 4月14日收盘后提交，因此市场的第一个交易日反应在 4月15日：CNDT 下跌 2.8%，标普 500 ETF 下跌 0.3%，工业 ETF 下跌 0.5%。8-K 只说已发生并计提重大的通知费用。具体数字（直接应对成本 2,500 万美元）在 5月7日开盘前随一季度业绩和 10-Q 公布；当日 CNDT 下跌 3.4%，次日上涨 11.1%，而次日 Conduent 没有任何申报。 <a data-src='k8_1'></a> <a data-src='e_q1'></a> <a data-src='q250507'></a>"
+    },
+    {
+     "en": "The window opens during the April 2025 tariff sell-off. From 3 March to 14 April CNDT lost 36.7%, against −7.4% for SPY and −5.2% for XLI, so most of the fall came before the 8-K. On 9 April, when AP reported the S&amp;P 500 up 9.5% after most new tariffs were paused, CNDT rose only 1.4%. Other company news in the window: a $50 million buyback authorised on 20 May, a new board chair on 25 June and a credit-agreement amendment on 26 August. <a data-src='ap_tariff'></a> <a data-src='x_buy'></a> <a data-src='x_chair'></a> <a data-src='x_credit'></a>",
+     "zh": "窗口开始时正值 2025 年 4 月的关税抛售。从 3月3日到 4月14日，CNDT 下跌 36.7%，SPY 下跌 7.4%，XLI 下跌 5.2%，即大部分跌幅出现在 8-K 之前。4月9日美联社报道多数新关税暂停、标普 500 上涨 9.5%，当日 CNDT 只涨 1.4%。窗口内的其他公司消息：5月20日批准 5,000 万美元回购，6月25日更换董事会主席，8月26日修订信贷协议。 <a data-src='ap_tariff'></a> <a data-src='x_buy'></a> <a data-src='x_chair'></a> <a data-src='x_credit'></a>"
+    },
+    {
+     "en": "None of these moves can be assigned to the incident alone. The three largest daily moves after the 8-K, +11.1% on 8 May, −9.2% on 23 May and +10.7% on 22 August, all came on days when Conduent filed nothing with the SEC. Over the whole window, from 14 April to 6 October, CNDT rose 28.8%, against 25.3% for SPY and 23.0% for XLI. These comparisons are descriptive only.",
+     "zh": "这些波动都不能单独归因于网络事件。8-K 之后最大的三次单日波动（5月8日 +11.1%、5月23日 −9.2%、8月22日 +10.7%）都发生在 Conduent 没有向 SEC 申报的日子。整个窗口（4月14日至10月6日）CNDT 上涨 28.8%，SPY 上涨 25.3%，XLI 上涨 23.0%。以上对比仅作描述。"
+    },
+    {
+     "en": "All moves are computed from daily adjusted closes (Tiingo). I found no Reuters, AP, Bloomberg or CNBC report giving Conduent’s share move on the 8-K, so there is no press figure to compare.",
+     "zh": "所有涨跌幅均按 Tiingo 的日调整收盘价计算。未找到路透社、美联社、彭博或 CNBC 对 8-K 当日 Conduent 股价的报道，因此没有媒体数字可供对照。"
+    },
+    {
+     "en": "Dated events in Exhibit C3 (numbers match the chart; grey rings are concurrent news):",
+     "zh": "图表 C3 中的事件（编号与图中一致；灰色空心圈为同期其他消息）："
+    }
+   ]
+  },
+  {
+   "ex": "matrix",
+   "k": {
+    "en": "Item 1C before and after",
+    "zh": "事发前后的 Item 1C"
+   },
+   "h": {
+    "en": "What the annual report said about governance",
+    "zh": "年报里的治理表述"
+   },
+   "ps": [
+    {
+     "en": "Between the 10-K filed on 19 Feb 2025 and the one filed on 19 Feb 2026, Item 1C went from 1,310 to 1,381 words, and the rule-coded practices did not change. The rule coding finds no past-incident mention in either. Read by hand, the earlier Item 1C, filed 37 days after the disruption, does not mention it; the later one names the January 2025 Cyber Event as the one exception to its “no material effect” sentence.",
+     "zh": "从 2025年2月19日 提交的 10-K 到 2026年2月19日 提交的 10-K，Item 1C 从 1,310 词变为 1,381 词，规则编码的各项做法没有变化，规则编码在两份中都没有找到过往事件。人工阅读原文：前一份 Item 1C 在中断发生 37 天后提交，没有提到这次中断；后一份把 2025 年 1 月网络事件列为“无重大影响”一句的唯一例外。"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "k250219",
+     "text": "As of the date of this report, we do not believe that any risks from cybersecurity threats, including as a result of any known cybersecurity incidents, have materially affected, or are reasonably likely to materially affect, the Company.",
+     "gl": {
+      "en": "",
+      "zh": "截至本报告日，我们认为任何网络安全威胁风险（包括任何已知网络安全事件造成的风险）均未对公司产生重大影响，也不太可能产生重大影响。"
+     },
+     "cite": {
+      "en": "10-K FY2024 · Item 1C",
+      "zh": "10-K 2024 财年 · Item 1C"
+     }
+    },
+    {
+     "src": "k260219",
+     "text": "…apart from the January 2025 Cyber Event (for which we maintain a liability on the Consolidated Balance Sheet for our expected remaining cash outlay), we do not believe that any risks from cybersecurity threats… have materially affected, or are reasonably likely to materially affect, the Company.",
+     "gl": {
+      "en": "",
+      "zh": "除 2025 年 1 月网络事件（我们在合并资产负债表上为预计剩余现金支出保留了负债）外，我们认为任何网络安全威胁风险均未对公司产生重大影响，也不太可能产生重大影响。"
+     },
+     "cite": {
+      "en": "10-K FY2025 · Item 1C",
+      "zh": "10-K 2025 财年 · Item 1C"
+     }
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "focus": "mat",
+   "k": {
+    "en": "Observations",
+    "zh": "观察"
+   },
+   "h": {
+    "en": "What the filings show, without a verdict",
+    "zh": "申报文件呈现了什么（不作评判）"
+   },
+   "list": [
+    {
+     "en": "<strong>Timing.</strong> The only 8-K came 91 days after the disruption, once outside experts had confirmed that the stolen files held personal information. The 10-K filed in between (19 February) does not mention the disruption. No amendment followed.",
+     "zh": "<strong>节奏。</strong>唯一一份 8-K 在中断后 91 天提交，此前外部专家确认被窃文件含有个人信息。其间提交的 10-K（2月19日）没有提到这次中断。此后没有修订。"
+    },
+    {
+     "en": "<strong>Wording.</strong> The 8-K separated the two questions: operations were not materially affected, but the notification expenses were material. The pipeline’s automatic code, “no statement”, does not capture that split.",
+     "zh": "<strong>措辞。</strong>8-K 把两个问题分开：运营未受重大影响，但通知费用是重大的。流水线的自动编码“无表述”没有反映这种区分。"
+    },
+    {
+     "en": "<strong>Cost channel.</strong> The $25 million figure reached investors with the Q1 2025 results and 10-Q, 23 days after the 8-K. The related liability was down to nil by 31 March 2026. The $80 million class settlement appears in the Q3 2026 10-Q with an equal insurance receivable.",
+     "zh": "<strong>成本渠道。</strong>2,500 万美元这一数字随 2025 年一季度业绩和 10-Q 公布，比 8-K 晚 23 天。相关负债到 2026年3月31日 降为零。8,000 万美元集体和解款出现在 2026 年 Q3 的 10-Q 中，同时列有等额的应收保险赔款。"
+    },
+    {
+     "en": "<strong>Item 1C.</strong> The fiscal 2025 Item 1C carves the January 2025 event out of its “no material effect” sentence; the fiscal 2024 version has no exception. The rule-coded practices are the same in all three years.",
+     "zh": "<strong>Item 1C。</strong>2025 财年 Item 1C 把 2025 年 1 月事件从“无重大影响”一句中单独列出；2024 财年版本没有例外。三年规则编码的各项做法相同。"
+    },
+    {
+     "en": "<strong>Share price.</strong> Most of the window’s fall came before the 8-K (−36.7% from 3 March to 14 April, during the tariff sell-off). On the first trading day after the 8-K CNDT fell 2.8%; the three largest later moves came on days with no company filing.",
+     "zh": "<strong>股价。</strong>窗口内的大部分跌幅出现在 8-K 之前（3月3日至4月14日 −36.7%，正值关税抛售）。8-K 后第一个交易日 CNDT 下跌 2.8%；之后最大的三次波动都出现在公司没有申报的日子。"
+    }
+   ]
+  }
+ ],
+ "rail": [
+  {
+   "h": {
+    "en": "Company",
+    "zh": "公司"
+   },
+   "rows": [
+    [
+     {
+      "en": "Ticker",
+      "zh": "代码"
+     },
+     "CNDT"
+    ],
+    [
+     {
+      "en": "Name",
+      "zh": "名称"
+     },
+     {
+      "en": "Conduent",
+      "zh": "Conduent"
+     }
+    ],
+    [
+     "CIK",
+     "0001677703"
+    ],
+    [
+     {
+      "en": "Sector",
+      "zh": "行业"
+     },
+     {
+      "en": "Industrials",
+      "zh": "工业"
+     }
+    ],
+    [
+     {
+      "en": "S&amp;P 500",
+      "zh": "标普 500"
+     },
+     {
+      "en": "No",
+      "zh": "否"
+     }
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Incident",
+    "zh": "事件"
+   },
+   "rows": [
+    [
+     {
+      "en": "Detected",
+      "zh": "发现日期"
+     },
+     {
+      "en": "13 Jan 2025",
+      "zh": "2025年1月13日"
+     }
+    ],
+    [
+     {
+      "en": "First 8-K",
+      "zh": "首份 8-K"
+     },
+     {
+      "en": "14 Apr 2025",
+      "zh": "2025年4月14日"
+     }
+    ],
+    [
+     {
+      "en": "Days to 8-K",
+      "zh": "提交用时（天）"
+     },
+     "91"
+    ],
+    [
+     {
+      "en": "8-K/A filed",
+      "zh": "8-K/A 份数"
+     },
+     "0"
+    ],
+    [
+     {
+      "en": "Materiality (hand-coded)",
+      "zh": "重大性（人工编码）"
+     },
+     {
+      "en": "material",
+      "zh": "重大"
+     }
+    ],
+    [
+     {
+      "en": "Financial effect",
+      "zh": "财务影响"
+     },
+     {
+      "en": "material",
+      "zh": "重大"
+     }
+    ],
+    [
+     {
+      "en": "Automatic code",
+      "zh": "自动编码"
+     },
+     {
+      "en": "no statement",
+      "zh": "无表述"
+     }
+    ],
+    [
+     {
+      "en": "Flags",
+      "zh": "标记"
+     },
+     {
+      "en": "operations disrupted, data taken",
+      "zh": "运营中断、数据被窃取"
+     }
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Key figures",
+    "zh": "关键数字"
+   },
+   "rows": [
+    [
+     {
+      "en": "Direct response costs, Q1 2025",
+      "zh": "2025 年 Q1 直接应对成本"
+     },
+     [
+      {
+       "en": "$25 million",
+       "zh": "2,500 万美元"
+      },
+      "q250507"
+     ]
+    ],
+    [
+     {
+      "en": "Class settlement signed",
+      "zh": "签署集体和解"
+     },
+     [
+      {
+       "en": "16 Oct 2026",
+       "zh": "2026年10月16日"
+      },
+      "q261105"
+     ]
+    ],
+    [
+     {
+      "en": "Class settlement (insurer-funded)",
+      "zh": "集体和解（保险公司出资）"
+     },
+     [
+      {
+       "en": "$80 million",
+       "zh": "8,000 万美元"
+      },
+      "q261105"
+     ]
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Item 1C before the incident",
+    "zh": "事发前的 Item 1C"
+   },
+   "rows": [
+    [
+     {
+      "en": "Security lead",
+      "zh": "安全负责人"
+     },
+     "CISO"
+    ],
+    [
+     {
+      "en": "Reports to",
+      "zh": "汇报对象"
+     },
+     {
+      "en": "another executive",
+      "zh": "其他高管"
+     }
+    ],
+    [
+     {
+      "en": "Words",
+      "zh": "词数"
+     },
+     "1,310"
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "src": "k240221",
+   "label": {
+    "en": "10-K FY2023",
+    "zh": "10-K 2023 财年"
+   }
+  },
+  {
+   "src": "k250219",
+   "label": {
+    "en": "10-K FY2024",
+    "zh": "10-K 2024 财年"
+   }
+  },
+  {
+   "src": "k8_1",
+   "label": {
+    "en": "8-K · 14 Apr 2025",
+    "zh": "8-K · 2025年4月14日"
+   }
+  },
+  {
+   "src": "q250507",
+   "label": {
+    "en": "10-Q Q1 2025",
+    "zh": "10-Q 2025 年 Q1"
+   }
+  },
+  {
+   "src": "q250806",
+   "label": {
+    "en": "10-Q Q2 2025",
+    "zh": "10-Q 2025 年 Q2"
+   }
+  },
+  {
+   "src": "q251107",
+   "label": {
+    "en": "10-Q Q3 2025",
+    "zh": "10-Q 2025 年 Q3"
+   }
+  },
+  {
+   "src": "k260219",
+   "label": {
+    "en": "10-K FY2025",
+    "zh": "10-K 2025 财年"
+   }
+  },
+  {
+   "src": "q260511",
+   "label": {
+    "en": "10-Q Q1 2026",
+    "zh": "10-Q 2026 年 Q1"
+   }
+  },
+  {
+   "src": "q260810",
+   "label": {
+    "en": "10-Q Q2 2026",
+    "zh": "10-Q 2026 年 Q2"
+   }
+  },
+  {
+   "src": "q261105",
+   "label": {
+    "en": "10-Q Q3 2026",
+    "zh": "10-Q 2026 年 Q3"
+   }
+  },
+  {
+   "src": "e_q1",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q1 2025 results) · 7 May 2025",
+    "zh": "8-K 附件 99.1（2025 年一季度业绩）· 2025年5月7日"
+   }
+  },
+  {
+   "src": "e_q2",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q2 2025 results) · 6 Aug 2025",
+    "zh": "8-K 附件 99.1（2025 年二季度业绩）· 2025年8月6日"
+   }
+  },
+  {
+   "src": "x_buy",
+   "label": {
+    "en": "8-K (buyback) · 27 May 2025",
+    "zh": "8-K（回购）· 2025年5月27日"
+   }
+  },
+  {
+   "src": "x_chair",
+   "label": {
+    "en": "8-K (board chair) · 26 Jun 2025",
+    "zh": "8-K（董事会主席）· 2025年6月26日"
+   }
+  },
+  {
+   "src": "x_credit",
+   "label": {
+    "en": "8-K (credit agreement) · 27 Aug 2025",
+    "zh": "8-K（信贷协议）· 2025年8月27日"
+   }
+  },
+  {
+   "src": "ap_tariff",
+   "label": {
+    "en": "AP (via PBS) · 9 Apr 2025",
+    "zh": "美联社（PBS 转载）· 2025年4月9日"
+   }
+  }
+ ],
+ "price": {
+  "win": [
+   "2025-03-03",
+   "2025-10-06"
+  ],
+  "base": "2025-04-14",
+  "peers": [
+   "SPY",
+   "XLI"
+  ],
+  "nodes": [
+   {
+    "d": "2025-04-09",
+    "kind": "conf",
+    "src": "ap_tariff",
+    "by": "AP",
+    "label": {
+     "en": "Tariff pause: market rally",
+     "zh": "暂停关税：大盘反弹"
+    },
+    "note": {
+     "en": "AP reported the S&amp;P 500 up 9.5% after most new tariffs were paused; SPY closed +10.5% and XLI +8.9%, CNDT +1.4%. Concurrent news, not part of the incident.",
+     "zh": "美联社报道，多数新关税暂停后标普 500 上涨 9.5%；当日 SPY 收涨 10.5%，XLI 收涨 8.9%，CNDT 收涨 1.4%。属同期消息，与网络事件无关。"
+    }
+   },
+   {
+    "d": "2025-04-14",
+    "kind": "sec",
+    "src": "k8_1",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Item 1.05 8-K (after the close)",
+     "zh": "Item 1.05 8-K（收盘后提交）"
+    },
+    "note": {
+     "en": "Filed after the close; material notification expenses incurred and accrued, no figure. CNDT had closed +3.9% that day; on 15 April it fell 2.8% (SPY −0.3%, XLI −0.5%).",
+     "zh": "收盘后提交；称已发生并计提重大的通知费用，未给数字。当日 CNDT 收涨 3.9%；4月15日下跌 2.8%（SPY −0.3%，XLI −0.5%）。"
+    }
+   },
+   {
+    "d": "2025-05-07",
+    "kind": "earn",
+    "src": "e_q1",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q1 results: $25m cyber costs",
+     "zh": "一季度业绩：网络事件成本 2,500 万美元"
+    },
+    "note": {
+     "en": "Released before the open with the 10-Q: $25 million of “direct response costs – cyber event” in the quarter. CNDT −3.4% that day (SPY +0.4%), +11.1% on 8 May, a day with no Conduent filing.",
+     "zh": "开盘前与 10-Q 一同发布：当季“直接应对成本——网络事件”2,500 万美元。当日 CNDT 下跌 3.4%（SPY +0.4%）；5月8日上涨 11.1%，当天 Conduent 没有申报。"
+    },
+    "src2": "q250507",
+    "by2": "SEC 10-Q"
+   },
+   {
+    "d": "2025-05-27",
+    "kind": "ev",
+    "src": "x_buy",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "8-K: $50m buyback",
+     "zh": "8-K：5,000 万美元回购"
+    },
+    "note": {
+     "en": "Board authorised a three-year buyback of up to $50 million on 20 May; the 8-K was filed after the close on 27 May. On 23 May, before it, CNDT fell 9.2% with no company filing.",
+     "zh": "董事会于 5月20日批准最多 5,000 万美元、为期三年的回购；8-K 于 5月27日收盘后提交。此前 5月23日 CNDT 下跌 9.2%，当天没有公司申报。"
+    }
+   },
+   {
+    "d": "2025-06-26",
+    "kind": "ev",
+    "src": "x_chair",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "New board chair",
+     "zh": "更换董事会主席"
+    },
+    "note": {
+     "en": "Harsha V. Agadi succeeded Scott Letier as chair (board refreshment). CNDT +3.5% that day (XLI +1.1%).",
+     "zh": "Harsha V. Agadi 接替 Scott Letier 任董事会主席（董事会例行更替）。当日 CNDT 上涨 3.5%（XLI +1.1%）。"
+    }
+   },
+   {
+    "d": "2025-08-06",
+    "kind": "earn",
+    "src": "e_q2",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q2 results: no new cyber cost",
+     "zh": "二季度业绩：无新增网络事件成本"
+    },
+    "note": {
+     "en": "The “direct response costs – cyber event” line was zero for the quarter ($25 million for the half-year). CNDT −0.4% that day.",
+     "zh": "“直接应对成本——网络事件”一行当季为零（上半年合计 2,500 万美元）。当日 CNDT 下跌 0.4%。"
+    }
+   },
+   {
+    "d": "2025-08-27",
+    "kind": "ev",
+    "src": "x_credit",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Credit agreement amended",
+     "zh": "修订信贷协议"
+    },
+    "note": {
+     "en": "Amendment No. 3 to the credit agreement, announced after the close. CNDT −1.8% the next day. Five days earlier, on 22 August, CNDT rose 10.7% with no company filing.",
+     "zh": "收盘后公布信贷协议第 3 号修订。次日 CNDT 下跌 1.8%。此前 8月22日 CNDT 上涨 10.7%，当天没有公司申报。"
+    }
+   }
+  ]
+ },
+ "notes": {
+  "en": "Facts come from the linked filings and dated news reports. Share prices are descriptive context only: no abnormal returns or statistical tests. Filing times are EDGAR acceptance times.",
+  "zh": "事实来自所链接的申报文件和有日期的新闻报道。股价仅作描述性背景，不计算超额收益，不做统计检验。申报时间按 EDGAR 受理时间。"
+ },
+ "zoom": [
+  "2025-01-01",
+  "2025-05-25"
+ ],
+ "cost": {
+  "label": {
+   "en": "Reported balances",
+   "zh": "报告余额"
+  },
+  "series": [
+   {
+    "k": "liab",
+    "label": {
+     "en": "Direct response costs – cyber event liabilities",
+     "zh": "直接应对成本——网络事件负债"
+    },
+    "color": "primary"
+   },
+   {
+    "k": "settle",
+    "label": {
+     "en": "Cyber settlement payable",
+     "zh": "应付网络事件和解款"
+    },
+    "color": "cat-2"
+   }
+  ],
+  "bars": [
+   {
+    "label": {
+     "en": "Mar 2025",
+     "zh": "2025.3"
+    },
+    "src": "q250507",
+    "vals": {
+     "liab": 22
+    }
+   },
+   {
+    "label": {
+     "en": "Jun 2025",
+     "zh": "2025.6"
+    },
+    "src": "q250806",
+    "vals": {
+     "liab": 22
+    }
+   },
+   {
+    "label": {
+     "en": "Sep 2025",
+     "zh": "2025.9"
+    },
+    "src": "q251107",
+    "vals": {
+     "liab": 16
+    }
+   },
+   {
+    "label": {
+     "en": "Dec 2025",
+     "zh": "2025.12"
+    },
+    "src": "k260219",
+    "vals": {
+     "liab": 8
+    }
+   },
+   {
+    "label": {
+     "en": "Mar 2026",
+     "zh": "2026.3"
+    },
+    "src": "q260511",
+    "vals": {
+     "liab": 0
+    }
+   },
+   {
+    "label": {
+     "en": "Jun 2026",
+     "zh": "2026.6"
+    },
+    "src": "q260810",
+    "vals": {
+     "liab": 0
+    }
+   },
+   {
+    "label": {
+     "en": "Sep 2026",
+     "zh": "2026.9"
+    },
+    "src": "q261105",
+    "vals": {
+     "settle": 80
+    }
+   }
+  ],
+  "note": {
+   "en": "Expense: the 10-Q for Q1 2025 recorded <strong>$25 million</strong> of direct response costs; the Q3 2026 10-Q shows the same $25 million for the first nine months of 2025. The 10-Qs do not say how the last $8 million was settled; the Q2 2026 10-Q mentions “higher January 2025 Cyber Event-related payments” in operating cash flow. At 30 Sep 2026 the $80 million settlement payable sits beside an <strong>$80 million cyber insurance recovery receivable</strong>, and the 10-Q says the insurers will fund the settlement. <a data-src=\"q250507\">10-Q Q1 2025 ↗</a> <a data-src=\"q260810\">10-Q Q2 2026 ↗</a> <a data-src=\"q261105\">10-Q Q3 2026 ↗</a>",
+   "zh": "费用：2025 年 Q1 的 10-Q 计入 <strong>2,500 万美元</strong>直接应对成本；2026 年 Q3 的 10-Q 显示 2025 年前九个月同为 2,500 万美元。10-Q 没有说明最后 800 万美元如何了结；2026 年 Q2 的 10-Q 在经营现金流中提到“与 2025 年 1 月网络事件相关的付款增加”。2026年9月30日，8,000 万美元应付和解款旁边是 <strong>8,000 万美元应收网络保险赔款</strong>，10-Q 称和解款由保险公司出资。<a data-src=\"q250507\">10-Q 2025 年 Q1 ↗</a> <a data-src=\"q260810\">10-Q 2026 年 Q2 ↗</a> <a data-src=\"q261105\">10-Q 2026 年 Q3 ↗</a>"
+  }
+ }
+}

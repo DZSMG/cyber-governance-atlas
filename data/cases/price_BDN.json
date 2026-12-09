@@ -1,0 +1,175 @@
+{
+ "_about": "Share-price module content for the BDN case page (2026-12-08, batch 2). Merged into web/data/cases/BDN.json by scripts/cases/merge_price.py. Moves computed from Tiingo daily adjusted closes (scripts/cases/price_stats.py -> data/cases/price_stats_BDN.json); filing times from EDGAR acceptance timestamps. Concurrent news is kind=conf and is not attributed to the incident; press figures are quoted only from the linked sources, differences noted.",
+ "src": {
+  "e_q1": "https://www.sec.gov/Archives/edgar/data/790816/000079081624000017/bdnearningsrelease-ex991q1.htm",
+  "e_q2": "https://www.sec.gov/Archives/edgar/data/790816/000079081624000033/bdnearningsrelease-ex991q2.htm",
+  "e_q3": "https://www.sec.gov/Archives/edgar/data/790816/000079081624000044/bdnearningsrelease-ex991q3.htm"
+ },
+ "price": {
+  "win": [
+   "2024-03-25",
+   "2024-10-28"
+  ],
+  "base": "2024-05-07",
+  "peers": [
+   "SPY",
+   "XLRE"
+  ],
+  "nodes": [
+   {
+    "d": "2024-04-17",
+    "kind": "earn",
+    "src": "e_q1",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q1 2024 results (after the close)",
+     "zh": "2024 年一季度业绩（收盘后）"
+    },
+    "note": {
+     "en": "Released after the close, two weeks before the incident; 2024 guidance narrowed. BDN −0.7% on 18 April (XLRE +0.0%).",
+     "zh": "收盘后发布，在事件前两周；收窄 2024 年指引。4月18日 BDN 下跌 0.7%（XLRE +0.0%）。"
+    }
+   },
+   {
+    "d": "2024-05-07",
+    "kind": "sec",
+    "src": "k8_1",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Item 1.05 8-K (after the close)",
+     "zh": "Item 1.05 8-K（收盘后提交）"
+    },
+    "note": {
+     "en": "Filed after the close: encryption deployed on internal systems found on 1 May, files taken, reporting systems disrupted; not reasonably likely to be material. BDN −1.7% on 7 May before the filing (XLRE +1.1%) and −0.2% on 8 May (XLRE −0.9%).",
+     "zh": "收盘后提交：5月1日发现内部系统被部署加密，文件被窃取，报告系统受到干扰；认为不太可能产生重大影响。申报前的 5月7日 BDN 下跌 1.7%（XLRE +1.1%），5月8日 下跌 0.2%（XLRE −0.9%）。"
+    }
+   },
+   {
+    "d": "2024-05-28",
+    "kind": "sec",
+    "src": "k8_2",
+    "by": "SEC 8-K/A",
+    "label": {
+     "en": "8-K/A (before the open)",
+     "zh": "8-K/A（开盘前提交）"
+    },
+    "note": {
+     "en": "Filed before the open: intruder removed, data restored and checked; files with personal information taken; insurance expected to cover a substantial portion of direct costs. BDN −1.3% on 28 May (SPY +0.1%, XLRE −0.6%).",
+     "zh": "开盘前提交：入侵者已清除，数据已恢复并核验；被窃文件含个人信息；预计保险将覆盖大部分直接成本。5月28日 BDN 下跌 1.3%（SPY +0.1%，XLRE −0.6%）。"
+    }
+   },
+   {
+    "d": "2024-07-23",
+    "kind": "earn",
+    "src": "e_q2",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q2 2024 results",
+     "zh": "2024 年二季度业绩"
+    },
+    "note": {
+     "en": "Released on 23 July (8-K filed the next morning); guidance narrowed; the release does not mention the incident. BDN −3.7% on 24 July (SPY −2.3%, XLRE −1.4%).",
+     "zh": "7月23日发布（8-K 次日上午提交）；收窄指引；新闻稿未提及网络事件。7月24日 BDN 下跌 3.7%（SPY −2.3%，XLRE −1.4%）。"
+    }
+   },
+   {
+    "d": "2024-08-09",
+    "kind": "sec",
+    "src": "q240809",
+    "by": "SEC 10-Q",
+    "label": {
+     "en": "10-Q (in trading): risk factor names the incident",
+     "zh": "10-Q（交易时段）：风险因素点名事件"
+    },
+    "note": {
+     "en": "Filed during trading; a risk factor describes the encryption and file theft; no cost figure. BDN −0.4% on 9 August (XLRE +0.5%).",
+     "zh": "交易时段提交；一条风险因素描述了加密和文件被窃；没有成本数字。8月9日 BDN 下跌 0.4%（XLRE +0.5%）。"
+    }
+   },
+   {
+    "d": "2024-10-22",
+    "kind": "earn",
+    "src": "e_q3",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q3 2024 results (after the close)",
+     "zh": "2024 年三季度业绩（收盘后）"
+    },
+    "note": {
+     "en": "Released after the close with $161.4 million of non-cash impairment charges and adjusted guidance; no mention of the incident. BDN −13.6% on 23 October (XLRE +1.0%).",
+     "zh": "收盘后发布，含 1.614 亿美元非现金减值，并调整指引；未提及网络事件。10月23日 BDN 下跌 13.6%（XLRE +1.0%）。"
+    }
+   }
+  ]
+ },
+ "ex": {
+  "title": {
+   "en": "BDN fell 1.7% on the day of the 8-K, before it was filed, and 0.2% after it; its largest fall came with third-quarter impairments",
+   "zh": "8-K 当天、提交前 BDN 下跌 1.7%，提交后下跌 0.2%；最大跌幅出现在三季度计提减值时"
+  },
+  "src": {
+   "en": "Prices: Tiingo, daily adjusted close, rebased to 100 at the close on 7 May 2024 (the 8-K was filed after that close); SPY = S&amp;P 500 ETF, XLRE = real-estate ETF. Window: 30 trading days before to 120 after. Events: SEC EDGAR; each marker links to its source. Descriptive only; no abnormal returns.",
+   "zh": "股价：Tiingo 日调整收盘价，以 2024年5月7日收盘为 100（8-K 在当日收盘后提交）；SPY 为标普 500 ETF，XLRE 为房地产 ETF。窗口：前 30 至后 120 个交易日。事件：SEC EDGAR；每个标记都链接到出处。仅作描述，不计算超额收益。"
+  }
+ },
+ "story": {
+  "after": "Outcome",
+  "ex": "price",
+  "nodes": true,
+  "k": {
+   "en": "Share price",
+   "zh": "股价"
+  },
+  "h": {
+   "en": "Small moves around both filings; the shares were driven by results and impairments",
+   "zh": "两份申报前后波动很小；股价主要受业绩和减值驱动"
+  },
+  "ps": [
+   {
+    "en": "The 8-K came out after the close on 7 May. BDN had fallen 1.7% that day while the real estate ETF rose 1.1%, before anything was public; on 8 May it fell 0.2% while XLRE fell 0.9%. From the close on 30 April, the day before detection, to the close on 7 May, BDN rose 2.4%, less than SPY (+3.0%) and XLRE (+3.4%). The 8-K/A came before the open on 28 May; BDN fell 1.3% that day, against −0.6% for XLRE. <a data-src='k8_1'></a> <a data-src='k8_2'></a>",
+    "zh": "8-K 于 5月7日收盘后发布。当天事件尚未公开，BDN 下跌 1.7%，房地产 ETF 上涨 1.1%；5月8日 BDN 下跌 0.2%，XLRE 下跌 0.9%。从发现前一天的 4月30日收盘到 5月7日收盘，BDN 上涨 2.4%，低于 SPY（+3.0%）和 XLRE（+3.4%）。8-K/A 于 5月28日开盘前提交，当天 BDN 下跌 1.3%，XLRE 下跌 0.6%。 <a data-src='k8_1'></a> <a data-src='k8_2'></a>"
+   },
+   {
+    "en": "None of the results releases mentions the incident. The largest move in the window, −13.6% on 23 October, followed third-quarter results with $161.4 million of non-cash impairment charges, while XLRE rose 1.0%. Over the whole window, from the close on 7 May to 28 October, BDN gained 21.5%, against +13.0% for SPY and +20.2% for XLRE. <a data-src='e_q2'></a> <a data-src='e_q3'></a>",
+    "zh": "各季业绩新闻稿都没有提到网络事件。窗口内最大的波动是 10月23日 的 −13.6%，发生在三季度业绩公布 1.614 亿美元非现金减值之后，当天 XLRE 上涨 1.0%。整个窗口（5月7日收盘至 10月28日）BDN 上涨 21.5%，SPY 上涨 13.0%，XLRE 上涨 20.2%。 <a data-src='e_q2'></a> <a data-src='e_q3'></a>"
+   },
+   {
+    "en": "All moves are computed from daily adjusted closes (Tiingo). No Reuters, AP, WSJ, Bloomberg, CNBC or S&amp;P Global report of the filing was found, so the chart has no press markers and no press figure to compare with.",
+    "zh": "所有涨跌幅均按 Tiingo 的日调整收盘价计算。没有找到路透社、美联社、华尔街日报、彭博社、CNBC 或标普全球对这份申报的报道，因此图中没有媒体标记，也没有可对照的媒体数字。"
+   }
+  ],
+  "after_ps": [
+   {
+    "en": "Dated events in Exhibit C2 (numbers match the chart):",
+    "zh": "图表 C2 中的事件（编号与图中一致）："
+   }
+  ]
+ },
+ "sources": [
+  {
+   "src": "e_q1",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q1 2024 results) · 17 Apr 2024",
+    "zh": "8-K 附件 99.1（2024 年一季度业绩）· 2024年4月17日"
+   }
+  },
+  {
+   "src": "e_q2",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q2 2024 results) · 23 Jul 2024",
+    "zh": "8-K 附件 99.1（2024 年二季度业绩）· 2024年7月23日"
+   }
+  },
+  {
+   "src": "e_q3",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q3 2024 results) · 22 Oct 2024",
+    "zh": "8-K 附件 99.1（2024 年三季度业绩）· 2024年10月22日"
+   }
+  }
+ ],
+ "notes": {
+  "en": "Facts come from the linked filings and dated news reports. Share prices are descriptive context only: no abnormal returns or statistical tests. Filing times are EDGAR acceptance times.",
+  "zh": "事实来自所链接的申报文件和有日期的新闻报道。股价仅作描述性背景，不计算超额收益，不做统计检验。申报时间按 EDGAR 受理时间。"
+ }
+}

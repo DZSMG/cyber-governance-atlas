@@ -1,0 +1,952 @@
+{
+ "id": "VFC",
+ "ticker": "VFC",
+ "deep": true,
+ "company": "V F CORP",
+ "cik": "0000103379",
+ "short": {
+  "en": "VF Corporation",
+  "zh": "VF 集团"
+ },
+ "sector": "Consumer Discretionary",
+ "sp500": false,
+ "day0": "2023-12-13",
+ "day0_is_filing": false,
+ "filed": "2023-12-18",
+ "src": {
+  "k8_1": "https://www.sec.gov/Archives/edgar/data/103379/000095012323011228/d659095d8k.htm",
+  "k8_2": "https://www.sec.gov/Archives/edgar/data/103379/000119312524010243/d641969d8ka.htm",
+  "x8_2": "https://www.sec.gov/Archives/edgar/data/103379/000119312524118163/d755724d8k.htm",
+  "k230525": "https://www.sec.gov/Archives/edgar/data/103379/000010337923000006/vfc-20230401.htm",
+  "q240207": "https://www.sec.gov/Archives/edgar/data/103379/000010337924000003/vfc-20231230.htm",
+  "k240523": "https://www.sec.gov/Archives/edgar/data/103379/000010337924000008/vfc-20240330.htm",
+  "k250522": "https://www.sec.gov/Archives/edgar/data/103379/000010337925000023/vfc-20250329.htm",
+  "k260520": "https://www.sec.gov/Archives/edgar/data/103379/000010337926000030/vfc-20260328.htm",
+  "e_q3": "https://www.sec.gov/Archives/edgar/data/103379/000115752324000175/a53892618_ex99.htm",
+  "e_q4": "https://www.sec.gov/Archives/edgar/data/103379/000010337924000006/vfcq42024exhibit99.htm",
+  "cnbc_vf": "https://www.cnbc.com/2023/12/18/vans-owner-vf-corp-shares-tumble-after-cyberattack.html",
+  "rt_q3": "https://finance.yahoo.com/news/vans-sneaker-maker-misses-quarterly-215434190.html",
+  "rt_eng": "https://investing.com/news/stock-market-news/exclusiveengaged-capital-gains-support-of-vf-heirs-to-shake-up-north-face-owner-3300129"
+ },
+ "eyebrow": {
+  "en": "Case · Item 1.05 incident · Consumer Discretionary",
+  "zh": "案例 · Item 1.05 事件 · 可选消费"
+ },
+ "h1": {
+  "en": "VF Corporation: material to operations, not to results, and 35.5 million consumers",
+  "zh": "VF 集团：对运营重大、对业绩不重大，涉及 3,550 万消费者"
+ },
+ "dek": {
+  "en": "One of the first Item 1.05 filings. Attackers encrypted some of VF’s systems during the holiday season and stole personal data; the company said the hit to operations was material but had not determined the financial effect. A month later it said the financial effect was not material.",
+  "zh": "最早的 Item 1.05 申报之一。攻击者在假日季加密了 VF 的部分系统并窃取个人数据；公司称对运营的影响重大，但尚未确定财务影响。一个月后，公司称财务影响不重大。"
+ },
+ "ex": {
+  "timeline": {
+   "title": {
+    "en": "Material to operations in December, not material to results a month later",
+    "zh": "12 月称对运营重大，一个月后称对业绩不重大"
+   },
+   "src": {
+    "en": "Source: SEC EDGAR, VF Corporation 8-K (Item 1.05) of 18 Dec 2023, 8-K/A of 18 Jan 2024, 8-K of 26 Apr 2024, 10-Q for the quarter ended 30 Dec 2023 and 10-K filings for fiscal 2024–2026. The left panel zooms into Dec 2023 – Feb 2024.",
+    "zh": "来源：SEC EDGAR，VF 集团 2023年12月18日 8-K（Item 1.05）、2024年1月18日 8-K/A、2024年4月26日 8-K、截至 2023年12月30日 季度的 10-Q、2024 至 2026 财年 10-K。左侧面板放大显示 2023年12月至2024年2月。"
+   }
+  },
+  "matrix": {
+   "title": {
+    "en": "The first Item 1C after the incident called it not material; the next one no longer names it and is about 200 words shorter",
+    "zh": "事发后的第一份 Item 1C 称事件不重大；下一份不再点名事件，篇幅少了约 200 词"
+   },
+   "src": {
+    "en": "Source: Item 1C of the 10-K for fiscal 2024, 2025 and 2026, all filed after the incident. Rows are rule-coded by this project’s pipeline; the incident sentences were read by hand (see the text).",
+    "zh": "来源：2024、2025、2026 财年 10-K 的 Item 1C，均在事发后提交。各行由本项目的规则编码得出；涉及事件的句子为人工阅读原文（见正文）。"
+   }
+  },
+  "price": {
+   "title": {
+    "en": "VF fell 7.8% on the 8-K day; the larger moves that followed came with results and an activist report",
+    "zh": "VF 在 8-K 当日下跌 7.8%；此后更大的波动来自业绩和激进投资者报道"
+   },
+   "src": {
+    "en": "Prices: Tiingo, daily adjusted close, rebased to 100 at the close on 18 Dec 2023; SPY = S&amp;P 500 ETF, XLY = consumer-discretionary ETF. Window: 30 trading days before to 120 after. Events: SEC EDGAR, CNBC and Reuters; each marker links to its source. Descriptive only; no abnormal returns.",
+    "zh": "股价：Tiingo 日调整收盘价，以 2023年12月18日收盘为 100；SPY 为标普 500 ETF，XLY 为可选消费 ETF。窗口：前 30 至后 120 个交易日。事件：SEC EDGAR、CNBC 和路透社；每个标记都链接到出处。仅作描述，不计算超额收益。"
+   }
+  }
+ },
+ "timeline": [
+  {
+   "d": "2023-05-25",
+   "lane": 1,
+   "src": "k230525",
+   "label": {
+    "en": "10-K FY2023",
+    "zh": "10-K 2023 财年"
+   },
+   "short": "10-K 2023",
+   "desc": {
+    "en": "Last annual report before the incident (Item 1C)",
+    "zh": "事发前最后一份年报（Item 1C）"
+   },
+   "mat": false
+  },
+  {
+   "d": "2023-12-18",
+   "lane": 0,
+   "src": "k8_1",
+   "label": "8-K",
+   "desc": {
+    "en": "Item 1.05 8-K: material to operations; financial effect not determined",
+    "zh": "Item 1.05 8-K：对运营重大；财务影响未确定"
+   },
+   "mat": true
+  },
+  {
+   "d": "2024-01-18",
+   "lane": 0,
+   "src": "k8_2",
+   "label": "8-K/A",
+   "desc": {
+    "en": "8-K/A: about 35.5M consumers; not material to results",
+    "zh": "8-K/A：约 3,550 万消费者；对业绩不重大"
+   },
+   "mat": true
+  },
+  {
+   "d": "2024-02-07",
+   "lane": 1,
+   "src": "q240207",
+   "label": {
+    "en": "10-Q Q4 2023",
+    "zh": "10-Q 2023 年 Q4"
+   },
+   "short": "10-Q Q4",
+   "desc": {
+    "en": "10-Q: minor residual impacts; insurance claims",
+    "zh": "10-Q：少量残余影响；申请保险赔付"
+   },
+   "mat": false
+  },
+  {
+   "d": "2024-04-26",
+   "lane": 0,
+   "src": "x8_2",
+   "label": "8-K",
+   "desc": {
+    "en": "Item 7.01 8-K: investigation concluded",
+    "zh": "Item 7.01 8-K：调查结束"
+   }
+  },
+  {
+   "d": "2024-05-23",
+   "lane": 1,
+   "src": "k240523",
+   "label": {
+    "en": "10-K FY2024",
+    "zh": "10-K 2024 财年"
+   },
+   "short": "10-K 2024",
+   "desc": {
+    "en": "10-K: incident named in risk factors",
+    "zh": "10-K：在风险因素中提及事件"
+   },
+   "mat": false
+  },
+  {
+   "d": "2025-05-22",
+   "lane": 1,
+   "src": "k250522",
+   "label": {
+    "en": "10-K FY2025",
+    "zh": "10-K 2025 财年"
+   },
+   "short": "10-K 2025",
+   "desc": {
+    "en": "Annual report (Item 1C)",
+    "zh": "年报（Item 1C）"
+   },
+   "mat": false
+  }
+ ],
+ "materiality": [
+  {
+   "from": "2023-12-18",
+   "to": "2024-01-18",
+   "text": {
+    "en": "Material to operations; financial effect not determined",
+    "zh": "对运营重大；财务影响未确定"
+   },
+   "tone": "material"
+  },
+  {
+   "from": "2024-01-18",
+   "to": "2024-02-07",
+   "text": {
+    "en": "Not material to financial condition and results",
+    "zh": "对财务状况和业绩不重大"
+   }
+  }
+ ],
+ "item1c": {
+  "years": [
+   {
+    "fy": "2024",
+    "filed": "2024-05-23",
+    "words": 973,
+    "src": "k240523"
+   },
+   {
+    "fy": "2025",
+    "filed": "2025-05-22",
+    "words": 778,
+    "src": "k250522"
+   },
+   {
+    "fy": "2026",
+    "filed": "2026-05-20",
+    "words": 780,
+    "src": "k260520"
+   }
+  ],
+  "rows": [
+   {
+    "k": "m_lead",
+    "v": [
+     "CISO",
+     "CISO",
+     "CISO"
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_rep",
+    "v": [
+     "v_board",
+     "v_board",
+     "v_board"
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_ciso",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_comm",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_q",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_nist",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_assess",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_pen",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_table",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_irp",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_vendor",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_train",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_ins",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_prior",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_nomat",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   }
+  ],
+  "empty": {
+   "en": "No Item 1C in the data for this company.",
+   "zh": "数据中没有该公司的 Item 1C。"
+  }
+ },
+ "story": [
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "Background",
+    "zh": "背景"
+   },
+   "h": {
+    "en": "An apparel and footwear company with retail stores and e-commerce",
+    "zh": "拥有零售门店和电商业务的服装鞋履公司"
+   },
+   "ps": [
+    {
+     "en": "VF Corporation is in the Consumer Discretionary sector. This project’s data holds no Item 1C from an annual report filed before the incident.",
+     "zh": "VF 集团属于可选消费行业。本项目的数据中没有事发前年报的 Item 1C。"
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "What happened",
+    "zh": "经过"
+   },
+   "h": {
+    "en": "Encrypted systems before the holidays",
+    "zh": "节前系统被加密"
+   },
+   "ps": [
+    {
+     "en": "On 13 December 2023 VF detected unauthorized activity on part of its IT systems. It shut some systems down; the attacker had encrypted some systems and stolen data, including personal data. Stores stayed open and most e-commerce sites took orders, but VF’s ability to fulfill orders was affected. <a data-src='k8_1'></a>",
+     "zh": "2023 年 12 月 13 日，VF 发现部分 IT 系统存在未经授权的活动，随即关闭了部分系统；攻击者已加密部分系统并窃取了包括个人数据在内的数据。门店继续营业，多数电商网站仍可下单，但 VF 的订单履行能力受到影响。<a data-src='k8_1'></a>"
+    },
+    {
+     "en": "The amendment of 18 January 2024 said the attacker had been ejected on 15 December, that cancelled orders, reduced e-commerce demand and delayed wholesale shipments had followed, and that VF had caught up on delayed orders. It estimated that personal data of about 35.5 million consumers had been stolen, without Social Security numbers, bank or payment card data. <a data-src='k8_2'></a>",
+     "zh": "2024 年 1 月 18 日的修订称，攻击者已于 12 月 15 日被清除；事件导致订单取消、电商需求下降和批发发货延迟，VF 已补齐延迟的订单。公司估计约 3,550 万消费者的个人数据被窃取，但不涉及社会安全号码、银行账户或支付卡信息。<a data-src='k8_2'></a>"
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "focus": "mat",
+   "k": {
+    "en": "Materiality wording",
+    "zh": "重大性措辞"
+   },
+   "h": {
+    "en": "Material to operations; not material to results",
+    "zh": "对运营重大；对业绩不重大"
+   },
+   "ps": [
+    {
+     "en": "The first 8-K said the incident had had, and was reasonably likely to continue to have, a material impact on business operations, and that the effect on financial condition and results had not been determined. The amendment said the material impact was limited to those operational effects, which were no longer ongoing, and that the incident was not material to financial condition and results. The pipeline coded the first filing “undetermined” and the amendment as “no statement”.",
+     "zh": "首份 8-K 称事件已经并很可能继续对业务运营产生重大影响，对财务状况和经营成果的影响尚未确定。修订称重大影响仅限于上述运营影响，且这些影响已不再持续，事件对财务状况和经营成果不重大。流水线把首份申报编码为“未确定”，把修订编码为“无表述”。"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "k8_1",
+     "text": "…the incident has had and is reasonably likely to continue to have a material impact on the Company’s business operations until recovery efforts are completed.",
+     "gl": {
+      "en": "Material, but to operations.",
+      "zh": "重大，但针对运营。"
+     },
+     "cite": {
+      "en": "8-K · 18 Dec 2023",
+      "zh": "8-K · 2023年12月18日"
+     }
+    },
+    {
+     "src": "k8_2",
+     "text": "…VF also believes the impacts of the cyber incident are not material and are not reasonably likely to be material to its financial condition and results of operations.",
+     "gl": {
+      "en": "Not material to results.",
+      "zh": "对业绩不重大。"
+     },
+     "cite": {
+      "en": "8-K/A · 18 Jan 2024",
+      "zh": "8-K/A · 2024年1月18日"
+     }
+    }
+   ],
+   "after": []
+  },
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "Outcome",
+    "zh": "结果"
+   },
+   "h": {
+    "en": "Investigation closed; no cost figure",
+    "zh": "调查结束；没有成本数字"
+   },
+   "ps": [
+    {
+     "en": "An 8-K of 26 April 2024 said the investigation had concluded. The 10-Q for the December 2023 quarter and the 10-K for fiscal 2024 repeat the facts, say VF is seeking reimbursement from its cyber insurers, and warn of possible investigations and litigation; no cost figure was found in them. <a data-src='x8_2'></a> <a data-src='q240207'></a> <a data-src='k240523'></a>",
+     "zh": "2024 年 4 月 26 日的 8-K 称调查已经结束。2023 年 12 月季度 10-Q 和 2024 财年 10-K 重述了事实，表示 VF 正向网络安全保险公司申请赔付，并提示可能面临调查和诉讼；其中没有找到成本数字。<a data-src='x8_2'></a> <a data-src='q240207'></a> <a data-src='k240523'></a>"
+    },
+    {
+     "en": "No per-period cost was disclosed in the filings, so this page has no cost chart.",
+     "zh": "申报文件未披露逐期成本，因此本页不画成本图。"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "q240207",
+     "text": "VF will be seeking reimbursement of costs, expenses and losses stemming from the cyber incident by submitting claims to VF’s cybersecurity insurers. The timing and amount of any such reimbursements are not known at this time.",
+     "gl": {
+      "en": "",
+      "zh": "VF 将向网络安全保险公司提出索赔，以弥补此次网络事件带来的成本、费用和损失。赔付的时间和金额目前尚不清楚。"
+     },
+     "cite": {
+      "en": "10-Q · 7 Feb 2024",
+      "zh": "10-Q · 2024年2月7日"
+     }
+    }
+   ]
+  },
+  {
+   "ex": "price",
+   "nodes": true,
+   "k": {
+    "en": "Share price",
+    "zh": "股价"
+   },
+   "h": {
+    "en": "The 8-K day was the one clear move on the disclosure itself; later moves followed results and an activist campaign",
+    "zh": "8-K 当日是披露本身唯一明显的一次波动；之后的波动跟随业绩和激进投资者"
+   },
+   "ps": [
+    {
+     "en": "The 8-K came out before the open on 18 December, the Monday after the attack was detected. VFC closed down 7.8%, while the S&amp;P 500 ETF and the consumer-discretionary ETF each rose 0.6%. After the 8-K/A of 18 January said the operational impact was over and not material to financial results, VFC rose 2.6% the next day (SPY +1.3%, XLY +1.0%). <a data-src='k8_1'></a> <a data-src='cnbc_vf'></a> <a data-src='k8_2'></a>",
+     "zh": "8-K 于 12月18日（发现攻击后的周一）开盘前发布。当日 VFC 收跌 7.8%，标普 500 ETF 和可选消费 ETF 均上涨 0.6%。1月18日的 8-K/A 称对运营的影响已结束、对财务结果不重大，次日 VFC 上涨 2.6%（SPY +1.3%，XLY +1.0%）。 <a data-src='k8_1'></a> <a data-src='cnbc_vf'></a> <a data-src='k8_2'></a>"
+    },
+    {
+     "en": "The only figure came with the fiscal third-quarter results after the close on 6 February. Reuters reported that the incident cut earnings by about 4–5 cents a share, that the quarter missed estimates and that the finance chief would step down; the release also announced a strategic portfolio review. VFC closed down 9.7% on 7 February while XLY rose 1.1%. From the close on 15 December, before the 8-K, to 6 February, VFC lost 14.9%, against +5.3% for SPY and −1.7% for XLY. <a data-src='rt_q3'></a> <a data-src='e_q3'></a>",
+     "zh": "唯一的数字随 2月6日收盘后的财年三季度业绩出现。路透社报道事件使每股收益减少约 4–5 美分，当季不及预期，首席财务官将离任；新闻稿同时宣布战略组合评估。2月7日 VFC 收跌 9.7%，XLY 上涨 1.1%。从 8-K 之前的 12月15日收盘到 2月6日，VFC 下跌 14.9%，SPY 上涨 5.3%，XLY 下跌 1.7%。 <a data-src='rt_q3'></a> <a data-src='e_q3'></a>"
+    },
+    {
+     "en": "One piece of news in the same weeks is not part of the incident. On 12 February Reuters reported that a great-grandson of VF’s founder backed the activist Engaged Capital’s push for board seats; VFC rose 14.0% while XLY was flat. Over the whole window, from 18 December to 11 June, VFC lost 25.3%, against +14.1% for SPY and −1.0% for XLY. The period also holds a results miss, a CFO departure, a portfolio review and an activist campaign, so the decline cannot be assigned to the incident alone. <a data-src='rt_eng'></a>",
+     "zh": "同期有一条与网络事件无关的消息：2月12日路透社报道 VF 创始人的曾孙支持激进投资者 Engaged Capital 争取董事席位，当日 VFC 上涨 14.0%，XLY 基本持平。整个窗口（12月18日至次年6月11日）VFC 下跌 25.3%，SPY 上涨 14.1%，XLY 下跌 1.0%。这段时间还包括业绩不及预期、首席财务官离任、组合评估和激进投资者行动，因此跌幅不能单独归因于网络事件。 <a data-src='rt_eng'></a>"
+    },
+    {
+     "en": "All moves are computed from daily adjusted closes (Tiingo). CNBC’s “more than 7%” for 18 December agrees with −7.8%. Reuters’ “about 7%” for the results was an after-hours figure; the next close was −9.7%.",
+     "zh": "所有涨跌幅均按 Tiingo 的日调整收盘价计算。CNBC 报道 12月18日“下跌逾 7%”，与 −7.8% 一致；路透社业绩报道中的“约 7%”是盘后数字，次日收盘为 −9.7%。"
+    },
+    {
+     "en": "Dated events in Exhibit C2 (numbers match the chart; grey rings are concurrent news):",
+     "zh": "图表 C2 中的事件（编号与图中一致；灰色空心圈为同期其他消息）："
+    }
+   ]
+  },
+  {
+   "ex": "matrix",
+   "k": {
+    "en": "Item 1C before and after",
+    "zh": "事发前后的 Item 1C"
+   },
+   "h": {
+    "en": "What the annual report said about governance",
+    "zh": "年报里的治理表述"
+   },
+   "ps": [
+    {
+     "en": "Only annual reports filed after the incident are in the data, so there is no before-and-after comparison of practices. The text itself changed: the fiscal 2024 Item 1C (973 words) named the December 2023 incident and said its impacts were not material; the fiscal 2025 version (778 words) no longer names it and says only that VF’s systems have been subject to incidents in the past. The rule-coded rows did not change.",
+     "zh": "数据中只有事发后提交的年报，所以无法比较事发前后的做法。但文本本身有变化：2024 财年 Item 1C（973 词）点名 2023 年 12 月的事件并称其影响不重大；2025 财年版本（778 词）不再点名，只说 VF 的系统过去曾遭遇网络安全事件。规则编码的各行没有变化。"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "k240523",
+     "text": "VF’s IT systems have been subject to cybersecurity incidents in the past, including the previously disclosed December 2023 cybersecurity incident (the “Cyber Incident”). We believe the impacts of the Cyber Incident were not material to VF’s financial condition or results of operations.",
+     "gl": {
+      "en": "",
+      "zh": "VF 的 IT 系统过去曾遭遇网络安全事件，包括此前披露的 2023 年 12 月事件（“网络事件”）。我们认为网络事件的影响对 VF 的财务状况或经营成果并不重大。"
+     },
+     "cite": {
+      "en": "10-K FY2024 · Item 1C",
+      "zh": "10-K 2024 财年 · Item 1C"
+     }
+    },
+    {
+     "src": "k250522",
+     "text": "VF’s IT systems have been subject to cybersecurity incidents in the past and there is no guarantee that future cybersecurity incidents will not have a material impact in the future.",
+     "gl": {
+      "en": "",
+      "zh": "VF 的 IT 系统过去曾遭遇网络安全事件，无法保证未来的网络安全事件不会产生重大影响。"
+     },
+     "cite": {
+      "en": "10-K FY2025 · Item 1C",
+      "zh": "10-K 2025 财年 · Item 1C"
+     }
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "focus": "mat",
+   "k": {
+    "en": "Observations",
+    "zh": "观察"
+   },
+   "h": {
+    "en": "What the filings show, without a verdict",
+    "zh": "申报文件呈现了什么（不作评判）"
+   },
+   "list": [
+    {
+     "en": "<strong>Timing.</strong> The 8-K came five days after detection, the amendment a month later, and an 8-K on 26 April 2024 said the investigation had concluded.",
+     "zh": "<strong>节奏。</strong>8-K 在发现后 5 天提交，修订在一个月后，2024年4月26日 的 8-K 称调查已经结束。"
+    },
+    {
+     "en": "<strong>Wording.</strong> The first 8-K called the impact on operations material and left the financial effect undetermined. The amendment said the material impact was limited to operations, was no longer ongoing, and was not material to financial condition and results.",
+     "zh": "<strong>措辞。</strong>首份 8-K 称对运营的影响重大，财务影响尚未确定。修订称重大影响仅限于运营、已不再持续，对财务状况和经营成果并不重大。"
+    },
+    {
+     "en": "<strong>Cost channel.</strong> No filing gives a cost figure. The 10-Q says VF would claim reimbursement from its cyber insurers and that the timing and amount were not known. The only figure on this page, about 4–5 cents a share, comes from Reuters’ report on the results.",
+     "zh": "<strong>成本渠道。</strong>没有任何申报给出成本数字。10-Q 称 VF 将向网络保险公司索赔，时间和金额尚不清楚。本页唯一的数字（每股约 4–5 美分）来自路透社对业绩的报道。"
+    },
+    {
+     "en": "<strong>Item 1C.</strong> The fiscal 2024 Item 1C named the incident and called it not material; from fiscal 2025 both statements are gone. The rule-coded practices are the same in all three years.",
+     "zh": "<strong>Item 1C。</strong>2024 财年 Item 1C 点名事件并称其不重大；从 2025 财年起这两句都不见了。三年规则编码的各项做法相同。"
+    },
+    {
+     "en": "<strong>Share price.</strong> VFC fell 7.8% on the 8-K day while both ETFs rose 0.6%. The window also holds a results miss, a CFO departure, a portfolio review and an activist campaign.",
+     "zh": "<strong>股价。</strong>8-K 当日 VFC 下跌 7.8%，两只 ETF 均上涨 0.6%。窗口内还有业绩不及预期、财务总监离任、业务组合评估和维权投资者行动。"
+    }
+   ]
+  }
+ ],
+ "rail": [
+  {
+   "h": {
+    "en": "Company",
+    "zh": "公司"
+   },
+   "rows": [
+    [
+     {
+      "en": "Ticker",
+      "zh": "代码"
+     },
+     "VFC"
+    ],
+    [
+     {
+      "en": "Name",
+      "zh": "名称"
+     },
+     {
+      "en": "VF Corporation",
+      "zh": "VF 集团"
+     }
+    ],
+    [
+     "CIK",
+     "0000103379"
+    ],
+    [
+     {
+      "en": "Sector",
+      "zh": "行业"
+     },
+     {
+      "en": "Consumer Discretionary",
+      "zh": "可选消费"
+     }
+    ],
+    [
+     {
+      "en": "S&amp;P 500",
+      "zh": "标普 500"
+     },
+     {
+      "en": "No",
+      "zh": "否"
+     }
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Incident",
+    "zh": "事件"
+   },
+   "rows": [
+    [
+     {
+      "en": "Detected",
+      "zh": "发现日期"
+     },
+     {
+      "en": "13 Dec 2023",
+      "zh": "2023年12月13日"
+     }
+    ],
+    [
+     {
+      "en": "First 8-K",
+      "zh": "首份 8-K"
+     },
+     {
+      "en": "18 Dec 2023",
+      "zh": "2023年12月18日"
+     }
+    ],
+    [
+     {
+      "en": "Days to 8-K",
+      "zh": "提交用时（天）"
+     },
+     "5"
+    ],
+    [
+     {
+      "en": "8-K/A filed",
+      "zh": "8-K/A 份数"
+     },
+     "1"
+    ],
+    [
+     {
+      "en": "Materiality (hand-coded)",
+      "zh": "重大性（人工编码）"
+     },
+     {
+      "en": "material → not material",
+      "zh": "重大 → 不重大"
+     }
+    ],
+    [
+     {
+      "en": "Financial effect",
+      "zh": "财务影响"
+     },
+     {
+      "en": "not yet determined → not material",
+      "zh": "尚未确定 → 不重大"
+     }
+    ],
+    [
+     {
+      "en": "Automatic code",
+      "zh": "自动编码"
+     },
+     {
+      "en": "not yet determined → no statement",
+      "zh": "尚未确定 → 无表述"
+     }
+    ],
+    [
+     {
+      "en": "Flags",
+      "zh": "标记"
+     },
+     {
+      "en": "operations disrupted, data taken",
+      "zh": "运营中断、数据被窃取"
+     }
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Key figures",
+    "zh": "关键数字"
+   },
+   "rows": [
+    [
+     {
+      "en": "Consumers whose data was stolen (estimate)",
+      "zh": "个人数据被窃的消费者（估计）"
+     },
+     [
+      {
+       "en": "≈ 35.5 million",
+       "zh": "约 3,550 万"
+      },
+      "k8_2"
+     ]
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "src": "k230525",
+   "label": {
+    "en": "10-K FY2023",
+    "zh": "10-K 2023 财年"
+   }
+  },
+  {
+   "src": "k8_1",
+   "label": {
+    "en": "8-K · 18 Dec 2023",
+    "zh": "8-K · 2023年12月18日"
+   }
+  },
+  {
+   "src": "k8_2",
+   "label": {
+    "en": "8-K/A · 18 Jan 2024",
+    "zh": "8-K/A · 2024年1月18日"
+   }
+  },
+  {
+   "src": "q240207",
+   "label": {
+    "en": "10-Q Q4 2023",
+    "zh": "10-Q 2023 年 Q4"
+   }
+  },
+  {
+   "src": "x8_2",
+   "label": {
+    "en": "8-K (Items 1.01, 2.03, 7.01) · 26 Apr 2024",
+    "zh": "8-K（Item 1.01、2.03、7.01）· 2024年4月26日"
+   }
+  },
+  {
+   "src": "k240523",
+   "label": {
+    "en": "10-K FY2024",
+    "zh": "10-K 2024 财年"
+   }
+  },
+  {
+   "src": "k250522",
+   "label": {
+    "en": "10-K FY2025",
+    "zh": "10-K 2025 财年"
+   }
+  },
+  {
+   "src": "k260520",
+   "label": {
+    "en": "10-K FY2026",
+    "zh": "10-K 2026 财年"
+   }
+  },
+  {
+   "src": "e_q3",
+   "label": {
+    "en": "8-K Ex. 99 (Q3 FY2024 results) · 6 Feb 2024",
+    "zh": "8-K 附件 99（2024 财年三季度业绩）· 2024年2月6日"
+   }
+  },
+  {
+   "src": "e_q4",
+   "label": {
+    "en": "8-K Ex. 99 (Q4 FY2024 results) · 22 May 2024",
+    "zh": "8-K 附件 99（2024 财年四季度业绩）· 2024年5月22日"
+   }
+  },
+  {
+   "src": "cnbc_vf",
+   "label": {
+    "en": "CNBC · 18 Dec 2023",
+    "zh": "CNBC · 2023年12月18日"
+   }
+  },
+  {
+   "src": "rt_q3",
+   "label": {
+    "en": "Reuters · 6 Feb 2024",
+    "zh": "路透社 · 2024年2月6日"
+   }
+  },
+  {
+   "src": "rt_eng",
+   "label": {
+    "en": "Reuters · 12 Feb 2024",
+    "zh": "路透社 · 2024年2月12日"
+   }
+  }
+ ],
+ "price": {
+  "win": [
+   "2023-11-03",
+   "2024-06-11"
+  ],
+  "base": "2023-12-18",
+  "peers": [
+   "SPY",
+   "XLY"
+  ],
+  "nodes": [
+   {
+    "d": "2023-12-18",
+    "kind": "sec",
+    "src": "k8_1",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Item 1.05 8-K (before the open)",
+     "zh": "Item 1.05 8-K（开盘前提交）"
+    },
+    "note": {
+     "en": "Systems encrypted and data stolen; a material impact on operations was reasonably likely to continue. VFC closed −7.8% (SPY +0.6%, XLY +0.6%); CNBC: “closed down more than 7%”.",
+     "zh": "部分系统被加密、数据被窃取；对运营的重大影响合理可能持续。当日 VFC 收跌 7.8%（SPY +0.6%，XLY +0.6%）；CNBC 报道“收盘下跌逾 7%”。"
+    },
+    "src2": "cnbc_vf",
+    "by2": "CNBC"
+   },
+   {
+    "d": "2024-01-18",
+    "kind": "sec",
+    "src": "k8_2",
+    "by": "SEC 8-K/A",
+    "label": {
+     "en": "8-K/A: 35.5m consumers; impact over",
+     "zh": "8-K/A：3,550 万消费者；影响已结束"
+    },
+    "note": {
+     "en": "Filed after the close: operational impacts no longer ongoing and not material to financial results; data of about 35.5 million consumers stolen. VFC +2.6% the next day (SPY +1.3%, XLY +1.0%).",
+     "zh": "收盘后提交：对运营的影响已不再持续，对财务结果不重大；约 3,550 万消费者的数据被窃取。次日 VFC 上涨 2.6%（SPY +1.3%，XLY +1.0%）。"
+    }
+   },
+   {
+    "d": "2024-02-06",
+    "kind": "earn",
+    "src": "e_q3",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q3 FY2024 results",
+     "zh": "2024 财年三季度业绩"
+    },
+    "note": {
+     "en": "Released after the close, with a strategic portfolio review. Reuters: results missed, the CFO would step down and the incident cut EPS by about 4–5 cents; shares −7% after hours. VFC closed −9.7% on 7 February (XLY +1.1%).",
+     "zh": "收盘后发布，同时宣布战略组合评估。路透社：业绩不及预期、首席财务官将离任，事件使每股收益减少约 4–5 美分；盘后下跌约 7%。2月7日 VFC 收跌 9.7%（XLY +1.1%）。"
+    },
+    "src2": "rt_q3",
+    "by2": "Reuters"
+   },
+   {
+    "d": "2024-02-07",
+    "kind": "sec",
+    "src": "q240207",
+    "by": "SEC 10-Q",
+    "label": {
+     "en": "10-Q: not material to results",
+     "zh": "10-Q：对财务结果不重大"
+    },
+    "note": {
+     "en": "Repeats that the impacts are not material to financial condition and results; VF is seeking reimbursement from its cyber insurers. No cost figure.",
+     "zh": "重申事件对财务状况和经营结果不重大；公司正向网络保险人索赔。没有成本数字。"
+    }
+   },
+   {
+    "d": "2024-02-12",
+    "kind": "conf",
+    "src": "rt_eng",
+    "by": "Reuters",
+    "label": {
+     "en": "Report: heir backs activist",
+     "zh": "报道：创始人后裔支持激进投资者"
+    },
+    "note": {
+     "en": "Reuters reported that a great-grandson of VF’s founder backed Engaged Capital’s push for board seats (later corrected: he does not speak for his family). VFC +14.0%, XLY −0.1%. Concurrent news, not part of the incident.",
+     "zh": "路透社报道 VF 创始人的曾孙支持 Engaged Capital 争取董事席位（后更正：他不代表家族）。当日 VFC 上涨 14.0%，XLY −0.1%。属同期消息，与网络事件无关。"
+    }
+   },
+   {
+    "d": "2024-05-22",
+    "kind": "earn",
+    "src": "e_q4",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q4 FY2024 results",
+     "zh": "2024 财年四季度业绩"
+    },
+    "note": {
+     "en": "Released after the close. VFC −2.9% the next day (XLY −1.6%).",
+     "zh": "收盘后发布。次日 VFC 下跌 2.9%（XLY −1.6%）。"
+    }
+   },
+   {
+    "d": "2024-05-23",
+    "kind": "sec",
+    "src": "k240523",
+    "by": "SEC 10-K",
+    "label": {
+     "en": "10-K FY2024",
+     "zh": "2024 财年 10-K"
+    },
+    "note": {
+     "en": "Repeats the facts of the incident and the insurance claims; no cost figure.",
+     "zh": "重述事件经过和保险索赔；没有成本数字。"
+    }
+   }
+  ]
+ },
+ "notes": {
+  "en": "Facts come from the linked filings and dated news reports. Share prices are descriptive context only: no abnormal returns or statistical tests. Filing times are EDGAR acceptance times.",
+  "zh": "事实来自所链接的申报文件和有日期的新闻报道。股价仅作描述性背景，不计算超额收益，不做统计检验。申报时间按 EDGAR 受理时间。"
+ },
+ "zoom": [
+  "2023-12-01",
+  "2024-02-20"
+ ]
+}

@@ -1,0 +1,947 @@
+{
+ "id": "PRU",
+ "ticker": "PRU",
+ "deep": true,
+ "company": "PRUDENTIAL FINANCIAL INC",
+ "cik": "0001137774",
+ "short": {
+  "en": "Prudential Financial",
+  "zh": "保德信金融"
+ },
+ "sector": "Financials",
+ "sp500": true,
+ "day0": "2024-02-05",
+ "day0_is_filing": false,
+ "filed": "2024-02-13",
+ "src": {
+  "k8_1": "https://www.sec.gov/Archives/edgar/data/1137774/000119312524033753/d770643d8k.htm",
+  "k8_2": "https://www.sec.gov/Archives/edgar/data/1137774/000119312524040749/d766318d8ka.htm",
+  "k230216": "https://www.sec.gov/Archives/edgar/data/1137774/000113777423000040/pru-20221231.htm",
+  "k240221": "https://www.sec.gov/Archives/edgar/data/1137774/000113777424000045/pru-20231231.htm",
+  "k250213": "https://www.sec.gov/Archives/edgar/data/1137774/000113777425000044/pru-20241231.htm",
+  "k260212": "https://www.sec.gov/Archives/edgar/data/1137774/000113777426000048/pru-20251231.htm",
+  "e_q4": "https://www.sec.gov/Archives/edgar/data/1137774/000113777424000007/exhibit991-4q23earningspre.htm",
+  "e_q1": "https://www.sec.gov/Archives/edgar/data/1137774/000113777424000064/exhibit991-1q24earningspre.htm",
+  "e_q2": "https://www.sec.gov/Archives/edgar/data/1137774/000113777424000147/exhibit991-2q24earningspre.htm",
+  "x_cfo": "https://www.sec.gov/Archives/edgar/data/1137774/000119312524025336/d92706d8k.htm",
+  "bl_pru": "https://news.bloomberglaw.com/insurance/prudential-says-hackers-gained-access-to-its-computer-systems",
+  "rt_cpi": "https://www.kitco.com/news/off-the-wire/2024-02-14/wall-st-ends-sharply-lower-hot-inflation-sparks-sell",
+  "rt_jobs": "https://www.kitco.com/news/off-the-wire/2024-08-02/us-jobs-data-fuels-stock-selloff-investors-turn-safe-haven-bonds"
+ },
+ "eyebrow": {
+  "en": "Case · Item 1.05 incident · Financials",
+  "zh": "案例 · Item 1.05 事件 · 金融"
+ },
+ "h1": {
+  "en": "Prudential: client data found in the amendment",
+  "zh": "保德信：修订中发现客户数据被窃"
+ },
+ "dek": {
+  "en": "Prudential detected a cybercrime group in its systems a day after it got in. The first 8-K found no customer data taken; the amendment eight days later said some client information and personal data had been exfiltrated. Both left the financial question open.",
+  "zh": "保德信在网络犯罪团伙入侵一天后就发现了它。首份 8-K 称未发现客户数据被窃；八天后的修订称部分客户信息和个人数据已被窃取。两份申报都没有对财务影响下结论。"
+ },
+ "ex": {
+  "timeline": {
+   "title": {
+    "en": "The amendment widened the data taken to client information; the materiality sentence stayed word for word",
+    "zh": "修订把被窃数据扩大到客户信息；重大性表述一字未改"
+   },
+   "src": {
+    "en": "Source: SEC EDGAR, Prudential Financial 8-K (Item 1.05) of 13 Feb 2024, 8-K/A of 21 Feb 2024 and 10-K filings for fiscal 2022–2024. The left panel zooms into late Jan – early Apr 2024.",
+    "zh": "来源：SEC EDGAR，保德信金融 2024年2月13日 8-K（Item 1.05）、2024年2月21日 8-K/A、2022 至 2024 财年 10-K。左侧面板放大显示 2024年1月下旬至4月上旬。"
+   }
+  },
+  "matrix": {
+   "title": {
+    "en": "Every Item 1C since the incident mentions it, yet the rule-coded “prior incident” and “no material effect” rows stay off",
+    "zh": "事发后的每份 Item 1C 都提到这次事件，但规则编码的“提及过往事件”和“无重大影响”两行始终为否"
+   },
+   "src": {
+    "en": "Source: Item 1C of the 10-K for fiscal 2023, 2024 and 2025, all filed after the incident. Rows are rule-coded by this project’s pipeline; the incident sentences were read by hand (see the text).",
+    "zh": "来源：2023、2024、2025 财年 10-K 的 Item 1C，均在事发后提交。各行由本项目的规则编码得出；涉及事件的句子为人工阅读原文（见正文）。"
+   }
+  },
+  "price": {
+   "title": {
+    "en": "PRU moved about as much as the market on the filing days; its large moves came the days after results",
+    "zh": "申报日 PRU 的波动与大盘相近；大幅波动出现在业绩发布次日"
+   },
+   "src": {
+    "en": "Prices: Tiingo, daily adjusted close, rebased to 100 at the close on 13 Feb 2024 (the 8-K was filed after that close); SPY = S&amp;P 500 ETF, XLF = financials ETF. Window: 30 trading days before to 120 after. Events: SEC EDGAR, Bloomberg Law and Reuters; each marker links to its source. Descriptive only; no abnormal returns.",
+    "zh": "股价：Tiingo 日调整收盘价，以 2024年2月13日收盘为 100（8-K 在当日收盘后提交）；SPY 为标普 500 ETF，XLF 为金融 ETF。窗口：前 30 至后 120 个交易日。事件：SEC EDGAR、彭博法律和路透社；每个标记都链接到出处。仅作描述，不计算超额收益。"
+   }
+  }
+ },
+ "timeline": [
+  {
+   "d": "2023-02-16",
+   "lane": 1,
+   "src": "k230216",
+   "label": {
+    "en": "10-K FY2022",
+    "zh": "10-K 2022 财年"
+   },
+   "short": "10-K 2022",
+   "desc": {
+    "en": "Last annual report before the incident; filed before Item 1C was required",
+    "zh": "事发前最后一份年报；提交时尚无 Item 1C 要求"
+   },
+   "mat": false
+  },
+  {
+   "d": "2024-02-13",
+   "lane": 0,
+   "src": "k8_1",
+   "label": "8-K",
+   "desc": {
+    "en": "Item 1.05 8-K: administrative data accessed; no evidence customer data taken",
+    "zh": "Item 1.05 8-K：管理数据遭访问；无证据显示客户数据被窃"
+   },
+   "mat": true
+  },
+  {
+   "d": "2024-02-21",
+   "lane": 0,
+   "src": "k8_2",
+   "label": "8-K/A",
+   "desc": {
+    "en": "8-K/A: some client information and personal data exfiltrated",
+    "zh": "8-K/A：部分客户信息和个人数据被窃"
+   },
+   "mat": true
+  },
+  {
+   "d": "2024-02-21",
+   "lane": 1,
+   "src": "k240221",
+   "label": {
+    "en": "10-K FY2023",
+    "zh": "10-K 2023 财年"
+   },
+   "short": "10-K 2023",
+   "desc": {
+    "en": "10-K FY2023: first Item 1C; refers to the incident",
+    "zh": "2023 财年 10-K：首份 Item 1C；提及此次事件"
+   },
+   "mat": false
+  },
+  {
+   "d": "2025-02-13",
+   "lane": 1,
+   "src": "k250213",
+   "label": {
+    "en": "10-K FY2024",
+    "zh": "10-K 2024 财年"
+   },
+   "short": "10-K 2024",
+   "desc": {
+    "en": "Annual report (Item 1C)",
+    "zh": "年报（Item 1C）"
+   },
+   "mat": false
+  }
+ ],
+ "materiality": [
+  {
+   "from": "2024-02-13",
+   "to": "2024-02-21",
+   "text": {
+    "en": "Not determined",
+    "zh": "尚未确定"
+   }
+  },
+  {
+   "from": "2024-02-21",
+   "to": "2025-02-13",
+   "text": {
+    "en": "Still not determined",
+    "zh": "仍未确定"
+   }
+  }
+ ],
+ "item1c": {
+  "years": [
+   {
+    "fy": "2023",
+    "filed": "2024-02-21",
+    "words": 829,
+    "src": "k240221"
+   },
+   {
+    "fy": "2024",
+    "filed": "2025-02-13",
+    "words": 805,
+    "src": "k250213"
+   },
+   {
+    "fy": "2025",
+    "filed": "2026-02-12",
+    "words": 809,
+    "src": "k260212"
+   }
+  ],
+  "rows": [
+   {
+    "k": "m_lead",
+    "v": [
+     "CISO",
+     "CISO",
+     "CISO"
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_rep",
+    "v": [
+     "v_unspec",
+     "v_unspec",
+     "v_unspec"
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_ciso",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_comm",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_q",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_nist",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_assess",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_pen",
+    "v": [
+     true,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_table",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_irp",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_vendor",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_train",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_ins",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_prior",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_nomat",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   }
+  ],
+  "empty": {
+   "en": "No Item 1C in the data for this company.",
+   "zh": "数据中没有该公司的 Item 1C。"
+  }
+ },
+ "story": [
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "Background",
+    "zh": "背景"
+   },
+   "h": {
+    "en": "A life insurer and asset manager",
+    "zh": "寿险和资产管理公司"
+   },
+   "ps": [
+    {
+     "en": "Prudential Financial is in the Financials sector and in the S&amp;P 500. This project’s data holds no Item 1C from an annual report filed before the incident.",
+     "zh": "保德信金融属于金融行业，是标普 500 成分股。本项目的数据中没有事发前年报的 Item 1C。"
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "What happened",
+    "zh": "经过"
+   },
+   "h": {
+    "en": "Administrative data first, client data later",
+    "zh": "先是管理数据，后是客户数据"
+   },
+   "ps": [
+    {
+     "en": "On 5 February 2024 Prudential detected that a threat actor, suspected to be a cybercrime group, had been in some systems since the previous day. It had accessed administrative and user data and a small share of employee and contractor accounts; at that point there was no evidence that customer data had been taken. <a data-src='k8_1'></a>",
+     "zh": "2024 年 2 月 5 日，保德信发现一个疑似网络犯罪团伙的攻击者自前一天起进入了部分系统，访问了管理和用户数据以及少量员工和承包商账户；当时没有证据显示客户数据被窃。<a data-src='k8_1'></a>"
+    },
+    {
+     "en": "The amendment of 21 February said the group had exfiltrated limited data from a platform, including some client information and personally identifiable information. Prudential found no evidence of malware, ransomware or data destruction. <a data-src='k8_2'></a>",
+     "zh": "2 月 21 日的修订称，该团伙从一个平台窃取了少量数据，其中包括部分客户信息和个人身份信息。保德信没有发现恶意软件、勒索软件或数据被破坏的证据。<a data-src='k8_2'></a>"
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "focus": "mat",
+   "k": {
+    "en": "Materiality wording",
+    "zh": "重大性措辞"
+   },
+   "h": {
+    "en": "Not determined, in both filings",
+    "zh": "两份申报都未确定"
+   },
+   "ps": [
+    {
+     "en": "Both filings said operations were not materially affected and that Prudential had not determined that the incident was reasonably likely to materially affect financial condition or results. The pipeline coded both as “not material”; the text says “not determined”. The pipeline also sets the ransomware flag, because the amendment uses the word to say none was found.",
+     "zh": "两份申报都称运营未受重大影响，保德信尚未确定事件是否可能对财务状况或经营成果产生重大影响。流水线把两份都编码为“不重大”，但原文是“尚未确定”。流水线还标记了勒索软件，原因是修订中用这个词说明“未发现”勒索软件。"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "k8_1",
+     "text": "As of the date of this Report, the incident has not had a material impact on the Company’s operations, and the Company has not determined the incident is reasonably likely to materially impact the Company’s financial condition or results of operations.",
+     "gl": {
+      "en": "",
+      "zh": "截至本报告日，事件未对公司运营产生重大影响，公司也尚未认定事件合理可能对公司的财务状况或经营成果产生重大影响。"
+     },
+     "cite": {
+      "en": "8-K · 13 Feb 2024",
+      "zh": "8-K · 2024年2月13日"
+     }
+    },
+    {
+     "src": "k8_2",
+     "text": "…the group accessed and exfiltrated from a platform limited data that includes some client information and personally identifiable information.",
+     "gl": {
+      "en": "The amendment widened the scope to client data.",
+      "zh": "修订把范围扩大到客户数据。"
+     },
+     "cite": {
+      "en": "8-K/A · 21 Feb 2024",
+      "zh": "8-K/A · 2024年2月21日"
+     }
+    }
+   ],
+   "after": []
+  },
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "Outcome",
+    "zh": "结果"
+   },
+   "h": {
+    "en": "The next 10-K notes the incident; no costs disclosed",
+    "zh": "下一份 10-K 提及事件；没有披露成本"
+   },
+   "ps": [
+    {
+     "en": "The 10-K for 2023, filed the same day as the amendment, says the company disclosed a cybersecurity incident on 13 February, as amended on 21 February. No cost figures or further amendments were found in the filings gathered. <a data-src='k240221'></a>",
+     "zh": "与修订同日提交的 2023 财年 10-K 称公司已于 2 月 13 日披露一起网络安全事件，并于 2 月 21 日修订。在收集到的申报中没有找到成本数字或进一步的修订。<a data-src='k240221'></a>"
+    },
+    {
+     "en": "No cost figure appears in the 8-K, the amendment, the 10-K for 2023, the 10-Qs for the first three quarters of 2024 or the first-quarter 2025 10-Q, and the 2024 results releases do not mention the incident. The later 10-Ks refer to it only in Item 1C and, for 2025, in a risk factor. <a data-src='k250213'></a> <a data-src='k260212'></a>",
+     "zh": "8-K、修订、2023 财年 10-K、2024 年前三季度 10-Q 和 2025 年一季度 10-Q 中都没有成本数字，2024 年各季业绩新闻稿也未提及此事件。之后的 10-K 只在 Item 1C 以及（2025 财年）一条风险因素中提到它。<a data-src='k250213'></a> <a data-src='k260212'></a>"
+    },
+    {
+     "en": "No per-period cost was disclosed in the filings, so this page has no cost chart.",
+     "zh": "申报文件未披露逐期成本，因此本页不画成本图。"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "k8_2",
+     "text": "On the basis of the investigation to date, we have not found any evidence of malware, ransomware, data destruction or alteration, or that the threat actor currently has access to our systems.",
+     "gl": {
+      "en": "",
+      "zh": "根据迄今为止的调查，我们没有发现恶意软件、勒索软件、数据被破坏或篡改的证据，也没有发现攻击者目前仍能访问我们的系统。"
+     },
+     "cite": {
+      "en": "8-K/A · 21 Feb 2024",
+      "zh": "8-K/A · 2024年2月21日"
+     }
+    },
+    {
+     "src": "k240221",
+     "text": "On February 13, 2024, as amended on February 21, 2024, the Company disclosed the occurrence of a cybersecurity incident.",
+     "gl": {
+      "en": "",
+      "zh": "公司于 2024年2月13日 披露发生了一起网络安全事件，并于 2024年2月21日 作出修订。"
+     },
+     "cite": {
+      "en": "10-K FY2023 · Item 1C",
+      "zh": "10-K 2023 财年 · Item 1C"
+     }
+    }
+   ]
+  },
+  {
+   "ex": "price",
+   "nodes": true,
+   "k": {
+    "en": "Share price",
+    "zh": "股价"
+   },
+   "h": {
+    "en": "The filing days moved with the market; results days moved more",
+    "zh": "申报日随大盘波动；业绩日波动更大"
+   },
+   "ps": [
+    {
+     "en": "The 8-K came out after the close on 13 February, a day on which hotter-than-expected inflation data had already pulled the market down: PRU closed −1.9%, SPY −1.4% and XLF −1.4%. On 14 February, the first trading day after the 8-K, PRU rose 1.1% (SPY +0.9%, XLF +1.0%). The amendment that disclosed client data, filed before the open on 21 February, came on a +0.3% day (XLF +0.3%). <a data-src='k8_1'></a> <a data-src='rt_cpi'></a> <a data-src='k8_2'></a>",
+     "zh": "8-K 于 2月13日收盘后发布。当天通胀数据高于预期，大盘已经下跌：PRU 收跌 1.9%，SPY 和 XLF 均收跌 1.4%。8-K 后的首个交易日 2月14日，PRU 上涨 1.1%（SPY +0.9%，XLF +1.0%）。2月21日开盘前提交、披露客户数据被窃的修订当天，PRU 上涨 0.3%（XLF +0.3%）。 <a data-src='k8_1'></a> <a data-src='rt_cpi'></a> <a data-src='k8_2'></a>"
+    },
+    {
+     "en": "Between detection and the filing, the fourth-quarter results came out after the close on 6 February, without a mention of the incident, together with the appointment of a new CFO. PRU rose 5.6% the next day (SPY +0.8%, XLF +0.8%). From the close on 2 February, before detection, to the close on 13 February, before the 8-K, PRU gained 2.0% while SPY was flat (−0.1%) and XLF fell 0.6%. <a data-src='e_q4'></a> <a data-src='x_cfo'></a>",
+     "zh": "在发现入侵与提交 8-K 之间，2月6日收盘后发布了四季度业绩（未提及网络事件），同时宣布任命新首席财务官。次日 PRU 上涨 5.6%（SPY +0.8%，XLF +0.8%）。从发现前的 2月2日收盘到 8-K 之前的 2月13日收盘，PRU 上涨 2.0%，SPY 基本持平（−0.1%），XLF 下跌 0.6%。 <a data-src='e_q4'></a> <a data-src='x_cfo'></a>"
+    },
+    {
+     "en": "The largest move in the window was a 10.0% fall on 2 August, the day after second-quarter results and the day of weak US jobs data (SPY −1.9%, XLF −2.5%); no report found gives a reason tied to the incident, and the release does not mention it. Over the whole window, from the close on 13 February to 6 August, PRU gained 4.1%, against +6.4% for SPY and +8.0% for XLF. <a data-src='e_q2'></a> <a data-src='rt_jobs'></a>",
+     "zh": "窗口内最大的波动是 8月2日下跌 10.0%，即二季度业绩发布次日，也是美国就业数据疲弱的当天（SPY −1.9%，XLF −2.5%）；没有找到把这次下跌与网络事件联系起来的报道，新闻稿也未提及事件。整个窗口（2月13日收盘至 8月6日）PRU 上涨 4.1%，SPY 上涨 6.4%，XLF 上涨 8.0%。 <a data-src='e_q2'></a> <a data-src='rt_jobs'></a>"
+    },
+    {
+     "en": "All moves are computed from daily adjusted closes (Tiingo). The two press reports are dated summaries of market-wide days and give no figure for Prudential.",
+     "zh": "所有涨跌幅均按 Tiingo 的日调整收盘价计算。两篇路透社报道是对大盘行情的当日综述，没有给出保德信的数字。"
+    },
+    {
+     "en": "Dated events in Exhibit C2 (numbers match the chart; grey rings are concurrent news):",
+     "zh": "图表 C2 中的事件（编号与图中一致；灰色空心圈为同期其他消息）："
+    }
+   ]
+  },
+  {
+   "ex": "matrix",
+   "k": {
+    "en": "Item 1C before and after",
+    "zh": "事发前后的 Item 1C"
+   },
+   "h": {
+    "en": "What the annual report said about governance",
+    "zh": "年报里的治理表述"
+   },
+   "ps": [
+    {
+     "en": "Item 1C first applied to the 10-K for 2023, so the data has no Item 1C from before the incident and no before-and-after comparison of practices. Read by hand, the fiscal 2023 Item 1C notes the February 2024 disclosure, which falls after the year it covers, and says that no threats materially affected the company during that year. The fiscal 2024 and 2025 versions name the incident as one the company learns from and keep the same “did not identify” sentence. The rule-coded “no material effect” row is off in all three years although that sentence is there, and the “prior incident” row is off although the incident is named. The penetration-testing row turns off after fiscal 2023; that change was not checked by hand.",
+     "zh": "Item 1C 从 2023 财年 10-K 开始适用，因此数据中没有事发前的 Item 1C，也无法比较事发前后的做法。人工阅读原文：2023 财年 Item 1C 提到 2024 年 2 月的披露（发生在该财年之后），并称该年度没有网络安全威胁对公司产生重大影响；2024 和 2025 财年版本点名这次事件，称公司从中吸取经验，并保留同一句“未发现”。规则编码的“无重大影响”一行三年都为否，但这句话一直在；“提及过往事件”一行也为否，但事件已被点名。渗透测试一行在 2023 财年之后变为否，这一变化未经人工核对。"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "k240221",
+     "text": "During the period covered by this Report, we did not identify any cybersecurity threats that have materially affected or are reasonably likely to materially affect our business strategy, results of operations, or financial condition.",
+     "gl": {
+      "en": "",
+      "zh": "在本报告所涵盖的期间内，我们没有发现任何已对或合理可能对我们的业务战略、经营成果或财务状况产生重大影响的网络安全威胁。"
+     },
+     "cite": {
+      "en": "10-K FY2023 · Item 1C",
+      "zh": "10-K 2023 财年 · Item 1C"
+     }
+    },
+    {
+     "src": "k250213",
+     "text": "When we do experience cybersecurity incidents, like the cybersecurity incident we disclosed in February 2024, we aim to utilize that experience to inform and strengthen our information security program.",
+     "gl": {
+      "en": "",
+      "zh": "当我们确实遭遇网络安全事件时（例如我们在 2024 年 2 月披露的那次事件），我们力求利用这些经验来完善和加强信息安全计划。"
+     },
+     "cite": {
+      "en": "10-K FY2024 · Item 1C",
+      "zh": "10-K 2024 财年 · Item 1C"
+     }
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "focus": "mat",
+   "k": {
+    "en": "Observations",
+    "zh": "观察"
+   },
+   "h": {
+    "en": "What the filings show, without a verdict",
+    "zh": "申报文件呈现了什么（不作评判）"
+   },
+   "list": [
+    {
+     "en": "<strong>Timing.</strong> The 8-K came eight days after detection, after the close on 13 February. The amendment came eight days later, before the open on 21 February, and the 10-K for 2023 followed during trading the same day.",
+     "zh": "<strong>节奏。</strong>8-K 在发现后 8 天、于 2月13日收盘后提交。修订在 8 天后、2月21日开盘前提交，2023 财年 10-K 于同日交易时段提交。"
+    },
+    {
+     "en": "<strong>Wording.</strong> Both filings use the same sentence: no material impact on operations, and not determined to be reasonably likely to affect financial condition or results. The amendment widened the data taken to some client information but kept that sentence. The pipeline coded both filings as “not material”.",
+     "zh": "<strong>措辞。</strong>两份申报使用同一句话：对运营没有重大影响，尚未认定合理可能影响财务状况或经营成果。修订把被窃数据扩大到部分客户信息，但保留了这句话。流水线把两份都编码为“不重大”。"
+    },
+    {
+     "en": "<strong>Cost channel.</strong> No filing gathered gives a cost figure, and the 2024 results releases do not mention the incident.",
+     "zh": "<strong>成本渠道。</strong>收集到的申报中没有任何成本数字，2024 年各季业绩新闻稿也未提及此事件。"
+    },
+    {
+     "en": "<strong>Item 1C.</strong> All three Item 1C sections mention the incident and keep the “did not identify” sentence; the rule-coded rows for both are off in every year.",
+     "zh": "<strong>Item 1C。</strong>三份 Item 1C 都提到这次事件并保留“未发现”一句；规则编码的相应两行每年都为否。"
+    },
+    {
+     "en": "<strong>Share price.</strong> On the filing days PRU moved close to the financials ETF (−1.9% vs −1.4% on 13 February, before the 8-K; +1.1% vs +1.0% the next day; +0.3% vs +0.3% on 21 February). The largest moves came the days after results.",
+     "zh": "<strong>股价。</strong>申报日 PRU 的波动与金融 ETF 相近（2月13日 8-K 前 −1.9% 对 −1.4%；次日 +1.1% 对 +1.0%；2月21日 +0.3% 对 +0.3%）。最大的波动出现在业绩发布次日。"
+    }
+   ]
+  }
+ ],
+ "rail": [
+  {
+   "h": {
+    "en": "Company",
+    "zh": "公司"
+   },
+   "rows": [
+    [
+     {
+      "en": "Ticker",
+      "zh": "代码"
+     },
+     "PRU"
+    ],
+    [
+     {
+      "en": "Name",
+      "zh": "名称"
+     },
+     {
+      "en": "Prudential Financial",
+      "zh": "保德信金融"
+     }
+    ],
+    [
+     "CIK",
+     "0001137774"
+    ],
+    [
+     {
+      "en": "Sector",
+      "zh": "行业"
+     },
+     {
+      "en": "Financials",
+      "zh": "金融"
+     }
+    ],
+    [
+     {
+      "en": "S&amp;P 500",
+      "zh": "标普 500"
+     },
+     {
+      "en": "Yes",
+      "zh": "是"
+     }
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Incident",
+    "zh": "事件"
+   },
+   "rows": [
+    [
+     {
+      "en": "Detected",
+      "zh": "发现日期"
+     },
+     {
+      "en": "5 Feb 2024",
+      "zh": "2024年2月5日"
+     }
+    ],
+    [
+     {
+      "en": "First 8-K",
+      "zh": "首份 8-K"
+     },
+     {
+      "en": "13 Feb 2024",
+      "zh": "2024年2月13日"
+     }
+    ],
+    [
+     {
+      "en": "Days to 8-K",
+      "zh": "提交用时（天）"
+     },
+     "8"
+    ],
+    [
+     {
+      "en": "8-K/A filed",
+      "zh": "8-K/A 份数"
+     },
+     "1"
+    ],
+    [
+     {
+      "en": "Materiality (hand-coded)",
+      "zh": "重大性（人工编码）"
+     },
+     {
+      "en": "not yet determined",
+      "zh": "尚未确定"
+     }
+    ],
+    [
+     {
+      "en": "Financial effect",
+      "zh": "财务影响"
+     },
+     {
+      "en": "not yet determined",
+      "zh": "尚未确定"
+     }
+    ],
+    [
+     {
+      "en": "Automatic code",
+      "zh": "自动编码"
+     },
+     {
+      "en": "not material",
+      "zh": "不重大"
+     }
+    ],
+    [
+     {
+      "en": "Flags",
+      "zh": "标记"
+     },
+     {
+      "en": "data taken",
+      "zh": "数据被窃取"
+     }
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "src": "k230216",
+   "label": {
+    "en": "10-K FY2022",
+    "zh": "10-K 2022 财年"
+   }
+  },
+  {
+   "src": "k8_1",
+   "label": {
+    "en": "8-K · 13 Feb 2024",
+    "zh": "8-K · 2024年2月13日"
+   }
+  },
+  {
+   "src": "k8_2",
+   "label": {
+    "en": "8-K/A · 21 Feb 2024",
+    "zh": "8-K/A · 2024年2月21日"
+   }
+  },
+  {
+   "src": "k240221",
+   "label": {
+    "en": "10-K FY2023",
+    "zh": "10-K 2023 财年"
+   }
+  },
+  {
+   "src": "k250213",
+   "label": {
+    "en": "10-K FY2024",
+    "zh": "10-K 2024 财年"
+   }
+  },
+  {
+   "src": "k260212",
+   "label": {
+    "en": "10-K FY2025",
+    "zh": "10-K 2025 财年"
+   }
+  },
+  {
+   "src": "e_q4",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q4 2023 results) · 6 Feb 2024",
+    "zh": "8-K 附件 99.1（2023 年四季度业绩）· 2024年2月6日"
+   }
+  },
+  {
+   "src": "x_cfo",
+   "label": {
+    "en": "8-K (Item 5.02) · 6 Feb 2024",
+    "zh": "8-K（Item 5.02）· 2024年2月6日"
+   }
+  },
+  {
+   "src": "e_q1",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q1 2024 results) · 30 Apr 2024",
+    "zh": "8-K 附件 99.1（2024 年一季度业绩）· 2024年4月30日"
+   }
+  },
+  {
+   "src": "e_q2",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q2 2024 results) · 1 Aug 2024",
+    "zh": "8-K 附件 99.1（2024 年二季度业绩）· 2024年8月1日"
+   }
+  },
+  {
+   "src": "bl_pru",
+   "label": {
+    "en": "Bloomberg Law · 13 Feb 2024",
+    "zh": "彭博法律 · 2024年2月13日"
+   }
+  },
+  {
+   "src": "rt_cpi",
+   "label": {
+    "en": "Reuters · 13 Feb 2024",
+    "zh": "路透社 · 2024年2月13日"
+   }
+  },
+  {
+   "src": "rt_jobs",
+   "label": {
+    "en": "Reuters · 2 Aug 2024",
+    "zh": "路透社 · 2024年8月2日"
+   }
+  }
+ ],
+ "price": {
+  "win": [
+   "2023-12-29",
+   "2024-08-06"
+  ],
+  "base": "2024-02-13",
+  "peers": [
+   "SPY",
+   "XLF"
+  ],
+  "nodes": [
+   {
+    "d": "2024-02-06",
+    "kind": "earn",
+    "src": "e_q4",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q4 2023 results",
+     "zh": "2023 年四季度业绩"
+    },
+    "note": {
+     "en": "Released after the close, the day after detection; the release does not mention the incident. PRU rose 5.6% on 7 February (SPY +0.8%, XLF +0.8%).",
+     "zh": "收盘后发布，即发现入侵的次日；新闻稿未提及网络事件。2月7日 PRU 上涨 5.6%（SPY +0.8%，XLF +0.8%）。"
+    }
+   },
+   {
+    "d": "2024-02-06",
+    "kind": "ev",
+    "src": "x_cfo",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "New CFO named",
+     "zh": "任命新首席财务官"
+    },
+    "note": {
+     "en": "Item 5.02 8-K filed the same evening: Yanela Frias to become chief financial officer from 15 March 2024. Not part of the incident.",
+     "zh": "同晚提交的 Item 5.02 8-K：Yanela Frias 自 2024年3月15日 起任首席财务官。与网络事件无关。"
+    }
+   },
+   {
+    "d": "2024-02-13",
+    "kind": "conf",
+    "src": "rt_cpi",
+    "by": "Reuters",
+    "label": {
+     "en": "Hot inflation: market sell-off",
+     "zh": "通胀超预期：大盘下跌"
+    },
+    "note": {
+     "en": "Reuters reported Wall Street ending sharply lower after hotter-than-expected consumer prices. PRU closed −1.9%, SPY −1.4%, XLF −1.4%, all before the 8-K. Concurrent news, not part of the incident.",
+     "zh": "路透社报道消费者物价高于预期后美股大幅收低。当日 PRU 收跌 1.9%，SPY 和 XLF 均收跌 1.4%，均发生在 8-K 提交之前。属同期消息，与网络事件无关。"
+    }
+   },
+   {
+    "d": "2024-02-13",
+    "kind": "sec",
+    "src": "k8_1",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Item 1.05 8-K (after the close)",
+     "zh": "Item 1.05 8-K（收盘后提交）"
+    },
+    "note": {
+     "en": "Filed after the close: unauthorized access detected on 5 February; no material impact on operations so far and not determined to be reasonably likely to be material to results. Bloomberg Law reported the filing the same evening. PRU +1.1% on 14 February (SPY +0.9%, XLF +1.0%).",
+     "zh": "收盘后提交：2月5日发现未经授权的访问；迄今对运营没有重大影响，尚未认定可能对经营成果产生重大影响。彭博法律当晚报道了这份申报。2月14日 PRU 上涨 1.1%（SPY +0.9%，XLF +1.0%）。"
+    },
+    "src2": "bl_pru",
+    "by2": "Bloomberg Law"
+   },
+   {
+    "d": "2024-02-21",
+    "kind": "sec",
+    "src": "k8_2",
+    "by": "SEC 8-K/A",
+    "label": {
+     "en": "8-K/A before the open: client data taken",
+     "zh": "8-K/A（开盘前）：客户数据被窃"
+    },
+    "note": {
+     "en": "Filed before the open: limited data including some client information and personal data was exfiltrated; the materiality sentence is unchanged. PRU +0.3% that day (SPY +0.1%, XLF +0.3%).",
+     "zh": "开盘前提交：包括部分客户信息和个人数据在内的少量数据被窃取；重大性表述不变。当日 PRU 上涨 0.3%（SPY +0.1%，XLF +0.3%）。"
+    }
+   },
+   {
+    "d": "2024-02-21",
+    "kind": "sec",
+    "src": "k240221",
+    "by": "SEC 10-K",
+    "label": {
+     "en": "10-K FY2023 (during trading)",
+     "zh": "2023 财年 10-K（交易时段提交）"
+    },
+    "note": {
+     "en": "Filed during trading the same day. Its first Item 1C refers to the incident and repeats the materiality sentence; no cost figure.",
+     "zh": "同日交易时段提交。其首份 Item 1C 提及此次事件并重复重大性表述；没有成本数字。"
+    }
+   },
+   {
+    "d": "2024-04-30",
+    "kind": "earn",
+    "src": "e_q1",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q1 2024 results",
+     "zh": "2024 年一季度业绩"
+    },
+    "note": {
+     "en": "Released after the close; no mention of the incident. PRU +1.7% on 1 May (SPY −0.3%, XLF 0.0%).",
+     "zh": "收盘后发布；未提及网络事件。5月1日 PRU 上涨 1.7%（SPY −0.3%，XLF 0.0%）。"
+    }
+   },
+   {
+    "d": "2024-08-01",
+    "kind": "earn",
+    "src": "e_q2",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q2 2024 results",
+     "zh": "2024 年二季度业绩"
+    },
+    "note": {
+     "en": "Released after the close; no mention of the incident. PRU fell 10.0% on 2 August (SPY −1.9%, XLF −2.5%), the largest daily move in the window.",
+     "zh": "收盘后发布；未提及网络事件。8月2日 PRU 下跌 10.0%（SPY −1.9%，XLF −2.5%），为窗口内最大单日波动。"
+    }
+   },
+   {
+    "d": "2024-08-02",
+    "kind": "conf",
+    "src": "rt_jobs",
+    "by": "Reuters",
+    "label": {
+     "en": "Weak jobs data: market sell-off",
+     "zh": "就业数据疲弱：大盘下跌"
+    },
+    "note": {
+     "en": "Reuters reported July jobs data fuelling a stock sell-off and a move into bonds. SPY −1.9%, XLF −2.5% that day. Concurrent news, not part of the incident.",
+     "zh": "路透社报道 7 月就业数据引发股市抛售、资金转向债券。当日 SPY 下跌 1.9%，XLF 下跌 2.5%。属同期消息，与网络事件无关。"
+    }
+   }
+  ]
+ },
+ "notes": {
+  "en": "Facts come from the linked filings and dated news reports. Share prices are descriptive context only: no abnormal returns or statistical tests. Filing times are EDGAR acceptance times.",
+  "zh": "事实来自所链接的申报文件和有日期的新闻报道。股价仅作描述性背景，不计算超额收益，不做统计检验。申报时间按 EDGAR 受理时间。"
+ },
+ "zoom": [
+  "2024-01-25",
+  "2024-04-04"
+ ]
+}

@@ -1,0 +1,179 @@
+{
+ "source": "Tiingo adjClose (cache)",
+ "peers": [
+  "SPY",
+  "XLRE"
+ ],
+ "rows": [
+  {
+   "label": "Day after Q1 results (18 Apr)",
+   "from": "2024-04-17",
+   "to": "2024-04-18",
+   "BDN": -0.7,
+   "SPY": -0.21,
+   "BDN-SPY": -0.49,
+   "XLRE": 0.03,
+   "BDN-XLRE": -0.73
+  },
+  {
+   "label": "Detection day, not yet public (1 May)",
+   "from": "2024-04-30",
+   "to": "2024-05-01",
+   "BDN": 0.66,
+   "SPY": -0.32,
+   "BDN-SPY": 0.98,
+   "XLRE": 0.06,
+   "BDN-XLRE": 0.6
+  },
+  {
+   "label": "8-K day, filed after the close (7 May)",
+   "from": "2024-05-06",
+   "to": "2024-05-07",
+   "BDN": -1.69,
+   "SPY": 0.11,
+   "BDN-SPY": -1.8,
+   "XLRE": 1.05,
+   "BDN-XLRE": -2.74
+  },
+  {
+   "label": "First trading day after the 8-K (8 May)",
+   "from": "2024-05-07",
+   "to": "2024-05-08",
+   "BDN": -0.22,
+   "SPY": 0.01,
+   "BDN-SPY": -0.23,
+   "XLRE": -0.94,
+   "BDN-XLRE": 0.72
+  },
+  {
+   "label": "8-K/A before the open (28 May)",
+   "from": "2024-05-24",
+   "to": "2024-05-28",
+   "BDN": -1.3,
+   "SPY": 0.07,
+   "BDN-SPY": -1.37,
+   "XLRE": -0.59,
+   "BDN-XLRE": -0.71
+  },
+  {
+   "label": "Day after Q2 results (24 Jul)",
+   "from": "2024-07-23",
+   "to": "2024-07-24",
+   "BDN": -3.7,
+   "SPY": -2.27,
+   "BDN-SPY": -1.43,
+   "XLRE": -1.37,
+   "BDN-XLRE": -2.33
+  },
+  {
+   "label": "10-Q in trading (9 Aug)",
+   "from": "2024-08-08",
+   "to": "2024-08-09",
+   "BDN": -0.42,
+   "SPY": 0.44,
+   "BDN-SPY": -0.86,
+   "XLRE": 0.5,
+   "BDN-XLRE": -0.92
+  },
+  {
+   "label": "Day after Q3 results (23 Oct)",
+   "from": "2024-10-22",
+   "to": "2024-10-23",
+   "BDN": -13.56,
+   "SPY": -0.91,
+   "BDN-SPY": -12.65,
+   "XLRE": 0.98,
+   "BDN-XLRE": -14.54
+  },
+  {
+   "label": "Detection to 8-K: close 30 Apr -> close 7 May",
+   "from": "2024-04-30",
+   "to": "2024-05-07",
+   "BDN": 2.42,
+   "SPY": 3.02,
+   "BDN-SPY": -0.6,
+   "XLRE": 3.4,
+   "BDN-XLRE": -0.98
+  },
+  {
+   "label": "8-K to eve of 8-K/A: close 7 May -> close 24 May",
+   "from": "2024-05-07",
+   "to": "2024-05-24",
+   "BDN": -0.65,
+   "SPY": 2.38,
+   "BDN-SPY": -3.03,
+   "XLRE": -0.19,
+   "BDN-XLRE": -0.46
+  },
+  {
+   "label": "Whole window: close 7 May -> close 28 Oct",
+   "from": "2024-05-07",
+   "to": "2024-10-28",
+   "BDN": 21.49,
+   "SPY": 13.02,
+   "BDN-SPY": 8.47,
+   "XLRE": 20.17,
+   "BDN-XLRE": 1.32
+  },
+  {
+   "label": "Top daily move (2024-04-10)",
+   "from": "2024-04-09",
+   "to": "2024-04-10",
+   "BDN": -6.97,
+   "SPY": -1.0,
+   "BDN-SPY": -5.97,
+   "XLRE": -4.11,
+   "BDN-XLRE": -2.86
+  },
+  {
+   "label": "Top daily move (2024-04-11)",
+   "from": "2024-04-10",
+   "to": "2024-04-11",
+   "BDN": 5.15,
+   "SPY": 0.75,
+   "BDN-SPY": 4.4,
+   "XLRE": 0.11,
+   "BDN-XLRE": 5.04
+  },
+  {
+   "label": "Top daily move (2024-07-11)",
+   "from": "2024-07-10",
+   "to": "2024-07-11",
+   "BDN": 6.28,
+   "SPY": -0.86,
+   "BDN-SPY": 7.14,
+   "XLRE": 2.66,
+   "BDN-XLRE": 3.62
+  },
+  {
+   "label": "Top daily move (2024-08-13)",
+   "from": "2024-08-12",
+   "to": "2024-08-13",
+   "BDN": 5.88,
+   "SPY": 1.64,
+   "BDN-SPY": 4.24,
+   "XLRE": 0.7,
+   "BDN-XLRE": 5.18
+  },
+  {
+   "label": "Top daily move (2024-10-14)",
+   "from": "2024-10-11",
+   "to": "2024-10-14",
+   "BDN": 5.11,
+   "SPY": 0.82,
+   "BDN-SPY": 4.29,
+   "XLRE": 0.69,
+   "BDN-XLRE": 4.42
+  },
+  {
+   "label": "Top daily move (2024-10-23)",
+   "from": "2024-10-22",
+   "to": "2024-10-23",
+   "BDN": -13.56,
+   "SPY": -0.91,
+   "BDN-SPY": -12.65,
+   "XLRE": 0.98,
+   "BDN-XLRE": -14.54
+  }
+ ]
+}

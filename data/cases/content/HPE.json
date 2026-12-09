@@ -1,0 +1,31 @@
+{
+"short": ["Hewlett Packard Enterprise", "慧与"],
+"day0": "2023-12-12", "day0_label": ["Notified", "获通知日期"],
+"h1": ["Hewlett Packard Enterprise: a state actor in the mailboxes since May", "慧与：国家级攻击者自 5 月起潜伏在邮箱中"],
+"dek": ["HPE was told in December 2023 that a suspected Russian state actor had been reading some staff mailboxes since May. It filed six weeks later, with no material operational impact and the financial question left open.", "慧与于 2023 年 12 月获悉，一个疑似俄罗斯国家级攻击者自 5 月起就在读取部分员工的邮箱。六周后公司提交 8-K，称运营未受重大影响，对财务影响未作结论。"],
+"bg_h": ["An IT infrastructure company whose fiscal year ends in October", "财年截至 10 月的 IT 基础设施公司"],
+"bg": [["With a fiscal year ending on 31 October, HPE’s first Item 1C was in the 10-K for fiscal 2024, filed in December 2024, after the incident.", "由于财年截至 10 月 31 日，慧与第一份 Item 1C 出现在 2024 年 12 月提交的 2024 财年 10-K 中，晚于事件发生。"]],
+"what_h": ["Cloud email, linked to an earlier SharePoint intrusion", "云端邮箱，与此前的 SharePoint 入侵有关"],
+"what": [
+ ["On 12 December 2023 HPE was notified that a suspected nation-state actor, believed to be Midnight Blizzard, had gained access to its cloud-based email. The actor had taken data since May 2023 from a small share of mailboxes, including people in cybersecurity and go-to-market roles. <a data-src='k8_1'></a>",
+  "2023 年 12 月 12 日，慧与获悉一个疑似国家级攻击者（据信为 Midnight Blizzard）进入了其云端邮箱环境。攻击者自 2023 年 5 月起从一小部分邮箱中窃取数据，涉及网络安全和市场销售等职能的员工。<a data-src='k8_1'></a>"],
+ ["HPE linked this to earlier activity it had been told about in June 2023, when a limited number of SharePoint files were taken; at the time it had concluded that activity did not materially affect the company. <a data-src='k8_1'></a>",
+  "慧与认为这与 2023 年 6 月获悉的早先活动有关，当时少量 SharePoint 文件被窃取；公司当时认定那次活动没有对公司造成重大影响。<a data-src='k8_1'></a>"]
+],
+"mat_h": ["Not determined, six weeks after notice", "获通知六周后仍未确定"],
+"mat_ps": [["The 8-K said the incident had not had a material impact on operations and that HPE had not determined it was reasonably likely to materially affect its financial condition or results. The pipeline coded it “not material”; the wording leaves the financial question open.",
+  "8-K 称事件未对运营产生重大影响，慧与尚未确定其是否可能对财务状况或经营成果产生重大影响。流水线编码为“不重大”，但原文对财务问题并没有结论。"]],
+"quotes": [
+ {"src": "k8_1", "text": "…the Company has not determined the incident is reasonably likely to materially impact the Company’s financial condition or results of operations.", "gl": ["The financial question was left open.", "对财务影响未作结论。"]}
+],
+"out_h": ["No amendment; a quiet change in the risk factor", "没有修订；风险因素措辞悄然变化"],
+"out": [["No 8-K/A was filed. The 10-Q for the quarter ended January 2024 cited the incident as an example. By the 10-K for fiscal 2025, the risk factor on cyber incidents said such impacts “have included and could include” customer remediation costs and lost revenue, where earlier years said “could include”. <a data-src='q240305'></a> <a data-src='k251218'></a>",
+  "慧与没有提交 8-K/A。截至 2024 年 1 月季度的 10-Q 以此次事件为例。到 2025 财年 10-K，网络事件风险因素的措辞从此前的“可能包括”改为“已经包括并可能包括”客户修复成本和收入损失。<a data-src='q240305'></a> <a data-src='k251218'></a>"]],
+"figs": [[["Activity began", "活动开始"], ["May 2023", "2023 年 5 月"], "k8_1"]],
+"tl": {"k8_1": ["Item 1.05 8-K: state actor in cloud email; financial impact not determined", "Item 1.05 8-K：国家级攻击者入侵云端邮箱；财务影响尚未确定"],
+       "q240305": ["10-Q cites the incident as an example", "10-Q 以此次事件为例"],
+       "k241219": ["10-K FY2024: first Item 1C", "2024 财年 10-K：首份 Item 1C"],
+       "k251218": ["10-K FY2025: risk factor says impacts “have included”", "2025 财年 10-K：风险因素改称影响“已经包括”"]},
+"mat": {"k8_1": {"text": ["Operations not material; financial impact not determined", "运营不重大；财务影响尚未确定"]}},
+"issues": ["pipeline materiality code not_material, but the 8-K leaves the financial effect undetermined; review", "no pre-incident Item 1C (fiscal year ends October; FY2023 10-K predates the rule)", "8-K filed 43 days after notification"]
+}

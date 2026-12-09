@@ -1,0 +1,33 @@
+{
+"short": ["Sonic Automotive", "Sonic Automotive"],
+"day0": "2024-06-19", "day0_label": ["CDK outage began", "CDK 停摆开始"],
+"h1": ["Sonic Automotive: someone else’s breach, a material quarter of its own", "Sonic Automotive：别人的入侵，自己的重大季度"],
+"dek": ["Sonic was not breached itself: its dealer software provider, CDK Global, shut systems down after an attack. Sonic filed under Item 1.05 anyway, called the hit to second-quarter results material, and put it at about 64 cents of $1.18 in earnings per share.", "Sonic 本身并未被入侵：其经销商管理软件供应商 CDK Global 遭攻击后关停系统。Sonic 仍按 Item 1.05 申报，认定对第二季度业绩的影响重大，并估计每股收益 1.18 美元中约有 0.64 美元受此拖累。"],
+"bg_h": ["A car dealer group running on a vendor’s dealer management system", "依赖供应商经销商管理系统运营的汽车经销集团"],
+"what_h": ["The CDK Global outage", "CDK Global 停摆"],
+"what": [
+ ["On 19 June 2024 CDK Global, which provides Sonic’s dealer management and customer relationship systems, suspended systems after a cybersecurity incident of its own. Dealerships stayed open using workarounds; Sonic filed an Item 8.01 8-K on 21 June. <a data-src='x8_1'></a>",
+  "2024 年 6 月 19 日，为 Sonic 提供经销商管理和客户关系系统的 CDK Global 因自身遭遇网络安全事件而关停系统。各经销店借助替代方案继续营业；Sonic 于 6 月 21 日提交 Item 8.01 8-K。<a data-src='x8_1'></a>"],
+ ["By the Item 1.05 8-K of 5 July, basic dealer management functions were back but the CRM and other systems were still offline. By the amendment of 5 August all affected systems were restored, though some CDK lead and inventory applications kept causing disruption through July. <a data-src='k8_1'></a> <a data-src='k8_2'></a>",
+  "到 7 月 5 日的 Item 1.05 8-K 时，经销商管理系统的基本功能已恢复，但 CRM 和其他系统仍未上线。到 8 月 5 日的修订时，所有受影响系统均已恢复，但部分 CDK 客户线索和库存应用在整个 7 月仍造成干扰。<a data-src='k8_1'></a> <a data-src='k8_2'></a>"]
+],
+"mat_h": ["Material to one quarter, not beyond it", "对一个季度重大，此外不重大"],
+"mat_ps": [["The 8.01 filing left materiality open. The Item 1.05 8-K said the incident was reasonably likely to be material to second-quarter results because vehicle sales had slowed, and had not determined the wider effect. The amendment concluded it had a material impact on the quarter and estimated the earnings hit, but said it was not reasonably likely to be material beyond that.",
+  "8.01 申报对重大性未作结论。Item 1.05 8-K 称由于汽车销售放缓，事件很可能对第二季度业绩产生重大影响，更广泛的影响尚未确定。修订得出对该季度有重大影响的结论并估计了对每股收益的拖累，但认为除此之外不太可能产生重大影响。"]],
+"quotes": [
+ {"src": "k8_2", "text": "The Company’s GAAP earnings per diluted share for Q2 were $1.18, and the Company estimates that the Incident adversely affected its GAAP earnings per diluted share for Q2 by approximately $0.64…", "gl": ["A rare per-share estimate of an incident’s cost.", "少见的按每股估算的事件成本。"]}
+],
+"out_h": ["$40 million of cyber insurance in 2025", "2025 年获得 4,000 万美元网络安全保险赔款"],
+"out": [["The 10-Q filings for 2025 report cyber insurance proceeds tied to the CDK outage: $30.0 million in the first quarter and $10.0 million in the second, $40.0 million for the first half. The third-quarter 2024 figures included about $1.8 million of excess compensation related to the outage. <a data-src='q250424'></a> <a data-src='q250724'></a> <a data-src='q251023'></a>",
+  "2025 年的 10-Q 披露了与 CDK 停摆相关的网络安全保险赔款：第一季度 3,000 万美元，第二季度 1,000 万美元，上半年合计 4,000 万美元。2024 年第三季度的数字中包含约 180 万美元与停摆相关的额外薪酬。<a data-src='q250424'></a> <a data-src='q250724'></a> <a data-src='q251023'></a>"]],
+"figs": [[["Q2 2024 EPS effect (estimate)", "2024 年 Q2 每股收益影响（估计）"], ["≈ −$0.64 of $1.18", "约 −0.64 美元（共 1.18 美元）"], "k8_2"], [["Cyber insurance proceeds, H1 2025", "2025 年上半年网络安全保险赔款"], ["$40.0 million", "4,000 万美元"], "q250724"]],
+"tl": {"x8_1": ["Item 8.01 8-K: CDK outage; materiality not yet determined", "Item 8.01 8-K：CDK 停摆；重大性尚未确定"],
+       "k8_1": ["Item 1.05 8-K: reasonably likely material to Q2 results", "Item 1.05 8-K：很可能对 Q2 业绩重大"],
+       "k8_2": ["8-K/A: material to Q2; EPS hit about $0.64", "8-K/A：对 Q2 重大；每股收益拖累约 0.64 美元"],
+       "q240808": ["10-Q describes the CDK outage", "10-Q 描述 CDK 停摆"],
+       "q250424": ["10-Q: $30.0 million of cyber insurance proceeds", "10-Q：网络安全保险赔款 3,000 万美元"],
+       "q250724": ["10-Q: $10.0 million more; $40.0 million in the half", "10-Q：再获 1,000 万美元；上半年 4,000 万美元"]},
+"mat": {"k8_1": {"text": ["Reasonably likely material to Q2", "很可能对 Q2 重大"], "tone": "material"}, "k8_2": {"text": ["Material to Q2; not beyond", "对 Q2 重大；此外不重大"], "tone": "material"}},
+"horizon_days": 460,
+"issues": ["third_party_involved flag is false, but the incident was at a vendor (CDK Global); review", "first filing was an Item 8.01 8-K (21 Jun 2024)"]
+}

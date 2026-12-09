@@ -1,0 +1,203 @@
+{
+ "_about": "Share-price module content for the CPNG case page (2026-12-09, batch 3). Merged into web/data/cases/CPNG.json by scripts/cases/merge_price.py. Moves computed from Tiingo daily adjusted closes (scripts/cases/price_stats.py -> data/cases/price_stats_CPNG.json); filing times from EDGAR acceptance timestamps. Concurrent news is kind=conf and is not attributed to the incident; press figures are quoted only from the linked sources, differences noted.",
+ "src": {
+  "e_q4": "https://www.sec.gov/Archives/edgar/data/1834584/000183458426000022/cpng-12312025ex991.htm",
+  "e_q1": "https://www.sec.gov/Archives/edgar/data/1834584/000183458426000039/cpng-03312026ex991.htm",
+  "q260505": "https://www.sec.gov/Archives/edgar/data/1834584/000183458426000042/cpng-20260331.htm",
+  "rt_cpng": "https://www.insurancejournal.com/news/international/2025/12/01/849500.htm",
+  "rt_cpng2": "https://www.claimsjournal.com/news/national/2026/02/11/335616.htm",
+  "bb_cpng": "https://www.claimsjournal.com/news/national/2026/06/11/338132.htm"
+ },
+ "price": {
+  "win": [
+   "2025-11-03",
+   "2026-06-10"
+  ],
+  "base": "2025-12-16",
+  "peers": [
+   "SPY",
+   "XLY"
+  ],
+  "nodes": [
+   {
+    "d": "2025-12-01",
+    "kind": "ev",
+    "src": "rt_cpng",
+    "by": "Reuters",
+    "label": {
+     "en": "Leak made public in Korea; first US session",
+     "zh": "韩国公开泄露事件后的首个美股交易日"
+    },
+    "note": {
+     "en": "Customers were notified at the end of November, three weeks before any SEC filing. Reuters reported the shares down 6.5% in morning trading on Monday 1 December; CPNG closed −5.4% (SPY −0.5%, XLY +0.1%).",
+     "zh": "客户在 11 月底收到通知，比任何 SEC 申报早三周。路透社报道 12月1日（周一）早盘下跌 6.5%；CPNG 收盘下跌 5.4%（SPY −0.5%，XLY +0.1%）。"
+    },
+    "src2": "k8_2",
+    "by2": "SEC 8-K/A"
+   },
+   {
+    "d": "2025-12-10",
+    "kind": "ev",
+    "src": "k8_1",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Korean subsidiary’s chief executive resigns",
+     "zh": "韩国子公司首席执行官辞职"
+    },
+    "note": {
+     "en": "The chief executive of Coupang Corp. resigned on 10 December, as the 8-K later reported. CPNG −3.2% that day (XLY +1.5%).",
+     "zh": "据后来的 8-K，Coupang Corp. 首席执行官于 12月10日 辞职。当天 CPNG 下跌 3.2%（XLY +1.5%）。"
+    }
+   },
+   {
+    "d": "2025-12-16",
+    "kind": "sec",
+    "src": "k8_1",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Item 1.05 8-K (after the close)",
+     "zh": "Item 1.05 8-K（收盘后）"
+    },
+    "note": {
+     "en": "Filed after the close, 28 days after awareness: up to 33 million accounts; operations not materially disrupted; possible Korean penalties not estimable. CPNG −2.0% on 17 December (SPY −1.1%, XLY −1.2%).",
+     "zh": "收盘后提交，距发现 28 天：最多 3,300 万个账户；运营未受重大干扰；韩国可能的罚款无法估计。12月17日 CPNG 下跌 2.0%（SPY −1.1%，XLY −1.2%）。"
+    }
+   },
+   {
+    "d": "2025-12-29",
+    "kind": "sec",
+    "src": "k8_2",
+    "by": "SEC 8-K/A",
+    "label": {
+     "en": "8-K/A amending Item 1.05 (after the close)",
+     "zh": "修订 Item 1.05 的 8-K/A（收盘后）"
+    },
+    "note": {
+     "en": "Data saved from about 3,000 accounts and deleted; a voucher programme of about $1.2 billion. CPNG −1.4% on 30 December (XLY −0.4%).",
+     "zh": "约 3,000 个账户的数据被保存后删除；约 12 亿美元的代金券计划。12月30日 CPNG 下跌 1.4%（XLY −0.4%）。"
+    }
+   },
+   {
+    "d": "2026-02-26",
+    "kind": "earn",
+    "src": "e_q4",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q4 2025 results and 10-K (after the close)",
+     "zh": "2025 年四季度业绩及 10-K（收盘后）"
+    },
+    "note": {
+     "en": "The release says the incident hurt fourth-quarter revenue growth, active customers and profitability from December. CPNG +2.0% on 27 February (XLY −0.2%).",
+     "zh": "新闻稿称事件影响了四季度营收增长、活跃客户数，并从 12 月起影响盈利。2月27日 CPNG 上涨 2.0%（XLY −0.2%）。"
+    }
+   },
+   {
+    "d": "2026-05-05",
+    "kind": "earn",
+    "src": "e_q1",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q1 2026 results and 10-Q (after the close)",
+     "zh": "2026 年一季度业绩及 10-Q（收盘后）"
+    },
+    "note": {
+     "en": "The 10-Q ties slower customer growth and a higher cost of sales to the incident and the voucher programme. CPNG −13.8% on 6 May (SPY +1.4%, XLY +1.5%).",
+     "zh": "10-Q 把客户增长放缓和销售成本上升归因于事件和代金券计划。5月6日 CPNG 下跌 13.8%（SPY +1.4%，XLY +1.5%）。"
+    },
+    "src2": "q260505",
+    "by2": "SEC 10-Q"
+   }
+  ]
+ },
+ "ex": {
+  "title": {
+   "en": "Most of the fall came between the Korean disclosure and the 8-K: −17.6% in the 2½ weeks before the filing; the 8-K and 8-K/A days moved 2.0% and 1.4%",
+   "zh": "大部分跌幅出现在韩国公开和 8-K 之间：申报前两周半下跌 17.6%；8-K 和 8-K/A 后一天分别变动 2.0% 和 1.4%"
+  },
+  "src": {
+   "en": "Prices: Tiingo, daily adjusted close, rebased to 100 at the close on 16 Dec 2025 (the 8-K was filed after that close); SPY = S&amp;P 500 ETF, XLY = consumer-discretionary ETF. Window: 30 trading days before to 120 after. Events: SEC EDGAR, Reuters, Bloomberg; each marker links to its source. Descriptive only; no abnormal returns.",
+   "zh": "股价：Tiingo 日调整收盘价，以 2025年12月16日收盘为 100（8-K 在当日收盘后提交）；SPY 为标普 500 ETF，XLY 为可选消费 ETF。窗口：前 30 至后 120 个交易日。事件：SEC EDGAR、路透社、彭博社；每个标记都链接到出处。仅作描述，不计算超额收益。"
+  }
+ },
+ "story": {
+  "after": "Outcome",
+  "ex": "price",
+  "nodes": true,
+  "k": {
+   "en": "Share price",
+   "zh": "股价"
+  },
+  "h": {
+   "en": "The market heard about it in Korea first",
+   "zh": "市场先从韩国得知"
+  },
+  "ps": [
+   {
+    "en": "Coupang notified customers at the end of November, according to the 8-K/A. Reuters (Hyunjoo Jin and Joyce Lee) reported the shares down 6.5% in morning trading on 1 December; CPNG closed 5.4% lower. From the close on 28 November to the eve of the 8-K on 16 December it lost 17.6%, while the consumer-discretionary ETF rose 3.1%; the window includes the resignation of the Korean subsidiary’s chief executive on 10 December (−3.2%). <a data-src='rt_cpng'></a> <a data-src='k8_2'></a> <a data-src='k8_1'></a>",
+    "zh": "据 8-K/A，Coupang 于 11 月底通知客户。路透社（Hyunjoo Jin、Joyce Lee）报道 12月1日 早盘下跌 6.5%；CPNG 收盘下跌 5.4%。从 11月28日 收盘到 12月16日 8-K 前夕，累计下跌 17.6%，同期可选消费 ETF 上涨 3.1%；其间韩国子公司首席执行官于 12月10日 辞职（当天 −3.2%）。 <a data-src='rt_cpng'></a> <a data-src='k8_2'></a> <a data-src='k8_1'></a>"
+   },
+   {
+    "en": "The SEC filings themselves moved the price little: −2.0% after the 8-K (SPY −1.1%) and −1.4% after the 8-K/A. The largest later falls came on 5 February 2026 (−13.7%, with no company filing that day) and after the first-quarter results on 6 May (−13.8%), when the 10-Q tied slower customer growth to the incident. On 11 February Reuters (Heekyong Yang and Hyunjoo Jin) reported that Korea’s science ministry had blamed management failures. From 16 December to 10 June CPNG lost 34.8%, against +7.5% for SPY and −6.6% for XLY. <a data-src='e_q1'></a> <a data-src='q260505'></a> <a data-src='rt_cpng2'></a>",
+    "zh": "SEC 申报本身对股价影响不大：8-K 后 −2.0%（SPY −1.1%），8-K/A 后 −1.4%。之后最大的跌幅出现在 2026年2月5日（−13.7%，当天公司没有申报）和 5月6日 一季度业绩后（−13.8%），10-Q 把客户增长放缓归因于事件。2月11日 路透社（Heekyong Yang、Hyunjoo Jin）报道，韩国科学部把事件归咎于管理失误。从 12月16日 到 6月10日，CPNG 下跌 34.8%，SPY 上涨 7.5%，XLY 下跌 6.6%。 <a data-src='e_q1'></a> <a data-src='q260505'></a> <a data-src='rt_cpng2'></a>"
+   },
+   {
+    "en": "All moves are computed from daily adjusted closes (Tiingo). Reuters’ 6.5% for 1 December is a morning figure; the close was −5.4%. On the last day of the window, 10 June 2026, Korea’s privacy regulator announced a fine of about $278 million over the incident, reported by Bloomberg the next day; that reaction falls outside the chart. <a data-src='bb_cpng'></a>",
+    "zh": "所有涨跌幅均按 Tiingo 的日调整收盘价计算。路透社报道的 12月1日 6.5% 是早盘数，收盘为 −5.4%。在窗口最后一天 2026年6月10日，韩国个人信息保护委员会宣布就事件罚款约 2.78 亿美元，彭博社次日报道；其股价反应不在图中。 <a data-src='bb_cpng'></a>"
+   }
+  ],
+  "after_ps": [
+   {
+    "en": "Dated events in Exhibit C2 (numbers match the chart):",
+    "zh": "图表 C2 中的事件（编号与图中一致）："
+   }
+  ]
+ },
+ "sources": [
+  {
+   "src": "rt_cpng",
+   "label": {
+    "en": "Reuters (Hyunjoo Jin, Joyce Lee), repost by Insurance Journal · 1 Dec 2025",
+    "zh": "路透社（Hyunjoo Jin、Joyce Lee），Insurance Journal 转载 · 2025年12月1日"
+   }
+  },
+  {
+   "src": "rt_cpng2",
+   "label": {
+    "en": "Reuters (Heekyong Yang, Hyunjoo Jin), repost by Claims Journal · 11 Feb 2026",
+    "zh": "路透社（Heekyong Yang、Hyunjoo Jin），Claims Journal 转载 · 2026年2月11日"
+   }
+  },
+  {
+   "src": "bb_cpng",
+   "label": {
+    "en": "Bloomberg (Jaehyun Eom, Shinhye Kang), repost by Claims Journal · 11 Jun 2026",
+    "zh": "彭博社（Jaehyun Eom、Shinhye Kang），Claims Journal 转载 · 2026年6月11日"
+   }
+  },
+  {
+   "src": "e_q4",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q4 2025 results) · 26 Feb 2026",
+    "zh": "8-K 附件 99.1（2025 年四季度业绩）· 2026年2月26日"
+   }
+  },
+  {
+   "src": "e_q1",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q1 2026 results) · 5 May 2026",
+    "zh": "8-K 附件 99.1（2026 年一季度业绩）· 2026年5月5日"
+   }
+  },
+  {
+   "src": "q260505",
+   "label": {
+    "en": "10-Q Q1 2026 · 5 May 2026",
+    "zh": "10-Q 2026 年 Q1 · 2026年5月5日"
+   }
+  }
+ ],
+ "notes": {
+  "en": "Facts come from the linked filings and dated news reports. Share prices are descriptive context only: no abnormal returns or statistical tests. Filing times are EDGAR acceptance times.",
+  "zh": "事实来自所链接的申报文件和有日期的新闻报道。股价仅作描述性背景，不计算超额收益，不做统计检验。申报时间按 EDGAR 受理时间。"
+ }
+}

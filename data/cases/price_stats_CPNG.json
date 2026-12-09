@@ -1,0 +1,199 @@
+{
+ "source": "Tiingo adjClose (cache)",
+ "peers": [
+  "SPY",
+  "XLY"
+ ],
+ "rows": [
+  {
+   "label": "Q3 results reaction (5 Nov)",
+   "from": "2025-11-04",
+   "to": "2025-11-05",
+   "CPNG": -5.94,
+   "SPY": 0.35,
+   "CPNG-SPY": -6.29,
+   "XLY": 1.22,
+   "CPNG-XLY": -7.16
+  },
+  {
+   "label": "Korea news, first US session (1 Dec)",
+   "from": "2025-11-28",
+   "to": "2025-12-01",
+   "CPNG": -5.36,
+   "SPY": -0.46,
+   "CPNG-SPY": -4.9,
+   "XLY": 0.06,
+   "CPNG-XLY": -5.42
+  },
+  {
+   "label": "Korea news, second session (2 Dec)",
+   "from": "2025-12-01",
+   "to": "2025-12-02",
+   "CPNG": 0.23,
+   "SPY": 0.19,
+   "CPNG-SPY": 0.04,
+   "XLY": -0.07,
+   "CPNG-XLY": 0.3
+  },
+  {
+   "label": "CEO resignation day (10 Dec)",
+   "from": "2025-12-09",
+   "to": "2025-12-10",
+   "CPNG": -3.23,
+   "SPY": 0.66,
+   "CPNG-SPY": -3.89,
+   "XLY": 1.47,
+   "CPNG-XLY": -4.7
+  },
+  {
+   "label": "Day after the 1.05 8-K (17 Dec)",
+   "from": "2025-12-16",
+   "to": "2025-12-17",
+   "CPNG": -2.03,
+   "SPY": -1.1,
+   "CPNG-SPY": -0.93,
+   "XLY": -1.16,
+   "CPNG-XLY": -0.87
+  },
+  {
+   "label": "Day after the 8-K/A (30 Dec)",
+   "from": "2025-12-29",
+   "to": "2025-12-30",
+   "CPNG": -1.35,
+   "SPY": -0.12,
+   "CPNG-SPY": -1.23,
+   "XLY": -0.41,
+   "CPNG-XLY": -0.94
+  },
+  {
+   "label": "Day after Q4 results/10-K (27 Feb)",
+   "from": "2026-02-26",
+   "to": "2026-02-27",
+   "CPNG": 1.98,
+   "SPY": -0.48,
+   "CPNG-SPY": 2.46,
+   "XLY": -0.16,
+   "CPNG-XLY": 2.14
+  },
+  {
+   "label": "Day after Q1 results (6 May)",
+   "from": "2026-05-05",
+   "to": "2026-05-06",
+   "CPNG": -13.82,
+   "SPY": 1.39,
+   "CPNG-SPY": -15.21,
+   "XLY": 1.52,
+   "CPNG-XLY": -15.34
+  },
+  {
+   "label": "Korea news to eve of 8-K: close 28 Nov -> close 16 Dec",
+   "from": "2025-11-28",
+   "to": "2025-12-16",
+   "CPNG": -17.65,
+   "SPY": -0.66,
+   "CPNG-SPY": -16.99,
+   "XLY": 3.13,
+   "CPNG-XLY": -20.78
+  },
+  {
+   "label": "8-K to 8-K/A: close 16 Dec -> close 29 Dec",
+   "from": "2025-12-16",
+   "to": "2025-12-29",
+   "CPNG": 5.48,
+   "SPY": 1.62,
+   "CPNG-SPY": 3.86,
+   "XLY": -0.69,
+   "CPNG-XLY": 6.17
+  },
+  {
+   "label": "Whole window: close 16 Dec -> close 10 Jun",
+   "from": "2025-12-16",
+   "to": "2026-06-10",
+   "CPNG": -34.8,
+   "SPY": 7.47,
+   "CPNG-SPY": -42.27,
+   "XLY": -6.56,
+   "CPNG-XLY": -28.24
+  },
+  {
+   "label": "Top daily move (2025-11-05)",
+   "from": "2025-11-04",
+   "to": "2025-11-05",
+   "CPNG": -5.94,
+   "SPY": 0.35,
+   "CPNG-SPY": -6.29,
+   "XLY": 1.22,
+   "CPNG-XLY": -7.16
+  },
+  {
+   "label": "Top daily move (2025-12-26)",
+   "from": "2025-12-24",
+   "to": "2025-12-26",
+   "CPNG": 6.45,
+   "SPY": -0.01,
+   "CPNG-SPY": 6.46,
+   "XLY": -0.44,
+   "CPNG-XLY": 6.89
+  },
+  {
+   "label": "Top daily move (2026-02-05)",
+   "from": "2026-02-04",
+   "to": "2026-02-05",
+   "CPNG": -13.68,
+   "SPY": -1.25,
+   "CPNG-SPY": -12.43,
+   "XLY": -2.16,
+   "CPNG-XLY": -11.52
+  },
+  {
+   "label": "Top daily move (2026-02-06)",
+   "from": "2026-02-05",
+   "to": "2026-02-06",
+   "CPNG": 5.54,
+   "SPY": 1.92,
+   "CPNG-SPY": 3.62,
+   "XLY": 0.41,
+   "CPNG-XLY": 5.13
+  },
+  {
+   "label": "Top daily move (2026-03-16)",
+   "from": "2026-03-13",
+   "to": "2026-03-16",
+   "CPNG": 10.84,
+   "SPY": 1.02,
+   "CPNG-SPY": 9.82,
+   "XLY": 1.21,
+   "CPNG-XLY": 9.63
+  },
+  {
+   "label": "Top daily move (2026-05-06)",
+   "from": "2026-05-05",
+   "to": "2026-05-06",
+   "CPNG": -13.82,
+   "SPY": 1.39,
+   "CPNG-SPY": -15.21,
+   "XLY": 1.52,
+   "CPNG-XLY": -15.34
+  },
+  {
+   "label": "Top daily move (2026-05-27)",
+   "from": "2026-05-26",
+   "to": "2026-05-27",
+   "CPNG": 6.4,
+   "SPY": -0.02,
+   "CPNG-SPY": 6.42,
+   "XLY": 1.76,
+   "CPNG-XLY": 4.64
+  },
+  {
+   "label": "Top daily move (2026-06-05)",
+   "from": "2026-06-04",
+   "to": "2026-06-05",
+   "CPNG": -8.35,
+   "SPY": -2.58,
+   "CPNG-SPY": -5.77,
+   "XLY": -2.05,
+   "CPNG-XLY": -6.3
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+"short": ["Cencora", "Cencora"],
+"day0": "2024-02-21", "day0_label": ["Learned of data theft", "得知数据被窃"],
+"h1": ["Cencora: from “not yet determined” to “not reasonably likely” in five months", "Cencora：五个月内从“尚未确定”变为“不太可能重大”"],
+"dek": ["Cencora learned that data had been taken from its systems and filed six days later without a view on materiality. Its amendment in July found more stolen data, mostly patient information held by a patient-support subsidiary, and said the incident was not reasonably likely to be material.", "Cencora 得知系统数据被窃取，六天后提交 8-K，但未对重大性下结论。7 月的修订发现被窃数据比最初更多，大部分是一家患者支持子公司保存的患者信息，并认为事件不太可能产生重大影响。"],
+"bg_h": ["A drug distributor whose fiscal year ends in September", "财年截至 9 月的药品分销商"],
+"bg": [["Because its fiscal year ends on 30 September, Cencora’s first annual report with an Item 1C was the 10-K for fiscal 2024, filed in November 2024, after the incident.", "由于财年截至 9 月 30 日，Cencora 第一份包含 Item 1C 的年报是 2024 年 11 月提交的 2024 财年 10-K，晚于事件发生。"]],
+"what_h": ["Data exfiltration, then more data found", "数据被窃，随后发现更多"],
+"what": [
+ ["On 21 February 2024 Cencora learned that data had been exfiltrated from its information systems, some of which might contain personal information. It contained the activity and began an investigation with law enforcement, outside experts and counsel. Operations were not materially affected. <a data-src='k8_1'></a>",
+  "2024 年 2 月 21 日，Cencora 得知其信息系统中的数据被窃取，其中部分可能含有个人信息。公司采取遏制措施，并与执法部门、外部专家和律师一起展开调查。运营未受重大影响。<a data-src='k8_1'></a>"],
+ ["The amendment of 31 July said the investigation had found more exfiltrated data than first identified. The data included personal and protected health information, most of it held by a subsidiary that provides patient support services, and notifications had been sent. <a data-src='x8_1'></a>",
+  "7 月 31 日的修订称，调查发现被窃数据比最初识别的更多，其中包括个人信息和受保护健康信息，大部分由一家提供患者支持服务的子公司保存，相关通知已经发出。<a data-src='x8_1'></a>"]
+],
+"mat_h": ["Undetermined at first, then not reasonably likely", "起初尚未确定，之后认为不太可能重大"],
+"mat_ps": [["The first 8-K said the company had not yet determined whether the incident was reasonably likely to have a material impact. The amendment concluded that it was not. The pipeline coded the first filing as “not material”, which matches the amendment rather than the original wording.",
+  "首份 8-K 称公司尚未确定事件是否可能产生重大影响；修订版得出不太可能重大的结论。流水线把首份申报编码为“不重大”，这与修订版一致，而不是原始措辞。"]],
+"quotes": [
+ {"src": "k8_1", "text": "The Company has not yet determined whether the incident is reasonably likely to materially impact the Company’s financial condition or results of operations.", "gl": ["Materiality was left open in the first filing.", "首份申报对重大性未作结论。"]},
+ {"src": "x8_1", "text": "The Company does not believe the incident is reasonably likely to materially impact the Company’s financial condition or results of operations.", "gl": ["The amendment closed the question: not reasonably likely.", "修订版给出结论：不太可能重大。"]}
+],
+"out_h": ["One amendment, filed 155 days later; counted twice by the pipeline", "一份 155 天后提交的修订，被流水线计为两起事件"],
+"out": [
+ ["The amendment was filed 155 days after the first 8-K. This project’s pipeline treated it as a separate incident, so the case library shows a second Cencora card; it is the same event. <a data-src='x8_1'></a>",
+  "修订在首份 8-K 之后 155 天提交。本项目的流水线把它当作另一起事件，因此案例库中出现第二张 Cencora 卡片，但两者是同一起事件。<a data-src='x8_1'></a>"],
+ ["Later 10-Qs did not discuss this incident. They did discuss about $600 million of delayed customer collections caused by the separate Change Healthcare attack (see the UnitedHealth case). The 10-K for fiscal 2024 lists the February 2024 incident as a past one. <a data-src='q240501'></a> <a data-src='k241126'></a>",
+  "之后的 10-Q 没有讨论这起事件，但讨论了另一起事件，即 Change Healthcare 遭攻击导致约 6 亿美元客户回款延迟（见联合健康集团案例）。2024 财年 10-K 把 2024 年 2 月的事件列为过往事件。<a data-src='q240501'></a> <a data-src='k241126'></a>"]
+],
+"figs": [[["Days from first 8-K to 8-K/A", "首份 8-K 至 8-K/A 天数"], ["155", "155"], "x8_1"]],
+"tl": {"k8_1": ["Item 1.05 8-K: data exfiltrated; materiality not yet determined", "Item 1.05 8-K：数据被窃；重大性尚未确定"],
+       "x8_1": ["8-K/A: more data found; not reasonably likely to be material", "8-K/A：发现更多被窃数据；不太可能重大"],
+       "q240501": ["10-Q: about $600 million of delayed collections from the separate Change Healthcare attack", "10-Q：另一起 Change Healthcare 攻击导致约 6 亿美元回款延迟"],
+       "k241126": ["10-K FY2024: first Item 1C; lists the February 2024 incident", "2024 财年 10-K：首份 Item 1C；提及 2024 年 2 月事件"]},
+"mat": {"k8_1": {"text": ["Not yet determined", "尚未确定"]}},
+"horizon_days": 300,
+"issues": ["broken chain: the 8-K/A of 31 Jul 2024 is split into its own incident (INC0023 = COR-2) because it came 155 days after the 8-K", "pipeline code for the first 8-K is not_material; the text says not yet determined", "no pre-incident Item 1C exists (fiscal year ends in September; FY2023 10-K predates the rule)"]
+}

@@ -1,0 +1,989 @@
+{
+ "id": "BDN",
+ "ticker": "BDN",
+ "deep": true,
+ "company": "BRANDYWINE REALTY TRUST",
+ "cik": "0000790816",
+ "short": {
+  "en": "Brandywine Realty Trust",
+  "zh": "Brandywine Realty Trust"
+ },
+ "sector": "Real Estate",
+ "sp500": false,
+ "day0": "2024-05-01",
+ "day0_is_filing": false,
+ "filed": "2024-05-07",
+ "src": {
+  "k8_1": "https://www.sec.gov/Archives/edgar/data/790816/000119312524133132/d824906d8k.htm",
+  "k8_2": "https://www.sec.gov/Archives/edgar/data/790816/000119312524147625/d774339d8ka.htm",
+  "k240222": "https://www.sec.gov/Archives/edgar/data/790816/000079081624000014/bdn-20231231.htm",
+  "q240809": "https://www.sec.gov/Archives/edgar/data/790816/000079081624000037/bdn-20240630.htm",
+  "k250227": "https://www.sec.gov/Archives/edgar/data/790816/000079081625000009/bdn-20241231.htm",
+  "k260223": "https://www.sec.gov/Archives/edgar/data/790816/000079081626000008/bdn-20251231.htm",
+  "e_q1": "https://www.sec.gov/Archives/edgar/data/790816/000079081624000017/bdnearningsrelease-ex991q1.htm",
+  "e_q2": "https://www.sec.gov/Archives/edgar/data/790816/000079081624000033/bdnearningsrelease-ex991q2.htm",
+  "e_q3": "https://www.sec.gov/Archives/edgar/data/790816/000079081624000044/bdnearningsrelease-ex991q3.htm",
+  "c_sec": "https://www.sec.gov/Archives/edgar/data/790816/000079081624000029/filename1.htm",
+  "c_sec2": "https://www.sec.gov/Archives/edgar/data/790816/000079081624000052/filename1.htm"
+ },
+ "eyebrow": {
+  "en": "Case · Item 1.05 incident · Real Estate",
+  "zh": "案例 · Item 1.05 事件 · 房地产"
+ },
+ "h1": {
+  "en": "Brandywine Realty Trust: encryption on corporate IT, property operations kept running",
+  "zh": "Brandywine Realty Trust：企业 IT 被加密，物业运营照常"
+ },
+ "dek": {
+  "en": "A third party encrypted part of the trust’s internal IT and took files, including personal information. Six days later the 8-K said the incident was not reasonably likely to be material; an amendment three weeks on kept that view and expected insurance to pay most direct costs.",
+  "zh": "第三方加密了该信托的部分内部 IT 系统并窃取了文件，其中包括个人信息。六天后的 8-K 认为事件不太可能产生重大影响；三周后的修订维持这一判断，并预计大部分直接成本可由保险报销。"
+ },
+ "ex": {
+  "timeline": {
+   "title": {
+    "en": "Both filings said “not reasonably likely” to be material; to the SEC, Brandywine said it had found the incident material",
+    "zh": "两份申报都称“不太可能”重大；但 Brandywine 对 SEC 说，它认定事件是重大的"
+   },
+   "src": {
+    "en": "Source: SEC EDGAR, Brandywine Realty Trust 8-K (Item 1.05) of 7 May 2024, 8-K/A of 28 May 2024, 10-Q for Q2 2024, 10-K filings for fiscal 2023–2025, and Brandywine’s replies of 20 Jun and 6 Nov 2024 to SEC staff comments. The left panel zooms into late Apr – early Jul 2024.",
+    "zh": "来源：SEC EDGAR，Brandywine Realty Trust 2024年5月7日 8-K（Item 1.05）、2024年5月28日 8-K/A、2024 年二季度 10-Q、2023 至 2025 财年 10-K，以及 Brandywine 2024年6月20日 和 11月6日 对 SEC 审阅意见的回复。左侧面板放大显示 2024年4月下旬至7月上旬。"
+   }
+  },
+  "matrix": {
+   "title": {
+    "en": "The Item 1C sections after the incident name it and the insurance recovery, yet the rule-coded “prior incident” row stays off",
+    "zh": "事发后的 Item 1C 点名了事件和保险赔付，但规则编码的“提及过往事件”一行始终为否"
+   },
+   "src": {
+    "en": "Source: Item 1C of the 10-K for fiscal 2023 (filed before the incident), 2024 and 2025. Rows are rule-coded by this project’s pipeline; the incident sentences were read by hand (see the text).",
+    "zh": "来源：2023 财年（事发前提交）、2024、2025 财年 10-K 的 Item 1C。各行由本项目的规则编码得出；涉及事件的句子为人工阅读原文（见正文）。"
+   }
+  },
+  "price": {
+   "title": {
+    "en": "BDN fell 1.7% on the day of the 8-K, before it was filed, and 0.2% after it; its largest fall came with third-quarter impairments",
+    "zh": "8-K 当天、提交前 BDN 下跌 1.7%，提交后下跌 0.2%；最大跌幅出现在三季度计提减值时"
+   },
+   "src": {
+    "en": "Prices: Tiingo, daily adjusted close, rebased to 100 at the close on 7 May 2024 (the 8-K was filed after that close); SPY = S&amp;P 500 ETF, XLRE = real-estate ETF. Window: 30 trading days before to 120 after. Events: SEC EDGAR; each marker links to its source. Descriptive only; no abnormal returns.",
+    "zh": "股价：Tiingo 日调整收盘价，以 2024年5月7日收盘为 100（8-K 在当日收盘后提交）；SPY 为标普 500 ETF，XLRE 为房地产 ETF。窗口：前 30 至后 120 个交易日。事件：SEC EDGAR；每个标记都链接到出处。仅作描述，不计算超额收益。"
+   }
+  }
+ },
+ "timeline": [
+  {
+   "d": "2024-02-22",
+   "lane": 1,
+   "src": "k240222",
+   "label": {
+    "en": "10-K FY2023",
+    "zh": "10-K 2023 财年"
+   },
+   "short": "10-K 2023",
+   "desc": {
+    "en": "Last annual report before the incident (Item 1C)",
+    "zh": "事发前最后一份年报（Item 1C）"
+   },
+   "mat": false
+  },
+  {
+   "d": "2024-05-07",
+   "lane": 0,
+   "src": "k8_1",
+   "label": "8-K",
+   "desc": {
+    "en": "Item 1.05 8-K: encryption and file theft; not reasonably likely to be material",
+    "zh": "Item 1.05 8-K：加密和文件窃取；不太可能重大"
+   },
+   "mat": true
+  },
+  {
+   "d": "2024-05-28",
+   "lane": 0,
+   "src": "k8_2",
+   "label": "8-K/A",
+   "desc": {
+    "en": "8-K/A: intruder removed, data restored; insurance expected to cover most direct costs",
+    "zh": "8-K/A：入侵者已清除、数据已恢复；预计保险覆盖大部分直接成本"
+   },
+   "mat": true
+  },
+  {
+   "d": "2024-08-09",
+   "lane": 1,
+   "src": "q240809",
+   "label": {
+    "en": "10-Q Q2 2024",
+    "zh": "10-Q 2024 年 Q2"
+   },
+   "short": "10-Q Q2",
+   "desc": {
+    "en": "10-Q describes the encryption and file theft",
+    "zh": "10-Q 描述加密和文件窃取"
+   },
+   "mat": false
+  },
+  {
+   "d": "2025-02-27",
+   "lane": 1,
+   "src": "k250227",
+   "label": {
+    "en": "10-K FY2024",
+    "zh": "10-K 2024 财年"
+   },
+   "short": "10-K 2024",
+   "desc": {
+    "en": "10-K: Item 1C names the incident; a substantial portion of direct costs reimbursed by insurance",
+    "zh": "10-K：Item 1C 点名事件；大部分直接成本已由保险赔付"
+   },
+   "mat": false
+  }
+ ],
+ "materiality": [
+  {
+   "from": "2024-05-07",
+   "to": "2024-05-28",
+   "text": {
+    "en": "Not reasonably likely to be material",
+    "zh": "认为不太可能产生重大影响"
+   }
+  },
+  {
+   "from": "2024-05-28",
+   "to": "2025-02-27",
+   "text": {
+    "en": "No material impact so far; not reasonably likely",
+    "zh": "迄今无重大影响；认为不太可能"
+   }
+  }
+ ],
+ "item1c": {
+  "years": [
+   {
+    "fy": "2023",
+    "filed": "2024-02-22",
+    "words": 617,
+    "src": "k240222"
+   },
+   {
+    "fy": "2024",
+    "filed": "2025-02-27",
+    "words": 945,
+    "src": "k250227"
+   },
+   {
+    "fy": "2025",
+    "filed": "2026-02-23",
+    "words": 938,
+    "src": "k260223"
+   }
+  ],
+  "rows": [
+   {
+    "k": "m_lead",
+    "v": [
+     "v_unspec",
+     "v_unspec",
+     "v_unspec"
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_rep",
+    "v": [
+     "v_unspec",
+     "v_unspec",
+     "v_unspec"
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_ciso",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_comm",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_q",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_nist",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_assess",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_pen",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_table",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_irp",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_vendor",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_train",
+    "v": [
+     false,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_ins",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_prior",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_nomat",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   }
+  ],
+  "empty": {
+   "en": "No Item 1C in the data for this company.",
+   "zh": "数据中没有该公司的 Item 1C。"
+  }
+ },
+ "story": [
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "Background",
+    "zh": "背景"
+   },
+   "h": {
+    "en": "A real estate trust with corporate IT behind its property operations",
+    "zh": "依靠企业 IT 支撑物业运营的房地产信托"
+   },
+   "ps": [
+    {
+     "en": "Brandywine Realty Trust is in the Real Estate sector. Its last annual report before the incident, the 10-K filed on 22 Feb 2024, gave Item 1C 617 words; by the rule coding it named no security lead, although it says threats are reported to a Chief Technology and Innovation Officer. <a data-src=\"k240222\"></a>",
+     "zh": "Brandywine Realty Trust 属于房地产行业。事发前最后一份年报（2024年2月22日 提交的 10-K）的 Item 1C 共 617 词；按规则编码未指明安全负责人，但原文写明威胁会上报给首席技术与创新官。<a data-src=\"k240222\"></a>"
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "What happened",
+    "zh": "经过"
+   },
+   "h": {
+    "en": "Unauthorised access, encryption and file theft",
+    "zh": "未经授权访问、加密和文件窃取"
+   },
+   "ps": [
+    {
+     "en": "On 1 May 2024 Brandywine detected that a third party had gained access to parts of its IT environment and deployed encryption on some internal corporate systems. It shut down some systems, brought in outside experts and notified law enforcement. Business applications, including financial and operating reporting systems, were disrupted. <a data-src='k8_1'></a>",
+     "zh": "2024 年 5 月 1 日，Brandywine 发现第三方进入其部分 IT 环境，并在部分内部企业系统上部署了加密。公司关闭了部分系统、聘请外部专家并通知执法部门。包括财务和运营报告系统在内的业务应用受到干扰。<a data-src='k8_1'></a>"
+    },
+    {
+     "en": "The amendment of 28 May said the intruder had been removed, access to the affected information restored and its completeness checked. Exfiltrated files included personal information, and the trust planned notifications. <a data-src='k8_2'></a>",
+     "zh": "5 月 28 日的修订称入侵者已被清除，受影响信息的访问已恢复并经核验完整。被窃取的文件中包含个人信息，公司计划发出相关通知。<a data-src='k8_2'></a>"
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "focus": "mat",
+   "k": {
+    "en": "Materiality wording",
+    "zh": "重大性措辞"
+   },
+   "h": {
+    "en": "“Not reasonably likely” from the first filing to the amendment",
+    "zh": "从首份申报到修订都是“不太可能重大”"
+   },
+   "ps": [
+    {
+     "en": "Both filings say real estate operations continued in all material respects and that the incident was not reasonably likely to materially affect financial condition or results. The amendment added that it had not had a material impact so far.",
+     "zh": "两份申报都称房地产运营在所有重大方面保持正常，事件不太可能对财务状况或经营成果产生重大影响。修订版补充说截至当时没有产生重大影响。"
+    },
+    {
+     "en": "The SEC staff asked in a letter of 10 June 2024 why Brandywine had filed under Item 1.05 given these statements. Brandywine replied on 20 June that it had determined it had experienced a material cybersecurity incident, citing the SEC’s point that qualitative factors count and that the incident resembled the rule’s example of one affecting key systems. After a further letter of 1 November it agreed to consider Item 8.01 in future cases where it had not determined an incident to be material. SEC correspondence is made public only after a review ends, so investors could not see this exchange at the time. <a data-src='c_sec'></a> <a data-src='c_sec2'></a>",
+     "zh": "SEC 工作人员在 2024年6月10日 的信中询问，既然有上述表述，Brandywine 为何按 Item 1.05 申报。Brandywine 于 6月20日 回复称，它认定自己遭遇了一起重大网络安全事件，理由是 SEC 指出定性因素也应考虑，且事件类似规则中影响关键系统的例子。在 11月1日 的再次来信后，它同意今后在未认定事件重大时考虑使用 Item 8.01。SEC 往来函件要在审阅结束后才公开，所以投资者当时看不到这次往来。<a data-src='c_sec'></a> <a data-src='c_sec2'></a>"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "k8_1",
+     "text": "As of the date of this filing, the Company does not believe the incident is reasonably likely to materially impact the Company’s financial condition or results of operations.",
+     "gl": {
+      "en": "",
+      "zh": "截至提交日，公司认为事件不太可能对公司的财务状况或经营成果产生重大影响。"
+     },
+     "cite": {
+      "en": "8-K · 7 May 2024",
+      "zh": "8-K · 2024年5月7日"
+     }
+    },
+    {
+     "src": "k8_2",
+     "text": "The Company currently expects that a substantial portion of its direct costs incurred relating to containing, investigating and remediating the cybersecurity incident will be reimbursed through insurance recoveries.",
+     "gl": {
+      "en": "Insurance was expected to repay most direct response costs.",
+      "zh": "预计大部分直接应对成本可由保险赔付。"
+     },
+     "cite": {
+      "en": "8-K/A · 28 May 2024",
+      "zh": "8-K/A · 2024年5月28日"
+     }
+    },
+    {
+     "src": "c_sec",
+     "text": "In response to the Staff’s comment, the Company determined to file the Initial Form 8-K under Item 1.05 of Form 8-K because the Company determined that it had experienced a material cybersecurity incident.",
+     "gl": {
+      "en": "",
+      "zh": "针对工作人员的意见：公司决定按 8-K 的 Item 1.05 提交初始 8-K，是因为公司认定自己遭遇了一起重大网络安全事件。"
+     },
+     "cite": {
+      "en": "Brandywine reply to SEC staff (CORRESP) · 20 Jun 2024",
+      "zh": "Brandywine 回复 SEC 工作人员（CORRESP）· 2024年6月20日"
+     }
+    },
+    {
+     "src": "c_sec2",
+     "text": "The Company acknowledges the Staff’s comment and confirms that in future filings where the Company has not determined that a cybersecurity incident has had a material impact to the Company or is reasonably likely to have a material impact to the Company, including the Company’s financial condition and results of operations, the Company will consider filing disclosures under Item 8.01 of Form 8-K rather than under Item 1.05 of Form 8-K.",
+     "gl": {
+      "en": "",
+      "zh": "公司知悉工作人员的意见，并确认：今后如公司未认定网络安全事件已对或合理可能对公司（包括财务状况和经营成果）产生重大影响，公司将考虑按 8-K 的 Item 8.01 而非 Item 1.05 披露。"
+     },
+     "cite": {
+      "en": "Brandywine reply to SEC staff (CORRESP) · 6 Nov 2024",
+      "zh": "Brandywine 回复 SEC 工作人员（CORRESP）· 2024年11月6日"
+     }
+    }
+   ],
+   "after": []
+  },
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "Outcome",
+    "zh": "结果"
+   },
+   "h": {
+    "en": "Insurance paid a substantial portion of direct costs",
+    "zh": "保险赔付了大部分直接成本"
+   },
+   "ps": [
+    {
+     "en": "The 10-Q for the second quarter of 2024 described the encryption and file theft. The 10-K for 2024 said a substantial portion of the direct costs of containment, investigation and remediation had been reimbursed by insurance. No cost figure was given. <a data-src='q240809'></a> <a data-src='k250227'></a>",
+     "zh": "2024 年第二季度 10-Q 描述了加密和文件窃取。2024 财年 10-K 称，遏制、调查和修复的直接成本中有很大一部分已由保险报销，但没有披露具体金额。<a data-src='q240809'></a> <a data-src='k250227'></a>"
+    },
+    {
+     "en": "The 10-Q for the third quarter of 2024 does not mention the incident. The 10-K for 2024 says, in Item 1C, that a substantial portion of the direct costs of containment, investigation and remediation were reimbursed through insurance, and repeats that the incident had no material impact; the 10-K for 2025 repeats both. No filing gives an amount. <a data-src='k250227'></a> <a data-src='k260223'></a>",
+     "zh": "2024 年三季度 10-Q 没有提到事件。2024 财年 10-K 在 Item 1C 中称，遏制、调查和修复的大部分直接成本已由保险赔付，并重申事件没有产生重大影响；2025 财年 10-K 重复了这两点。没有任何申报给出金额。<a data-src='k250227'></a> <a data-src='k260223'></a>"
+    },
+    {
+     "en": "No per-period cost was disclosed in the filings, so this page has no cost chart.",
+     "zh": "申报文件未披露逐期成本，因此本页不画成本图。"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "q240809",
+     "text": "One such event occurred on May 1, 2024 when we detected unauthorized occurrences by a third party on portions of our information technology systems that consisted of the third party’s unauthorized access to, and deployment of encryption to, a portion of our internal corporation information technology systems and the exfiltration of certain files, including files containing personal information.",
+     "gl": {
+      "en": "",
+      "zh": "其中一起事件发生在 2024年5月1日：我们发现第三方在部分信息技术系统上的未经授权活动，包括第三方未经授权访问并对部分内部公司信息技术系统部署加密，以及窃取了部分文件，其中包括含有个人信息的文件。"
+     },
+     "cite": {
+      "en": "10-Q Q2 2024 · risk factor",
+      "zh": "10-Q 2024 年二季度 · 风险因素"
+     }
+    },
+    {
+     "src": "k250227",
+     "text": "A substantial portion of our direct costs incurred relating to containing, investigating and remediating the cybersecurity incident were reimbursed through insurance recoveries.",
+     "gl": {
+      "en": "",
+      "zh": "我们为遏制、调查和修复网络安全事件发生的直接成本，大部分已通过保险赔付获得补偿。"
+     },
+     "cite": {
+      "en": "10-K FY2024 · Item 1C",
+      "zh": "10-K 2024 财年 · Item 1C"
+     }
+    }
+   ]
+  },
+  {
+   "ex": "price",
+   "nodes": true,
+   "k": {
+    "en": "Share price",
+    "zh": "股价"
+   },
+   "h": {
+    "en": "Small moves around both filings; the shares were driven by results and impairments",
+    "zh": "两份申报前后波动很小；股价主要受业绩和减值驱动"
+   },
+   "ps": [
+    {
+     "en": "The 8-K came out after the close on 7 May. BDN had fallen 1.7% that day while the real estate ETF rose 1.1%, before anything was public; on 8 May it fell 0.2% while XLRE fell 0.9%. From the close on 30 April, the day before detection, to the close on 7 May, BDN rose 2.4%, less than SPY (+3.0%) and XLRE (+3.4%). The 8-K/A came before the open on 28 May; BDN fell 1.3% that day, against −0.6% for XLRE. <a data-src='k8_1'></a> <a data-src='k8_2'></a>",
+     "zh": "8-K 于 5月7日收盘后发布。当天事件尚未公开，BDN 下跌 1.7%，房地产 ETF 上涨 1.1%；5月8日 BDN 下跌 0.2%，XLRE 下跌 0.9%。从发现前一天的 4月30日收盘到 5月7日收盘，BDN 上涨 2.4%，低于 SPY（+3.0%）和 XLRE（+3.4%）。8-K/A 于 5月28日开盘前提交，当天 BDN 下跌 1.3%，XLRE 下跌 0.6%。 <a data-src='k8_1'></a> <a data-src='k8_2'></a>"
+    },
+    {
+     "en": "None of the results releases mentions the incident. The largest move in the window, −13.6% on 23 October, followed third-quarter results with $161.4 million of non-cash impairment charges, while XLRE rose 1.0%. Over the whole window, from the close on 7 May to 28 October, BDN gained 21.5%, against +13.0% for SPY and +20.2% for XLRE. <a data-src='e_q2'></a> <a data-src='e_q3'></a>",
+     "zh": "各季业绩新闻稿都没有提到网络事件。窗口内最大的波动是 10月23日 的 −13.6%，发生在三季度业绩公布 1.614 亿美元非现金减值之后，当天 XLRE 上涨 1.0%。整个窗口（5月7日收盘至 10月28日）BDN 上涨 21.5%，SPY 上涨 13.0%，XLRE 上涨 20.2%。 <a data-src='e_q2'></a> <a data-src='e_q3'></a>"
+    },
+    {
+     "en": "All moves are computed from daily adjusted closes (Tiingo). No Reuters, AP, WSJ, Bloomberg, CNBC or S&amp;P Global report of the filing was found, so the chart has no press markers and no press figure to compare with.",
+     "zh": "所有涨跌幅均按 Tiingo 的日调整收盘价计算。没有找到路透社、美联社、华尔街日报、彭博社、CNBC 或标普全球对这份申报的报道，因此图中没有媒体标记，也没有可对照的媒体数字。"
+    },
+    {
+     "en": "Dated events in Exhibit C2 (numbers match the chart):",
+     "zh": "图表 C2 中的事件（编号与图中一致）："
+    }
+   ]
+  },
+  {
+   "ex": "matrix",
+   "k": {
+    "en": "Item 1C before and after",
+    "zh": "事发前后的 Item 1C"
+   },
+   "h": {
+    "en": "What the annual report said about governance",
+    "zh": "年报里的治理表述"
+   },
+   "ps": [
+    {
+     "en": "The fiscal 2023 Item 1C was filed in February 2024, before the incident, so here there is a before-and-after comparison. Read by hand, the fiscal 2023 version says Brandywine had not had a breach in three years that materially impaired operations or caused a financial loss. The fiscal 2024 and 2025 versions name the 1 May 2024 incident, describe the response and the insurance recovery, and say no incident in three years materially affected results or financial condition. The rule-coded “prior incident” row is off in both later years although the incident is named. All three versions say threats are reported to a Chief Technology and Innovation Officer (CTIO); the rule-coded security lead is “not stated”, so that row misses it.",
+     "zh": "2023 财年 Item 1C 于 2024 年 2 月、事发前提交，所以本案可以做事发前后对比。人工阅读原文：2023 财年版本称 Brandywine 三年内没有发生对运营造成重大损害或造成财务损失的数据泄露。2024 和 2025 财年版本点名 2024年5月1日 的事件，描述应对措施和保险赔付，并称三年内没有事件对经营成果或财务状况产生重大不利影响。规则编码的“提及过往事件”一行在之后两年都为否，但事件已被点名。三份都写明威胁会上报给首席技术与创新官（CTIO）；规则编码的安全负责人为“未说明”，这一行漏掉了它。"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "k240222",
+     "text": "We have not experienced a data or other cybersecurity breach in the past three years that have materially impaired our operations or resulted in a financial loss.",
+     "gl": {
+      "en": "",
+      "zh": "过去三年中，我们没有发生对运营造成重大损害或造成财务损失的数据泄露或其他网络安全事件。"
+     },
+     "cite": {
+      "en": "10-K FY2023 · Item 1C (before the incident)",
+      "zh": "10-K 2023 财年 · Item 1C（事发前）"
+     }
+    },
+    {
+     "src": "k250227",
+     "text": "As we previously disclosed, on May 1, 2024, we detected unauthorized occurrences by a third party on portions of our information technology systems.",
+     "gl": {
+      "en": "",
+      "zh": "如我们此前所披露，2024年5月1日，我们发现第三方在部分信息技术系统上的未经授权活动。"
+     },
+     "cite": {
+      "en": "10-K FY2024 · Item 1C",
+      "zh": "10-K 2024 财年 · Item 1C"
+     }
+    },
+    {
+     "src": "k250227",
+     "text": "We have not experienced a cybersecurity threat or cybersecurity incident in the past three years that has materially adversely affected our results of operations or financial condition.",
+     "gl": {
+      "en": "",
+      "zh": "过去三年中，我们没有遭遇对经营成果或财务状况产生重大不利影响的网络安全威胁或事件。"
+     },
+     "cite": {
+      "en": "10-K FY2024 · Item 1C",
+      "zh": "10-K 2024 财年 · Item 1C"
+     }
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "focus": "mat",
+   "k": {
+    "en": "Observations",
+    "zh": "观察"
+   },
+   "h": {
+    "en": "What the filings show, without a verdict",
+    "zh": "申报文件呈现了什么（不作评判）"
+   },
+   "list": [
+    {
+     "en": "<strong>Timing.</strong> The 8-K came six days after detection, after the close on 7 May. The 8-K/A came 21 days later, before the open on 28 May; Brandywine told the SEC it filed it within four business days of regaining access and verifying the data.",
+     "zh": "<strong>节奏。</strong>8-K 在发现后 6 天、于 5月7日收盘后提交。8-K/A 在 21 天后、于 5月28日开盘前提交；Brandywine 对 SEC 说，它在恢复访问并核验数据后的四个工作日内提交了修订。"
+    },
+    {
+     "en": "<strong>Wording.</strong> Both filings call the incident not reasonably likely to be material, and the pipeline codes both “not material”. In its reply of 20 June, Brandywine told the SEC it used Item 1.05 because it had determined the incident was material, on qualitative grounds. In November it agreed to consider Item 8.01 in future cases like this.",
+     "zh": "<strong>措辞。</strong>两份申报都称事件不太可能重大，流水线也把两份都编码为“不重大”。但在 6月20日 的回复中，Brandywine 对 SEC 说，它使用 Item 1.05 是因为基于定性因素认定事件是重大的。11 月它同意今后遇到类似情况会考虑使用 Item 8.01。"
+    },
+    {
+     "en": "<strong>Cost channel.</strong> Insurance: the 8-K/A expected it to cover a substantial portion of direct costs, and the 10-K for 2024 says it did. No amount is given.",
+     "zh": "<strong>成本渠道。</strong>保险：8-K/A 预计保险将覆盖大部分直接成本，2024 财年 10-K 称确已赔付。没有给出金额。"
+    },
+    {
+     "en": "<strong>Item 1C.</strong> The later Item 1C sections name the incident and the insurance recovery; the rule-coded “prior incident” row misses both years. The filings never use the word ransomware; the ransomware flag is inferred from “deployment of encryption”.",
+     "zh": "<strong>Item 1C。</strong>之后的 Item 1C 点名了事件和保险赔付；规则编码的“提及过往事件”一行两年都漏掉。申报中从未使用 ransomware 一词；勒索软件标记是根据“部署加密”推断的。"
+    },
+    {
+     "en": "<strong>Share price.</strong> BDN fell 1.7% on 7 May before the 8-K was filed and 0.2% the next day, when the real estate ETF fell 0.9%. Its largest move, −13.6% on 23 October, came with third-quarter impairments.",
+     "zh": "<strong>股价。</strong>8-K 提交前的 5月7日 BDN 下跌 1.7%，次日下跌 0.2%，当天房地产 ETF 下跌 0.9%。最大的波动是 10月23日 的 −13.6%，发生在三季度计提减值时。"
+    }
+   ]
+  }
+ ],
+ "rail": [
+  {
+   "h": {
+    "en": "Company",
+    "zh": "公司"
+   },
+   "rows": [
+    [
+     {
+      "en": "Ticker",
+      "zh": "代码"
+     },
+     "BDN"
+    ],
+    [
+     {
+      "en": "Name",
+      "zh": "名称"
+     },
+     {
+      "en": "Brandywine Realty Trust",
+      "zh": "Brandywine Realty Trust"
+     }
+    ],
+    [
+     "CIK",
+     "0000790816"
+    ],
+    [
+     {
+      "en": "Sector",
+      "zh": "行业"
+     },
+     {
+      "en": "Real Estate",
+      "zh": "房地产"
+     }
+    ],
+    [
+     {
+      "en": "S&amp;P 500",
+      "zh": "标普 500"
+     },
+     {
+      "en": "No",
+      "zh": "否"
+     }
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Incident",
+    "zh": "事件"
+   },
+   "rows": [
+    [
+     {
+      "en": "Detected",
+      "zh": "发现日期"
+     },
+     {
+      "en": "1 May 2024",
+      "zh": "2024年5月1日"
+     }
+    ],
+    [
+     {
+      "en": "First 8-K",
+      "zh": "首份 8-K"
+     },
+     {
+      "en": "7 May 2024",
+      "zh": "2024年5月7日"
+     }
+    ],
+    [
+     {
+      "en": "Days to 8-K",
+      "zh": "提交用时（天）"
+     },
+     "6"
+    ],
+    [
+     {
+      "en": "8-K/A filed",
+      "zh": "8-K/A 份数"
+     },
+     "1"
+    ],
+    [
+     {
+      "en": "Materiality (hand-coded)",
+      "zh": "重大性（人工编码）"
+     },
+     {
+      "en": "not material",
+      "zh": "不重大"
+     }
+    ],
+    [
+     {
+      "en": "Financial effect",
+      "zh": "财务影响"
+     },
+     {
+      "en": "not material",
+      "zh": "不重大"
+     }
+    ],
+    [
+     {
+      "en": "Automatic code",
+      "zh": "自动编码"
+     },
+     {
+      "en": "not material",
+      "zh": "不重大"
+     }
+    ],
+    [
+     {
+      "en": "Flags",
+      "zh": "标记"
+     },
+     {
+      "en": "ransomware*, operations disrupted, data taken",
+      "zh": "勒索软件*、运营中断、数据被窃取"
+     }
+    ],
+    [
+     {
+      "en": "* Note",
+      "zh": "* 注"
+     },
+     {
+      "en": "Ransomware is inferred from the description; the company does not use the word “ransomware”.",
+      "zh": "依据描述推断，公司未使用 ransomware 一词。"
+     }
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Key figures",
+    "zh": "关键数字"
+   },
+   "rows": [
+    [
+     {
+      "en": "Direct costs",
+      "zh": "直接成本"
+     },
+     [
+      {
+       "en": "Mostly reimbursed by insurance",
+       "zh": "大部分由保险报销"
+      },
+      "k250227"
+     ]
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Item 1C before the incident",
+    "zh": "事发前的 Item 1C"
+   },
+   "rows": [
+    [
+     {
+      "en": "Security lead",
+      "zh": "安全负责人"
+     },
+     {
+      "en": "not stated",
+      "zh": "未说明"
+     }
+    ],
+    [
+     {
+      "en": "Reports to",
+      "zh": "汇报对象"
+     },
+     {
+      "en": "not stated",
+      "zh": "未说明"
+     }
+    ],
+    [
+     {
+      "en": "Words",
+      "zh": "词数"
+     },
+     "617"
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "src": "k240222",
+   "label": {
+    "en": "10-K FY2023",
+    "zh": "10-K 2023 财年"
+   }
+  },
+  {
+   "src": "k8_1",
+   "label": {
+    "en": "8-K · 7 May 2024",
+    "zh": "8-K · 2024年5月7日"
+   }
+  },
+  {
+   "src": "k8_2",
+   "label": {
+    "en": "8-K/A · 28 May 2024",
+    "zh": "8-K/A · 2024年5月28日"
+   }
+  },
+  {
+   "src": "q240809",
+   "label": {
+    "en": "10-Q Q2 2024",
+    "zh": "10-Q 2024 年 Q2"
+   }
+  },
+  {
+   "src": "k250227",
+   "label": {
+    "en": "10-K FY2024",
+    "zh": "10-K 2024 财年"
+   }
+  },
+  {
+   "src": "k260223",
+   "label": {
+    "en": "10-K FY2025",
+    "zh": "10-K 2025 财年"
+   }
+  },
+  {
+   "src": "e_q1",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q1 2024 results) · 17 Apr 2024",
+    "zh": "8-K 附件 99.1（2024 年一季度业绩）· 2024年4月17日"
+   }
+  },
+  {
+   "src": "e_q2",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q2 2024 results) · 23 Jul 2024",
+    "zh": "8-K 附件 99.1（2024 年二季度业绩）· 2024年7月23日"
+   }
+  },
+  {
+   "src": "e_q3",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q3 2024 results) · 22 Oct 2024",
+    "zh": "8-K 附件 99.1（2024 年三季度业绩）· 2024年10月22日"
+   }
+  },
+  {
+   "src": "c_sec",
+   "label": {
+    "en": "Brandywine reply to SEC staff comment (CORRESP) · 20 Jun 2024",
+    "zh": "Brandywine 回复 SEC 审阅意见（CORRESP）· 2024年6月20日"
+   }
+  },
+  {
+   "src": "c_sec2",
+   "label": {
+    "en": "Brandywine reply to a second SEC staff comment (CORRESP) · 6 Nov 2024",
+    "zh": "Brandywine 回复 SEC 第二次审阅意见（CORRESP）· 2024年11月6日"
+   }
+  }
+ ],
+ "price": {
+  "win": [
+   "2024-03-25",
+   "2024-10-28"
+  ],
+  "base": "2024-05-07",
+  "peers": [
+   "SPY",
+   "XLRE"
+  ],
+  "nodes": [
+   {
+    "d": "2024-04-17",
+    "kind": "earn",
+    "src": "e_q1",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q1 2024 results (after the close)",
+     "zh": "2024 年一季度业绩（收盘后）"
+    },
+    "note": {
+     "en": "Released after the close, two weeks before the incident; 2024 guidance narrowed. BDN −0.7% on 18 April (XLRE +0.0%).",
+     "zh": "收盘后发布，在事件前两周；收窄 2024 年指引。4月18日 BDN 下跌 0.7%（XLRE +0.0%）。"
+    }
+   },
+   {
+    "d": "2024-05-07",
+    "kind": "sec",
+    "src": "k8_1",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Item 1.05 8-K (after the close)",
+     "zh": "Item 1.05 8-K（收盘后提交）"
+    },
+    "note": {
+     "en": "Filed after the close: encryption deployed on internal systems found on 1 May, files taken, reporting systems disrupted; not reasonably likely to be material. BDN −1.7% on 7 May before the filing (XLRE +1.1%) and −0.2% on 8 May (XLRE −0.9%).",
+     "zh": "收盘后提交：5月1日发现内部系统被部署加密，文件被窃取，报告系统受到干扰；认为不太可能产生重大影响。申报前的 5月7日 BDN 下跌 1.7%（XLRE +1.1%），5月8日 下跌 0.2%（XLRE −0.9%）。"
+    }
+   },
+   {
+    "d": "2024-05-28",
+    "kind": "sec",
+    "src": "k8_2",
+    "by": "SEC 8-K/A",
+    "label": {
+     "en": "8-K/A (before the open)",
+     "zh": "8-K/A（开盘前提交）"
+    },
+    "note": {
+     "en": "Filed before the open: intruder removed, data restored and checked; files with personal information taken; insurance expected to cover a substantial portion of direct costs. BDN −1.3% on 28 May (SPY +0.1%, XLRE −0.6%).",
+     "zh": "开盘前提交：入侵者已清除，数据已恢复并核验；被窃文件含个人信息；预计保险将覆盖大部分直接成本。5月28日 BDN 下跌 1.3%（SPY +0.1%，XLRE −0.6%）。"
+    }
+   },
+   {
+    "d": "2024-07-23",
+    "kind": "earn",
+    "src": "e_q2",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q2 2024 results",
+     "zh": "2024 年二季度业绩"
+    },
+    "note": {
+     "en": "Released on 23 July (8-K filed the next morning); guidance narrowed; the release does not mention the incident. BDN −3.7% on 24 July (SPY −2.3%, XLRE −1.4%).",
+     "zh": "7月23日发布（8-K 次日上午提交）；收窄指引；新闻稿未提及网络事件。7月24日 BDN 下跌 3.7%（SPY −2.3%，XLRE −1.4%）。"
+    }
+   },
+   {
+    "d": "2024-08-09",
+    "kind": "sec",
+    "src": "q240809",
+    "by": "SEC 10-Q",
+    "label": {
+     "en": "10-Q (in trading): risk factor names the incident",
+     "zh": "10-Q（交易时段）：风险因素点名事件"
+    },
+    "note": {
+     "en": "Filed during trading; a risk factor describes the encryption and file theft; no cost figure. BDN −0.4% on 9 August (XLRE +0.5%).",
+     "zh": "交易时段提交；一条风险因素描述了加密和文件被窃；没有成本数字。8月9日 BDN 下跌 0.4%（XLRE +0.5%）。"
+    }
+   },
+   {
+    "d": "2024-10-22",
+    "kind": "earn",
+    "src": "e_q3",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q3 2024 results (after the close)",
+     "zh": "2024 年三季度业绩（收盘后）"
+    },
+    "note": {
+     "en": "Released after the close with $161.4 million of non-cash impairment charges and adjusted guidance; no mention of the incident. BDN −13.6% on 23 October (XLRE +1.0%).",
+     "zh": "收盘后发布，含 1.614 亿美元非现金减值，并调整指引；未提及网络事件。10月23日 BDN 下跌 13.6%（XLRE +1.0%）。"
+    }
+   }
+  ]
+ },
+ "notes": {
+  "en": "Facts come from the linked filings and dated news reports. Share prices are descriptive context only: no abnormal returns or statistical tests. Filing times are EDGAR acceptance times.",
+  "zh": "事实来自所链接的申报文件和有日期的新闻报道。股价仅作描述性背景，不计算超额收益，不做统计检验。申报时间按 EDGAR 受理时间。"
+ },
+ "zoom": [
+  "2024-04-25",
+  "2024-07-05"
+ ]
+}

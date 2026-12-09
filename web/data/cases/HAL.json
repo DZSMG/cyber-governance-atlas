@@ -1,0 +1,949 @@
+{
+ "id": "HAL",
+ "ticker": "HAL",
+ "deep": true,
+ "company": "HALLIBURTON CO",
+ "cik": "0000045012",
+ "short": {
+  "en": "Halliburton",
+  "zh": "哈里伯顿"
+ },
+ "sector": "Energy",
+ "sp500": true,
+ "day0": "2024-08-21",
+ "day0_is_filing": false,
+ "filed": "2024-09-03",
+ "src": {
+  "k8_1": "https://www.sec.gov/Archives/edgar/data/45012/000004501224000052/hal-20240830.htm",
+  "x8_1": "https://www.sec.gov/Archives/edgar/data/45012/000004501224000049/hal-20240821.htm",
+  "k240206": "https://www.sec.gov/Archives/edgar/data/45012/000004501224000007/hal-20231231.htm",
+  "q241107": "https://www.sec.gov/Archives/edgar/data/45012/000004501224000063/hal-20240930.htm",
+  "k250212": "https://www.sec.gov/Archives/edgar/data/45012/000004501225000010/hal-20241231.htm",
+  "q251024": "https://www.sec.gov/Archives/edgar/data/45012/000004501225000069/hal-20250930.htm",
+  "k260206": "https://www.sec.gov/Archives/edgar/data/45012/000004501226000015/hal-20251231.htm",
+  "e_q3": "https://www.sec.gov/Archives/edgar/data/45012/000004501224000061/hal_09302024-erex99.htm",
+  "e_q4": "https://www.sec.gov/Archives/edgar/data/45012/000004501225000007/hal_12312024-erex99.htm",
+  "rt_hal": "https://www.thestar.com.my/tech/tech-news/2024/08/22/top-us-oilfield-firm-halliburton-hit-by-cyberattack-source-says",
+  "bb_hal": "https://worldoil.com/news/2024/8/23/halliburton-alerts-oil-clients-after-cybersecurity-breach-activates-response-plan/",
+  "c_sec": "https://www.sec.gov/Archives/edgar/data/45012/000004501224000067/filename1.htm"
+ },
+ "eyebrow": {
+  "en": "Case · Item 1.05 incident · Energy",
+  "zh": "案例 · Item 1.05 事件 · 能源"
+ },
+ "h1": {
+  "en": "Halliburton: “not material” in the 8-K, “a material event” in the 10-K",
+  "zh": "哈里伯顿：8-K 称“不重大”，10-K 却称“重大事件”"
+ },
+ "dek": {
+  "en": "An intruder got into Halliburton’s systems, took data and forced some business applications offline. The Item 1.05 8-K said the incident was not reasonably likely to be material; the next 10-K described it as a material event. The cost was a $35 million charge, $10 million of which was later released.",
+  "zh": "入侵者进入哈里伯顿的系统，窃取数据并导致部分业务应用下线。Item 1.05 8-K 称事件不太可能重大；下一份 10-K 却把它描述为重大事件。成本为 3,500 万美元的费用，其中 1,000 万美元后来被转回。"
+ },
+ "ex": {
+  "timeline": {
+   "title": {
+    "en": "The 8-K said no material financial impact; the reply to the SEC and the next two 10-Ks call the incident material",
+    "zh": "8-K 称没有重大财务影响；给 SEC 的回复和之后两份 10-K 都称事件重大"
+   },
+   "src": {
+    "en": "Source: SEC EDGAR, Halliburton 8-K (Item 8.01) accepted after the close on 22 Aug 2024, 8-K (Item 1.05) of 3 Sep 2024, 10-Q filings for Q3 2024 and Q3 2025, 10-K filings for fiscal 2023–2025, and Halliburton’s reply of 15 Nov 2024 to an SEC staff comment. The left panel zooms into mid-Aug – late Oct 2024.",
+    "zh": "来源：SEC EDGAR，哈里伯顿 2024年8月22日 收盘后受理的 8-K（Item 8.01）、2024年9月3日 8-K（Item 1.05）、2024 年三季度和 2025 年三季度 10-Q、2023 至 2025 财年 10-K，以及哈里伯顿 2024年11月15日 对 SEC 审阅意见的回复。左侧面板放大显示 2024年8月中旬至10月下旬。"
+   }
+  },
+  "matrix": {
+   "title": {
+    "en": "Both Item 1C sections in the data call the intrusion material, yet the rule-coded “prior incident” row stays off",
+    "zh": "数据中的两份 Item 1C 都称这次入侵重大，但规则编码的“提及过往事件”一行始终为否"
+   },
+   "src": {
+    "en": "Source: Item 1C of the 10-K for fiscal 2024 and 2025. The fiscal 2023 Item 1C, filed before the incident, is not in this project’s data and was read by hand. Rows are rule-coded by this project’s pipeline; the incident sentences were read by hand (see the text).",
+    "zh": "来源：2024、2025 财年 10-K 的 Item 1C。事发前提交的 2023 财年 Item 1C 不在本项目数据中，为人工阅读。各行由本项目的规则编码得出；涉及事件的句子为人工阅读原文（见正文）。"
+   }
+  },
+  "price": {
+   "title": {
+    "en": "HAL fell 4.0% on the day of the Item 1.05 8-K, with the energy ETF down 2.5%; over the window it lagged the ETF by 14 points",
+    "zh": "Item 1.05 8-K 当天 HAL 下跌 4.0%，能源 ETF 下跌 2.5%；整个窗口内落后该 ETF 14 个百分点"
+   },
+   "src": {
+    "en": "Prices: Tiingo, daily adjusted close, rebased to 100 at the close on 3 Sep 2024; SPY = S&amp;P 500 ETF, XLE = energy ETF. Window: 30 trading days before to 120 after. Events: SEC EDGAR, Reuters, Bloomberg; each marker links to its source. Descriptive only; no abnormal returns.",
+    "zh": "股价：Tiingo 日调整收盘价，以 2024年9月3日收盘为 100；SPY 为标普 500 ETF，XLE 为能源 ETF。窗口：前 30 至后 120 个交易日。事件：SEC EDGAR、路透社、彭博社；每个标记都链接到出处。仅作描述，不计算超额收益。"
+   }
+  }
+ },
+ "timeline": [
+  {
+   "d": "2024-02-06",
+   "lane": 1,
+   "src": "k240206",
+   "label": {
+    "en": "10-K FY2023",
+    "zh": "10-K 2023 财年"
+   },
+   "short": "10-K 2023",
+   "desc": {
+    "en": "Last annual report before the incident; has an Item 1C that is not in this project’s data",
+    "zh": "事发前最后一份年报；有 Item 1C，但不在本项目数据中"
+   },
+   "mat": false
+  },
+  {
+   "d": "2024-08-23",
+   "lane": 0,
+   "src": "x8_1",
+   "label": "8-K",
+   "desc": {
+    "en": "Item 8.01 8-K: unauthorised access; systems taken offline",
+    "zh": "Item 8.01 8-K：未经授权访问；系统下线"
+   }
+  },
+  {
+   "d": "2024-09-03",
+   "lane": 0,
+   "src": "k8_1",
+   "label": "8-K",
+   "desc": {
+    "en": "Item 1.05 8-K: data exfiltrated; not reasonably likely to be material",
+    "zh": "Item 1.05 8-K：数据被窃；不太可能重大"
+   },
+   "mat": true
+  },
+  {
+   "d": "2024-11-07",
+   "lane": 1,
+   "src": "q241107",
+   "label": {
+    "en": "10-Q Q3 2024",
+    "zh": "10-Q 2024 年 Q3"
+   },
+   "short": "10-Q Q3",
+   "desc": {
+    "en": "10-Q: $35 million of incident expenses",
+    "zh": "10-Q：事件费用 3,500 万美元"
+   },
+   "mat": false
+  },
+  {
+   "d": "2025-02-12",
+   "lane": 1,
+   "src": "k250212",
+   "label": {
+    "en": "10-K FY2024",
+    "zh": "10-K 2024 财年"
+   },
+   "short": "10-K 2024",
+   "desc": {
+    "en": "10-K: calls the intrusion “a material event”",
+    "zh": "10-K：称这次入侵为“重大事件”"
+   },
+   "mat": false
+  },
+  {
+   "d": "2025-10-24",
+   "lane": 1,
+   "src": "q251024",
+   "label": {
+    "en": "10-Q Q3 2025",
+    "zh": "10-Q 2025 年 Q3"
+   },
+   "short": "10-Q Q3",
+   "desc": {
+    "en": "10-Q: $10 million of the accrual released",
+    "zh": "10-Q：转回 1,000 万美元预提"
+   },
+   "mat": false
+  },
+  {
+   "d": "2026-02-06",
+   "lane": 1,
+   "src": "k260206",
+   "label": {
+    "en": "10-K FY2025",
+    "zh": "10-K 2025 财年"
+   },
+   "short": "10-K 2025",
+   "desc": {
+    "en": "10-K: Item 1C calls it “a material cybersecurity incident”",
+    "zh": "10-K：Item 1C 称之为“重大网络安全事件”"
+   },
+   "mat": false
+  }
+ ],
+ "materiality": [
+  {
+   "from": "2024-08-22",
+   "to": "2024-09-03",
+   "text": {
+    "en": "Being assessed (Item 8.01)",
+    "zh": "正在评估（Item 8.01）"
+   }
+  },
+  {
+   "from": "2024-09-03",
+   "to": "2025-02-12",
+   "text": {
+    "en": "Not reasonably likely to be material (8-K)",
+    "zh": "不太可能重大（8-K）"
+   }
+  },
+  {
+   "from": "2025-02-12",
+   "to": "2026-02-06",
+   "text": {
+    "en": "10-K: “a material event”",
+    "zh": "10-K：“重大事件”"
+   }
+  }
+ ],
+ "item1c": {
+  "years": [
+   {
+    "fy": "2024",
+    "filed": "2025-02-12",
+    "words": 874,
+    "src": "k250212"
+   },
+   {
+    "fy": "2025",
+    "filed": "2026-02-06",
+    "words": 735,
+    "src": "k260206"
+   }
+  ],
+  "rows": [
+   {
+    "k": "m_lead",
+    "v": [
+     "CISO",
+     "CISO"
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_rep",
+    "v": [
+     "v_oexec",
+     "v_oexec"
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_ciso",
+    "v": [
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_comm",
+    "v": [
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_q",
+    "v": [
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_nist",
+    "v": [
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_assess",
+    "v": [
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_pen",
+    "v": [
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_table",
+    "v": [
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_irp",
+    "v": [
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_vendor",
+    "v": [
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_train",
+    "v": [
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_ins",
+    "v": [
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_prior",
+    "v": [
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_nomat",
+    "v": [
+     false,
+     false
+    ],
+    "how": "rule"
+   }
+  ],
+  "empty": {
+   "en": "No Item 1C in the data for this company.",
+   "zh": "数据中没有该公司的 Item 1C。"
+  }
+ },
+ "story": [
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "Background",
+    "zh": "背景"
+   },
+   "h": {
+    "en": "An oilfield services company with global operations",
+    "zh": "业务遍布全球的油田服务公司"
+   },
+   "ps": [
+    {
+     "en": "Halliburton is in the Energy sector and in the S&amp;P 500. Its last annual report before the incident, the 10-K filed on 6 Feb 2024, has an Item 1C, but this project’s data does not hold it; it was read by hand. <a data-src='k240206'></a>",
+     "zh": "哈里伯顿属于能源行业，是标普 500 成分股。本项目的数据中没有事发前年报的 Item 1C。"
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "What happened",
+    "zh": "经过"
+   },
+   "h": {
+    "en": "Systems taken offline, data taken",
+    "zh": "系统下线，数据被窃"
+   },
+   "ps": [
+    {
+     "en": "On 21 August 2024 Halliburton became aware that an unauthorised third party had gained access to some systems. It took certain systems offline as a precaution and notified law enforcement; an Item 8.01 8-K followed two days later. <a data-src='x8_1'></a>",
+     "zh": "2024 年 8 月 21 日，哈里伯顿得知未经授权的第三方进入了其部分系统。公司主动让部分系统下线并通知执法部门，两天后提交 Item 8.01 8-K。<a data-src='x8_1'></a>"
+    },
+    {
+     "en": "The Item 1.05 8-K of 3 September said the incident had disrupted business applications supporting operations and corporate functions, and that the intruder had exfiltrated information. Halliburton kept providing products and services to customers. <a data-src='k8_1'></a>",
+     "zh": "9 月 3 日的 Item 1.05 8-K 称事件干扰了支撑运营和企业职能的业务应用，入侵者窃取了信息。哈里伯顿继续向客户提供产品和服务。<a data-src='k8_1'></a>"
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "focus": "mat",
+   "k": {
+    "en": "Materiality wording",
+    "zh": "重大性措辞"
+   },
+   "h": {
+    "en": "Two different answers in two filings",
+    "zh": "两份申报，两个不同答案"
+   },
+   "ps": [
+    {
+     "en": "The Item 1.05 8-K said the incident had not had, and was not reasonably likely to have, a material impact on financial condition or results. Yet the 10-K for 2024 describes the same intrusion as one “which we determined was a material event” disclosed in the 8-K of 3 September. The pipeline coded the 8-K as “no statement”; its text reads as “not material”.",
+     "zh": "Item 1.05 8-K 称事件没有也不太可能对财务状况或经营成果产生重大影响。但 2024 财年 10-K 把同一次入侵描述为“我们认定为重大事件”，并指向 9 月 3 日的 8-K。流水线把 8-K 编码为“无表述”，而原文应读作“不重大”。"
+    },
+    {
+     "en": "The SEC staff asked in a letter dated 17 October 2024, which Halliburton says it received on 7 November, why it had filed under Item 1.05 and whether the incident was material. Halliburton replied on 15 November that the incident had become material as further facts emerged after the Item 8.01 filing, citing the outage of critical business systems and the nature and scope of the information exfiltrated. SEC correspondence is made public only after a review ends, so investors could not see this exchange at the time. <a data-src='c_sec'></a>",
+     "zh": "SEC 工作人员在 2024年10月17日 的信中（哈里伯顿称于 11月7日 收到）询问公司为何按 Item 1.05 申报、事件是否重大。哈里伯顿于 11月15日 回复称，Item 8.01 申报后又发现了更多事实，事件已变得重大，理由是关键业务系统停机以及被窃信息的性质和范围。SEC 往来函件要在审阅结束后才公开，所以投资者当时看不到这次往来。<a data-src='c_sec'></a>"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "k8_1",
+     "text": "As of the date of this Current Report on Form 8-K, the Company believes that the incident has not had, and is not reasonably likely to have, a material impact on the Company’s financial condition or results of operations.",
+     "gl": {
+      "en": "",
+      "zh": "截至本 8-K 报告日，公司认为事件没有、也不太可能对公司的财务状况或经营成果产生重大影响。"
+     },
+     "cite": {
+      "en": "8-K (Item 1.05) · 3 Sep 2024",
+      "zh": "8-K（Item 1.05）· 2024年9月3日"
+     }
+    },
+    {
+     "src": "k8_1",
+     "text": "…the incident has not had, and is not reasonably likely to have, a material impact on the Company’s financial condition or results of operations.",
+     "gl": {
+      "en": "The 8-K: not material.",
+      "zh": "8-K：不重大。"
+     },
+     "cite": {
+      "en": "8-K · 3 Sep 2024",
+      "zh": "8-K · 2024年9月3日"
+     }
+    },
+    {
+     "src": "k250212",
+     "text": "…which we determined was a material event as previously disclosed in a Form 8-K we filed with the SEC on September 3, 2024 .",
+     "gl": {
+      "en": "The 10-K: a material event.",
+      "zh": "10-K：重大事件。"
+     },
+     "cite": {
+      "en": "10-K FY2024",
+      "zh": "10-K 2024 财年"
+     }
+    },
+    {
+     "src": "x8_1",
+     "text": "The Company’s ongoing investigation and response include restoration of its systems and assessment of materiality.",
+     "gl": {
+      "en": "",
+      "zh": "公司正在进行的调查和应对包括恢复系统和评估重大性。"
+     },
+     "cite": {
+      "en": "8-K (Item 8.01) · 22 Aug 2024",
+      "zh": "8-K（Item 8.01）· 2024年8月22日"
+     }
+    },
+    {
+     "src": "c_sec",
+     "text": "Response : The Company filed under Item 1.05 because it concluded that the cybersecurity incident had become material due to the discovery of additional facts after the Company initially disclosed preliminary details of the incident on Form 8-K under Item 8.01 on August 23, 2024.",
+     "gl": {
+      "en": "",
+      "zh": "答复：公司按 Item 1.05 申报，是因为在 2024年8月23日 按 Item 8.01 初步披露事件后又发现了更多事实，公司认定该网络安全事件已变得重大。"
+     },
+     "cite": {
+      "en": "Halliburton reply to SEC staff (CORRESP) · 15 Nov 2024",
+      "zh": "哈里伯顿回复 SEC 工作人员（CORRESP）· 2024年11月15日"
+     }
+    }
+   ],
+   "after": []
+  },
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "Outcome",
+    "zh": "结果"
+   },
+   "h": {
+    "en": "A $35 million charge, $10 million released a year later",
+    "zh": "3,500 万美元费用，一年后转回 1,000 万美元"
+   },
+   "ps": [
+    {
+     "en": "The 10-Q for the third quarter of 2024 recorded $35 million of expenses for the incident within impairments and other charges. In the third quarter of 2025 Halliburton released $10 million of those accruals. <a data-src='q241107'></a> <a data-src='q251024'></a>",
+     "zh": "2024 年第三季度 10-Q 在减值及其他费用中计入 3,500 万美元事件相关费用。2025 年第三季度，哈里伯顿转回其中 1,000 万美元的预提。<a data-src='q241107'></a> <a data-src='q251024'></a>"
+    },
+    {
+     "en": "The $35 million is a separate line, “Cybersecurity incident”, in impairments and other charges for the third quarter of 2024; the 10-Q gives no breakdown. The results release adds that lost or delayed revenue from the incident and Gulf of Mexico storms together cut adjusted earnings by $0.02 a share. In the third quarter of 2025, $10 million of the accrual was released. That is one charge and a partial reversal, not costs over several periods, so this page has no cost chart. <a data-src='q241107'></a> <a data-src='e_q3'></a> <a data-src='q251024'></a>",
+     "zh": "3,500 万美元单独列为 2024 年三季度“减值及其他费用”中的“网络安全事件”一行；10-Q 没有给出明细。业绩新闻稿补充说，事件和墨西哥湾风暴造成的收入损失或延迟合计使调整后每股收益减少 0.02 美元。2025 年三季度，1,000 万美元的计提被转回。这是一笔费用及其部分转回，不是多个期间的成本，因此本页不画成本图。<a data-src='q241107'></a> <a data-src='e_q3'></a> <a data-src='q251024'></a>"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "q251024",
+     "text": "Offsetting these charges d uring the three months ended September 30, 2025 , were a release of accruals related to a cybersecurity incident from the third quarter of 2024 for $ 10 million and a gain of $ 6 million related to an equity investment.",
+     "gl": {
+      "en": "",
+      "zh": "抵消这些费用的是，截至 2025年9月30日 的三个月内，转回与 2024 年三季度网络安全事件相关的计提 1,000 万美元，以及一项股权投资收益 600 万美元。"
+     },
+     "cite": {
+      "en": "10-Q Q3 2025 · notes",
+      "zh": "10-Q 2025 年 Q3 · 附注"
+     }
+    }
+   ]
+  },
+  {
+   "ex": "price",
+   "nodes": true,
+   "k": {
+    "en": "Share price",
+    "zh": "股价"
+   },
+   "h": {
+    "en": "The news came out first through Reuters; the Item 1.05 day fell with the sector",
+    "zh": "消息先由路透社报道；Item 1.05 申报当天随板块下跌"
+   },
+   "ps": [
+    {
+     "en": "Reuters reported the attack on 21 August, citing a source, before any filing; HAL moved little the next day (−0.2%). The Item 8.01 8-K came after the close on 22 August, and HAL rose 2.0% on 23 August with the market; Bloomberg reported a 1.96% rise at midday. The Item 1.05 8-K came before the open on 3 September; HAL fell 4.0% that day, against −2.1% for SPY and −2.5% for the energy ETF. From the close on 20 August to the close on 3 September, HAL fell 4.0% while XLE rose 0.4%. <a data-src='rt_hal'></a> <a data-src='x8_1'></a> <a data-src='bb_hal'></a> <a data-src='k8_1'></a>",
+     "zh": "8月21日 路透社援引消息人士报道了这次攻击，早于任何申报；次日 HAL 波动很小（−0.2%）。Item 8.01 8-K 于 8月22日收盘后提交，8月23日 HAL 随大盘上涨 2.0%；彭博社报道当天中午上涨 1.96%。Item 1.05 8-K 于 9月3日开盘前提交，当天 HAL 下跌 4.0%，SPY 下跌 2.1%，能源 ETF 下跌 2.5%。从 8月20日收盘到 9月3日收盘，HAL 下跌 4.0%，XLE 上涨 0.4%。 <a data-src='rt_hal'></a> <a data-src='x8_1'></a> <a data-src='bb_hal'></a> <a data-src='k8_1'></a>"
+    },
+    {
+     "en": "Third-quarter results on 7 November carried the $35 million charge; HAL fell 3.1% that day. Over the whole window, from the close on 3 September to 26 February 2025, HAL lost 12.2%, against +8.4% for SPY and +1.8% for XLE. <a data-src='e_q3'></a> <a data-src='e_q4'></a>",
+     "zh": "11月7日 的三季度业绩计入 3,500 万美元费用，当天 HAL 下跌 3.1%。整个窗口（9月3日收盘至 2025年2月26日）HAL 下跌 12.2%，SPY 上涨 8.4%，XLE 上涨 1.8%。 <a data-src='e_q3'></a> <a data-src='e_q4'></a>"
+    },
+    {
+     "en": "All moves are computed from daily adjusted closes (Tiingo). Bloomberg’s 1.96% was an intraday figure at 12:38 p.m.; the close-to-close move that day was also 2.0%. A Reuters report on the results day gave a late-morning fall of 5.3%, but the repost found shows no byline, so it is not used.",
+     "zh": "所有涨跌幅均按 Tiingo 的日调整收盘价计算。彭博社的 1.96% 是中午 12:38 的盘中数字；当天收盘对收盘的涨幅也是 2.0%。一篇路透社业绩日报道称上午晚些时候下跌 5.3%，但找到的转载没有署名，因此不采用。"
+    },
+    {
+     "en": "Dated events in Exhibit C2 (numbers match the chart):",
+     "zh": "图表 C2 中的事件（编号与图中一致）："
+    }
+   ]
+  },
+  {
+   "ex": "matrix",
+   "k": {
+    "en": "Item 1C before and after",
+    "zh": "事发前后的 Item 1C"
+   },
+   "h": {
+    "en": "What the annual report said about governance",
+    "zh": "年报里的治理表述"
+   },
+   "ps": [
+    {
+     "en": "The 10-K for 2023, filed on 6 February 2024, has an Item 1C, but this project’s data does not hold it, so the matrix starts in fiscal 2024. Read by hand, the fiscal 2023 version describes the same incident process and a CISO in the role since 2021. The fiscal 2024 Item 1C says the August 2024 intrusion, in which information was exfiltrated, was one “which we determined was a material event”; the fiscal 2025 version calls it “a material cybersecurity incident”. The rule-coded “prior incident” row is off in both years although the incident is named. The CISO is described differently each year: in fiscal 2024 as reporting to the Executive Vice President of Administration and Chief Human Resources Officer, in fiscal 2025 to the Executive Vice President and Chief Administrative Officer.",
+     "zh": "2024年2月6日 提交的 2023 财年 10-K 有 Item 1C，但本项目数据中没有，所以矩阵从 2024 财年开始。人工阅读原文：2023 财年版本描述了同样的事件处理流程，CISO 自 2021 年起任职。2024 财年 Item 1C 称，2024 年 8 月的入侵（信息被窃取）是“我们认定为重大事件”的一起；2025 财年版本称之为“重大网络安全事件”。规则编码的“提及过往事件”一行两年都为否，但事件已被点名。各年对 CISO 的描述不同：2024 财年向行政执行副总裁兼首席人力资源官汇报，2025 财年向执行副总裁兼首席行政官汇报。"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "k240206",
+     "text": "Our CISO has served in that role since 2021.",
+     "gl": {
+      "en": "",
+      "zh": "我们的 CISO 自 2021 年起担任该职务。"
+     },
+     "cite": {
+      "en": "10-K FY2023 · Item 1C (before the incident)",
+      "zh": "10-K 2023 财年 · Item 1C（事发前）"
+     }
+    },
+    {
+     "src": "k260206",
+     "text": "We have experienced cybersecurity incidents and attempted breaches in the past, one of which resulted in an unauthorized third party gaining access to certain of our systems and exfiltrating information from those systems, which we determined was a material cybersecurity incident as previously disclosed in a Form 8-K we filed with the SEC on September 3, 2024.",
+     "gl": {
+      "en": "",
+      "zh": "我们过去曾遭遇网络安全事件和未遂入侵，其中一起导致未经授权的第三方访问了我们的部分系统并窃取信息，我们认定这是一起重大网络安全事件，已在 2024年9月3日 向 SEC 提交的 8-K 中披露。"
+     },
+     "cite": {
+      "en": "10-K FY2025 · Item 1C",
+      "zh": "10-K 2025 财年 · Item 1C"
+     }
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "focus": "mat",
+   "k": {
+    "en": "Observations",
+    "zh": "观察"
+   },
+   "h": {
+    "en": "What the filings show, without a verdict",
+    "zh": "申报文件呈现了什么（不作评判）"
+   },
+   "list": [
+    {
+     "en": "<strong>Timing.</strong> Reuters reported the attack on the evening of 21 August, the day Halliburton became aware of it. The Item 8.01 8-K followed after the close the next day, and the Item 1.05 8-K 13 days after awareness, before the open on 3 September. No 8-K/A followed.",
+     "zh": "<strong>节奏。</strong>路透社在哈里伯顿得知攻击的 8月21日 晚间报道了此事。Item 8.01 8-K 于次日收盘后提交，Item 1.05 8-K 在得知后 13 天、于 9月3日开盘前提交。此后没有 8-K/A。"
+    },
+    {
+     "en": "<strong>Wording.</strong> The filings do not contradict each other once the scopes are separated, but they read differently. The 8-K said no material impact on financial condition or results; in November Halliburton told the SEC the incident “had become material” on qualitative grounds (the outage of critical systems and the data taken); the 10-Ks call it “a material event” and “a material cybersecurity incident”. This page keeps the hand code “not material”, which covers the 8-K’s financial statement.",
+     "zh": "<strong>措辞。</strong>区分范围后，这些申报并不互相矛盾，但读起来不同。8-K 称对财务状况或经营成果没有重大影响；11 月哈里伯顿对 SEC 说，基于定性因素（关键系统停机和被窃数据），事件“已变得重大”；10-K 称之为“重大事件”和“重大网络安全事件”。本页保留人工编码“不重大”，它针对的是 8-K 的财务表述。"
+    },
+    {
+     "en": "<strong>Cost channel.</strong> A single $35 million charge in the third quarter of 2024, $10 million of which was released a year later; the results release also cites lost or delayed revenue, combined with storms, of $0.02 a share.",
+     "zh": "<strong>成本渠道。</strong>2024 年三季度一笔 3,500 万美元的费用，一年后转回 1,000 万美元；业绩新闻稿还提到事件与风暴合计造成的收入损失或延迟，影响每股 0.02 美元。"
+    },
+    {
+     "en": "<strong>Item 1C.</strong> From fiscal 2024 Item 1C names the intrusion and calls it material; the rule-coded “prior incident” row misses it, and the fiscal 2023 Item 1C is missing from the data.",
+     "zh": "<strong>Item 1C。</strong>从 2024 财年起 Item 1C 点名入侵并称其重大；规则编码的“提及过往事件”一行漏掉了它，2023 财年 Item 1C 也不在数据中。"
+    },
+    {
+     "en": "<strong>Share price.</strong> HAL rose 2.0% the day after the Item 8.01 8-K with the market and fell 4.0% on the Item 1.05 day, more than the energy ETF (−2.5%). Over the window it lost 12.2% while XLE gained 1.8%.",
+     "zh": "<strong>股价。</strong>Item 8.01 8-K 次日 HAL 随大盘上涨 2.0%，Item 1.05 申报当天下跌 4.0%，跌幅大于能源 ETF（−2.5%）。整个窗口 HAL 下跌 12.2%，XLE 上涨 1.8%。"
+    }
+   ]
+  }
+ ],
+ "rail": [
+  {
+   "h": {
+    "en": "Company",
+    "zh": "公司"
+   },
+   "rows": [
+    [
+     {
+      "en": "Ticker",
+      "zh": "代码"
+     },
+     "HAL"
+    ],
+    [
+     {
+      "en": "Name",
+      "zh": "名称"
+     },
+     {
+      "en": "Halliburton",
+      "zh": "哈里伯顿"
+     }
+    ],
+    [
+     "CIK",
+     "0000045012"
+    ],
+    [
+     {
+      "en": "Sector",
+      "zh": "行业"
+     },
+     {
+      "en": "Energy",
+      "zh": "能源"
+     }
+    ],
+    [
+     {
+      "en": "S&amp;P 500",
+      "zh": "标普 500"
+     },
+     {
+      "en": "Yes",
+      "zh": "是"
+     }
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Incident",
+    "zh": "事件"
+   },
+   "rows": [
+    [
+     {
+      "en": "Became aware",
+      "zh": "获悉日期"
+     },
+     {
+      "en": "21 Aug 2024",
+      "zh": "2024年8月21日"
+     }
+    ],
+    [
+     {
+      "en": "First 8-K (Item 8.01)",
+      "zh": "首份 8-K（Item 8.01）"
+     },
+     {
+      "en": "22 Aug 2024, after the close",
+      "zh": "2024年8月22日 收盘后"
+     }
+    ],
+    [
+     {
+      "en": "First Item 1.05 8-K",
+      "zh": "首份 Item 1.05 8-K"
+     },
+     {
+      "en": "3 Sep 2024",
+      "zh": "2024年9月3日"
+     }
+    ],
+    [
+     {
+      "en": "Days to Item 1.05 8-K",
+      "zh": "距 Item 1.05 8-K 天数"
+     },
+     "13"
+    ],
+    [
+     {
+      "en": "8-K/A filed",
+      "zh": "8-K/A 份数"
+     },
+     "0"
+    ],
+    [
+     {
+      "en": "Materiality (hand-coded)",
+      "zh": "重大性（人工编码）"
+     },
+     {
+      "en": "not material",
+      "zh": "不重大"
+     }
+    ],
+    [
+     {
+      "en": "Financial effect",
+      "zh": "财务影响"
+     },
+     {
+      "en": "not material",
+      "zh": "不重大"
+     }
+    ],
+    [
+     {
+      "en": "Automatic code",
+      "zh": "自动编码"
+     },
+     {
+      "en": "no statement",
+      "zh": "无表述"
+     }
+    ],
+    [
+     {
+      "en": "Flags",
+      "zh": "标记"
+     },
+     {
+      "en": "operations disrupted, data taken",
+      "zh": "运营中断、数据被窃取"
+     }
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Key figures",
+    "zh": "关键数字"
+   },
+   "rows": [
+    [
+     {
+      "en": "Incident expense, Q3 2024",
+      "zh": "2024 年 Q3 事件费用"
+     },
+     [
+      {
+       "en": "$35 million",
+       "zh": "3,500 万美元"
+      },
+      "q241107"
+     ]
+    ],
+    [
+     {
+      "en": "Accrual released, Q3 2025",
+      "zh": "2025 年 Q3 转回预提"
+     },
+     [
+      {
+       "en": "$10 million",
+       "zh": "1,000 万美元"
+      },
+      "q251024"
+     ]
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "src": "k240206",
+   "label": {
+    "en": "10-K FY2023",
+    "zh": "10-K 2023 财年"
+   }
+  },
+  {
+   "src": "x8_1",
+   "label": {
+    "en": "8-K (Item 8.01) · 23 Aug 2024",
+    "zh": "8-K（Item 8.01）· 2024年8月23日"
+   }
+  },
+  {
+   "src": "k8_1",
+   "label": {
+    "en": "8-K · 3 Sep 2024",
+    "zh": "8-K · 2024年9月3日"
+   }
+  },
+  {
+   "src": "q241107",
+   "label": {
+    "en": "10-Q Q3 2024",
+    "zh": "10-Q 2024 年 Q3"
+   }
+  },
+  {
+   "src": "k250212",
+   "label": {
+    "en": "10-K FY2024",
+    "zh": "10-K 2024 财年"
+   }
+  },
+  {
+   "src": "q251024",
+   "label": {
+    "en": "10-Q Q3 2025",
+    "zh": "10-Q 2025 年 Q3"
+   }
+  },
+  {
+   "src": "k260206",
+   "label": {
+    "en": "10-K FY2025",
+    "zh": "10-K 2025 财年"
+   }
+  },
+  {
+   "src": "rt_hal",
+   "label": {
+    "en": "Reuters (Liz Hampton), repost by The Star · 21 Aug 2024",
+    "zh": "路透社（Liz Hampton），The Star 转载 · 2024年8月21日"
+   }
+  },
+  {
+   "src": "bb_hal",
+   "label": {
+    "en": "Bloomberg (David Wethe, Katrina Manson), repost by World Oil · 23 Aug 2024",
+    "zh": "彭博社（David Wethe、Katrina Manson），World Oil 转载 · 2024年8月23日"
+   }
+  },
+  {
+   "src": "e_q3",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q3 2024 results) · 7 Nov 2024",
+    "zh": "8-K 附件 99.1（2024 年三季度业绩）· 2024年11月7日"
+   }
+  },
+  {
+   "src": "e_q4",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q4 2024 results) · 22 Jan 2025",
+    "zh": "8-K 附件 99.1（2024 年四季度业绩）· 2025年1月22日"
+   }
+  },
+  {
+   "src": "c_sec",
+   "label": {
+    "en": "Halliburton reply to SEC staff comment (CORRESP) · 15 Nov 2024",
+    "zh": "哈里伯顿回复 SEC 审阅意见（CORRESP）· 2024年11月15日"
+   }
+  }
+ ],
+ "price": {
+  "win": [
+   "2024-07-22",
+   "2025-02-26"
+  ],
+  "base": "2024-09-03",
+  "peers": [
+   "SPY",
+   "XLE"
+  ],
+  "nodes": [
+   {
+    "d": "2024-08-22",
+    "kind": "sec",
+    "src": "x8_1",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Item 8.01 8-K (after the close)",
+     "zh": "Item 8.01 8-K（收盘后提交）"
+    },
+    "note": {
+     "en": "Filed after the close: unauthorised access found on 21 August; some systems taken offline; materiality being assessed. Reuters had reported the attack, citing a source, on the evening of 21 August; HAL −0.2% on 22 August. HAL +2.0% on 23 August (SPY +1.1%, XLE +1.5%); Bloomberg reported the shares up 1.96% at 12:38 p.m. that day.",
+     "zh": "收盘后提交：8月21日发现未经授权访问；部分系统下线；正在评估重大性。路透社已于 8月21日 晚间援引消息人士报道攻击；8月22日 HAL 下跌 0.2%。8月23日 HAL 上涨 2.0%（SPY +1.1%，XLE +1.5%）；彭博社报道当天中午 12:38 股价上涨 1.96%。"
+    },
+    "src2": "bb_hal",
+    "by2": "Bloomberg"
+   },
+   {
+    "d": "2024-09-03",
+    "kind": "sec",
+    "src": "k8_1",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Item 1.05 8-K (before the open)",
+     "zh": "Item 1.05 8-K（开盘前提交）"
+    },
+    "note": {
+     "en": "Filed before the open: data exfiltrated, business applications disrupted; not reasonably likely to have a material impact on financial condition or results. HAL −4.0% on 3 September, when SPY fell 2.1% and XLE 2.5%.",
+     "zh": "开盘前提交：数据被窃取，业务应用受干扰；认为不太可能对财务状况或经营成果产生重大影响。9月3日 HAL 下跌 4.0%，当天 SPY 下跌 2.1%，XLE 下跌 2.5%。"
+    }
+   },
+   {
+    "d": "2024-11-07",
+    "kind": "earn",
+    "src": "e_q3",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q3 2024 results (before the open)",
+     "zh": "2024 年三季度业绩（开盘前）"
+    },
+    "note": {
+     "en": "Released before the open: a $35 million pre-tax charge for the incident within $116 million of impairments and other charges; lost or delayed revenue from the incident and Gulf of Mexico storms cut adjusted EPS by $0.02. HAL −3.1% on 7 November (SPY +0.8%, XLE −0.5%).",
+     "zh": "开盘前发布：1.16 亿美元减值及其他费用中有 3,500 万美元税前费用与事件相关；事件和墨西哥湾风暴造成的收入损失或延迟使调整后每股收益减少 0.02 美元。11月7日 HAL 下跌 3.1%（SPY +0.8%，XLE −0.5%）。"
+    }
+   },
+   {
+    "d": "2025-01-22",
+    "kind": "earn",
+    "src": "e_q4",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q4 2024 results (before the open)",
+     "zh": "2024 年四季度业绩（开盘前）"
+    },
+    "note": {
+     "en": "Released before the open; no new incident charge in the fourth quarter. HAL −3.6% on 22 January (SPY +0.6%, XLE −1.8%).",
+     "zh": "开盘前发布；四季度没有新的事件费用。1月22日 HAL 下跌 3.6%（SPY +0.6%，XLE −1.8%）。"
+    }
+   }
+  ]
+ },
+ "notes": {
+  "en": "Facts come from the linked filings and dated news reports. Share prices are descriptive context only: no abnormal returns or statistical tests. Filing times are EDGAR acceptance times.",
+  "zh": "事实来自所链接的申报文件和有日期的新闻报道。股价仅作描述性背景，不计算超额收益，不做统计检验。申报时间按 EDGAR 受理时间。"
+ },
+ "zoom": [
+  "2024-08-12",
+  "2024-10-21"
+ ]
+}

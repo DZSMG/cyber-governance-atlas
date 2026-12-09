@@ -1,0 +1,29 @@
+{
+"short": ["Brandywine Realty Trust", "Brandywine Realty Trust"],
+"day0": "2024-05-01",
+"h1": ["Brandywine Realty Trust: encryption on corporate IT, property operations kept running", "Brandywine Realty Trust：企业 IT 被加密，物业运营照常"],
+"dek": ["A third party encrypted part of the trust’s internal IT and took files, including personal information. Six days later the 8-K said the incident was not reasonably likely to be material; an amendment three weeks on kept that view and expected insurance to pay most direct costs.", "第三方加密了该信托的部分内部 IT 系统并窃取了文件，其中包括个人信息。六天后的 8-K 认为事件不太可能产生重大影响；三周后的修订维持这一判断，并预计大部分直接成本可由保险报销。"],
+"bg_h": ["A real estate trust with corporate IT behind its property operations", "依靠企业 IT 支撑物业运营的房地产信托"],
+"what_h": ["Unauthorised access, encryption and file theft", "未经授权访问、加密和文件窃取"],
+"what": [
+ ["On 1 May 2024 Brandywine detected that a third party had gained access to parts of its IT environment and deployed encryption on some internal corporate systems. It shut down some systems, brought in outside experts and notified law enforcement. Business applications, including financial and operating reporting systems, were disrupted. <a data-src='k8_1'></a>",
+  "2024 年 5 月 1 日，Brandywine 发现第三方进入其部分 IT 环境，并在部分内部企业系统上部署了加密。公司关闭了部分系统、聘请外部专家并通知执法部门。包括财务和运营报告系统在内的业务应用受到干扰。<a data-src='k8_1'></a>"],
+ ["The amendment of 28 May said the intruder had been removed, access to the affected information restored and its completeness checked. Exfiltrated files included personal information, and the trust planned notifications. <a data-src='k8_2'></a>",
+  "5 月 28 日的修订称入侵者已被清除，受影响信息的访问已恢复并经核验完整。被窃取的文件中包含个人信息，公司计划发出相关通知。<a data-src='k8_2'></a>"]
+],
+"mat_h": ["“Not reasonably likely” from the first filing to the amendment", "从首份申报到修订都是“不太可能重大”"],
+"mat_ps": [["Both filings say real estate operations continued in all material respects and that the incident was not reasonably likely to materially affect financial condition or results. The amendment added that it had not had a material impact so far.",
+  "两份申报都称房地产运营在所有重大方面保持正常，事件不太可能对财务状况或经营成果产生重大影响。修订版补充说截至当时没有产生重大影响。"]],
+"quotes": [
+ {"src": "k8_2", "text": "…the Company currently expects that a substantial portion of its direct costs incurred relating to containing, investigating and remediating the cybersecurity incident will be reimbursed through insurance recoveries.", "gl": ["Insurance was expected to repay most direct response costs.", "预计大部分直接应对成本可由保险赔付。"]}
+],
+"out_h": ["Insurance paid a substantial portion of direct costs", "保险赔付了大部分直接成本"],
+"out": [["The 10-Q for the second quarter of 2024 described the encryption and file theft. The 10-K for 2024 said a substantial portion of the direct costs of containment, investigation and remediation had been reimbursed by insurance. No cost figure was given. <a data-src='q240809'></a> <a data-src='k250227'></a>",
+  "2024 年第二季度 10-Q 描述了加密和文件窃取。2024 财年 10-K 称，遏制、调查和修复的直接成本中有很大一部分已由保险报销，但没有披露具体金额。<a data-src='q240809'></a> <a data-src='k250227'></a>"]],
+"figs": [[["Days from detection to 8-K", "发现至 8-K 天数"], ["6", "6"], "k8_1"], [["Direct costs", "直接成本"], ["Mostly reimbursed by insurance", "大部分由保险报销"], "k250227"]],
+"tl": {"k8_1": ["Item 1.05 8-K: encryption and file theft; not reasonably likely to be material", "Item 1.05 8-K：加密和文件窃取；不太可能重大"],
+       "k8_2": ["8-K/A: intruder removed, data restored; insurance expected to cover most direct costs", "8-K/A：入侵者已清除、数据已恢复；预计保险覆盖大部分直接成本"],
+       "q240809": ["10-Q describes the encryption and file theft", "10-Q 描述加密和文件窃取"],
+       "k250227": ["10-K: a substantial portion of direct costs reimbursed by insurance", "10-K：大部分直接成本已由保险报销"]},
+"issues": ["8-K describes encryption deployed by a third party, but the pipeline ransomware flag is false (the word is not used)"]
+}

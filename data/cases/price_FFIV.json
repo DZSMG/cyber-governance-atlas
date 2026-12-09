@@ -1,0 +1,157 @@
+{
+ "_about": "Share-price module content for the FFIV case page (2026-12-09, batch 3). Merged into web/data/cases/FFIV.json by scripts/cases/merge_price.py. Moves computed from Tiingo daily adjusted closes (scripts/cases/price_stats.py -> data/cases/price_stats_FFIV.json); filing times from EDGAR acceptance timestamps. Concurrent news is kind=conf and is not attributed to the incident; press figures are quoted only from the linked sources, differences noted.",
+ "src": {
+  "e_q4": "https://www.sec.gov/Archives/edgar/data/1048695/000104869525000153/ex991-q425earningsreleasef.htm",
+  "cisa_ed": "https://www.cisa.gov/news-events/directives/ed-26-01-mitigate-vulnerabilities-f5-devices",
+  "bb_ffiv": "https://www.claimsjournal.com/news/national/2025/10/15/333537.htm",
+  "cn_ffiv": "https://www.cnbc.com/2025/10/16/cybersecurity-f5-stock-hack.html"
+ },
+ "price": {
+  "win": [
+   "2025-09-03",
+   "2026-04-09"
+  ],
+  "base": "2025-10-15",
+  "peers": [
+   "SPY",
+   "XLK"
+  ],
+  "nodes": [
+   {
+    "d": "2025-10-15",
+    "kind": "sec",
+    "src": "k8_1",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Item 1.05 8-K, after a DOJ delay (before the open)",
+     "zh": "Item 1.05 8-K，经司法部批准延迟（开盘前）"
+    },
+    "note": {
+     "en": "Filed before the open, 67 days after F5 learned of the access: a nation-state actor took parts of the BIG-IP source code and notes on undisclosed vulnerabilities; operations not materially affected; financial effect being evaluated. The same day CISA issued an emergency directive ordering federal agencies to update F5 devices. Bloomberg reported the shares down 5.6% at 1:10 p.m.; FFIV closed −3.6% (SPY +0.4%, XLK +1.0%).",
+     "zh": "开盘前提交，距 F5 得知入侵 67 天：国家级攻击者窃取了部分 BIG-IP 源代码和未公开漏洞的记录；运营未受重大影响；财务影响评估中。同一天 CISA 发布紧急指令，要求联邦机构更新 F5 设备。彭博社报道下午 1:10 下跌 5.6%；FFIV 收盘下跌 3.6%（SPY +0.4%，XLK +1.0%）。"
+    },
+    "src2": "bb_ffiv",
+    "by2": "Bloomberg"
+   },
+   {
+    "d": "2025-10-16",
+    "kind": "ev",
+    "src": "cn_ffiv",
+    "by": "CNBC",
+    "label": {
+     "en": "Second day of coverage",
+     "zh": "报道第二天"
+    },
+    "note": {
+     "en": "CNBC reported the stock closed down 10% on Thursday; the close-to-close move was −10.7% (SPY −0.7%, XLK +0.1%), its worst day since April 2022 according to CNBC.",
+     "zh": "CNBC 报道周四收盘下跌 10%；收盘对收盘为 −10.7%（SPY −0.7%，XLK +0.1%），据 CNBC，这是 2022 年 4 月以来最差的一天。"
+    }
+   },
+   {
+    "d": "2025-10-27",
+    "kind": "earn",
+    "src": "e_q4",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q4 fiscal 2025 results and guidance (after the close)",
+     "zh": "2025 财年四季度业绩及指引（收盘后）"
+    },
+    "note": {
+     "en": "Released after the close: fiscal 2026 revenue growth guided to 0–4%, with near-term disruption to sales cycles expected as customers assess and remediate after the incident. FFIV −7.9% on 28 October (XLK +1.0%).",
+     "zh": "收盘后发布：2026 财年营收增长指引为 0–4%，预计客户评估和修复期间短期内销售周期会受到干扰。10月28日 FFIV 下跌 7.9%（XLK +1.0%）。"
+    }
+   },
+   {
+    "d": "2025-11-25",
+    "kind": "sec",
+    "src": "k251125",
+    "by": "SEC 10-K",
+    "label": {
+     "en": "10-K (during trading)",
+     "zh": "10-K（交易时段提交）"
+    },
+    "note": {
+     "en": "Item 1C makes the incident the one exception to its statement that cyber risks have not materially affected F5. FFIV −0.8% on 26 November (XLK +1.2%).",
+     "zh": "Item 1C 把事件列为“网络风险未对 F5 产生重大影响”这一表述的唯一例外。11月26日 FFIV 下跌 0.8%（XLK +1.2%）。"
+    }
+   }
+  ]
+ },
+ "ex": {
+  "title": {
+   "en": "FFIV fell 3.6% on the day of the Item 1.05 8-K and 10.7% the next; a guidance cut tied to the incident took another 7.9% after results",
+   "zh": "Item 1.05 8-K 当天 FFIV 下跌 3.6%，次日下跌 10.7%；与事件相关的指引下调在业绩后又使股价下跌 7.9%"
+  },
+  "src": {
+   "en": "Prices: Tiingo, daily adjusted close, rebased to 100 at the close on 15 Oct 2025; SPY = S&amp;P 500 ETF, XLK = technology ETF. Window: 30 trading days before to 120 after. Events: SEC EDGAR, CISA, Bloomberg, CNBC; each marker links to its source. Descriptive only; no abnormal returns.",
+   "zh": "股价：Tiingo 日调整收盘价，以 2025年10月15日收盘为 100；SPY 为标普 500 ETF，XLK 为科技 ETF。窗口：前 30 至后 120 个交易日。事件：SEC EDGAR、CISA、彭博社、CNBC；每个标记都链接到出处。仅作描述，不计算超额收益。"
+  }
+ },
+ "story": {
+  "after": "Outcome",
+  "ex": "price",
+  "nodes": true,
+  "k": {
+   "en": "Share price",
+   "zh": "股价"
+  },
+  "h": {
+   "en": "The fall came over the two days after the filing, then again with guidance",
+   "zh": "申报后两天下跌，指引发布后再跌"
+  },
+  "ps": [
+   {
+    "en": "F5 learned of the access on 9 August; the Justice Department allowed a delay on 12 September, and the 8-K came before the open on 15 October, the same day CISA ordered federal agencies to patch F5 devices. Bloomberg (Margi Murphy, Jordan Robertson and Ryan Gallagher) reported the shares down 5.6% at 1:10 p.m.; FFIV closed 3.6% lower while the technology ETF rose 1.0%. The next day it fell 10.7%; CNBC (Jaures Yip) reported a 10% drop at the close. Over the two days FFIV lost 13.9%, against +1.1% for XLK. <a data-src='k8_1'></a> <a data-src='cisa_ed'></a> <a data-src='bb_ffiv'></a> <a data-src='cn_ffiv'></a>",
+    "zh": "F5 于 8月9日 得知入侵；司法部于 9月12日 批准延迟披露，8-K 在 10月15日开盘前提交，同一天 CISA 要求联邦机构为 F5 设备打补丁。彭博社（Margi Murphy、Jordan Robertson、Ryan Gallagher）报道下午 1:10 下跌 5.6%；FFIV 收盘下跌 3.6%，科技 ETF 上涨 1.0%。次日下跌 10.7%；CNBC（Jaures Yip）报道收盘下跌 10%。两天合计 FFIV 下跌 13.9%，XLK 上涨 1.1%。 <a data-src='k8_1'></a> <a data-src='cisa_ed'></a> <a data-src='bb_ffiv'></a> <a data-src='cn_ffiv'></a>"
+   },
+   {
+    "en": "Here the later fall is tied to the incident in the company’s own words: the fourth-quarter release on 27 October guided fiscal 2026 revenue growth to 0–4% and said customers assessing and remediating after the incident would disrupt sales cycles; FFIV fell 7.9% the next day. From the close on 15 October to 9 April 2026 FFIV lost 10.9%, against +2.8% for SPY and +0.2% for XLK. <a data-src='e_q4'></a>",
+    "zh": "这一次，后续跌幅由公司自己的表述与事件挂钩：10月27日 的四季度新闻稿把 2026 财年营收增长指引定为 0–4%，并称客户在事件后评估和修复会干扰销售周期；次日 FFIV 下跌 7.9%。从 10月15日收盘到 2026年4月9日，FFIV 下跌 10.9%，SPY 上涨 2.8%，XLK 上涨 0.2%。 <a data-src='e_q4'></a>"
+   },
+   {
+    "en": "All moves are computed from daily adjusted closes (Tiingo). Bloomberg’s 5.6% is intraday; the close that day was −3.6%. CNBC’s 10% for 16 October matches the close (−10.7%).",
+    "zh": "所有涨跌幅均按 Tiingo 的日调整收盘价计算。彭博社的 5.6% 是盘中数，当天收盘为 −3.6%。CNBC 报道的 10月16日 下跌 10% 与收盘（−10.7%）一致。"
+   }
+  ],
+  "after_ps": [
+   {
+    "en": "Dated events in Exhibit C3 (numbers match the chart):",
+    "zh": "图表 C3 中的事件（编号与图中一致）："
+   }
+  ]
+ },
+ "sources": [
+  {
+   "src": "bb_ffiv",
+   "label": {
+    "en": "Bloomberg (Margi Murphy, Jordan Robertson, Ryan Gallagher), repost by Claims Journal · 15 Oct 2025",
+    "zh": "彭博社（Margi Murphy、Jordan Robertson、Ryan Gallagher），Claims Journal 转载 · 2025年10月15日"
+   }
+  },
+  {
+   "src": "cn_ffiv",
+   "label": {
+    "en": "CNBC (Jaures Yip) · 16 Oct 2025",
+    "zh": "CNBC（Jaures Yip）· 2025年10月16日"
+   }
+  },
+  {
+   "src": "cisa_ed",
+   "label": {
+    "en": "CISA Emergency Directive 26-01, Mitigate Vulnerabilities in F5 Devices · 15 Oct 2025",
+    "zh": "CISA 紧急指令 26-01《缓解 F5 设备漏洞》· 2025年10月15日"
+   }
+  },
+  {
+   "src": "e_q4",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q4 fiscal 2025 results) · 27 Oct 2025",
+    "zh": "8-K 附件 99.1（2025 财年四季度业绩）· 2025年10月27日"
+   }
+  }
+ ],
+ "notes": {
+  "en": "Facts come from the linked filings and dated news reports. Share prices are descriptive context only: no abnormal returns or statistical tests. Filing times are EDGAR acceptance times.",
+  "zh": "事实来自所链接的申报文件和有日期的新闻报道。股价仅作描述性背景，不计算超额收益，不做统计检验。申报时间按 EDGAR 受理时间。"
+ }
+}

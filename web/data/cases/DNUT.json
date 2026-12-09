@@ -1,0 +1,1180 @@
+{
+ "id": "DNUT",
+ "ticker": "DNUT",
+ "deep": true,
+ "company": "Krispy Kreme, Inc.",
+ "cik": "0001857154",
+ "short": {
+  "en": "Krispy Kreme",
+  "zh": "Krispy Kreme"
+ },
+ "sector": "Consumer Discretionary",
+ "sp500": false,
+ "day0": "2024-11-29",
+ "day0_is_filing": false,
+ "filed": "2024-12-11",
+ "src": {
+  "k8_1": "https://www.sec.gov/Archives/edgar/data/1857154/000185715424000123/dnut-20241211.htm",
+  "k240227": "https://www.sec.gov/Archives/edgar/data/1857154/000185715424000018/dnut-20231231.htm",
+  "k250227": "https://www.sec.gov/Archives/edgar/data/1857154/000185715425000013/dnut-20241229.htm",
+  "q250508": "https://www.sec.gov/Archives/edgar/data/1857154/000185715425000073/dnut-20250330.htm",
+  "q250808": "https://www.sec.gov/Archives/edgar/data/1857154/000185715425000131/dnut-20250629.htm",
+  "q251106": "https://www.sec.gov/Archives/edgar/data/1857154/000185715425000140/dnut-20250928.htm",
+  "k260306": "https://www.sec.gov/Archives/edgar/data/1857154/000185715426000015/dnut-20251228.htm",
+  "e_q3": "https://www.sec.gov/Archives/edgar/data/1857154/000185715424000110/exh991q3pressrelease2024.htm",
+  "e_q4": "https://www.sec.gov/Archives/edgar/data/1857154/000185715425000009/exh991q4pressrelease2024.htm",
+  "e_q1": "https://www.sec.gov/Archives/edgar/data/1857154/000119312525115450/d129226dex991.htm",
+  "rt_dnut": "https://www.thestar.com.my/tech/tech-news/2024/12/11/krispy-kreme-says-cybersecurity-incident-is-impacting-online-orders-in-us",
+  "bb_dnut": "https://www.insurancejournal.com/news/national/2024/12/11/804373.htm",
+  "c_sec": "https://www.sec.gov/Archives/edgar/data/1857154/000000000025011483/filename1.pdf",
+  "c_end": "https://www.sec.gov/Archives/edgar/data/1857154/000000000026002878/filename1.pdf",
+  "c_prev": "https://www.sec.gov/Archives/edgar/data/1857154/000000000024013936/filename1.pdf",
+  "n_dnut": "https://oag.ca.gov/system/files/Krispy%20Kreme%20-%20Sample%20Individual%20Notice%20-%20Confidential.pdf"
+ },
+ "eyebrow": {
+  "en": "Case · Item 1.05 incident · Consumer Discretionary",
+  "zh": "案例 · Item 1.05 事件 · 可选消费"
+ },
+ "h1": {
+  "en": "Krispy Kreme: a material incident, quarter by quarter",
+  "zh": "Krispy Kreme：一起重大事件的逐季账单"
+ },
+ "dek": {
+  "en": "Unauthorised activity disrupted online ordering in parts of the US. Krispy Kreme said up front that the incident was reasonably likely to be material, then reported remediation costs, lost sales and insurance recoveries in every report that followed.",
+  "zh": "未经授权的活动导致美国部分地区的网上订购中断。Krispy Kreme 一开始就表示事件可能产生重大影响，随后在每份报告中披露修复成本、销售损失和保险赔付。"
+ },
+ "ex": {
+  "timeline": {
+   "title": {
+    "en": "Material from the first filing, and firmer later: the fiscal 2025 10-K says the incident materially affected results",
+    "zh": "首份申报即称重大，此后措辞更确定：2025 财年 10-K 称事件已对经营成果产生重大影响"
+   },
+   "src": {
+    "en": "Source: SEC EDGAR, Krispy Kreme 8-K (Item 1.05) of 11 Dec 2024, 10-Q filings for Q1–Q3 2025 and 10-K filings for fiscal 2023–2025. No 8-K/A was filed. The left panel zooms into late Nov 2024 – early Mar 2025.",
+    "zh": "来源：SEC EDGAR，Krispy Kreme 2024年12月11日 8-K（Item 1.05）、2025 年一至三季度 10-Q、2023 至 2025 财年 10-K。没有提交 8-K/A。左侧面板放大显示 2024年11月下旬至 2025年3月上旬。"
+   }
+  },
+  "matrix": {
+   "title": {
+    "en": "Item 1C moves the lead from the CIO to a CISO and names the incident, yet the rule-coded “prior incident” row stays off",
+    "zh": "Item 1C 把负责人从 CIO 改为 CISO，并点名事件，但规则编码的“提及过往事件”一行始终为否"
+   },
+   "src": {
+    "en": "Source: Item 1C of the 10-K for fiscal 2023 (filed before the incident), 2024 and 2025. Rows are rule-coded by this project’s pipeline; the incident sentences were read by hand (see the text).",
+    "zh": "来源：2023 财年（事发前提交）、2024、2025 财年 10-K 的 Item 1C。各行由本项目的规则编码得出；涉及事件的句子为人工阅读原文（见正文）。"
+   }
+  },
+  "cost": {
+   "title": {
+    "en": "Remediation costs of $3.1, $4.4, $0.9 and $1.5 million in four quarters; insurance later paid $16.5 million for fiscal 2025",
+    "zh": "四个季度的修复成本分别为 310 万、440 万、90 万和 150 万美元；2025 财年保险赔付 1,650 万美元"
+   },
+   "src": {
+    "en": "Source: Krispy Kreme 10-K for fiscal 2024 and 10-Q filings for fiscal 2025, $ millions; the basis differs by company, as each discloses it. One basis: remediation costs of the incident, including fees for cybersecurity experts and other advisors, as itemised in the non-GAAP adjustments. The fiscal 2024 figure is for the year; the incident began in its fourth quarter. Q4 fiscal 2025 is not shown because the 10-K gives only a full-year figure, net of insurance.",
+    "zh": "来源：Krispy Kreme 2024 财年 10-K 及 2025 财年各季度 10-Q，单位百万美元；口径因公司披露而异。单一口径：非 GAAP 调整项中列出的事件修复成本，含网络安全专家和其他顾问费用。2024 财年数字为全年数，事件发生在该年第四季度。2025 财年第四季度不单列，因为 10-K 只披露扣除保险后的全年数字。"
+   }
+  },
+  "price": {
+   "title": {
+    "en": "DNUT closed 0.8% lower on the day of the Item 1.05 8-K; its two largest falls came with results, the first of which carried an estimated $10 million incident hit",
+    "zh": "Item 1.05 8-K 当天 DNUT 收盘下跌 0.8%；两次最大跌幅都出现在业绩日，其中第一次业绩含事件约 1,000 万美元的估计影响"
+   },
+   "src": {
+    "en": "Prices: Tiingo, daily adjusted close, rebased to 100 at the close on 11 Dec 2024; SPY = S&amp;P 500 ETF, XLY = consumer-discretionary ETF. Window: 30 trading days before to 120 after. Events: SEC EDGAR, Reuters, Bloomberg; each marker links to its source. Descriptive only; no abnormal returns.",
+    "zh": "股价：Tiingo 日调整收盘价，以 2024年12月11日收盘为 100；SPY 为标普 500 ETF，XLY 为可选消费 ETF。窗口：前 30 至后 120 个交易日。事件：SEC EDGAR、路透社、彭博社；每个标记都链接到出处。仅作描述，不计算超额收益。"
+   }
+  }
+ },
+ "timeline": [
+  {
+   "d": "2024-02-27",
+   "lane": 1,
+   "src": "k240227",
+   "label": {
+    "en": "10-K FY2023",
+    "zh": "10-K 2023 财年"
+   },
+   "short": "10-K 2023",
+   "desc": {
+    "en": "Last annual report before the incident (Item 1C)",
+    "zh": "事发前最后一份年报（Item 1C）"
+   },
+   "mat": false
+  },
+  {
+   "d": "2024-12-11",
+   "lane": 0,
+   "src": "k8_1",
+   "label": "8-K",
+   "desc": {
+    "en": "8-K: material to operations until recovery; costs reasonably likely material to results",
+    "zh": "8-K：恢复前对运营重大；成本很可能对经营成果重大"
+   },
+   "mat": true
+  },
+  {
+   "d": "2025-02-27",
+   "lane": 1,
+   "src": "k250227",
+   "label": {
+    "en": "10-K FY2024",
+    "zh": "10-K 2024 财年"
+   },
+   "short": "10-K 2024",
+   "desc": {
+    "en": "10-K: operations materially affected; $3.1 million remediation; about $11 million of lost US revenue",
+    "zh": "10-K：运营受重大影响；修复成本 310 万美元；美国收入损失约 1,100 万美元"
+   },
+   "mat": false
+  },
+  {
+   "d": "2025-05-08",
+   "lane": 1,
+   "src": "q250508",
+   "label": {
+    "en": "10-Q Q1 2025",
+    "zh": "10-Q 2025 年 Q1"
+   },
+   "short": "10-Q Q1",
+   "desc": {
+    "en": "10-Q: $4.4 million remediation; about $5 million US EBITDA impact",
+    "zh": "10-Q：修复成本 440 万美元；美国 EBITDA 影响约 500 万美元"
+   },
+   "mat": false
+  },
+  {
+   "d": "2025-08-08",
+   "lane": 1,
+   "src": "q250808",
+   "label": {
+    "en": "10-Q Q2 2025",
+    "zh": "10-Q 2025 年 Q2"
+   },
+   "short": "10-Q Q2",
+   "desc": {
+    "en": "10-Q: $0.9 million remediation; data breach notice and litigation",
+    "zh": "10-Q：修复成本 90 万美元；数据泄露通知和诉讼"
+   },
+   "mat": false
+  },
+  {
+   "d": "2025-11-06",
+   "lane": 1,
+   "src": "q251106",
+   "label": {
+    "en": "10-Q Q3 2025",
+    "zh": "10-Q 2025 年 Q3"
+   },
+   "short": "10-Q Q3",
+   "desc": {
+    "en": "10-Q: $1.5 million remediation; $9.3 million insurance recovery",
+    "zh": "10-Q：修复成本 150 万美元；保险赔付 930 万美元"
+   },
+   "mat": false
+  },
+  {
+   "d": "2026-03-06",
+   "lane": 1,
+   "src": "k260306",
+   "label": {
+    "en": "10-K FY2025",
+    "zh": "10-K 2025 财年"
+   },
+   "short": "10-K 2025",
+   "desc": {
+    "en": "10-K: operations and results materially affected; $16.5 million of cyber insurance proceeds",
+    "zh": "10-K：运营和经营成果均受重大影响；网络保险赔付 1,650 万美元"
+   },
+   "mat": false
+  }
+ ],
+ "materiality": [
+  {
+   "from": "2024-12-11",
+   "to": "2025-02-27",
+   "text": {
+    "en": "Material to operations; costs likely material",
+    "zh": "对运营重大；成本很可能重大"
+   },
+   "tone": "material"
+  },
+  {
+   "from": "2025-02-27",
+   "to": "2026-03-06",
+   "text": {
+    "en": "10-K: operations materially affected",
+    "zh": "10-K：运营受重大影响"
+   },
+   "tone": "material"
+  }
+ ],
+ "item1c": {
+  "years": [
+   {
+    "fy": "2023",
+    "filed": "2024-02-27",
+    "words": 602,
+    "src": "k240227"
+   },
+   {
+    "fy": "2024",
+    "filed": "2025-02-27",
+    "words": 913,
+    "src": "k250227"
+   },
+   {
+    "fy": "2025",
+    "filed": "2026-03-06",
+    "words": 760,
+    "src": "k260306"
+   }
+  ],
+  "rows": [
+   {
+    "k": "m_lead",
+    "v": [
+     "CIO",
+     "CISO",
+     "CISO"
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_rep",
+    "v": [
+     "v_unspec",
+     "CIO",
+     "CTO"
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_ciso",
+    "v": [
+     false,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_comm",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_q",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_nist",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_assess",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_pen",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_table",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_irp",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_vendor",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_train",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_ins",
+    "v": [
+     false,
+     true,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_prior",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_nomat",
+    "v": [
+     true,
+     false,
+     false
+    ],
+    "how": "rule"
+   }
+  ],
+  "empty": {
+   "en": "No Item 1C in the data for this company.",
+   "zh": "数据中没有该公司的 Item 1C。"
+  }
+ },
+ "story": [
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "Background",
+    "zh": "背景"
+   },
+   "h": {
+    "en": "A doughnut maker selling through shops, partners and online orders",
+    "zh": "通过门店、合作伙伴和网上订购销售的甜甜圈企业"
+   },
+   "ps": [
+    {
+     "en": "Krispy Kreme is in the Consumer Discretionary sector. Its last annual report before the incident, the 10-K filed on 27 Feb 2024, gave Item 1C 602 words; the security lead it named was CIO. <a data-src=\"k240227\"></a>",
+     "zh": "Krispy Kreme 属于可选消费行业。事发前最后一份年报（2024年2月27日 提交的 10-K）的 Item 1C 共 602 词，指明的安全负责人为CIO。<a data-src=\"k240227\"></a>"
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "What happened",
+    "zh": "经过"
+   },
+   "h": {
+    "en": "Shops open, online ordering down",
+    "zh": "门店照常营业，网上订购中断"
+   },
+   "ps": [
+    {
+     "en": "On 29 November 2024 Krispy Kreme was notified of unauthorised activity on part of its IT systems. Shops stayed open and daily deliveries to retail and restaurant partners continued, but online ordering was disrupted in parts of the US. It filed the 8-K on 11 December. <a data-src='k8_1'></a>",
+     "zh": "2024 年 11 月 29 日，Krispy Kreme 获悉其部分 IT 系统存在未经授权的活动。门店照常营业，对零售和餐饮合作伙伴的每日配送没有中断，但美国部分地区的网上订购受到影响。公司于 12 月 11 日提交 8-K。<a data-src='k8_1'></a>"
+    },
+    {
+     "en": "A notice of data breach followed on 16 June 2025: the investigation had determined on 22 May 2025 that personal information of certain individuals was affected, and data breach litigation was reported in the 10-Q for the second quarter of 2025. <a data-src='q250808'></a>",
+     "zh": "2025 年 6 月 16 日，公司发布数据泄露通知：调查于 2025 年 5 月 22 日确认部分个人的个人信息受到影响。2025 年第二季度 10-Q 披露了相关的数据泄露诉讼。<a data-src='q250808'></a>"
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "focus": "mat",
+   "k": {
+    "en": "Materiality wording",
+    "zh": "重大性措辞"
+   },
+   "h": {
+    "en": "Material from the first filing",
+    "zh": "从首份申报起就认定重大"
+   },
+   "ps": [
+    {
+     "en": "Krispy Kreme said material at once, as 12 of the 35 incidents in this set do in their first Item 1.05 filing. The 8-K said the incident had had, and was reasonably likely to have, a material impact on operations until recovery, and that the expected costs, including lost digital sales, were reasonably likely to be material to results. It did not expect a long-term material impact.",
+     "zh": "Krispy Kreme 一开始就认定重大；本数据集 35 起事件中，有 12 起在首份 Item 1.05 申报中这样认定。8-K 称事件已经并可能在恢复完成前对业务运营产生重大影响，预计成本（包括数字渠道销售损失）可能对经营成果产生重大影响，但预计不会造成长期重大影响。"
+    },
+    {
+     "en": "The SEC staff reviewed the 10-K for fiscal 2024: its letter of 11 December 2025 asked about non-GAAP adjustments and segment measures, not about the incident or its materiality, and the review closed on 23 March 2026. An earlier review of the fiscal 2023 10-K closed on 18 December 2024, a week after the 8-K, also without a comment on the incident. <a data-src='c_sec'></a> <a data-src='c_end'></a> <a data-src='c_prev'></a>",
+     "zh": "SEC 工作人员审阅了 2024 财年 10-K：2025年12月11日 的意见函询问的是非 GAAP 调整项和分部指标，没有涉及事件及其重大性，审阅于 2026年3月23日 结束。此前对 2023 财年 10-K 的审阅于 2024年12月18日（8-K 后一周）结束，也没有就事件提出意见。<a data-src='c_sec'></a> <a data-src='c_end'></a> <a data-src='c_prev'></a>"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "k8_1",
+     "text": "…the incident has had and is reasonably likely to have a material impact on the Company’s business operations until recovery efforts are completed.",
+     "gl": {
+      "en": "Material to operations until recovery.",
+      "zh": "在恢复完成前对运营构成重大影响。"
+     },
+     "cite": {
+      "en": "8-K · 11 Dec 2024",
+      "zh": "8-K · 2024年12月11日"
+     }
+    },
+    {
+     "src": "k8_1",
+     "text": "The expected costs related to the incident, including the loss of revenues from digital sales during the recovery period, fees for our cybersecurity experts and other advisors, and costs to restore any impacted systems, are reasonably likely to have a material impact on the Company’s results of operations and financial condition.",
+     "gl": {
+      "en": "",
+      "zh": "与事件相关的预期成本（包括恢复期间数字渠道销售收入的损失、网络安全专家和其他顾问的费用，以及恢复受影响系统的成本）很可能对公司的经营成果和财务状况产生重大影响。"
+     },
+     "cite": {
+      "en": "8-K (Item 1.05) · 11 Dec 2024",
+      "zh": "8-K（Item 1.05）· 2024年12月11日"
+     }
+    },
+    {
+     "src": "k8_1",
+     "text": "The Company does not expect this will have a long-term material impact on its results of operations and financial condition.",
+     "gl": {
+      "en": "",
+      "zh": "公司预计这不会对其经营成果和财务状况产生长期重大影响。"
+     },
+     "cite": {
+      "en": "8-K (Item 1.05) · 11 Dec 2024",
+      "zh": "8-K（Item 1.05）· 2024年12月11日"
+     }
+    },
+    {
+     "src": "k250227",
+     "text": "The incident materially affected the Company’s business operations and is reasonably likely to materially impact the Company’s results of operations and financial condition.",
+     "gl": {
+      "en": "",
+      "zh": "该事件对公司业务运营产生了重大影响，并很可能对公司的经营成果和财务状况产生重大影响。"
+     },
+     "cite": {
+      "en": "10-K FY2024 · Item 1C",
+      "zh": "10-K 2024 财年 · Item 1C"
+     }
+    }
+   ],
+   "after": []
+  },
+  {
+   "ex": "cost",
+   "k": {
+    "en": "Outcome",
+    "zh": "结果"
+   },
+   "h": {
+    "en": "Remediation costs every quarter, then insurance money",
+    "zh": "每个季度都有修复成本，之后是保险赔付"
+   },
+   "ps": [
+    {
+     "en": "Remediation costs were reported as an adjustment in each report: $3.1 million in fiscal 2024, then $4.4 million, $0.9 million and $1.5 million in the first three quarters of fiscal 2025. The 10-K for 2024 also estimated $11 million of lost US revenue and a $10 million hit to the US segment in the fourth quarter. <a data-src='k250227'></a> <a data-src='q250508'></a> <a data-src='q250808'></a> <a data-src='q251106'></a>",
+     "zh": "修复成本在每份报告中作为调整项列示：2024 财年 310 万美元，2025 财年前三个季度分别为 440 万、90 万和 150 万美元。2024 财年 10-K 还估计第四季度美国收入损失 1,100 万美元，美国分部受影响 1,000 万美元。<a data-src='k250227'></a> <a data-src='q250508'></a> <a data-src='q250808'></a> <a data-src='q251106'></a>"
+    },
+    {
+     "en": "Insurance followed: $9.3 million of business interruption recoveries in the third quarter of fiscal 2025, and $16.5 million of cyber insurance proceeds for the year, including $14.1 million for business interruption. <a data-src='q251106'></a> <a data-src='k260306'></a>",
+     "zh": "随后是保险赔付：2025 财年第三季度收到 930 万美元营业中断保险赔款，全年网络安全保险赔付共 1,650 万美元，其中营业中断赔款 1,410 万美元。<a data-src='q251106'></a> <a data-src='k260306'></a>"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "k250227",
+     "text": "U.S. organic revenue was also impacted adversely by an estimated $11 million in lost revenues related to the 2024 Cybersecurity Incident in the fourth quarter of fiscal 2024.",
+     "gl": {
+      "en": "",
+      "zh": "美国有机收入还受到 2024 年网络安全事件的不利影响，估计 2024 财年第四季度收入损失约 1,100 万美元。"
+     },
+     "cite": {
+      "en": "10-K FY2024 · MD&amp;A",
+      "zh": "10-K 2024 财年 · MD&amp;A"
+     }
+    },
+    {
+     "src": "q250508",
+     "text": "Such costs included approximately $4.4 million of remediation expenses and, in addition, we estimate that the 2024 Cybersecurity Incident had an impact on Adjusted EBITDA within our U.S. segment in an amount of $5 million early in the first quarter, primarily related to operational inefficiencies.",
+     "gl": {
+      "en": "",
+      "zh": "这些成本包括约 440 万美元的修复费用；此外，我们估计 2024 年网络安全事件在第一季度初对美国分部调整后 EBITDA 造成约 500 万美元的影响，主要与运营效率下降有关。"
+     },
+     "cite": {
+      "en": "10-Q Q1 2025 · MD&amp;A",
+      "zh": "10-Q 2025 年 Q1 · MD&amp;A"
+     }
+    },
+    {
+     "src": "k260306",
+     "text": "Other income, net of $24.1 million in fiscal 2025 was primarily related to $16.5 million of cyber insurance proceeds related to the 2024 Cybersecurity Incident, which includes $14.1 million of business interruption insurance recoveries.",
+     "gl": {
+      "en": "",
+      "zh": "2025 财年其他收益净额 2,410 万美元，主要来自与 2024 年网络安全事件相关的 1,650 万美元网络保险赔付，其中包括 1,410 万美元营业中断保险赔款。"
+     },
+     "cite": {
+      "en": "10-K FY2025 · MD&amp;A",
+      "zh": "10-K 2025 财年 · MD&amp;A"
+     }
+    }
+   ]
+  },
+  {
+   "ex": "price",
+   "nodes": true,
+   "k": {
+    "en": "Share price",
+    "zh": "股价"
+   },
+   "h": {
+    "en": "A small move on the filing; the large falls came with results and guidance",
+    "zh": "申报当天波动很小；大幅下跌出现在业绩和指引发布时"
+   },
+   "ps": [
+    {
+     "en": "Krispy Kreme was notified on 29 November, the day after Thanksgiving, and filed before the open on 11 December. Between the close on 27 November and the close on 10 December, before anything was public, DNUT fell 8.0% while the consumer-discretionary ETF rose 5.6%. On the filing day Reuters reported the shares down about 2% premarket and Bloomberg down 2.13% shortly after the open; DNUT closed 0.8% lower, while SPY rose 0.8% and XLY 1.8%. <a data-src='k8_1'></a> <a data-src='rt_dnut'></a> <a data-src='bb_dnut'></a>",
+     "zh": "Krispy Kreme 于感恩节次日 11月29日 接到通知，12月11日开盘前提交 8-K。从 11月27日收盘到 12月10日收盘，在事件尚未公开时，DNUT 下跌 8.0%，可选消费 ETF 上涨 5.6%。申报当天，路透社报道盘前下跌约 2%，彭博社报道开盘后不久下跌 2.13%；DNUT 收盘下跌 0.8%，SPY 上涨 0.8%，XLY 上涨 1.8%。 <a data-src='k8_1'></a> <a data-src='rt_dnut'></a> <a data-src='bb_dnut'></a>"
+    },
+    {
+     "en": "The largest moves in the window came with results. Fourth-quarter results on 25 February put the incident’s cost at an estimated $10 million of adjusted EBITDA and $0.04 of adjusted EPS and introduced 2025 guidance; DNUT fell 21.9% that day and 16.3% the next. First-quarter results on 8 May withdrew the outlook and ended the dividend; DNUT fell 24.7% and then 16.3%. Both releases also carried other news, so these falls are not attributed to the incident. Over the whole window, from the close on 11 December to 6 June 2025, DNUT lost 70.5%, against −0.7% for SPY and −9.9% for XLY. <a data-src='e_q4'></a> <a data-src='e_q1'></a>",
+     "zh": "窗口内最大的波动都出现在业绩日。2月25日 的四季度业绩估计事件使调整后 EBITDA 减少约 1,000 万美元、调整后每股收益减少 0.04 美元，并发布 2025 年指引；DNUT 当天下跌 21.9%，次日再跌 16.3%。5月8日 的一季度业绩撤回展望并停止派息；DNUT 先跌 24.7%，次日再跌 16.3%。两份新闻稿都包含其他消息，因此不把这些跌幅归因于事件。整个窗口（12月11日收盘至 2025年6月6日）DNUT 下跌 70.5%，SPY 下跌 0.7%，XLY 下跌 9.9%。 <a data-src='e_q4'></a> <a data-src='e_q1'></a>"
+    },
+    {
+     "en": "All moves are computed from daily adjusted closes (Tiingo). Both press figures for 11 December are intraday (premarket and 9:34 a.m.); the close-to-close move that day was −0.8%. Reports of the February results-day fall found online are from outlets outside this project’s list, so they are not used.",
+     "zh": "所有涨跌幅均按 Tiingo 的日调整收盘价计算。两家媒体 12月11日 的数字都是盘中数字（盘前和上午 9:34）；当天收盘对收盘的跌幅为 0.8%。网上找到的 2 月业绩日跌幅报道都来自本项目名单以外的媒体，因此不采用。"
+    },
+    {
+     "en": "Dated events in Exhibit C3 (numbers match the chart):",
+     "zh": "图表 C3 中的事件（编号与图中一致）："
+    }
+   ]
+  },
+  {
+   "ex": "matrix",
+   "k": {
+    "en": "Item 1C before and after",
+    "zh": "事发前后的 Item 1C"
+   },
+   "h": {
+    "en": "What the annual report said about governance",
+    "zh": "年报里的治理表述"
+   },
+   "ps": [
+    {
+     "en": "The fiscal 2023 Item 1C was filed in February 2024, before the incident, so here there is a before-and-after comparison. Read by hand, the fiscal 2023 version has the CIO lead the security organisation and says cyber risks, including past incidents, had not materially affected the business. From fiscal 2024 Item 1C names a CISO, who reports to the CIO in fiscal 2024 and to the CTO in fiscal 2025, and describes the incident: it “materially affected” operations and, in fiscal 2025, results of operations. Both later versions keep a sentence that, “except as set forth herein”, no cyber risk has materially affected the company. The rule-coded “prior incident” row is off in both later years although the incident is named.",
+     "zh": "2023 财年 Item 1C 于 2024 年 2 月、事发前提交，所以本案可以做事发前后对比。人工阅读原文：2023 财年版本由 CIO 领导安全部门，并称包括过往事件在内的网络风险没有对业务产生重大影响。从 2024 财年起 Item 1C 指明一名 CISO（2024 财年向 CIO 汇报，2025 财年向 CTO 汇报），并描述了这次事件：它对运营产生了重大影响，2025 财年版本还加上了经营成果。之后两版都保留一句：“除本文所述外”，没有网络风险对公司产生重大影响。规则编码的“提及过往事件”一行在之后两年都为否，但事件已被点名。"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "k240227",
+     "text": "Risk from cybersecurity threats, including relating to past incidents, have not materially affected our systems or business.",
+     "gl": {
+      "en": "",
+      "zh": "网络安全威胁带来的风险（包括与过往事件相关的风险）没有对我们的系统或业务产生重大影响。"
+     },
+     "cite": {
+      "en": "10-K FY2023 · Item 1C (before the incident)",
+      "zh": "10-K 2023 财年 · Item 1C（事发前）"
+     }
+    },
+    {
+     "src": "k260306",
+     "text": "The incident materially affected the Company’s business operations and results of operations.",
+     "gl": {
+      "en": "",
+      "zh": "该事件对公司的业务运营和经营成果产生了重大影响。"
+     },
+     "cite": {
+      "en": "10-K FY2025 · Item 1C",
+      "zh": "10-K 2025 财年 · Item 1C"
+     }
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "focus": "mat",
+   "k": {
+    "en": "Observations",
+    "zh": "观察"
+   },
+   "h": {
+    "en": "What the filings show, without a verdict",
+    "zh": "申报文件呈现了什么（不作评判）"
+   },
+   "list": [
+    {
+     "en": "<strong>Timing.</strong> Notified on 29 November, the day after Thanksgiving; the Item 1.05 8-K came 12 days later, before the open on 11 December. No 8-K/A followed; later facts, including the June 2025 data breach notice, came in the 10-Q and 10-K filings.",
+     "zh": "<strong>节奏。</strong>11月29日（感恩节次日）接到通知；12 天后、12月11日开盘前提交 Item 1.05 8-K。此后没有 8-K/A；后来的信息（包括 2025 年 6 月的数据泄露通知）都写在 10-Q 和 10-K 中。"
+    },
+    {
+     "en": "<strong>Wording.</strong> Material at once, on both counts: material to operations until recovery, and costs reasonably likely to be material to results. The 10-K for 2024 says operations were materially affected and results reasonably likely to be; the 10-K for 2025 says both were materially affected. The SEC’s later review of the 2024 10-K asked only about non-GAAP measures and segments, not the incident.",
+     "zh": "<strong>措辞。</strong>一开始就称重大，而且两方面都是：在恢复前对运营重大，成本很可能对经营成果重大。2024 财年 10-K 称运营已受重大影响、经营成果很可能受重大影响；2025 财年 10-K 称两者都已受重大影响。SEC 后来审阅 2024 财年 10-K 时只问了非 GAAP 指标和分部数据，没有问事件。"
+    },
+    {
+     "en": "<strong>Cost channel.</strong> Two channels on different bases: remediation of $3.1, $4.4, $0.9 and $1.5 million in four reports, and lost sales and inefficiency estimated at about $10 million of fourth-quarter adjusted EBITDA plus $5 million early in 2025. Insurance then paid $16.5 million in fiscal 2025, mostly for business interruption.",
+     "zh": "<strong>成本渠道。</strong>两条渠道，口径不同：四份报告中的修复成本 310 万、440 万、90 万和 150 万美元；以及销售损失和效率下降，估计四季度调整后 EBITDA 减少约 1,000 万美元、2025 年初再减少 500 万美元。之后保险在 2025 财年赔付 1,650 万美元，大部分是营业中断赔款。"
+    },
+    {
+     "en": "<strong>Item 1C.</strong> After the incident the lead moves from the CIO to a CISO, and the “have not materially affected” sentence gains an “except as set forth herein” before it; the rule-coded “prior incident” row misses the named incident.",
+     "zh": "<strong>Item 1C。</strong>事件后负责人从 CIO 改为 CISO，“未产生重大影响”一句前面加上了“除本文所述外”；规则编码的“提及过往事件”一行漏掉了被点名的事件。"
+    },
+    {
+     "en": "<strong>Share price.</strong> DNUT fell 8.0% between notification and the 8-K, before anything was public, and 0.8% on the filing day. Its largest falls, −21.9% and −24.7%, came on results days that also carried guidance, outlook and dividend news.",
+     "zh": "<strong>股价。</strong>从接到通知到提交 8-K（事件尚未公开），DNUT 下跌 8.0%；申报当天下跌 0.8%。最大跌幅 −21.9% 和 −24.7% 都出现在业绩日，当天同时发布了指引、展望和派息消息。"
+    }
+   ]
+  }
+ ],
+ "rail": [
+  {
+   "h": {
+    "en": "Company",
+    "zh": "公司"
+   },
+   "rows": [
+    [
+     {
+      "en": "Ticker",
+      "zh": "代码"
+     },
+     "DNUT"
+    ],
+    [
+     {
+      "en": "Name",
+      "zh": "名称"
+     },
+     {
+      "en": "Krispy Kreme",
+      "zh": "Krispy Kreme"
+     }
+    ],
+    [
+     "CIK",
+     "0001857154"
+    ],
+    [
+     {
+      "en": "Sector",
+      "zh": "行业"
+     },
+     {
+      "en": "Consumer Discretionary",
+      "zh": "可选消费"
+     }
+    ],
+    [
+     {
+      "en": "S&amp;P 500",
+      "zh": "标普 500"
+     },
+     {
+      "en": "No",
+      "zh": "否"
+     }
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Incident",
+    "zh": "事件"
+   },
+   "rows": [
+    [
+     {
+      "en": "Notified",
+      "zh": "获通知日期"
+     },
+     {
+      "en": "29 Nov 2024",
+      "zh": "2024年11月29日"
+     }
+    ],
+    [
+     {
+      "en": "First 8-K",
+      "zh": "首份 8-K"
+     },
+     {
+      "en": "11 Dec 2024",
+      "zh": "2024年12月11日"
+     }
+    ],
+    [
+     {
+      "en": "Days to 8-K",
+      "zh": "提交用时（天）"
+     },
+     "12"
+    ],
+    [
+     {
+      "en": "8-K/A filed",
+      "zh": "8-K/A 份数"
+     },
+     "0"
+    ],
+    [
+     {
+      "en": "Materiality (hand-coded)",
+      "zh": "重大性（人工编码）"
+     },
+     {
+      "en": "material",
+      "zh": "重大"
+     }
+    ],
+    [
+     {
+      "en": "Financial effect",
+      "zh": "财务影响"
+     },
+     {
+      "en": "material",
+      "zh": "重大"
+     }
+    ],
+    [
+     {
+      "en": "Automatic code",
+      "zh": "自动编码"
+     },
+     {
+      "en": "material",
+      "zh": "重大"
+     }
+    ],
+    [
+     {
+      "en": "Flags",
+      "zh": "标记"
+     },
+     {
+      "en": "operations disrupted",
+      "zh": "运营中断"
+     }
+    ],
+    [
+     {
+      "en": "SEC letters on the incident",
+      "zh": "SEC 就事件来函"
+     },
+     {
+      "en": "None; the FY2024 10-K review asked about non-GAAP only",
+      "zh": "无；对 2024 财年 10-K 的审阅只涉及非 GAAP"
+     }
+    ],
+    [
+     {
+      "en": "Data taken",
+      "zh": "数据被窃取"
+     },
+     {
+      "en": "No*",
+      "zh": "否*"
+     }
+    ],
+    [
+     {
+      "en": "* Note",
+      "zh": "* 注"
+     },
+     [
+      {
+       "en": "The flag follows the SEC filings, which do not say data was taken. The company’s breach notice of 16 June 2025, which later 10-Q and 10-K filings mention, says personal information of certain individuals was “impacted”.",
+       "zh": "标记依据 SEC 申报原文，申报没有说数据被窃取。公司 2025年6月16日 的数据泄露通知（之后的 10-Q 和 10-K 提到过）称部分个人的个人信息“受到影响”。"
+      },
+      "n_dnut"
+     ]
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Key figures",
+    "zh": "关键数字"
+   },
+   "rows": [
+    [
+     {
+      "en": "Remediation, FY2024",
+      "zh": "2024 财年修复成本"
+     },
+     [
+      {
+       "en": "$3.1 million",
+       "zh": "310 万美元"
+      },
+      "k250227"
+     ]
+    ],
+    [
+     {
+      "en": "Est. lost US revenue, Q4 FY2024",
+      "zh": "2024 财年 Q4 美国收入损失估计"
+     },
+     [
+      {
+       "en": "$11 million",
+       "zh": "1,100 万美元"
+      },
+      "k250227"
+     ]
+    ],
+    [
+     {
+      "en": "Cyber insurance proceeds, FY2025",
+      "zh": "2025 财年网络安全保险赔付"
+     },
+     [
+      {
+       "en": "$16.5 million",
+       "zh": "1,650 万美元"
+      },
+      "k260306"
+     ]
+    ],
+    [
+     {
+      "en": "Remediation, FY2025 (net of $2.4M insurance)",
+      "zh": "修复成本，2025 财年（扣除 240 万美元保险）"
+     },
+     [
+      {
+       "en": "$7.4 million",
+       "zh": "740 万美元"
+      },
+      "k260306"
+     ]
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Item 1C before the incident",
+    "zh": "事发前的 Item 1C"
+   },
+   "rows": [
+    [
+     {
+      "en": "Security lead",
+      "zh": "安全负责人"
+     },
+     "CIO"
+    ],
+    [
+     {
+      "en": "Reports to",
+      "zh": "汇报对象"
+     },
+     {
+      "en": "not stated",
+      "zh": "未说明"
+     }
+    ],
+    [
+     {
+      "en": "Words",
+      "zh": "词数"
+     },
+     "602"
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "src": "k240227",
+   "label": {
+    "en": "10-K FY2023",
+    "zh": "10-K 2023 财年"
+   }
+  },
+  {
+   "src": "k8_1",
+   "label": {
+    "en": "8-K · 11 Dec 2024",
+    "zh": "8-K · 2024年12月11日"
+   }
+  },
+  {
+   "src": "k250227",
+   "label": {
+    "en": "10-K FY2024",
+    "zh": "10-K 2024 财年"
+   }
+  },
+  {
+   "src": "q250508",
+   "label": {
+    "en": "10-Q Q1 2025",
+    "zh": "10-Q 2025 年 Q1"
+   }
+  },
+  {
+   "src": "q250808",
+   "label": {
+    "en": "10-Q Q2 2025",
+    "zh": "10-Q 2025 年 Q2"
+   }
+  },
+  {
+   "src": "q251106",
+   "label": {
+    "en": "10-Q Q3 2025",
+    "zh": "10-Q 2025 年 Q3"
+   }
+  },
+  {
+   "src": "k260306",
+   "label": {
+    "en": "10-K FY2025",
+    "zh": "10-K 2025 财年"
+   }
+  },
+  {
+   "src": "rt_dnut",
+   "label": {
+    "en": "Reuters (Neil J Kanatt), repost by The Star · 11 Dec 2024",
+    "zh": "路透社（Neil J Kanatt），The Star 转载 · 2024年12月11日"
+   }
+  },
+  {
+   "src": "bb_dnut",
+   "label": {
+    "en": "Bloomberg (Andrew Martin), repost by Insurance Journal · 11 Dec 2024",
+    "zh": "彭博社（Andrew Martin），Insurance Journal 转载 · 2024年12月11日"
+   }
+  },
+  {
+   "src": "e_q3",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q3 2024 results) · 7 Nov 2024",
+    "zh": "8-K 附件 99.1（2024 年三季度业绩）· 2024年11月7日"
+   }
+  },
+  {
+   "src": "e_q4",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q4 2024 results) · 25 Feb 2025",
+    "zh": "8-K 附件 99.1（2024 年四季度业绩）· 2025年2月25日"
+   }
+  },
+  {
+   "src": "e_q1",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q1 2025 results) · 8 May 2025",
+    "zh": "8-K 附件 99.1（2025 年一季度业绩）· 2025年5月8日"
+   }
+  },
+  {
+   "src": "c_sec",
+   "label": {
+    "en": "SEC staff comment letter on the fiscal 2024 10-K (UPLOAD) · 11 Dec 2025",
+    "zh": "SEC 工作人员对 2024 财年 10-K 的意见函（UPLOAD）· 2025年12月11日"
+   }
+  },
+  {
+   "src": "c_end",
+   "label": {
+    "en": "SEC staff letter closing the review (UPLOAD) · 23 Mar 2026",
+    "zh": "SEC 工作人员结束审阅的函件（UPLOAD）· 2026年3月23日"
+   }
+  },
+  {
+   "src": "c_prev",
+   "label": {
+    "en": "SEC staff letter closing the fiscal 2023 10-K review (UPLOAD) · 18 Dec 2024",
+    "zh": "SEC 工作人员结束 2023 财年 10-K 审阅的函件（UPLOAD）· 2024年12月18日"
+   }
+  },
+  {
+   "src": "n_dnut",
+   "label": {
+    "en": "Krispy Kreme notice of data breach, sample letter filed with the California Attorney General · 16 Jun 2025",
+    "zh": "Krispy Kreme 数据泄露通知（向加州总检察长提交的样本信）· 2025年6月16日"
+   }
+  }
+ ],
+ "cost": {
+  "label": {
+   "en": "Remediation costs",
+   "zh": "修复成本"
+  },
+  "series": [
+   {
+    "k": "rem",
+    "label": {
+     "en": "Remediation costs (experts and advisers)",
+     "zh": "修复成本（专家和顾问费用）"
+    },
+    "color": "primary"
+   }
+  ],
+  "bars": [
+   {
+    "label": {
+     "en": "FY24 (Q4)",
+     "zh": "2024 财年（Q4）"
+    },
+    "src": "k250227",
+    "vals": {
+     "rem": 3.1
+    }
+   },
+   {
+    "label": {
+     "en": "Q1 FY25",
+     "zh": "2025 财年 Q1"
+    },
+    "src": "q250508",
+    "vals": {
+     "rem": 4.4
+    }
+   },
+   {
+    "label": {
+     "en": "Q2 FY25",
+     "zh": "2025 财年 Q2"
+    },
+    "src": "q250808",
+    "vals": {
+     "rem": 0.9
+    }
+   },
+   {
+    "label": {
+     "en": "Q3 FY25",
+     "zh": "2025 财年 Q3"
+    },
+    "src": "q251106",
+    "vals": {
+     "rem": 1.5
+    }
+   }
+  ],
+  "note": {
+   "en": "Other figures, not on the chart because the basis differs: lost US revenue of about <strong>$11 million</strong> and an adjusted EBITDA hit of about $10 million in Q4 fiscal 2024; about $5 million of US inefficiencies early in Q1 fiscal 2025. Fiscal 2025 in the 10-K: remediation $7.4 million net of $2.4 million of insurance; cyber insurance proceeds of <strong>$16.5 million</strong>, including $14.1 million of business interruption recoveries ($9.3 million of them in Q3). <a data-src='k250227'>10-K FY2024 ↗</a> <a data-src='q250508'>10-Q Q1 2025 ↗</a> <a data-src='k260306'>10-K FY2025 ↗</a>",
+   "zh": "未放入图中的其他数字（口径不同）：2024 财年第四季度美国收入损失约 <strong>1,100 万美元</strong>，调整后 EBITDA 影响约 1,000 万美元；2025 财年第一季度初美国业务效率损失约 500 万美元。2025 财年（据 10-K）：扣除 240 万美元保险后修复成本 740 万美元；网络安全保险赔付 <strong>1,650 万美元</strong>，其中营业中断赔款 1,410 万美元（三季度 930 万美元）。<a data-src='k250227'>2024 财年 10-K ↗</a> <a data-src='q250508'>2025 年 Q1 10-Q ↗</a> <a data-src='k260306'>2025 财年 10-K ↗</a>"
+  }
+ },
+ "price": {
+  "win": [
+   "2024-10-29",
+   "2025-06-06"
+  ],
+  "base": "2024-12-11",
+  "peers": [
+   "SPY",
+   "XLY"
+  ],
+  "nodes": [
+   {
+    "d": "2024-11-07",
+    "kind": "earn",
+    "src": "e_q3",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q3 2024 results (before the open)",
+     "zh": "2024 年三季度业绩（开盘前）"
+    },
+    "note": {
+     "en": "Released before the open, three weeks before the incident; the first quarter without most of Insomnia Cookies. DNUT −4.6% on 7 November (SPY +0.8%, XLY +1.3%).",
+     "zh": "开盘前发布，比事件早三周；这是出售 Insomnia Cookies 多数股权后的首个季度。11月7日 DNUT 下跌 4.6%（SPY +0.8%，XLY +1.3%）。"
+    }
+   },
+   {
+    "d": "2024-12-11",
+    "kind": "sec",
+    "src": "k8_1",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Item 1.05 8-K (before the open)",
+     "zh": "Item 1.05 8-K（开盘前提交）"
+    },
+    "note": {
+     "en": "Filed before the open: notified on 29 November; online ordering disrupted in parts of the US; material to operations until recovery; costs reasonably likely material to results. Reuters reported the shares down about 2% premarket, Bloomberg down 2.13% at 9:34 a.m.; DNUT closed −0.8% (SPY +0.8%, XLY +1.8%) and rose 0.4% on 12 December.",
+     "zh": "开盘前提交：11月29日 接到通知；美国部分地区网上订购受阻；在恢复前对运营重大；成本很可能对经营成果重大。路透社报道盘前下跌约 2%，彭博社报道上午 9:34 下跌 2.13%；DNUT 收盘下跌 0.8%（SPY +0.8%，XLY +1.8%），12月12日 上涨 0.4%。"
+    },
+    "src2": "rt_dnut",
+    "by2": "Reuters"
+   },
+   {
+    "d": "2025-02-25",
+    "kind": "earn",
+    "src": "e_q4",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q4 2024 results and 2025 guidance (before the open)",
+     "zh": "2024 年四季度业绩及 2025 年指引（开盘前）"
+    },
+    "note": {
+     "en": "Released before the open: the incident cut fourth-quarter adjusted EBITDA by an estimated $10 million and adjusted EPS by $0.04; 2025 guidance introduced. DNUT −21.9% on 25 February and −16.3% on 26 February (XLY −0.5%, −0.4%).",
+     "zh": "开盘前发布：事件估计使四季度调整后 EBITDA 减少约 1,000 万美元，调整后每股收益减少 0.04 美元；同时发布 2025 年指引。2月25日 DNUT 下跌 21.9%，2月26日 下跌 16.3%（XLY −0.5%、−0.4%）。"
+    }
+   },
+   {
+    "d": "2025-02-27",
+    "kind": "sec",
+    "src": "k250227",
+    "by": "SEC 10-K",
+    "label": {
+     "en": "10-K (after the close)",
+     "zh": "10-K（收盘后提交）"
+    },
+    "note": {
+     "en": "Filed after the close: the incident materially affected operations; $3.1 million of remediation; a material weakness found in evaluations after the incident, which the company says the incident did not cause. DNUT +0.2% on 28 February (XLY +1.7%).",
+     "zh": "收盘后提交：事件对运营产生重大影响；修复成本 310 万美元；事件后的评估发现一项重大缺陷，公司称并非由事件造成。2月28日 DNUT 上涨 0.2%（XLY +1.7%）。"
+    }
+   },
+   {
+    "d": "2025-05-08",
+    "kind": "earn",
+    "src": "e_q1",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q1 2025 results (before the open)",
+     "zh": "2025 年一季度业绩（开盘前）"
+    },
+    "note": {
+     "en": "Released before the open: full-year outlook withdrawn, dividend ended, McDonald’s rollout under review; the incident cost $4.4 million of remediation and an estimated $5 million of US inefficiencies early in the quarter. DNUT −24.7% on 8 May and −16.3% on 9 May (XLY +1.2%, +0.5%).",
+     "zh": "开盘前发布：撤回全年展望，停止派息，与麦当劳的铺货计划重新评估；事件带来 440 万美元修复成本，并估计在季初造成约 500 万美元美国业务效率损失。5月8日 DNUT 下跌 24.7%，5月9日 下跌 16.3%（XLY +1.2%、+0.5%）。"
+    }
+   }
+  ]
+ },
+ "notes": {
+  "en": "Facts come from the linked filings and dated news reports. Share prices are descriptive context only: no abnormal returns or statistical tests. Filing times are EDGAR acceptance times.",
+  "zh": "事实来自所链接的申报文件和有日期的新闻报道。股价仅作描述性背景，不计算超额收益，不做统计检验。申报时间按 EDGAR 受理时间。"
+ },
+ "zoom": [
+  "2024-11-20",
+  "2025-03-05"
+ ]
+}

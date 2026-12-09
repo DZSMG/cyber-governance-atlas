@@ -1,0 +1,169 @@
+{
+ "source": "Tiingo adjClose (cache)",
+ "peers": [
+  "SPY",
+  "XLV"
+ ],
+ "rows": [
+  {
+   "label": "Q1 FY24 results, before the open (31 Jan)",
+   "from": "2024-01-30",
+   "to": "2024-01-31",
+   "COR": 5.51,
+   "SPY": -1.63,
+   "COR-SPY": 7.14,
+   "XLV": -0.14,
+   "COR-XLV": 5.65
+  },
+  {
+   "label": "Change Healthcare: UNH 8-K day (22 Feb)",
+   "from": "2024-02-21",
+   "to": "2024-02-22",
+   "COR": 0.4,
+   "SPY": 2.07,
+   "COR-SPY": -1.67,
+   "XLV": 1.18,
+   "COR-XLV": -0.78
+  },
+  {
+   "label": "8-K day, filed after the close (27 Feb)",
+   "from": "2024-02-26",
+   "to": "2024-02-27",
+   "COR": -0.77,
+   "SPY": 0.19,
+   "COR-SPY": -0.96,
+   "XLV": -0.24,
+   "COR-XLV": -0.53
+  },
+  {
+   "label": "First trading day after the 8-K (28 Feb)",
+   "from": "2024-02-27",
+   "to": "2024-02-28",
+   "COR": -0.16,
+   "SPY": -0.13,
+   "COR-SPY": -0.03,
+   "XLV": -0.5,
+   "COR-XLV": 0.34
+  },
+  {
+   "label": "CEO succession announced (12 Mar)",
+   "from": "2024-03-11",
+   "to": "2024-03-12",
+   "COR": -0.1,
+   "SPY": 1.08,
+   "COR-SPY": -1.18,
+   "XLV": 0.46,
+   "COR-XLV": -0.56
+  },
+  {
+   "label": "Q2 FY24 results, before the open (1 May)",
+   "from": "2024-04-30",
+   "to": "2024-05-01",
+   "COR": -4.12,
+   "SPY": -0.32,
+   "COR-SPY": -3.8,
+   "XLV": 0.18,
+   "COR-XLV": -4.3
+  },
+  {
+   "label": "Q3 FY24 results, before the open (31 Jul)",
+   "from": "2024-07-30",
+   "to": "2024-07-31",
+   "COR": 2.96,
+   "SPY": 1.63,
+   "COR-SPY": 1.33,
+   "XLV": -0.37,
+   "COR-XLV": 3.33
+  },
+  {
+   "label": "First trading day after the 8-K/A (1 Aug)",
+   "from": "2024-07-31",
+   "to": "2024-08-01",
+   "COR": 2.77,
+   "SPY": -1.42,
+   "COR-SPY": 4.19,
+   "XLV": 1.02,
+   "COR-XLV": 1.75
+  },
+  {
+   "label": "Learned of theft to 8-K: close 20 Feb -> close 27 Feb",
+   "from": "2024-02-20",
+   "to": "2024-02-27",
+   "COR": 1.79,
+   "SPY": 2.05,
+   "COR-SPY": -0.26,
+   "XLV": 1.11,
+   "COR-XLV": 0.68
+  },
+  {
+   "label": "Whole window: close 27 Feb -> close 19 Aug",
+   "from": "2024-02-27",
+   "to": "2024-08-19",
+   "COR": 1.44,
+   "SPY": 11.1,
+   "COR-SPY": -9.66,
+   "XLV": 5.6,
+   "COR-XLV": -4.16
+  },
+  {
+   "label": "Top daily move (2024-01-31)",
+   "from": "2024-01-30",
+   "to": "2024-01-31",
+   "COR": 5.51,
+   "SPY": -1.63,
+   "COR-SPY": 7.14,
+   "XLV": -0.14,
+   "COR-XLV": 5.65
+  },
+  {
+   "label": "Top daily move (2024-02-08)",
+   "from": "2024-02-07",
+   "to": "2024-02-08",
+   "COR": -2.88,
+   "SPY": 0.04,
+   "COR-SPY": -2.92,
+   "XLV": -0.17,
+   "COR-XLV": -2.71
+  },
+  {
+   "label": "Top daily move (2024-05-01)",
+   "from": "2024-04-30",
+   "to": "2024-05-01",
+   "COR": -4.12,
+   "SPY": -0.32,
+   "COR-SPY": -3.8,
+   "XLV": 0.18,
+   "COR-XLV": -4.3
+  },
+  {
+   "label": "Top daily move (2024-06-27)",
+   "from": "2024-06-26",
+   "to": "2024-06-27",
+   "COR": -3.93,
+   "SPY": 0.16,
+   "COR-SPY": -4.09,
+   "XLV": -0.16,
+   "COR-XLV": -3.77
+  },
+  {
+   "label": "Top daily move (2024-07-31)",
+   "from": "2024-07-30",
+   "to": "2024-07-31",
+   "COR": 2.96,
+   "SPY": 1.63,
+   "COR-SPY": 1.33,
+   "XLV": -0.37,
+   "COR-XLV": 3.33
+  },
+  {
+   "label": "Top daily move (2024-08-01)",
+   "from": "2024-07-31",
+   "to": "2024-08-01",
+   "COR": 2.77,
+   "SPY": -1.42,
+   "COR-SPY": 4.19,
+   "XLV": 1.02,
+   "COR-XLV": 1.75
+  }
+ ]
+}

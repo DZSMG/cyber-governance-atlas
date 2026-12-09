@@ -1,0 +1,33 @@
+{
+"short": ["Coinbase", "Coinbase"],
+"day0": "2025-05-11", "day0_label": ["Extortion email", "收到勒索邮件"],
+"h1": ["Coinbase: paid insiders, an extortion email and a cost estimate in the 8-K", "Coinbase：被收买的内部人员、勒索邮件和 8-K 中的成本估计"],
+"dek": ["A threat actor paid support staff outside the US to pull customer data, then demanded money not to publish it. Coinbase refused, filed four days later and gave a cost range of about $180–400 million; it paid $311 million in 2025.", "攻击者收买美国境外的客服人员窃取客户数据，然后索要钱财以换取不公开。Coinbase 拒绝付款，四天后提交 8-K，给出约 1.8 亿至 4 亿美元的成本区间；2025 年实际支付 3.11 亿美元。"],
+"bg_h": ["A crypto exchange with outsourced customer support", "客服外包的加密资产交易平台"],
+"what_h": ["Support staff paid to collect customer data", "客服人员被收买收集客户数据"],
+"what": [
+ ["On 11 May 2025 Coinbase received an email from an unknown actor claiming to hold customer account data and internal documents, and demanding money. The actor appears to have paid several contractors or employees in support roles outside the US to collect data they could see for their jobs. Coinbase had detected the improper access in earlier months and fired the people involved. <a data-src='k8_1'></a>",
+  "2025 年 5 月 11 日，Coinbase 收到不明人士的邮件，对方声称掌握客户账户数据和内部文件并索要钱财。攻击者似乎收买了美国境外多名从事客服工作的承包商或员工，让他们收集工作中可见的数据。Coinbase 在此前几个月已发现这些不当访问并解雇了相关人员。<a data-src='k8_1'></a>"],
+ ["The data included names, addresses, masked Social Security and bank numbers, government ID images and account data. Passwords and private keys were not taken and customer funds were not reached. Coinbase did not pay and said it would reimburse retail customers who had sent funds to the actor as a result. <a data-src='k8_1'></a>",
+  "被窃数据包括姓名、地址、部分遮蔽的社会安全号码和银行账号、政府证件图像以及账户数据。密码和私钥未被窃取，客户资金未被触及。Coinbase 拒绝付款，并表示将补偿因此向攻击者转账的零售客户。<a data-src='k8_1'></a>"]
+],
+"mat_h": ["No materiality conclusion, but a cost range up front", "没有重大性结论，却提前给出成本区间"],
+"mat_ps": [["The 8-K said there was no material operational impact so far and that the full financial impact was still being assessed. Unusually, it gave a preliminary range of about $180 million to $400 million for remediation and voluntary reimbursements.",
+  "8-K 称截至当时运营未受重大影响，全部财务影响仍在评估中。不同寻常的是，它为修复和自愿补偿给出了约 1.8 亿至 4 亿美元的初步估计区间。"]],
+"quotes": [
+ {"src": "k8_1", "text": "…the Company has preliminarily estimated expenses to be within the range of approximately $180 million to $400 million relating to remediation costs and voluntary customer reimbursements…", "gl": ["A preliminary cost range was given in the first filing.", "首份申报就给出了初步成本区间。"]}
+],
+"out_h": ["$311 million paid in 2025, excluded from adjusted results", "2025 年支付 3.11 亿美元，并从调整后指标中剔除"],
+"out": [["The 10-Q for the second quarter of 2025 reported $253.4 million of cash used on the incident in the first half, mostly customer reimbursements. The 10-K for 2025 put the year’s cash paid at $311.2 million, covering reimbursements and direct legal costs. Coinbase excludes these losses from its non-GAAP measures. <a data-src='q250731'></a> <a data-src='k260212'></a>",
+  "2025 年第二季度 10-Q 显示，上半年因该事件使用现金 2.534 亿美元，主要用于补偿客户。2025 财年 10-K 称全年支付现金 3.112 亿美元，包括补偿款和直接法律费用。Coinbase 在非 GAAP 指标中剔除这些损失。<a data-src='q250731'></a> <a data-src='k260212'></a>"]],
+"cost_title": ["Cash paid on the incident, cumulative, against the 8-K estimate", "事件相关现金支出（累计）与 8-K 估计对比"],
+"cost_src": ["Source: Coinbase 8-K of 15 May 2025 (estimate), 10-Q for Q2 2025 and 10-K for 2025 (cash paid). $ millions, as disclosed.", "来源：Coinbase 2025 年 5 月 15 日 8-K（估计），2025 年 Q2 10-Q 和 2025 财年 10-K（已付现金）。单位百万美元，取自原文。"],
+"cost": {"series": [{"k": "paid", "label": ["Cash paid, cumulative", "累计已付现金"], "color": "primary"}],
+         "bars": [{"label": ["H1 2025", "2025 上半年"], "src": "q250731", "vals": {"paid": 253.4}}, {"label": ["FY 2025", "2025 全年"], "src": "k260212", "vals": {"paid": 311.2}}],
+         "note": ["The 8-K of 15 May 2025 estimated about <strong>$180–400 million</strong> for remediation and voluntary reimbursements. <a data-src='k8_1'>8-K ↗</a>", "2025 年 5 月 15 日的 8-K 估计修复和自愿补偿约为 <strong>1.8 亿至 4 亿美元</strong>。<a data-src='k8_1'>8-K ↗</a>"]},
+"figs": [[["8-K cost estimate", "8-K 成本估计"], ["$180–400 million", "1.8 亿至 4 亿美元"], "k8_1"], [["Cash paid in 2025", "2025 年已付现金"], ["$311.2 million", "3.112 亿美元"], "k260212"]],
+"tl": {"k8_1": ["Item 1.05 8-K: extortion refused; cost estimated at $180–400 million", "Item 1.05 8-K：拒绝勒索；成本估计 1.8 亿至 4 亿美元"],
+       "q250731": ["10-Q: $253.4 million of cash used in the first half", "10-Q：上半年使用现金 2.534 亿美元"],
+       "k260212": ["10-K: $311.2 million paid in 2025", "10-K：2025 年支付 3.112 亿美元"]},
+"mat": {"k8_1": {"text": ["No material operational impact so far; cost range given", "截至当时运营未受重大影响；给出成本区间"]}}
+}

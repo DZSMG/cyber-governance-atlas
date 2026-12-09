@@ -1,0 +1,229 @@
+{
+ "_about": "Share-price module content for the COR case page (2026-12-08, batch 2). Merged into web/data/cases/COR.json by scripts/cases/merge_price.py. Moves computed from Tiingo daily adjusted closes (scripts/cases/price_stats.py -> data/cases/price_stats_COR.json); filing times from EDGAR acceptance timestamps. Concurrent news is kind=conf and is not attributed to the incident; press figures are quoted only from the linked sources, differences noted.",
+ "src": {
+  "e_q1": "https://www.sec.gov/Archives/edgar/data/1140859/000114085924000017/exhibit991-q12024.htm",
+  "e_q2": "https://www.sec.gov/Archives/edgar/data/1140859/000114085924000070/exhibit991-q22024.htm",
+  "e_q3": "https://www.sec.gov/Archives/edgar/data/1140859/000114085924000117/exhibit991-q32024.htm",
+  "x_ceo": "https://www.sec.gov/Archives/edgar/data/1140859/000110465924033278/tm248543d1_ex99-1.htm",
+  "x_unh": "https://www.sec.gov/Archives/edgar/data/731766/000073176624000045/unh-20240221.htm",
+  "rt_cor": "https://finance.yahoo.com/news/1-cencora-discloses-data-breach-232146371.html",
+  "rt_cor2": "https://finance.yahoo.com/news/cencora-says-additional-data-stolen-221404262.html"
+ },
+ "price": {
+  "win": [
+   "2024-01-12",
+   "2024-08-19"
+  ],
+  "base": "2024-02-27",
+  "peers": [
+   "SPY",
+   "XLV"
+  ],
+  "nodes": [
+   {
+    "d": "2024-01-31",
+    "kind": "earn",
+    "src": "e_q1",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q1 FY2024 results (before the open)",
+     "zh": "2024 财年一季度业绩（开盘前）"
+    },
+    "note": {
+     "en": "Released before the open, three weeks before the incident; full-year adjusted EPS guidance raised. COR closed +5.5% (SPY −1.6%, XLV −0.1%), the largest daily move in the window.",
+     "zh": "开盘前发布，早于事件三周；上调全年调整后每股收益指引。当日 COR 收涨 5.5%（SPY −1.6%，XLV −0.1%），为窗口内最大单日波动。"
+    }
+   },
+   {
+    "d": "2024-02-22",
+    "kind": "conf",
+    "src": "x_unh",
+    "by": "SEC 8-K (UnitedHealth)",
+    "label": {
+     "en": "Change Healthcare attack disclosed",
+     "zh": "Change Healthcare 遭攻击披露"
+    },
+    "note": {
+     "en": "UnitedHealth’s 8-K disclosed the attack on its Change Healthcare unit, a separate incident detected on 21 February. Cencora’s 10-Q later attributed about $600 million of delayed customer collections to it. COR +0.4% that day (XLV +1.2%). Concurrent news, not part of Cencora’s incident.",
+     "zh": "联合健康集团提交 8-K，披露其 Change Healthcare 子公司遭攻击；这是另一起事件，2月21日被发现。Cencora 之后的 10-Q 把约 6 亿美元客户回款延迟归因于它。当日 COR 上涨 0.4%（XLV +1.2%）。属同期消息，不是 Cencora 自身的事件。"
+    }
+   },
+   {
+    "d": "2024-02-27",
+    "kind": "sec",
+    "src": "k8_1",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Item 1.05 8-K (after the close)",
+     "zh": "Item 1.05 8-K（收盘后提交）"
+    },
+    "note": {
+     "en": "Filed after the close: data exfiltrated, learned on 21 February; operations not materially affected; materiality not yet determined. Reuters reported the filing (dateline 27 February). COR −0.2% on 28 February (SPY −0.1%, XLV −0.5%).",
+     "zh": "收盘后提交：数据被窃取，2月21日得知；运营未受重大影响；重大性尚未确定。路透社报道了这份申报（电头日期 2月27日）。2月28日 COR 下跌 0.2%（SPY −0.1%，XLV −0.5%）。"
+    },
+    "src2": "rt_cor",
+    "by2": "Reuters"
+   },
+   {
+    "d": "2024-03-12",
+    "kind": "ev",
+    "src": "x_ceo",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "CEO succession announced",
+     "zh": "宣布首席执行官继任"
+    },
+    "note": {
+     "en": "Before the open: CEO Steven Collis to retire and Robert Mauch to succeed him on 1 October 2024; guidance reaffirmed. COR −0.1% (XLV +0.5%). Not part of the incident.",
+     "zh": "开盘前宣布：首席执行官 Steven Collis 将退休，Robert Mauch 于 2024年10月1日 接任；重申业绩指引。当日 COR 下跌 0.1%（XLV +0.5%）。与网络事件无关。"
+    }
+   },
+   {
+    "d": "2024-05-01",
+    "kind": "earn",
+    "src": "e_q2",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q2 FY2024 results (before the open)",
+     "zh": "2024 财年二季度业绩（开盘前）"
+    },
+    "note": {
+     "en": "Released before the open; the low end of guidance raised; the release does not mention the incident. COR −4.1% (SPY −0.3%, XLV +0.2%). The 10-Q filed that evening put incident costs in “Other, net”.",
+     "zh": "开盘前发布；上调指引下限；新闻稿未提及网络事件。当日 COR 下跌 4.1%（SPY −0.3%，XLV +0.2%）。当晚提交的 10-Q 把事件成本计入“其他净额”。"
+    }
+   },
+   {
+    "d": "2024-07-31",
+    "kind": "earn",
+    "src": "e_q3",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q3 FY2024 results (before the open)",
+     "zh": "2024 财年三季度业绩（开盘前）"
+    },
+    "note": {
+     "en": "Released before the open; full-year guidance raised; no mention of the incident. COR +3.0% (SPY +1.6%, XLV −0.4%).",
+     "zh": "开盘前发布；上调全年指引；未提及网络事件。当日 COR 上涨 3.0%（SPY +1.6%，XLV −0.4%）。"
+    }
+   },
+   {
+    "d": "2024-07-31",
+    "kind": "sec",
+    "src": "x8_1",
+    "by": "SEC 8-K/A",
+    "label": {
+     "en": "8-K/A after the close: more data taken",
+     "zh": "8-K/A（收盘后）：被窃数据更多"
+    },
+    "note": {
+     "en": "Filed after the close: more data exfiltrated than first identified, mostly patient data held by a patient-support subsidiary; not reasonably likely to be material. Reuters reported it. COR +2.8% on 1 August (SPY −1.4%, XLV +1.0%).",
+     "zh": "收盘后提交：被窃数据比最初识别的更多，大部分是一家患者支持子公司保存的患者数据；不太可能产生重大影响。路透社作了报道。8月1日 COR 上涨 2.8%（SPY −1.4%，XLV +1.0%）。"
+    },
+    "src2": "rt_cor2",
+    "by2": "Reuters"
+   }
+  ]
+ },
+ "ex": {
+  "title": {
+   "en": "COR fell 0.2% after the 8-K and rose 2.8% after the 8-K/A; its larger moves came on results days",
+   "zh": "8-K 后 COR 下跌 0.2%，8-K/A 后上涨 2.8%；更大的波动出现在业绩发布日"
+  },
+  "src": {
+   "en": "Prices: Tiingo, daily adjusted close, rebased to 100 at the close on 27 Feb 2024 (the 8-K was filed after that close); SPY = S&amp;P 500 ETF, XLV = health-care ETF. Window: 30 trading days before to 120 after. Events: SEC EDGAR and Reuters; each marker links to its source. Descriptive only; no abnormal returns.",
+   "zh": "股价：Tiingo 日调整收盘价，以 2024年2月27日收盘为 100（8-K 在当日收盘后提交）；SPY 为标普 500 ETF，XLV 为医疗保健 ETF。窗口：前 30 至后 120 个交易日。事件：SEC EDGAR 和路透社；每个标记都链接到出处。仅作描述，不计算超额收益。"
+  }
+ },
+ "story": {
+  "after": "Outcome",
+  "ex": "price",
+  "nodes": true,
+  "k": {
+   "en": "Share price",
+   "zh": "股价"
+  },
+  "h": {
+   "en": "The 8-K barely moved the shares; results days moved them more",
+   "zh": "8-K 对股价几乎没有影响；业绩日的波动更大"
+  },
+  "ps": [
+   {
+    "en": "The 8-K came out after the close on 27 February. On 28 February COR slipped 0.2%, while SPY fell 0.1% and the health-care ETF 0.5%. The amendment, filed after the close on 31 July, the day of third-quarter results, was followed by a 2.8% rise on 1 August, a day when SPY fell 1.4% and XLV rose 1.0%. Reuters reported both filings without a share-price figure. <a data-src='k8_1'></a> <a data-src='rt_cor'></a> <a data-src='x8_1'></a> <a data-src='rt_cor2'></a>",
+    "zh": "8-K 于 2月27日收盘后发布。2月28日 COR 下跌 0.2%，SPY 下跌 0.1%，医疗保健 ETF 下跌 0.5%。修订于 7月31日（三季度业绩发布当天）收盘后提交，8月1日 COR 上涨 2.8%，当天 SPY 下跌 1.4%，XLV 上涨 1.0%。路透社报道了两份申报，均未给出股价数字。 <a data-src='k8_1'></a> <a data-src='rt_cor'></a> <a data-src='x8_1'></a> <a data-src='rt_cor2'></a>"
+   },
+   {
+    "en": "Cencora learned of the theft on 21 February, the same day the separate attack on UnitedHealth’s Change Healthcare unit was detected; UnitedHealth disclosed that one on 22 February. Cencora’s 10-Q for the March quarter attributes about $600 million of delayed customer collections to the Change Healthcare attack, not to its own incident. From the close on 20 February to the close on 27 February, before the 8-K, COR rose 1.8% (SPY +2.1%, XLV +1.1%). <a data-src='x_unh'></a> <a data-src='q240501'></a>",
+    "zh": "Cencora 于 2月21日得知数据被窃，同一天联合健康集团旗下 Change Healthcare 遭另一起攻击被发现，联合健康于 2月22日披露。Cencora 三月季度的 10-Q 把约 6 亿美元客户回款延迟归因于 Change Healthcare 攻击，而不是自身事件。从 2月20日收盘到 8-K 之前的 2月27日收盘，COR 上涨 1.8%（SPY +2.1%，XLV +1.1%）。 <a data-src='x_unh'></a> <a data-src='q240501'></a>"
+   },
+   {
+    "en": "The larger moves came on results days, all released before the open: +5.5% on 31 January, before the incident; −4.1% on 1 May; +3.0% on 31 July. None of the releases mentions the incident. Over the whole window, from the close on 27 February to 19 August, COR gained 1.4%, against +11.1% for SPY and +5.6% for XLV. <a data-src='e_q1'></a> <a data-src='e_q2'></a> <a data-src='e_q3'></a>",
+    "zh": "更大的波动出现在业绩日（均在开盘前发布）：1月31日（事件之前）上涨 5.5%；5月1日下跌 4.1%；7月31日上涨 3.0%。各份业绩新闻稿都未提及网络事件。整个窗口（2月27日收盘至 8月19日）COR 上涨 1.4%，SPY 上涨 11.1%，XLV 上涨 5.6%。 <a data-src='e_q1'></a> <a data-src='e_q2'></a> <a data-src='e_q3'></a>"
+   },
+   {
+    "en": "All moves are computed from daily adjusted closes (Tiingo). The two Reuters reports give no share-price figure to compare with.",
+    "zh": "所有涨跌幅均按 Tiingo 的日调整收盘价计算。两篇路透社报道都没有给出可对照的股价数字。"
+   }
+  ],
+  "after_ps": [
+   {
+    "en": "Dated events in Exhibit C2 (numbers match the chart; grey rings are concurrent news):",
+    "zh": "图表 C2 中的事件（编号与图中一致；灰色空心圈为同期其他消息）："
+   }
+  ]
+ },
+ "sources": [
+  {
+   "src": "e_q1",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q1 FY2024 results) · 31 Jan 2024",
+    "zh": "8-K 附件 99.1（2024 财年一季度业绩）· 2024年1月31日"
+   }
+  },
+  {
+   "src": "x_unh",
+   "label": {
+    "en": "UnitedHealth 8-K (Change Healthcare) · 22 Feb 2024",
+    "zh": "联合健康集团 8-K（Change Healthcare）· 2024年2月22日"
+   }
+  },
+  {
+   "src": "x_ceo",
+   "label": {
+    "en": "8-K Ex. 99.1 (CEO succession) · 12 Mar 2024",
+    "zh": "8-K 附件 99.1（首席执行官继任）· 2024年3月12日"
+   }
+  },
+  {
+   "src": "e_q2",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q2 FY2024 results) · 1 May 2024",
+    "zh": "8-K 附件 99.1（2024 财年二季度业绩）· 2024年5月1日"
+   }
+  },
+  {
+   "src": "e_q3",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q3 FY2024 results) · 31 Jul 2024",
+    "zh": "8-K 附件 99.1（2024 财年三季度业绩）· 2024年7月31日"
+   }
+  },
+  {
+   "src": "rt_cor",
+   "label": {
+    "en": "Reuters · 27 Feb 2024",
+    "zh": "路透社 · 2024年2月27日"
+   }
+  },
+  {
+   "src": "rt_cor2",
+   "label": {
+    "en": "Reuters · 31 Jul 2024",
+    "zh": "路透社 · 2024年7月31日"
+   }
+  }
+ ],
+ "notes": {
+  "en": "Facts come from the linked filings and dated news reports. Share prices are descriptive context only: no abnormal returns or statistical tests. Filing times are EDGAR acceptance times.",
+  "zh": "事实来自所链接的申报文件和有日期的新闻报道。股价仅作描述性背景，不计算超额收益，不做统计检验。申报时间按 EDGAR 受理时间。"
+ }
+}

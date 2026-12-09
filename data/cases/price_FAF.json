@@ -1,0 +1,201 @@
+{
+ "_about": "Share-price module content for the FAF case page (2026-12-08, batch 1). Merged into web/data/cases/FAF.json by scripts/cases/merge_price.py. Moves computed from Tiingo daily adjusted closes (scripts/cases/price_stats.py -> data/cases/price_stats_FAF.json); filing times from EDGAR acceptance timestamps. Concurrent news is kind=conf and is not attributed to the incident; press figures are quoted only from the linked sources, differences noted.",
+ "src": {
+  "e_q4": "https://www.sec.gov/Archives/edgar/data/1472787/000095017024012211/faf-ex99_1.htm",
+  "e_q1": "https://www.sec.gov/Archives/edgar/data/1472787/000095017024047628/faf-ex99_1.htm",
+  "rt_faf": "https://www.boursorama.com/bourse/actualites/first-american-financial-chute-apres-un-incident-de-cybersecurite-fe80c0a8069cd3e0c95e6514d3935910",
+  "rt_cpi": "https://www.kitco.com/news/off-the-wire/2024-04-10/wall-st-drops-over-1-after-hot-consumer-prices-data"
+ },
+ "price": {
+  "win": [
+   "2023-11-09",
+   "2024-06-17"
+  ],
+  "base": "2023-12-22",
+  "peers": [
+   "SPY",
+   "XLF"
+  ],
+  "nodes": [
+   {
+    "d": "2023-12-21",
+    "kind": "ev",
+    "src": "rt_faf",
+    "by": "Reuters",
+    "label": {
+     "en": "Company: systems taken offline",
+     "zh": "公司：系统下线"
+    },
+    "note": {
+     "en": "First American said it had taken some systems offline. Reuters reported the shares down 2.8% to $62.36 during trading; FAF closed −0.6% while SPY and XLF rose 1.0%.",
+     "zh": "First American 称已让部分系统下线。路透社报道盘中股价下跌 2.8% 至 62.36 美元；当日 FAF 收跌 0.6%，SPY 和 XLF 均上涨 1.0%。"
+    }
+   },
+   {
+    "d": "2023-12-22",
+    "kind": "sec",
+    "src": "k8_1",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Item 1.05 8-K (during trading)",
+     "zh": "Item 1.05 8-K（交易时段提交）"
+    },
+    "note": {
+     "en": "Systems isolated; impact could not yet be determined. FAF closed +1.6% (XLF +0.2%).",
+     "zh": "系统已隔离；影响尚无法确定。当日 FAF 收涨 1.6%（XLF +0.2%）。"
+    }
+   },
+   {
+    "d": "2023-12-29",
+    "kind": "sec",
+    "src": "k8_2",
+    "by": "SEC 8-K/A",
+    "label": {
+     "en": "8-K/A: data exfiltrated, encrypted",
+     "zh": "8-K/A：数据被窃取并加密"
+    },
+    "note": {
+     "en": "Filed after the close. On the next trading day, 2 January, FAF fell 3.0% while XLF rose 0.4%.",
+     "zh": "收盘后提交。下一个交易日（1月2日）FAF 下跌 3.0%，XLF 上涨 0.4%。"
+    }
+   },
+   {
+    "d": "2024-01-12",
+    "kind": "sec",
+    "src": "k8_3",
+    "by": "SEC 8-K/A",
+    "label": {
+     "en": "8-K/A: material to Q4 results",
+     "zh": "8-K/A：对四季度业绩重大"
+    },
+    "note": {
+     "en": "Filed after the close: material to fourth-quarter results, not to the company overall. FAF −1.9% on 16 January (XLF −0.7%).",
+     "zh": "收盘后提交：对四季度业绩重大，对公司整体不重大。1月16日 FAF 下跌 1.9%（XLF −0.7%）。"
+    }
+   },
+   {
+    "d": "2024-02-07",
+    "kind": "earn",
+    "src": "e_q4",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q4 2023 results",
+     "zh": "2023 年四季度业绩"
+    },
+    "note": {
+     "en": "Released after the close: results “materially impacted” by the incident; EPS $0.33 ($0.69 adjusted), revenue −15%. FAF −0.8% the next day.",
+     "zh": "收盘后发布：业绩受事件“重大影响”；每股收益 0.33 美元（调整后 0.69 美元），营收下降 15%。次日 FAF 下跌 0.8%。"
+    }
+   },
+   {
+    "d": "2024-04-10",
+    "kind": "conf",
+    "src": "rt_cpi",
+    "by": "Reuters",
+    "label": {
+     "en": "Hot March CPI",
+     "zh": "3 月 CPI 高于预期"
+    },
+    "note": {
+     "en": "Reuters reported the main indexes down after a stronger-than-expected inflation reading, with the 10-year yield near 4.48%. FAF −7.7%, XLF −1.5%. Concurrent news, not part of the incident.",
+     "zh": "路透社报道通胀数据高于预期后主要指数下跌，10 年期收益率升至约 4.48%。当日 FAF 下跌 7.7%，XLF 下跌 1.5%。属同期消息，与网络事件无关。"
+    }
+   },
+   {
+    "d": "2024-04-24",
+    "kind": "earn",
+    "src": "e_q1",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q1 2024 results",
+     "zh": "2024 年一季度业绩"
+    },
+    "note": {
+     "en": "Released after the close. FAF −6.1% the next day (XLF −0.6%).",
+     "zh": "收盘后发布。次日 FAF 下跌 6.1%（XLF −0.6%）。"
+    }
+   }
+  ]
+ },
+ "ex": {
+  "title": {
+   "en": "First American lagged its sector from the incident onward; its largest falls came with an inflation report and first-quarter results",
+   "zh": "First American 自事件起落后于所在板块；最大的两次下跌出现在通胀数据和一季度业绩发布后"
+  },
+  "src": {
+   "en": "Prices: Tiingo, daily adjusted close, rebased to 100 at the close on 22 Dec 2023; SPY = S&amp;P 500 ETF, XLF = financials ETF. Window: 30 trading days before to 120 after. Events: SEC EDGAR and Reuters; each marker links to its source. Descriptive only; no abnormal returns.",
+   "zh": "股价：Tiingo 日调整收盘价，以 2023年12月22日收盘为 100；SPY 为标普 500 ETF，XLF 为金融 ETF。窗口：前 30 至后 120 个交易日。事件：SEC EDGAR 和路透社；每个标记都链接到出处。仅作描述，不计算超额收益。"
+  }
+ },
+ "story": {
+  "after": "Outcome",
+  "ex": "price",
+  "nodes": true,
+  "k": {
+   "en": "Share price",
+   "zh": "股价"
+  },
+  "h": {
+   "en": "Each filing drew a small move; the cost reached investors through the fourth-quarter results",
+   "zh": "每份申报只引起小幅波动；成本通过四季度业绩传达给投资者"
+  },
+  "ps": [
+   {
+    "en": "First American said on 21 December that it had taken some systems offline. Reuters reported the shares down 2.8% during trading; they closed down 0.6%, while the S&amp;P 500 ETF and the financials ETF each rose 1.0%. The 8-K, filed during trading on 22 December, left the impact undetermined, and FAF closed up 1.6%. After the first 8-K/A, filed after the close on 29 December, FAF fell 3.0% on 2 January while XLF rose 0.4%. <a data-src='rt_faf'></a> <a data-src='k8_1'></a> <a data-src='k8_2'></a>",
+    "zh": "First American 于 12月21日称已让部分系统下线。路透社报道盘中股价下跌 2.8%；收盘下跌 0.6%，标普 500 ETF 和金融 ETF 均上涨 1.0%。12月22日交易时段提交的 8-K 称影响尚无法确定，当日 FAF 收涨 1.6%。12月29日收盘后提交第一份 8-K/A，1月2日 FAF 下跌 3.0%，XLF 上涨 0.4%。 <a data-src='rt_faf'></a> <a data-src='k8_1'></a> <a data-src='k8_2'></a>"
+   },
+   {
+    "en": "The figures came with the fourth-quarter results after the close on 7 February, which said results were “materially impacted” by the incident (EPS $0.33, or $0.69 adjusted; revenue down 15%). FAF fell 0.8% the next day. From the close on 19 December, the day before systems were isolated, to 7 February, FAF lost 8.7%, against +4.9% for SPY and +4.1% for XLF. <a data-src='e_q4'></a>",
+    "zh": "具体数字随 2月7日收盘后的四季度业绩公布，称业绩受事件“重大影响”（每股收益 0.33 美元，调整后 0.69 美元；营收下降 15%）。次日 FAF 下跌 0.8%。从系统隔离前一天（12月19日）收盘到 2月7日，FAF 下跌 8.7%，SPY 上涨 4.9%，XLF 上涨 4.1%。 <a data-src='e_q4'></a>"
+   },
+   {
+    "en": "The two largest falls in the window came later and are not part of the incident: −7.7% on 10 April, when Reuters reported stocks down after a hotter inflation reading and the 10-year yield near 4.48% (XLF −1.5%), and −6.1% on 25 April, the day after first-quarter results (XLF −0.6%). Over the whole window, from 22 December to 17 June, FAF lost 15.7%, against +15.9% for SPY and +10.2% for XLF. The gap cannot be assigned to the incident alone. <a data-src='rt_cpi'></a> <a data-src='e_q1'></a>",
+    "zh": "窗口内最大的两次下跌出现得更晚，与网络事件无关：4月10日下跌 7.7%，当天路透社报道通胀数据高于预期后股市下跌、10 年期收益率升至约 4.48%（XLF −1.5%）；4月25日下跌 6.1%，即一季度业绩发布次日（XLF −0.6%）。整个窗口（12月22日至次年6月17日）FAF 下跌 15.7%，SPY 上涨 15.9%，XLF 上涨 10.2%。这一差距不能单独归因于网络事件。 <a data-src='rt_cpi'></a> <a data-src='e_q1'></a>"
+   },
+   {
+    "en": "All moves are computed from daily adjusted closes (Tiingo). Reuters’ −2.8% on 21 December was an intraday figure; the close was −0.6%.",
+    "zh": "所有涨跌幅均按 Tiingo 的日调整收盘价计算。路透社 12月21日的 −2.8% 是盘中数字，收盘为 −0.6%。"
+   }
+  ],
+  "after_ps": [
+   {
+    "en": "Dated events in Exhibit C2 (numbers match the chart; grey rings are concurrent news):",
+    "zh": "图表 C2 中的事件（编号与图中一致；灰色空心圈为同期其他消息）："
+   }
+  ]
+ },
+ "sources": [
+  {
+   "src": "e_q4",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q4 2023 results) · 7 Feb 2024",
+    "zh": "8-K 附件 99.1（2023 年四季度业绩）· 2024年2月7日"
+   }
+  },
+  {
+   "src": "e_q1",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q1 2024 results) · 24 Apr 2024",
+    "zh": "8-K 附件 99.1（2024 年一季度业绩）· 2024年4月24日"
+   }
+  },
+  {
+   "src": "rt_faf",
+   "label": {
+    "en": "Reuters (via Boursorama, in French) · 21 Dec 2023",
+    "zh": "路透社（Boursorama 法文转载）· 2023年12月21日"
+   }
+  },
+  {
+   "src": "rt_cpi",
+   "label": {
+    "en": "Reuters (via Kitco) · 10 Apr 2024",
+    "zh": "路透社（Kitco 转载）· 2024年4月10日"
+   }
+  }
+ ],
+ "notes": {
+  "en": "Facts come from the linked filings and dated news reports. Share prices are descriptive context only: no abnormal returns or statistical tests. Filing times are EDGAR acceptance times.",
+  "zh": "事实来自所链接的申报文件和有日期的新闻报道。股价仅作描述性背景，不计算超额收益，不做统计检验。申报时间按 EDGAR 受理时间。"
+ }
+}

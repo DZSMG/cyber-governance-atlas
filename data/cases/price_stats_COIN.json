@@ -1,0 +1,189 @@
+{
+ "source": "Tiingo adjClose (cache)",
+ "peers": [
+  "SPY",
+  "XLF"
+ ],
+ "rows": [
+  {
+   "label": "Day after Q1 results (9 May)",
+   "from": "2025-05-08",
+   "to": "2025-05-09",
+   "COIN": -3.48,
+   "SPY": -0.13,
+   "COIN-SPY": -3.35,
+   "XLF": 0.0,
+   "COIN-XLF": -3.48
+  },
+  {
+   "label": "Day after S&P 500 notice (13 May)",
+   "from": "2025-05-12",
+   "to": "2025-05-13",
+   "COIN": 23.97,
+   "SPY": 0.66,
+   "COIN-SPY": 23.31,
+   "XLF": 0.41,
+   "COIN-XLF": 23.56
+  },
+  {
+   "label": "1.05 8-K before the open; NYT SEC report (15 May)",
+   "from": "2025-05-14",
+   "to": "2025-05-15",
+   "COIN": -7.2,
+   "SPY": 0.49,
+   "COIN-SPY": -7.69,
+   "XLF": 0.67,
+   "COIN-XLF": -7.87
+  },
+  {
+   "label": "Day after the 8-K (16 May)",
+   "from": "2025-05-15",
+   "to": "2025-05-16",
+   "COIN": 9.01,
+   "SPY": 0.63,
+   "COIN-SPY": 8.38,
+   "XLF": 0.6,
+   "COIN-XLF": 8.41
+  },
+  {
+   "label": "Joins S&P 500 (19 May)",
+   "from": "2025-05-16",
+   "to": "2025-05-19",
+   "COIN": -0.93,
+   "SPY": 0.11,
+   "COIN-SPY": -1.04,
+   "XLF": 0.06,
+   "COIN-XLF": -0.99
+  },
+  {
+   "label": "Day after Q2 results (1 Aug)",
+   "from": "2025-07-31",
+   "to": "2025-08-01",
+   "COIN": -16.7,
+   "SPY": -1.64,
+   "COIN-SPY": -15.06,
+   "XLF": -1.85,
+   "COIN-XLF": -14.85
+  },
+  {
+   "label": "Day after Q3 results (31 Oct)",
+   "from": "2025-10-30",
+   "to": "2025-10-31",
+   "COIN": 4.65,
+   "SPY": 0.33,
+   "COIN-SPY": 4.32,
+   "XLF": 0.27,
+   "COIN-XLF": 4.38
+  },
+  {
+   "label": "Email to eve of 8-K: close 9 May -> close 14 May",
+   "from": "2025-05-09",
+   "to": "2025-05-14",
+   "COIN": 32.15,
+   "SPY": 4.12,
+   "COIN-SPY": 28.03,
+   "XLF": 2.17,
+   "COIN-XLF": 29.98
+  },
+  {
+   "label": "8-K to Q2 results eve: close 14 May -> close 31 Jul",
+   "from": "2025-05-14",
+   "to": "2025-07-31",
+   "COIN": 43.41,
+   "SPY": 7.89,
+   "COIN-SPY": 35.52,
+   "XLF": 3.16,
+   "COIN-XLF": 40.25
+  },
+  {
+   "label": "Whole window: close 15 May -> close 5 Nov",
+   "from": "2025-05-15",
+   "to": "2025-11-05",
+   "COIN": 30.63,
+   "SPY": 15.41,
+   "COIN-SPY": 15.22,
+   "XLF": 3.26,
+   "COIN-XLF": 27.37
+  },
+  {
+   "label": "Top daily move (2025-04-09)",
+   "from": "2025-04-08",
+   "to": "2025-04-09",
+   "COIN": 16.91,
+   "SPY": 10.5,
+   "COIN-SPY": 6.41,
+   "XLF": 7.54,
+   "COIN-XLF": 9.37
+  },
+  {
+   "label": "Top daily move (2025-04-22)",
+   "from": "2025-04-21",
+   "to": "2025-04-22",
+   "COIN": 8.57,
+   "SPY": 2.6,
+   "COIN-SPY": 5.97,
+   "XLF": 3.31,
+   "COIN-XLF": 5.26
+  },
+  {
+   "label": "Top daily move (2025-05-13)",
+   "from": "2025-05-12",
+   "to": "2025-05-13",
+   "COIN": 23.97,
+   "SPY": 0.66,
+   "COIN-SPY": 23.31,
+   "XLF": 0.41,
+   "COIN-XLF": 23.56
+  },
+  {
+   "label": "Top daily move (2025-05-16)",
+   "from": "2025-05-15",
+   "to": "2025-05-16",
+   "COIN": 9.01,
+   "SPY": 0.63,
+   "COIN-SPY": 8.38,
+   "XLF": 0.6,
+   "COIN-XLF": 8.41
+  },
+  {
+   "label": "Top daily move (2025-06-18)",
+   "from": "2025-06-17",
+   "to": "2025-06-18",
+   "COIN": 16.32,
+   "SPY": -0.02,
+   "COIN-SPY": 16.34,
+   "XLF": -0.04,
+   "COIN-XLF": 16.36
+  },
+  {
+   "label": "Top daily move (2025-06-24)",
+   "from": "2025-06-23",
+   "to": "2025-06-24",
+   "COIN": 12.1,
+   "SPY": 1.1,
+   "COIN-SPY": 11.0,
+   "XLF": 1.5,
+   "COIN-XLF": 10.6
+  },
+  {
+   "label": "Top daily move (2025-08-01)",
+   "from": "2025-07-31",
+   "to": "2025-08-01",
+   "COIN": -16.7,
+   "SPY": -1.64,
+   "COIN-SPY": -15.06,
+   "XLF": -1.85,
+   "COIN-XLF": -14.85
+  },
+  {
+   "label": "Top daily move (2025-10-24)",
+   "from": "2025-10-23",
+   "to": "2025-10-24",
+   "COIN": 9.82,
+   "SPY": 0.82,
+   "COIN-SPY": 9.0,
+   "XLF": 1.08,
+   "COIN-XLF": 8.74
+  }
+ ]
+}

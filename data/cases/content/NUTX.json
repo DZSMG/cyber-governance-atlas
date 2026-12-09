@@ -1,0 +1,28 @@
+{
+"short": ["Nutex Health", "Nutex Health"],
+"h1": ["Nutex Health: a class action three days after the first notice", "Nutex Health：首次公告三天后即遭集体诉讼"],
+"dek": ["Nutex first disclosed the intrusion under Item 8.01, then filed under Item 1.05 a week later. By then the intruder had threatened to post patient and employee data, and a class action had already been filed in Houston.", "Nutex 先按 Item 8.01 披露入侵，一周后再按 Item 1.05 申报。此时入侵者已威胁公开患者和员工数据，休斯顿已有一起集体诉讼。"],
+"bg_h": ["A health-care company holding patient and provider data", "掌握患者和签约医生数据的医疗保健公司"],
+"what_h": ["Data taken and a threat to publish it", "数据被窃，并被威胁公开"],
+"what": [
+ ["Nutex recently learned of unauthorised activity involving data on its network, its Item 8.01 8-K of 24 August 2026 said. It engaged an outside response team, contained the activity and notified law enforcement. <a data-src='x8_1'></a>",
+  "2026 年 8 月 24 日的 Item 8.01 8-K 称，Nutex 近期发现其网络中的数据存在未经授权的活动。公司聘请外部响应团队、采取遏制措施并通知了执法部门。<a data-src='x8_1'></a>"],
+ ["The Item 1.05 8-K of 31 August said patient, employee, provider, business and financial information had been accessed and exfiltrated, and that the third party had threatened to post it. <a data-src='k8_1'></a>",
+  "8 月 31 日的 Item 1.05 8-K 称，患者、员工、签约医生、业务和财务信息已被访问和窃取，第三方威胁将其公开。<a data-src='k8_1'></a>"]
+],
+"mat_h": ["No material operational impact found; the rest cannot be estimated", "未发现重大运营影响；其余影响无法估计"],
+"mat_ps": [["The Item 1.05 filing said no material impact on operations or financial reporting systems had been found, and that the company could not yet estimate the incident’s effect on strategy, operations, financial condition or results. The pipeline coded it “not material”; the financial question is actually open.",
+  "Item 1.05 申报称尚未发现对运营或财务报告系统的重大影响，公司尚无法估计事件对战略、运营、财务状况或经营成果的影响。流水线编码为“不重大”，但财务问题实际上没有结论。"]],
+"quotes": [
+ {"src": "k8_1", "text": "At this stage, the Company is unable to predict the outcome of the litigation or estimate the potential impact of the incident on the Company’s business strategy, operations, financial condition, results of operations or the trading price of the Company’s common stock.", "gl": ["The impact could not yet be estimated.", "影响尚无法估计。"]}
+],
+"out_h": ["Class actions in federal court in Texas", "德州联邦法院的集体诉讼"],
+"out": [["A putative class action, Haley v. Nutex Health, was filed on 27 August 2026 in the Southern District of Texas, claiming negligence and seeking damages and credit monitoring. The 10-Q for the third quarter of 2026 describes purported class actions related to the incident and refers to an update issued in September 2026. <a data-src='k8_1'></a> <a data-src='q261105'></a>",
+  "2026 年 8 月 27 日，一起拟议集体诉讼 Haley v. Nutex Health 在德州南区联邦法院提起，指控公司存在过失，要求赔偿和信用监控。2026 年第三季度 10-Q 描述了与事件相关的多起拟议集体诉讼，并提到 2026 年 9 月发布的一次更新。<a data-src='k8_1'></a> <a data-src='q261105'></a>"]],
+"figs": [[["Class action filed", "集体诉讼提起"], ["27 Aug 2026", "2026年8月27日"], "k8_1"]],
+"tl": {"x8_1": ["Item 8.01 8-K: unauthorised activity on the network", "Item 8.01 8-K：网络中的未经授权活动"],
+       "k8_1": ["Item 1.05 8-K: data exfiltrated; publication threatened; class action filed", "Item 1.05 8-K：数据被窃；威胁公开；已遭集体诉讼"],
+       "q261105": ["10-Q: purported class actions related to the incident", "10-Q：与事件相关的拟议集体诉讼"]},
+"mat": {"k8_1": {"text": ["No material operational impact found; impact cannot be estimated", "未发现重大运营影响；影响无法估计"]}},
+"issues": ["pipeline materiality code not_material, but the Item 1.05 8-K says the impact cannot be estimated; review", "the Q3 2026 10-Q refers to a September 2026 update that is not among the gathered 8-K filings; not verified", "first filing was an Item 8.01 8-K (24 Aug 2026)"]
+}

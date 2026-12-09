@@ -1,0 +1,33 @@
+{
+"short": ["Coupang", "Coupang"],
+"day0": "2025-11-18", "day0_label": ["Became aware", "获悉日期"],
+"h1": ["Coupang: 33 million accounts, a former employee and $1.2 billion of vouchers", "Coupang：3,300 万个账户、一名前员工和 12 亿美元代金券"],
+"dek": ["A former employee of Coupang’s Korean subsidiary obtained contact details linked to up to 33 million customer accounts. Coupang filed four weeks later; its amendment announced about $1.2 billion of customer vouchers, and shareholder suits followed.", "Coupang 韩国子公司的一名前员工获取了最多 3,300 万个客户账户的联系信息。Coupang 四周后提交 8-K；修订版宣布发放约 12 亿美元的客户代金券，随后股东诉讼接踵而来。"],
+"bg_h": ["A Korean e-commerce business listed in the US", "在美国上市的韩国电商"],
+"what_h": ["A former employee and up to 33 million accounts", "一名前员工和最多 3,300 万个账户"],
+"what": [
+ ["On 18 November 2025 Coupang Corp., the Korean subsidiary, became aware of unauthorised access to customer accounts. A former employee may have obtained names, phone numbers, delivery addresses and email addresses for up to 33 million accounts, and order histories for some. No banking, card or login data was taken. Korean regulators opened investigations; the subsidiary’s chief executive resigned on 10 December. <a data-src='k8_1'></a>",
+  "2025 年 11 月 18 日，韩国子公司 Coupang Corp. 发现客户账户遭未经授权访问。一名前员工可能获取了最多 3,300 万个账户的姓名、电话、收货地址和电子邮件，以及部分账户的订单记录。银行、支付卡和登录信息未被窃取。韩国监管机构启动调查；子公司首席执行官于 12 月 10 日辞职。<a data-src='k8_1'></a>"],
+ ["The amendment of 29 December said the perpetrator had been identified and had handed over all devices. About 33 million accounts were accessed, but limited data from about 3,000 accounts was saved and then deleted without being shared. <a data-src='k8_2'></a>",
+  "12 月 29 日的修订称，作案者已被确认身份并交出全部设备。约 3,300 万个账户被访问，但只有约 3,000 个账户的有限数据被保存，且已删除、未与第三方分享。<a data-src='k8_2'></a>"]
+],
+"mat_h": ["No conclusion on materiality, but large losses flagged", "没有重大性结论，但提示了可能的巨额损失"],
+"mat_ps": [["The first 8-K said operations were not materially disrupted and that possible Korean penalties could not yet be estimated, while warning of potentially material losses from lost revenue, remediation, penalties and litigation. The amendment made no statement on materiality. In the 10-K for 2025 the XBRL flag that cybersecurity risks have materially affected, or are reasonably likely to materially affect, the company is set to true.",
+  "首份 8-K 称运营未受重大干扰，韩国可能的罚款尚无法估计，同时提示收入损失、修复、罚款和诉讼可能带来重大损失。修订版没有就重大性作出表述。在 2025 财年 10-K 中，表示网络安全风险已经或可能对公司产生重大影响的 XBRL 标记为“是”。"]],
+"quotes": [
+ {"src": "k8_1", "text": "…potentially material financial losses resulting from the potential loss of revenue and potential higher expenses, including from remediation, regulatory penalties, and litigation.", "gl": ["Possible material losses were flagged without a materiality conclusion.", "提示了可能的重大损失，但没有作出重大性结论。"]}
+],
+"out_h": ["$1.2 billion of vouchers and suits in the US", "12 亿美元代金券和美国诉讼"],
+"out": [
+ ["Coupang Corp. announced a compensation programme of about 1.685 trillion won (about $1.2 billion) in vouchers from 15 January 2026, booked as reductions to revenue when redeemed. The 10-K for 2025 said the programme may reduce revenue growth and profitability mainly in the first quarter of 2026. <a data-src='k8_2'></a> <a data-src='k260226'></a>",
+  "Coupang Corp. 宣布从 2026 年 1 月 15 日起发放约 1.685 万亿韩元（约 12 亿美元）的代金券作为补偿，在使用时冲减收入。2025 财年 10-K 称该计划可能主要在 2026 年第一季度拖累收入增长和盈利。<a data-src='k8_2'></a> <a data-src='k260226'></a>"],
+ ["The 10-Q for the third quarter of 2026 describes a securities class action alleging false and misleading statements about the incident, derivative suits against directors and officers, and a Delaware records demand. <a data-src='q261103'></a>",
+  "2026 年第三季度 10-Q 披露了一起指控公司就事件作出虚假和误导性陈述的证券集体诉讼、针对董事和高管的派生诉讼，以及特拉华州的账簿查阅要求。<a data-src='q261103'></a>"]
+],
+"figs": [[["Accounts accessed", "被访问账户"], ["About 33 million", "约 3,300 万"], "k8_2"], [["Voucher programme", "代金券计划"], ["About $1.2 billion", "约 12 亿美元"], "k8_2"], [["Days to 8-K", "提交用时（天）"], ["28", "28"], "k8_1"]],
+"tl": {"k8_1": ["Item 1.05 8-K: up to 33 million accounts; possible penalties not estimable", "Item 1.05 8-K：最多 3,300 万个账户；可能的罚款无法估计"],
+       "k8_2": ["8-K/A: data saved from about 3,000 accounts; $1.2 billion voucher programme", "8-K/A：约 3,000 个账户数据被保存；12 亿美元代金券计划"],
+       "k260226": ["10-K: vouchers may weigh on Q1 2026 revenue; XBRL material-effect flag set", "10-K：代金券可能拖累 2026 年 Q1 收入；XBRL 重大影响标记为是"],
+       "q261103": ["10-Q: securities class action and derivative suits", "10-Q：证券集体诉讼和派生诉讼"]},
+"mat": {"k8_1": {"text": ["No conclusion; possible material losses flagged", "无结论；提示可能的重大损失"]}, "k8_2": {"text": ["No statement", "无表述"]}}
+}

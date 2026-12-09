@@ -1,0 +1,1202 @@
+{
+ "id": "SAH",
+ "ticker": "SAH",
+ "deep": true,
+ "company": "SONIC AUTOMOTIVE INC",
+ "cik": "0001043509",
+ "short": {
+  "en": "Sonic Automotive",
+  "zh": "Sonic Automotive"
+ },
+ "sector": "Consumer Discretionary",
+ "sp500": false,
+ "day0": "2024-06-19",
+ "day0_is_filing": false,
+ "filed": "2024-07-05",
+ "src": {
+  "k8_1": "https://www.sec.gov/Archives/edgar/data/1043509/000104350924000060/sah-20240705.htm",
+  "k8_2": "https://www.sec.gov/Archives/edgar/data/1043509/000104350924000063/sah-20240705.htm",
+  "x8_1": "https://www.sec.gov/Archives/edgar/data/1043509/000104350924000059/sah-20240619.htm",
+  "k240222": "https://www.sec.gov/Archives/edgar/data/1043509/000104350924000022/sah-20231231.htm",
+  "q240808": "https://www.sec.gov/Archives/edgar/data/1043509/000104350924000065/sah-20240630.htm",
+  "q241024": "https://www.sec.gov/Archives/edgar/data/1043509/000104350924000070/sah-20240930.htm",
+  "k250219": "https://www.sec.gov/Archives/edgar/data/1043509/000104350925000003/sah-20241231.htm",
+  "q250424": "https://www.sec.gov/Archives/edgar/data/1043509/000104350925000014/sah-20250331.htm",
+  "q250724": "https://www.sec.gov/Archives/edgar/data/1043509/000104350925000029/sah-20250630.htm",
+  "q251023": "https://www.sec.gov/Archives/edgar/data/1043509/000162828025046077/sah-20250930.htm",
+  "k260223": "https://www.sec.gov/Archives/edgar/data/1043509/000162828026010570/sah-20251231.htm",
+  "e_q2": "https://www.sec.gov/Archives/edgar/data/1043509/000104350924000062/q220248kexhibit991.htm",
+  "e_q3": "https://www.sec.gov/Archives/edgar/data/1043509/000104350924000069/q320248kexhibit991.htm"
+ },
+ "eyebrow": {
+  "en": "Case · Item 1.05 incident · Consumer Discretionary",
+  "zh": "案例 · Item 1.05 事件 · 可选消费"
+ },
+ "h1": {
+  "en": "Sonic Automotive: someone else’s breach, a material quarter of its own",
+  "zh": "Sonic Automotive：别人的入侵，自己的重大季度"
+ },
+ "dek": {
+  "en": "Sonic was not breached itself: its dealer software provider, CDK Global, shut systems down after an attack. Sonic filed under Item 1.05 anyway, called the hit to second-quarter results material, and put it at about 64 cents of $1.18 in earnings per share.",
+  "zh": "Sonic 本身并未被入侵：其经销商管理软件供应商 CDK Global 遭攻击后关停系统。Sonic 仍按 Item 1.05 申报，认定对第二季度业绩的影响重大，并估计每股收益 1.18 美元中约有 0.64 美元受此拖累。"
+ },
+ "ex": {
+  "timeline": {
+   "title": {
+    "en": "From “not yet determined” under Item 8.01 to “material” to one quarter: three filings in 45 days",
+    "zh": "从 Item 8.01 的“尚未确定”到对一个季度“重大”：45 天内三份申报"
+   },
+   "src": {
+    "en": "Source: SEC EDGAR, Sonic Automotive 8-K (Item 8.01) of 21 Jun 2024, 8-K (Item 1.05) of 5 Jul 2024, 8-K/A of 5 Aug 2024, 10-Q filings for Q2 2024 – Q3 2025 and 10-K filings for fiscal 2023–2025. The left panel zooms into mid-Jun – mid-Aug 2024.",
+    "zh": "来源：SEC EDGAR，Sonic Automotive 2024年6月21日 8-K（Item 8.01）、2024年7月5日 8-K（Item 1.05）、2024年8月5日 8-K/A、2024 年二季度至 2025 年三季度 10-Q、2023 至 2025 财年 10-K。左侧面板放大显示 2024年6月中旬至8月中旬。"
+   }
+  },
+  "matrix": {
+   "title": {
+    "en": "Item 1C names the CDK outage from fiscal 2024 and drops the “prior incidents have not materially affected” sentence, yet the rule-coded “prior incident” row stays off",
+    "zh": "从 2024 财年起 Item 1C 点名 CDK 停机，并删去“过往事件未产生重大影响”一句，但规则编码的“提及过往事件”一行始终为否"
+   },
+   "src": {
+    "en": "Source: Item 1C of the 10-K for fiscal 2023 (filed before the incident), 2024 and 2025. Rows are rule-coded by this project’s pipeline; the incident sentences were read by hand (see the text).",
+    "zh": "来源：2023 财年（事发前提交）、2024、2025 财年 10-K 的 Item 1C。各行由本项目的规则编码得出；涉及事件的句子为人工阅读原文（见正文）。"
+   }
+  },
+  "price": {
+   "title": {
+    "en": "SAH fell 8.4% between the CDK outage and the Item 1.05 8-K while the consumer ETF rose 4.9%; the filings themselves moved it little",
+    "zh": "从 CDK 停机到 Item 1.05 8-K，SAH 下跌 8.4%，可选消费 ETF 上涨 4.9%；申报本身对股价影响很小"
+   },
+   "src": {
+    "en": "Prices: Tiingo, daily adjusted close, rebased to 100 at the close on 5 Jul 2024 (the 8-K was filed after that close); SPY = S&amp;P 500 ETF, XLY = consumer-discretionary ETF. Window: 30 trading days before to 120 after. Events: SEC EDGAR; each marker links to its source. Descriptive only; no abnormal returns.",
+    "zh": "股价：Tiingo 日调整收盘价，以 2024年7月5日收盘为 100（8-K 在当日收盘后提交）；SPY 为标普 500 ETF，XLY 为可选消费 ETF。窗口：前 30 至后 120 个交易日。事件：SEC EDGAR；每个标记都链接到出处。仅作描述，不计算超额收益。"
+   }
+  },
+  "cost": {
+   "title": {
+    "en": "The outage cut 2024 pre-tax income by an estimated $30.0 million and $17.2 million; insurance later paid $10.0, $30.0 and $10.0 million",
+    "zh": "停机估计使 2024 年税前利润减少 3,000 万和 1,720 万美元；之后保险分别赔付 1,000 万、3,000 万和 1,000 万美元"
+   },
+   "src": {
+    "en": "Source: Sonic Automotive 10-Q and 10-K filings, $ millions; the basis differs by company, as each discloses it. Two bases, never added: the company’s estimate of the outage’s effect on pre-tax income in each quarter (lost income and extra costs), and cyber insurance proceeds recognised as pre-tax income in each quarter. No estimate is given for Q4 2024.",
+    "zh": "来源：Sonic Automotive 各期 10-Q 与 10-K，单位百万美元；口径因公司披露而异。两种口径，不相加：公司估计停机对各季税前利润的影响（减少的收入和额外成本），以及各季确认为税前收益的网络保险赔付。2024 年四季度没有影响估计。"
+   }
+  }
+ },
+ "timeline": [
+  {
+   "d": "2024-02-22",
+   "lane": 1,
+   "src": "k240222",
+   "label": {
+    "en": "10-K FY2023",
+    "zh": "10-K 2023 财年"
+   },
+   "short": "10-K 2023",
+   "desc": {
+    "en": "Last annual report before the incident (Item 1C)",
+    "zh": "事发前最后一份年报（Item 1C）"
+   },
+   "mat": false
+  },
+  {
+   "d": "2024-06-21",
+   "lane": 0,
+   "src": "x8_1",
+   "label": "8-K",
+   "desc": {
+    "en": "Item 8.01 8-K: CDK outage; materiality not yet determined",
+    "zh": "Item 8.01 8-K：CDK 停摆；重大性尚未确定"
+   }
+  },
+  {
+   "d": "2024-07-05",
+   "lane": 0,
+   "src": "k8_1",
+   "label": "8-K",
+   "desc": {
+    "en": "Item 1.05 8-K: reasonably likely material to Q2 results",
+    "zh": "Item 1.05 8-K：很可能对 Q2 业绩重大"
+   },
+   "mat": true
+  },
+  {
+   "d": "2024-08-05",
+   "lane": 0,
+   "src": "k8_2",
+   "label": "8-K/A",
+   "desc": {
+    "en": "8-K/A: material to Q2; EPS hit about $0.64",
+    "zh": "8-K/A：对 Q2 重大；每股收益拖累约 0.64 美元"
+   },
+   "mat": true
+  },
+  {
+   "d": "2024-08-08",
+   "lane": 1,
+   "src": "q240808",
+   "label": {
+    "en": "10-Q Q2 2024",
+    "zh": "10-Q 2024 年 Q2"
+   },
+   "short": "10-Q Q2",
+   "desc": {
+    "en": "10-Q describes the CDK outage",
+    "zh": "10-Q 描述 CDK 停摆"
+   },
+   "mat": false
+  },
+  {
+   "d": "2024-10-24",
+   "lane": 1,
+   "src": "q241024",
+   "label": {
+    "en": "10-Q Q3 2024",
+    "zh": "10-Q 2024 年 Q3"
+   },
+   "short": "10-Q Q3",
+   "desc": {
+    "en": "10-Q: outage cut Q3 pre-tax income by about $17.2 million",
+    "zh": "10-Q：停机使三季度税前利润减少约 1,720 万美元"
+   },
+   "mat": false
+  },
+  {
+   "d": "2025-02-19",
+   "lane": 1,
+   "src": "k250219",
+   "label": {
+    "en": "10-K FY2024",
+    "zh": "10-K 2024 财年"
+   },
+   "short": "10-K 2024",
+   "desc": {
+    "en": "10-K: Item 1C names the CDK outage; 2024 effect about $47.2 million",
+    "zh": "10-K：Item 1C 点名 CDK 停机；2024 年影响约 4,720 万美元"
+   },
+   "mat": false
+  },
+  {
+   "d": "2025-04-24",
+   "lane": 1,
+   "src": "q250424",
+   "label": {
+    "en": "10-Q Q1 2025",
+    "zh": "10-Q 2025 年 Q1"
+   },
+   "short": "10-Q Q1",
+   "desc": {
+    "en": "10-Q: $30.0 million of cyber insurance proceeds, after $10.0 million in Q4 2024",
+    "zh": "10-Q：网络保险赔付 3,000 万美元（2024 年 Q4 已获 1,000 万美元）"
+   },
+   "mat": false
+  },
+  {
+   "d": "2025-07-24",
+   "lane": 1,
+   "src": "q250724",
+   "label": {
+    "en": "10-Q Q2 2025",
+    "zh": "10-Q 2025 年 Q2"
+   },
+   "short": "10-Q Q2",
+   "desc": {
+    "en": "10-Q: $10.0 million more; $40.0 million in the half",
+    "zh": "10-Q：再获 1,000 万美元；上半年 4,000 万美元"
+   },
+   "mat": false
+  },
+  {
+   "d": "2025-10-23",
+   "lane": 1,
+   "src": "q251023",
+   "label": {
+    "en": "10-Q Q3 2025",
+    "zh": "10-Q 2025 年 Q3"
+   },
+   "short": "10-Q Q3",
+   "desc": {
+    "en": "10-Q: $40.0 million of insurance proceeds in nine months; no more in Q3",
+    "zh": "10-Q：前九个月保险赔付 4,000 万美元；三季度无新增"
+   },
+   "mat": false
+  }
+ ],
+ "materiality": [
+  {
+   "from": "2024-06-21",
+   "to": "2024-07-05",
+   "text": {
+    "en": "Not yet determined (Item 8.01)",
+    "zh": "尚未确定（Item 8.01）"
+   }
+  },
+  {
+   "from": "2024-07-05",
+   "to": "2024-08-05",
+   "text": {
+    "en": "Reasonably likely material to Q2",
+    "zh": "很可能对 Q2 重大"
+   },
+   "tone": "material"
+  },
+  {
+   "from": "2024-08-05",
+   "to": "2025-02-19",
+   "text": {
+    "en": "Material to Q2; not beyond",
+    "zh": "对 Q2 重大；此外不重大"
+   },
+   "tone": "material"
+  }
+ ],
+ "item1c": {
+  "years": [
+   {
+    "fy": "2023",
+    "filed": "2024-02-22",
+    "words": 547,
+    "src": "k240222"
+   },
+   {
+    "fy": "2024",
+    "filed": "2025-02-19",
+    "words": 709,
+    "src": "k250219"
+   },
+   {
+    "fy": "2025",
+    "filed": "2026-02-23",
+    "words": 664,
+    "src": "k260223"
+   }
+  ],
+  "rows": [
+   {
+    "k": "m_lead",
+    "v": [
+     "v_secvp",
+     "v_secvp",
+     "v_secvp"
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_rep",
+    "v": [
+     "v_unspec",
+     "v_unspec",
+     "v_unspec"
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_ciso",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_comm",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_q",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_nist",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_assess",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_pen",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_table",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_irp",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_vendor",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_train",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_ins",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_prior",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_nomat",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   }
+  ],
+  "empty": {
+   "en": "No Item 1C in the data for this company.",
+   "zh": "数据中没有该公司的 Item 1C。"
+  }
+ },
+ "story": [
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "Background",
+    "zh": "背景"
+   },
+   "h": {
+    "en": "A car dealer group running on a vendor’s dealer management system",
+    "zh": "依赖供应商经销商管理系统运营的汽车经销集团"
+   },
+   "ps": [
+    {
+     "en": "Sonic Automotive is in the Consumer Discretionary sector. Its last annual report before the incident, the 10-K filed on 22 Feb 2024, gave Item 1C 547 words; the security lead it named was a security vice-president or director. <a data-src=\"k240222\"></a>",
+     "zh": "Sonic Automotive 属于可选消费行业。事发前最后一份年报（2024年2月22日 提交的 10-K）的 Item 1C 共 547 词，指明的安全负责人为安全副总裁或总监。<a data-src=\"k240222\"></a>"
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "What happened",
+    "zh": "经过"
+   },
+   "h": {
+    "en": "The CDK Global outage",
+    "zh": "CDK Global 停摆"
+   },
+   "ps": [
+    {
+     "en": "On 19 June 2024 CDK Global, which provides Sonic’s dealer management and customer relationship systems, suspended systems after a cybersecurity incident of its own. Dealerships stayed open using workarounds; Sonic filed an Item 8.01 8-K on 21 June. <a data-src='x8_1'></a>",
+     "zh": "2024 年 6 月 19 日，为 Sonic 提供经销商管理和客户关系系统的 CDK Global 因自身遭遇网络安全事件而关停系统。各经销店借助替代方案继续营业；Sonic 于 6 月 21 日提交 Item 8.01 8-K。<a data-src='x8_1'></a>"
+    },
+    {
+     "en": "By the Item 1.05 8-K of 5 July, basic dealer management functions were back but the CRM and other systems were still offline. By the amendment of 5 August all affected systems were restored, though some CDK lead and inventory applications kept causing disruption through July. <a data-src='k8_1'></a> <a data-src='k8_2'></a>",
+     "zh": "到 7 月 5 日的 Item 1.05 8-K 时，经销商管理系统的基本功能已恢复，但 CRM 和其他系统仍未上线。到 8 月 5 日的修订时，所有受影响系统均已恢复，但部分 CDK 客户线索和库存应用在整个 7 月仍造成干扰。<a data-src='k8_1'></a> <a data-src='k8_2'></a>"
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "focus": "mat",
+   "k": {
+    "en": "Materiality wording",
+    "zh": "重大性措辞"
+   },
+   "h": {
+    "en": "Material to one quarter, not beyond it",
+    "zh": "对一个季度重大，此外不重大"
+   },
+   "ps": [
+    {
+     "en": "The 8.01 filing left materiality open. The Item 1.05 8-K said the incident was reasonably likely to be material to second-quarter results because vehicle sales had slowed, and had not determined the wider effect. The amendment concluded it had a material impact on the quarter and estimated the earnings hit, but said it was not reasonably likely to be material beyond that.",
+     "zh": "8.01 申报对重大性未作结论。Item 1.05 8-K 称由于汽车销售放缓，事件很可能对第二季度业绩产生重大影响，更广泛的影响尚未确定。修订得出对该季度有重大影响的结论并估计了对每股收益的拖累，但认为除此之外不太可能产生重大影响。"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "k8_1",
+     "text": "…based on the information available to the Company on the date hereof, the Company concluded that the Incident is reasonably likely to have a material impact on the Company’s results of operation for the second fiscal quarter ended June 30, 2024 due to, among other thing, a slower rate of vehicle sales during the period since June 19, 2024 due to the impact of the Incident on the Affected Systems.",
+     "gl": {
+      "en": "",
+      "zh": "……根据提交日公司掌握的信息，公司认定，由于事件对受影响系统的冲击导致 6月19日以来汽车销售放缓等原因，事件很可能对公司截至 2024年6月30日 的第二财季经营成果产生重大影响。"
+     },
+     "cite": {
+      "en": "8-K (Item 1.05) · 5 Jul 2024",
+      "zh": "8-K（Item 1.05）· 2024年7月5日"
+     }
+    },
+    {
+     "src": "k8_2",
+     "text": "The Company’s GAAP earnings per diluted share for Q2 were $1.18, and the Company estimates that the Incident adversely affected its GAAP earnings per diluted share for Q2 by approximately $0.64…",
+     "gl": {
+      "en": "A rare per-share estimate of an incident’s cost.",
+      "zh": "少见的按每股估算的事件成本。"
+     },
+     "cite": {
+      "en": "8-K/A · 5 Aug 2024",
+      "zh": "8-K/A · 2024年8月5日"
+     }
+    },
+    {
+     "src": "x8_1",
+     "text": "While this incident has had, and is likely to continue to have, a negative impact on the Company’s business operations until the relevant systems are fully restored, the Company has not yet determined whether the incident is reasonably likely to have a material impact on the Company’s financial condition or results of operations.",
+     "gl": {
+      "en": "",
+      "zh": "虽然事件已经并很可能继续对公司业务运营产生负面影响，直到相关系统完全恢复，但公司尚未确定事件是否合理可能对公司的财务状况或经营成果产生重大影响。"
+     },
+     "cite": {
+      "en": "8-K (Item 8.01) · 21 Jun 2024",
+      "zh": "8-K（Item 8.01）· 2024年6月21日"
+     }
+    },
+    {
+     "src": "k8_2",
+     "text": "Based on the information available to the Company on the date hereof, the Company has concluded that the Incident is not reasonably likely to have a material impact on the Company’s financial condition or its current or future business or results of operations, except as disclosed herein.",
+     "gl": {
+      "en": "",
+      "zh": "根据提交日公司掌握的信息，公司认定，除本文所披露者外，事件不太可能对公司的财务状况或当前、未来的业务或经营成果产生重大影响。"
+     },
+     "cite": {
+      "en": "8-K/A · 5 Aug 2024",
+      "zh": "8-K/A · 2024年8月5日"
+     }
+    }
+   ],
+   "after": []
+  },
+  {
+   "ex": "cost",
+   "k": {
+    "en": "Outcome",
+    "zh": "结果"
+   },
+   "h": {
+    "en": "An estimated $47.2 million hit to 2024 pre-tax income, then insurance proceeds",
+    "zh": "估计使 2024 年税前利润减少 4,720 万美元，之后获保险赔付"
+   },
+   "ps": [
+    {
+     "en": "The 10-Q filings estimate that the outage cut pre-tax income by about $30.0 million in the second quarter of 2024 and $17.2 million in the third; the 10-K puts 2024 at about $47.2 million. Cyber insurance proceeds were then recognised as income: $10.0 million in the fourth quarter of 2024, $30.0 million in the first quarter of 2025 and $10.0 million in the second, $40.0 million for 2025. <a data-src='q241024'></a> <a data-src='k250219'></a> <a data-src='q250424'></a> <a data-src='q250724'></a> <a data-src='k260223'></a>",
+     "zh": "10-Q 估计停机使 2024 年二季度税前利润减少约 3,000 万美元，三季度减少 1,720 万美元；10-K 称 2024 年合计约 4,720 万美元。之后网络保险赔付确认为收益：2024 年四季度 1,000 万美元，2025 年一季度 3,000 万美元、二季度 1,000 万美元，2025 年合计 4,000 万美元。<a data-src='q241024'></a> <a data-src='k250219'></a> <a data-src='q250424'></a> <a data-src='q250724'></a> <a data-src='k260223'></a>"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "q241024",
+     "text": "We estimate the disruption from the CDK outage negatively impacted reported income before taxes by approximately $30.0 million and $17.2 million during the three months June 30 and September 30, 2024, respectively, which includes approximately $11.6 million and $1.8 million in additional compensation expenses incurred as a result of the incident, respectively.",
+     "gl": {
+      "en": "",
+      "zh": "我们估计，CDK 停机造成的干扰使截至 2024年6月30日 和 9月30日 的三个月报告税前利润分别减少约 3,000 万美元和 1,720 万美元，其中分别包括约 1,160 万美元和 180 万美元因事件产生的额外薪酬费用。"
+     },
+     "cite": {
+      "en": "10-Q Q3 2024 · MD&amp;A",
+      "zh": "10-Q 2024 年 Q3 · MD&amp;A"
+     }
+    },
+    {
+     "src": "q250724",
+     "text": "In connection with the CDK outage, we recognized $10.0 million in pre-tax income from cyber insurance proceeds during the three months ended December 31, 2024, $30.0 million in pre-tax income from cyber insurance proceeds during the three months ended March 31, 2025, and $10.0 million in pre-tax income from cyber insurance proceeds during the three months ended June 30, 2025, which were each recorded as a reduction to selling, general and administrative expenses.",
+     "gl": {
+      "en": "",
+      "zh": "就 CDK 停机，我们在截至 2024年12月31日 的三个月确认网络保险赔付税前收益 1,000 万美元，在截至 2025年3月31日 的三个月确认 3,000 万美元，在截至 2025年6月30日 的三个月确认 1,000 万美元，均作为销售、一般及管理费用的减项入账。"
+     },
+     "cite": {
+      "en": "10-Q Q2 2025 · MD&amp;A",
+      "zh": "10-Q 2025 年 Q2 · MD&amp;A"
+     }
+    },
+    {
+     "src": "q240808",
+     "text": "While the CRM remained, and certain CDK applications continue to remain unavailable into the third quarter, we do not anticipate a material impact to our business, including our results of operations or financial condition, beyond those experienced in the quarter ended June 30, 2024.",
+     "gl": {
+      "en": "",
+      "zh": "虽然 CRM 及部分 CDK 应用在第三季度仍无法使用，但我们预计，除截至 2024年6月30日 的季度已经历的影响外，不会对业务（包括经营成果或财务状况）产生重大影响。"
+     },
+     "cite": {
+      "en": "10-Q Q2 2024 · MD&amp;A",
+      "zh": "10-Q 2024 年 Q2 · MD&amp;A"
+     }
+    }
+   ]
+  },
+  {
+   "ex": "price",
+   "nodes": true,
+   "k": {
+    "en": "Share price",
+    "zh": "股价"
+   },
+   "h": {
+    "en": "The fall came with the outage, before the filings; the results day went the other way",
+    "zh": "下跌发生在停机时、申报之前；业绩日则反向上涨"
+   },
+   "ps": [
+    {
+     "en": "CDK suspended its systems on 19 June, a market holiday. On 20 June SAH fell 2.8% while the consumer-discretionary ETF was flat (+0.1%). From the close on 18 June to the close on 5 July, when the Item 1.05 8-K came out after the close, SAH fell 8.4% while SPY rose 1.5% and XLY 4.9%. On the first trading days after the two 8-Ks it rose 1.2% and 1.0%. <a data-src='x8_1'></a> <a data-src='k8_1'></a>",
+     "zh": "CDK 于 6月19日（美股休市日）暂停系统。6月20日 SAH 下跌 2.8%，可选消费 ETF 基本持平（+0.1%）。从 6月18日收盘到 7月5日收盘（Item 1.05 8-K 当天收盘后提交），SAH 下跌 8.4%，SPY 上涨 1.5%，XLY 上涨 4.9%。两份 8-K 之后的首个交易日，SAH 分别上涨 1.2% 和 1.0%。 <a data-src='x8_1'></a> <a data-src='k8_1'></a>"
+    },
+    {
+     "en": "Second-quarter results came before the open on 5 August with the $30.0 million estimate; SAH rose 3.4% on a day when SPY fell 2.9%. The 8-K/A followed after the close, and SAH fell 0.4% the next day. Over the whole window, from the close on 5 July to 24 December, SAH gained 24.2%, against +9.1% for SPY and +24.4% for XLY; its largest one-day move, +10.6% on 6 November, came the day after the US election. <a data-src='e_q2'></a> <a data-src='k8_2'></a> <a data-src='e_q3'></a>",
+     "zh": "二季度业绩于 8月5日开盘前发布，给出 3,000 万美元的估计；当天 SPY 下跌 2.9%，SAH 上涨 3.4%。8-K/A 于当天收盘后提交，次日 SAH 下跌 0.4%。整个窗口（7月5日收盘至 12月24日）SAH 上涨 24.2%，SPY 上涨 9.1%，XLY 上涨 24.4%；最大的单日波动是美国大选次日 11月6日 的 +10.6%。 <a data-src='e_q2'></a> <a data-src='k8_2'></a> <a data-src='e_q3'></a>"
+    },
+    {
+     "en": "All moves are computed from daily adjusted closes (Tiingo). No Reuters, AP, WSJ, Bloomberg, CNBC or S&amp;P Global report of Sonic’s filings could be verified with a byline, so the chart has no press markers and no press figure to compare with.",
+     "zh": "所有涨跌幅均按 Tiingo 的日调整收盘价计算。没有找到能核实署名的路透社、美联社、华尔街日报、彭博社、CNBC 或标普全球对 Sonic 申报的报道，因此图中没有媒体标记，也没有可对照的媒体数字。"
+    },
+    {
+     "en": "Dated events in Exhibit C3 (numbers match the chart):",
+     "zh": "图表 C3 中的事件（编号与图中一致）："
+    }
+   ]
+  },
+  {
+   "ex": "matrix",
+   "k": {
+    "en": "Item 1C before and after",
+    "zh": "事发前后的 Item 1C"
+   },
+   "h": {
+    "en": "What the annual report said about governance",
+    "zh": "年报里的治理表述"
+   },
+   "ps": [
+    {
+     "en": "The fiscal 2023 Item 1C was filed in February 2024, before the outage, so here there is a before-and-after comparison. Read by hand, the fiscal 2023 version says prior incidents had not materially affected the business. From fiscal 2024 that sentence is gone; Item 1C instead names the CDK outage, describes the restoration of the affected systems by 31 July 2024 and says results in the second and third quarters of 2024 were adversely affected. The fiscal 2025 version keeps a shorter account. The rule-coded “prior incident” row is off in both later years although the outage is named. The security lead, a Vice President of Information Security, is the same in all three years.",
+     "zh": "2023 财年 Item 1C 于 2024 年 2 月、停机前提交，所以本案可以做事发前后对比。人工阅读原文：2023 财年版本称过往事件没有对业务产生重大影响。从 2024 财年起这句话被删去；Item 1C 改为点名 CDK 停机，描述受影响系统在 2024年7月31日 前恢复，并称 2024 年二、三季度业绩受到不利影响。2025 财年版本保留了较短的叙述。规则编码的“提及过往事件”一行在之后两年都为否，但停机已被点名。安全负责人三年都是信息安全副总裁。"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "k240222",
+     "text": "While prior incidents have not materially affected our business strategy, results of operations or financial condition, and although our processes are designed to help prevent, detect, respond to, and mitigate the impact of such incidents, there is no guarantee that a future cyber incident would not materially affect our business strategy, results of operations or financial condition.",
+     "gl": {
+      "en": "",
+      "zh": "虽然过往事件没有对我们的业务战略、经营成果或财务状况产生重大影响，且我们的流程旨在帮助预防、发现、应对和减轻此类事件的影响，但不能保证未来的网络事件不会对我们的业务战略、经营成果或财务状况产生重大影响。"
+     },
+     "cite": {
+      "en": "10-K FY2023 · Item 1C (before the outage)",
+      "zh": "10-K 2023 财年 · Item 1C（停机前）"
+     }
+    },
+    {
+     "src": "k250219",
+     "text": "As a result of the CDK outage, our business and results of operations during the second and third fiscal quarters of 2024 were adversely affected.",
+     "gl": {
+      "en": "",
+      "zh": "由于 CDK 停机，我们 2024 年第二、第三财季的业务和经营成果受到不利影响。"
+     },
+     "cite": {
+      "en": "10-K FY2024 · Item 1C",
+      "zh": "10-K 2024 财年 · Item 1C"
+     }
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "focus": "mat",
+   "k": {
+    "en": "Observations",
+    "zh": "观察"
+   },
+   "h": {
+    "en": "What the filings show, without a verdict",
+    "zh": "申报文件呈现了什么（不作评判）"
+   },
+   "list": [
+    {
+     "en": "<strong>Timing.</strong> CDK suspended its systems on 19 June. Sonic filed under Item 8.01 two days later, under Item 1.05 on 5 July and amended on 5 August, after second-quarter results. All three filings came after the close.",
+     "zh": "<strong>节奏。</strong>CDK 于 6月19日暂停系统。Sonic 两天后按 Item 8.01 申报，7月5日按 Item 1.05 申报，8月5日（二季度业绩发布当天）提交修订。三份申报都在收盘后提交。"
+    },
+    {
+     "en": "<strong>Wording.</strong> The scope narrowed as it firmed: “not yet determined”, then “reasonably likely” material to the second quarter, then material to that quarter but not beyond. The pipeline codes the Item 8.01 filing “not yet determined” and both Item 1.05 filings “material”.",
+     "zh": "<strong>措辞。</strong>范围随结论确定而收窄：先是“尚未确定”，然后是对二季度“很可能”重大，最后是对该季度重大、此外不重大。流水线把 Item 8.01 申报编码为“尚未确定”，两份 Item 1.05 申报都编码为“重大”。"
+    },
+    {
+     "en": "<strong>Cost channel.</strong> Lost sales, not response costs: the estimates are mostly lost income, with extra compensation as the named expense. The 10-Q for Q2 2024 expected no material impact beyond that quarter; the next 10-Q estimated $17.2 million for the third quarter. Insurance then paid $10.0 million in Q4 2024 and $40.0 million in 2025.",
+     "zh": "<strong>成本渠道。</strong>主要是销售损失，而非应对成本：估计数大部分是减少的收入，点名的费用是额外薪酬。2024 年 Q2 的 10-Q 预计该季度之后不会有重大影响；下一份 10-Q 估计三季度影响 1,720 万美元。之后保险在 2024 年 Q4 赔付 1,000 万美元，2025 年赔付 4,000 万美元。"
+    },
+    {
+     "en": "<strong>Item 1C.</strong> After the outage, Item 1C drops “prior incidents have not materially affected” and names the CDK outage instead; the rule-coded “prior incident” row misses it.",
+     "zh": "<strong>Item 1C。</strong>停机后，Item 1C 删去“过往事件未产生重大影响”，改为点名 CDK 停机；规则编码的“提及过往事件”一行漏掉了它。"
+    },
+    {
+     "en": "<strong>Share price.</strong> SAH fell 8.4% from the eve of the outage to the Item 1.05 8-K, against +4.9% for the consumer ETF; on the days after each filing it moved by about 1% or less. On the results day with the $30.0 million estimate it rose 3.4% while the market fell.",
+     "zh": "<strong>股价。</strong>从停机前一天到 Item 1.05 8-K，SAH 下跌 8.4%，可选消费 ETF 上涨 4.9%；每份申报次日的波动约在 1% 以内。公布 3,000 万美元估计的业绩日，大盘下跌，SAH 上涨 3.4%。"
+    }
+   ]
+  }
+ ],
+ "rail": [
+  {
+   "h": {
+    "en": "Company",
+    "zh": "公司"
+   },
+   "rows": [
+    [
+     {
+      "en": "Ticker",
+      "zh": "代码"
+     },
+     "SAH"
+    ],
+    [
+     {
+      "en": "Name",
+      "zh": "名称"
+     },
+     {
+      "en": "Sonic Automotive",
+      "zh": "Sonic Automotive"
+     }
+    ],
+    [
+     "CIK",
+     "0001043509"
+    ],
+    [
+     {
+      "en": "Sector",
+      "zh": "行业"
+     },
+     {
+      "en": "Consumer Discretionary",
+      "zh": "可选消费"
+     }
+    ],
+    [
+     {
+      "en": "S&amp;P 500",
+      "zh": "标普 500"
+     },
+     {
+      "en": "No",
+      "zh": "否"
+     }
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Incident",
+    "zh": "事件"
+   },
+   "rows": [
+    [
+     {
+      "en": "CDK outage began",
+      "zh": "CDK 停摆开始"
+     },
+     {
+      "en": "19 Jun 2024",
+      "zh": "2024年6月19日"
+     }
+    ],
+    [
+     {
+      "en": "First 8-K (Item 8.01)",
+      "zh": "首份 8-K（Item 8.01）"
+     },
+     {
+      "en": "21 Jun 2024",
+      "zh": "2024年6月21日"
+     }
+    ],
+    [
+     {
+      "en": "First Item 1.05 8-K",
+      "zh": "首份 Item 1.05 8-K"
+     },
+     {
+      "en": "5 Jul 2024",
+      "zh": "2024年7月5日"
+     }
+    ],
+    [
+     {
+      "en": "Days to Item 1.05 8-K",
+      "zh": "距 Item 1.05 8-K 天数"
+     },
+     "16"
+    ],
+    [
+     {
+      "en": "8-K/A filed",
+      "zh": "8-K/A 份数"
+     },
+     "1"
+    ],
+    [
+     {
+      "en": "Materiality (hand-coded)",
+      "zh": "重大性（人工编码）"
+     },
+     {
+      "en": "material",
+      "zh": "重大"
+     }
+    ],
+    [
+     {
+      "en": "Financial effect",
+      "zh": "财务影响"
+     },
+     {
+      "en": "material",
+      "zh": "重大"
+     }
+    ],
+    [
+     {
+      "en": "Automatic code",
+      "zh": "自动编码"
+     },
+     {
+      "en": "not yet determined → material",
+      "zh": "尚未确定 → 重大"
+     }
+    ],
+    [
+     {
+      "en": "Flags",
+      "zh": "标记"
+     },
+     {
+      "en": "operations disrupted, third party involved",
+      "zh": "运营中断、涉及第三方"
+     }
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Key figures",
+    "zh": "关键数字"
+   },
+   "rows": [
+    [
+     {
+      "en": "Q2 2024 EPS effect (estimate)",
+      "zh": "2024 年 Q2 每股收益影响（估计）"
+     },
+     [
+      {
+       "en": "≈ −$0.64 of $1.18",
+       "zh": "约 −0.64 美元（共 1.18 美元）"
+      },
+      "k8_2"
+     ]
+    ],
+    [
+     {
+      "en": "Estimated effect on 2024 pre-tax income",
+      "zh": "对 2024 年税前利润的估计影响"
+     },
+     [
+      {
+       "en": "≈ $47.2 million",
+       "zh": "约 4,720 万美元"
+      },
+      "k250219"
+     ]
+    ],
+    [
+     {
+      "en": "Cyber insurance proceeds, Q4 2024",
+      "zh": "网络保险赔付，2024 年 Q4"
+     },
+     [
+      {
+       "en": "$10.0 million",
+       "zh": "1,000 万美元"
+      },
+      "q250424"
+     ]
+    ],
+    [
+     {
+      "en": "Cyber insurance proceeds, 2025",
+      "zh": "网络保险赔付，2025 年"
+     },
+     [
+      {
+       "en": "$40.0 million",
+       "zh": "4,000 万美元"
+      },
+      "k260223"
+     ]
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Item 1C before the incident",
+    "zh": "事发前的 Item 1C"
+   },
+   "rows": [
+    [
+     {
+      "en": "Security lead",
+      "zh": "安全负责人"
+     },
+     {
+      "en": "a security vice-president or director",
+      "zh": "安全副总裁或总监"
+     }
+    ],
+    [
+     {
+      "en": "Reports to",
+      "zh": "汇报对象"
+     },
+     {
+      "en": "not stated",
+      "zh": "未说明"
+     }
+    ],
+    [
+     {
+      "en": "Words",
+      "zh": "词数"
+     },
+     "547"
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "src": "k240222",
+   "label": {
+    "en": "10-K FY2023",
+    "zh": "10-K 2023 财年"
+   }
+  },
+  {
+   "src": "x8_1",
+   "label": {
+    "en": "8-K (Item 8.01) · 21 Jun 2024",
+    "zh": "8-K（Item 8.01）· 2024年6月21日"
+   }
+  },
+  {
+   "src": "k8_1",
+   "label": {
+    "en": "8-K · 5 Jul 2024",
+    "zh": "8-K · 2024年7月5日"
+   }
+  },
+  {
+   "src": "k8_2",
+   "label": {
+    "en": "8-K/A · 5 Aug 2024",
+    "zh": "8-K/A · 2024年8月5日"
+   }
+  },
+  {
+   "src": "q240808",
+   "label": {
+    "en": "10-Q Q2 2024",
+    "zh": "10-Q 2024 年 Q2"
+   }
+  },
+  {
+   "src": "q241024",
+   "label": {
+    "en": "10-Q Q3 2024",
+    "zh": "10-Q 2024 年 Q3"
+   }
+  },
+  {
+   "src": "k250219",
+   "label": {
+    "en": "10-K FY2024",
+    "zh": "10-K 2024 财年"
+   }
+  },
+  {
+   "src": "q250424",
+   "label": {
+    "en": "10-Q Q1 2025",
+    "zh": "10-Q 2025 年 Q1"
+   }
+  },
+  {
+   "src": "q250724",
+   "label": {
+    "en": "10-Q Q2 2025",
+    "zh": "10-Q 2025 年 Q2"
+   }
+  },
+  {
+   "src": "q251023",
+   "label": {
+    "en": "10-Q Q3 2025",
+    "zh": "10-Q 2025 年 Q3"
+   }
+  },
+  {
+   "src": "k260223",
+   "label": {
+    "en": "10-K FY2025",
+    "zh": "10-K 2025 财年"
+   }
+  },
+  {
+   "src": "e_q2",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q2 2024 results) · 5 Aug 2024",
+    "zh": "8-K 附件 99.1（2024 年二季度业绩）· 2024年8月5日"
+   }
+  },
+  {
+   "src": "e_q3",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q3 2024 results) · 24 Oct 2024",
+    "zh": "8-K 附件 99.1（2024 年三季度业绩）· 2024年10月24日"
+   }
+  }
+ ],
+ "price": {
+  "win": [
+   "2024-05-21",
+   "2024-12-24"
+  ],
+  "base": "2024-07-05",
+  "peers": [
+   "SPY",
+   "XLY"
+  ],
+  "nodes": [
+   {
+    "d": "2024-06-21",
+    "kind": "sec",
+    "src": "x8_1",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Item 8.01 8-K (after the close)",
+     "zh": "Item 8.01 8-K（收盘后提交）"
+    },
+    "note": {
+     "en": "Filed after the close: CDK suspended systems on 19 June; dealerships open on workarounds; materiality not yet determined. SAH −2.8% on 20 June, the first trading day after the outage (XLY +0.1%); −1.3% on 21 June and +1.2% on 24 June (XLY −0.4%).",
+     "zh": "收盘后提交：CDK 于 6月19日暂停系统；经销店靠替代方案营业；重大性尚未确定。停机后首个交易日 6月20日 SAH 下跌 2.8%（XLY +0.1%）；6月21日 下跌 1.3%，6月24日 上涨 1.2%（XLY −0.4%）。"
+    }
+   },
+   {
+    "d": "2024-07-05",
+    "kind": "sec",
+    "src": "k8_1",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Item 1.05 8-K (after the close)",
+     "zh": "Item 1.05 8-K（收盘后提交）"
+    },
+    "note": {
+     "en": "Filed after the close: reasonably likely to be material to second-quarter results because vehicle sales slowed. SAH −2.8% on 5 July before the filing (XLY +0.8%) and +1.0% on 8 July (XLY +0.1%).",
+     "zh": "收盘后提交：由于汽车销售放缓，事件很可能对二季度业绩产生重大影响。申报前的 7月5日 SAH 下跌 2.8%（XLY +0.8%），7月8日 上涨 1.0%（XLY +0.1%）。"
+    }
+   },
+   {
+    "d": "2024-08-05",
+    "kind": "earn",
+    "src": "e_q2",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q2 2024 results (before the open)",
+     "zh": "2024 年二季度业绩（开盘前）"
+    },
+    "note": {
+     "en": "Released before the open: the outage cut second-quarter pre-tax income by about $30.0 million, or $0.64 a share. SAH +3.4% on 5 August while SPY fell 2.9% and XLY 2.8%.",
+     "zh": "开盘前发布：停机使二季度税前利润减少约 3,000 万美元，即每股 0.64 美元。8月5日 SAH 上涨 3.4%，SPY 下跌 2.9%，XLY 下跌 2.8%。"
+    }
+   },
+   {
+    "d": "2024-08-05",
+    "kind": "sec",
+    "src": "k8_2",
+    "by": "SEC 8-K/A",
+    "label": {
+     "en": "8-K/A (after the close)",
+     "zh": "8-K/A（收盘后提交）"
+    },
+    "note": {
+     "en": "Filed after the close: material to the second quarter, about $0.64 of $1.18 diluted EPS; not reasonably likely to be material beyond that. SAH −0.4% on 6 August (XLY +1.1%).",
+     "zh": "收盘后提交：对二季度重大，影响约 0.64 美元（稀释每股收益 1.18 美元）；此外不太可能重大。8月6日 SAH 下跌 0.4%（XLY +1.1%）。"
+    }
+   },
+   {
+    "d": "2024-08-08",
+    "kind": "sec",
+    "src": "q240808",
+    "by": "SEC 10-Q",
+    "label": {
+     "en": "10-Q (after the close)",
+     "zh": "10-Q（收盘后提交）"
+    },
+    "note": {
+     "en": "Filed after the close: $30.0 million estimate, including about $11.6 million of extra compensation; no material impact expected beyond the quarter. SAH −0.1% on 9 August (XLY +0.3%).",
+     "zh": "收盘后提交：估计 3,000 万美元，其中约 1,160 万美元为额外薪酬；预计季度之后不会有重大影响。8月9日 SAH 下跌 0.1%（XLY +0.3%）。"
+    }
+   },
+   {
+    "d": "2024-10-24",
+    "kind": "earn",
+    "src": "e_q3",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q3 2024 results (before the open)",
+     "zh": "2024 年三季度业绩（开盘前）"
+    },
+    "note": {
+     "en": "Released before the open: CDK-related disruption through July hurt the franchised dealerships; the 10-Q that evening put the third-quarter effect at about $17.2 million. SAH +3.6% on 24 October (XLY +3.2%).",
+     "zh": "开盘前发布：7 月持续的 CDK 相关干扰拖累了特许经销店；当晚的 10-Q 估计三季度影响约 1,720 万美元。10月24日 SAH 上涨 3.6%（XLY +3.2%）。"
+    }
+   }
+  ]
+ },
+ "notes": {
+  "en": "Facts come from the linked filings and dated news reports. Share prices are descriptive context only: no abnormal returns or statistical tests. Filing times are EDGAR acceptance times.",
+  "zh": "事实来自所链接的申报文件和有日期的新闻报道。股价仅作描述性背景，不计算超额收益，不做统计检验。申报时间按 EDGAR 受理时间。"
+ },
+ "zoom": [
+  "2024-06-10",
+  "2024-08-19"
+ ],
+ "cost": {
+  "label": {
+   "en": "Estimated effect and insurance proceeds",
+   "zh": "估计影响与保险赔付"
+  },
+  "series": [
+   {
+    "k": "est",
+    "label": {
+     "en": "Estimated effect on pre-tax income",
+     "zh": "对税前利润的估计影响"
+    },
+    "color": "primary"
+   },
+   {
+    "k": "ins",
+    "label": {
+     "en": "Cyber insurance proceeds (income)",
+     "zh": "网络保险赔付（收益）"
+    },
+    "color": "cat-2"
+   }
+  ],
+  "bars": [
+   {
+    "label": {
+     "en": "Q2 2024",
+     "zh": "2024 年 Q2"
+    },
+    "src": "q240808",
+    "vals": {
+     "est": 30.0
+    }
+   },
+   {
+    "label": {
+     "en": "Q3 2024",
+     "zh": "2024 年 Q3"
+    },
+    "src": "q241024",
+    "vals": {
+     "est": 17.2
+    }
+   },
+   {
+    "label": {
+     "en": "Q4 2024",
+     "zh": "2024 年 Q4"
+    },
+    "src": "k250219",
+    "vals": {
+     "ins": 10.0
+    }
+   },
+   {
+    "label": {
+     "en": "Q1 2025",
+     "zh": "2025 年 Q1"
+    },
+    "src": "q250424",
+    "vals": {
+     "ins": 30.0
+    }
+   },
+   {
+    "label": {
+     "en": "Q2 2025",
+     "zh": "2025 年 Q2"
+    },
+    "src": "q250724",
+    "vals": {
+     "ins": 10.0
+    }
+   }
+  ],
+  "note": {
+   "en": "As reported: the estimates include about $11.6 million (Q2 2024) and $1.8 million (Q3 2024) of extra compensation; the 10-K puts the 2024 effect at about <strong>$47.2 million</strong>, including about $13.4 million of extra compensation. The 8-K/A put the Q2 2024 effect at about $0.64 of $1.18 diluted EPS, before any recoveries. The 10-K for 2025 reports $40.0 million of proceeds for 2025. <a data-src=\"k8_2\">8-K/A ↗</a> <a data-src=\"k250219\">10-K 2024 ↗</a> <a data-src=\"k260223\">10-K 2025 ↗</a>",
+   "zh": "按原文：估计数中包括约 1,160 万美元（2024 年 Q2）和 180 万美元（2024 年 Q3）的额外薪酬；10-K 称 2024 年影响约 <strong>4,720 万美元</strong>，其中额外薪酬约 1,340 万美元。8-K/A 称 2024 年 Q2 的影响约为每股 0.64 美元（稀释每股收益 1.18 美元），未计任何赔付。2025 财年 10-K 披露 2025 年赔付 4,000 万美元。<a data-src=\"k8_2\">8-K/A ↗</a> <a data-src=\"k250219\">10-K 2024 ↗</a> <a data-src=\"k260223\">10-K 2025 ↗</a>"
+  }
+ }
+}

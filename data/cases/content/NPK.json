@@ -1,0 +1,28 @@
+{
+"short": ["National Presto Industries", "National Presto Industries"],
+"day0": "2025-03-01", "day0_label": ["Outage", "系统中断"],
+"h1": ["National Presto: an outage, a possible material impact, and then silence", "National Presto：系统中断、可能的重大影响，然后再无下文"],
+"dek": ["A cyber incident took down systems used for shipping, manufacturing and back-office work. National Presto said the impact could be material, and its later reports never gave a conclusion.", "一起网络事件导致发货、生产和后台系统停摆。National Presto 称影响可能是重大的，但之后的报告再也没有给出结论。"],
+"bg_h": ["A small industrial company with a short Item 1C", "Item 1C 篇幅很短的小型工业公司"],
+"what_h": ["Shipping, manufacturing and back office disrupted", "发货、生产和后台受影响"],
+"what": [
+ ["On 1 March 2025 National Presto had a system outage caused by a cybersecurity incident. Shipping and receiving, some manufacturing processes and back-office functions were affected while systems were restored; temporary measures kept critical functions going. <a data-src='k8_1'></a>",
+  "2025 年 3 月 1 日，National Presto 因网络安全事件出现系统中断。恢复系统期间，收发货、部分生产流程和后台职能受到影响，公司采取临时措施维持关键职能。<a data-src='k8_1'></a>"],
+ ["The forensic investigation had found no conclusive evidence at the time of the 8-K. The company notified law enforcement and said it would notify regulators and consumer protection agencies as required. <a data-src='k8_1'></a>",
+  "提交 8-K 时，取证调查尚未发现确凿证据。公司已通知执法部门，并表示将按规定通知监管机构和消费者保护机构。<a data-src='k8_1'></a>"]
+],
+"mat_h": ["“Could have the potential” to be material", "“可能有潜在的”重大影响"],
+"mat_ps": [["The 8-K said the full scope was not yet known and that the incident could have the potential to have a material impact on financial condition and results. No amendment followed. The pipeline coded the filing as “no statement”.",
+  "8-K 称全部影响范围尚不清楚，事件可能对财务状况和经营成果产生重大影响。此后没有修订。流水线把这份申报编码为“无表述”。"]],
+"quotes": [
+ {"src": "k8_1", "text": "While the full scope of the impact is not yet known, the incident could have the potential to have a material impact on the Registrant’s financial condition and results of operations.", "gl": ["A possible material impact, never resolved in a later filing.", "可能产生重大影响，后续申报从未给出结论。"]}
+],
+"out_h": ["No amendment, no cost figure", "没有修订，也没有成本数字"],
+"out": [["The 10-K for 2024, filed eight days later, mentions the outage. The 10-K for 2025 describes it in Item 1C as a temporary disruption during which critical functions were maintained. No 8-K/A and no cost figure were found in the filings gathered. <a data-src='k250314'></a> <a data-src='k260313'></a>",
+  "八天后提交的 2024 财年 10-K 提到了此次中断。2025 财年 10-K 在 Item 1C 中将其描述为暂时性中断，期间关键职能得以维持。在收集到的申报中没有找到 8-K/A，也没有成本数字。<a data-src='k250314'></a> <a data-src='k260313'></a>"]],
+"tl": {"k8_1": ["Item 1.05 8-K: outage; could have a material impact", "Item 1.05 8-K：系统中断；可能产生重大影响"],
+       "k250314": ["10-K FY2024 mentions the outage", "2024 财年 10-K 提及此次中断"],
+       "k260313": ["10-K FY2025: Item 1C describes the incident", "2025 财年 10-K：Item 1C 描述此次事件"]},
+"mat": {"k8_1": {"text": ["Could be material; never resolved", "可能重大；始终未下结论"]}},
+"issues": ["no 8-K/A resolving the possible material impact (broken chain: open question never closed)", "FY2025 Item 1C describes the incident, yet prior_incident_mentioned is false; review", "pipeline materiality code none; the 8-K says possibly material"]
+}

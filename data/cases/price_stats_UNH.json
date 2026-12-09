@@ -1,0 +1,89 @@
+{
+ "source": "Tiingo adjClose (cache)",
+ "peers": [
+  "SPY",
+  "XLV"
+ ],
+ "rows": [
+  {
+   "label": "8-K day (22 Feb)",
+   "from": "2024-02-21",
+   "to": "2024-02-22",
+   "UNH": 0.87,
+   "SPY": 2.07,
+   "UNH-SPY": -1.2,
+   "XLV": 1.18,
+   "UNH-XLV": -0.31
+  },
+  {
+   "label": "WSJ antitrust report (27 Feb)",
+   "from": "2024-02-26",
+   "to": "2024-02-27",
+   "UNH": -2.27,
+   "SPY": 0.19,
+   "UNH-SPY": -2.46,
+   "XLV": -0.24,
+   "UNH-XLV": -2.03
+  },
+  {
+   "label": "Day after CMS final rates (2 Apr)",
+   "from": "2024-04-01",
+   "to": "2024-04-02",
+   "UNH": -6.44,
+   "SPY": -0.64,
+   "UNH-SPY": -5.8,
+   "XLV": -1.56,
+   "UNH-XLV": -4.88
+  },
+  {
+   "label": "Q1 results day (16 Apr)",
+   "from": "2024-04-15",
+   "to": "2024-04-16",
+   "UNH": 5.22,
+   "SPY": -0.18,
+   "UNH-SPY": 5.4,
+   "XLV": 0.04,
+   "UNH-XLV": 5.18
+  },
+  {
+   "label": "Q2 results day (16 Jul)",
+   "from": "2024-07-15",
+   "to": "2024-07-16",
+   "UNH": 6.5,
+   "SPY": 0.59,
+   "UNH-SPY": 5.91,
+   "XLV": 1.43,
+   "UNH-XLV": 5.07
+  },
+  {
+   "label": "Cumulative: close 20 Feb -> close 15 Apr",
+   "from": "2024-02-20",
+   "to": "2024-04-15",
+   "UNH": -14.14,
+   "SPY": 1.87,
+   "UNH-SPY": -16.01,
+   "XLV": -4.13,
+   "UNH-XLV": -10.01
+  },
+  {
+   "label": "Cumulative: close 21 Feb -> close 15 Apr",
+   "from": "2024-02-21",
+   "to": "2024-04-15",
+   "UNH": -14.29,
+   "SPY": 1.77,
+   "UNH-SPY": -16.06,
+   "XLV": -4.34,
+   "UNH-XLV": -9.95
+  },
+  {
+   "label": "Whole window: close 22 Feb -> close 14 Aug",
+   "from": "2024-02-22",
+   "to": "2024-08-14",
+   "UNH": 11.01,
+   "SPY": 7.83,
+   "UNH-SPY": 3.18,
+   "XLV": 3.9,
+   "UNH-XLV": 7.11
+  }
+ ]
+}

@@ -1,0 +1,1267 @@
+{
+ "id": "UNH",
+ "ticker": "UNH",
+ "deep": true,
+ "company": "UnitedHealth Group Incorporated",
+ "cik": "0000731766",
+ "short": {
+  "en": "UnitedHealth Group",
+  "zh": "联合健康集团"
+ },
+ "sector": "Health Care",
+ "sp500": true,
+ "day0": "2024-02-21",
+ "filed": "2024-02-22",
+ "src": {
+  "k8": "https://www.sec.gov/Archives/edgar/data/731766/000073176624000045/unh-20240221.htm",
+  "k8a1": "https://www.sec.gov/Archives/edgar/data/731766/000073176624000085/unh-20240221.htm",
+  "k8a2": "https://www.sec.gov/Archives/edgar/data/731766/000073176624000150/unh-20240221.htm",
+  "e202": "https://www.sec.gov/Archives/edgar/data/731766/000073176624000146/unh-20240416.htm",
+  "k23": "https://www.sec.gov/Archives/edgar/data/731766/000073176624000081/unh-20231231.htm",
+  "q1": "https://www.sec.gov/Archives/edgar/data/731766/000073176624000155/unh-20240331.htm",
+  "q2": "https://www.sec.gov/Archives/edgar/data/731766/000073176624000262/unh-20240630.htm",
+  "q3": "https://www.sec.gov/Archives/edgar/data/731766/000073176624000323/unh-20240930.htm",
+  "k24": "https://www.sec.gov/Archives/edgar/data/731766/000073176625000063/unh-20241231.htm",
+  "q1_25": "https://www.sec.gov/Archives/edgar/data/731766/000073176625000131/unh-20250331.htm",
+  "k25": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000062/unh-20251231.htm",
+  "bl_doj": "https://news.bloomberglaw.com/antitrust/unitedhealth-faces-justice-department-antitrust-probe-wsj-says",
+  "spg_doj": "https://www.spglobal.com/market-intelligence/en/news-insights/articles/2024/3/unitedhealth-shares-feel-fallout-after-cyberattack-antitrust-report-80957653",
+  "rt_cms": "https://sg.finance.yahoo.com/news/us-health-insurers-slide-final-095047309.html",
+  "ap_q1": "https://abcnews.go.com/Business/wireStory/cyberattack-costs-hit-unitedhealth-1q-turns-expected-109303978",
+  "rt_q1": "https://www.aol.com/unitedhealth-takes-872-million-hit-100039332.html",
+  "ap_files": "https://abcnews.go.com/Health/wireStory/unitedhealth-wide-swath-patient-files-change-cyberattack-109534879",
+  "sfc": "https://www.finance.senate.gov/imo/media/doc/0501_witty_testimony.pdf",
+  "cnbc": "https://www.cnbc.com/2024/05/01/unitedhealth-ceo-says-company-paid-hackers-22-million-ransom.html",
+  "uhg_q2": "https://www.unitedhealthgroup.com/newsroom/2024/2024-07-16-uhg-reports-second-quarter-results.html",
+  "ap_q2": "https://abcnews.go.com/Business/wireStory/unitedhealth-strong-quarter-cyberattack-cautious-outlook-year-111982604"
+ },
+ "eyebrow": {
+  "en": "Case study · Item 1.05 incident · Health Care",
+  "zh": "案例研究 · Item 1.05 事件 · 医疗保健"
+ },
+ "h1": {
+  "en": "UnitedHealth Group and the Change Healthcare cyberattack",
+  "zh": "联合健康集团与<br>Change Healthcare 网络攻击"
+ },
+ "dek": {
+  "en": "A day after it found intruders in Change Healthcare’s systems, UnitedHealth filed an Item 1.05 8-K. Over the next two years its filings traced the disruption, the cost and the data review, while the materiality wording stayed the same.",
+  "zh": "发现 Change Healthcare 系统遭入侵的第二天，联合健康集团就提交了 Item 1.05 的 8-K。此后两年，它的申报文件记录了业务中断、成本和数据审查的进展，而关于重大性的措辞始终没有变化。"
+ },
+ "ex": {
+  "timeline": {
+   "title": {
+    "en": "Three Item 1.05 filings in nine weeks; none called the incident material",
+    "zh": "九周内三份 Item 1.05 申报，没有一份认定事件重大"
+   },
+   "src": {
+    "en": "Source: SEC EDGAR, UnitedHealth Group 8-K and 8-K/A (Item 1.05), 10-Q and 10-K, Feb 2024 – Mar 2026. The left panel zooms into Feb–May 2024.",
+    "zh": "来源：SEC EDGAR，联合健康集团 8-K 与 8-K/A（Item 1.05）、10-Q、10-K，2024年2月至2026年3月。左侧面板放大显示 2024年2–5月。"
+   }
+  },
+  "cost": {
+   "title": {
+    "en": "Direct response costs and Optum Insight business disruption by quarter, as disclosed in the 10-Q filings (Q1–Q3 2024)",
+    "zh": "按季度披露的直接应对成本与 Optum Insight 业务中断影响（2024 年第一至第三季度，取自 10-Q 原文）"
+   },
+   "src": {
+    "en": "Source: UnitedHealth Group 10-Q for Q1, Q2 and Q3 2024, three-month figures as disclosed, $ millions: direct response costs (an expense) stacked with Optum Insight business disruption (mostly lost revenue, not an expense); the basis differs by company, as each discloses it. Bar tops add the two. The 10-K reports only full-year totals, so no fourth-quarter figure is shown.",
+    "zh": "来源：联合健康集团 2024 年第一至第三季度 10-Q 中披露的单季数字，单位百万美元：直接应对成本（费用）与 Optum Insight 业务中断影响（主要是收入损失，不是费用）叠加；口径因公司披露而异。柱顶数字为两者之和。10-K 只披露全年合计，因此不显示第四季度。"
+   }
+  },
+  "matrix": {
+   "title": {
+    "en": "Item 1C added a framework, exercises and a board adviser; its length stayed near 800 words",
+    "zh": "Item 1C 加入了框架、演练和董事会顾问，篇幅仍在 800 词左右"
+   },
+   "src": {
+    "en": "Source: Item 1C of the 10-K for fiscal 2023, 2024 and 2025. † = read from the text by hand; other rows are rule-coded by this project’s pipeline.",
+    "zh": "来源：2023、2024、2025 财年 10-K 的 Item 1C。† = 人工阅读原文判断；其余行由本项目的规则编码得出。"
+   }
+  },
+  "price": {
+   "title": {
+    "en": "The largest daily moves in the window came on earnings and policy days, not on the Item 1.05 filings",
+    "zh": "窗口内最大的单日波动出现在业绩和政策消息日，而不在 Item 1.05 申报日"
+   },
+   "src": {
+    "en": "Prices: Tiingo, daily adjusted close, rebased to 100 at the close on 22 Feb 2024 (first 8-K); SPY = S&amp;P 500 ETF, XLV = health-care ETF. Window: 30 trading days before to 120 after. Events: SEC EDGAR, company releases, the Senate Finance Committee, AP, Reuters, Bloomberg Law and S&amp;P Global; each marker links to its source. Descriptive only; no abnormal returns.",
+    "zh": "股价：Tiingo 日调整收盘价，以 2024年2月22日（首份 8-K）收盘为 100；SPY 为标普 500 ETF，XLV 为医疗保健 ETF。窗口：前 30 至后 120 个交易日。事件：SEC EDGAR、公司公告、参议院财政委员会、美联社、路透社、Bloomberg Law 和 S&amp;P Global；每个标记都链接到出处。仅作描述，不计算超额收益。"
+   }
+  }
+ },
+ "zoom": [
+  "2024-01-10",
+  "2024-05-20"
+ ],
+ "timeline": [
+  {
+   "d": "2024-02-22",
+   "lane": 0,
+   "src": "k8",
+   "label": {
+    "en": "8-K",
+    "zh": "8-K"
+   },
+   "desc": {
+    "en": "Initial Item 1.05 report: actor described as “suspected nation-state associated”; duration and extent of disruption cannot be estimated; not determined to be material.",
+    "zh": "首次 Item 1.05 报告：攻击者被描述为“疑似与国家相关”；无法估计中断的持续时间和范围；未认定为重大。"
+   },
+   "mat": true
+  },
+  {
+   "d": "2024-03-08",
+   "lane": 0,
+   "src": "k8a1",
+   "label": {
+    "en": "8-K/A",
+    "zh": "8-K/A"
+   },
+   "desc": {
+    "en": "Amendment 1: attackers now “cybercrime threat actors”; restoration timeline for pharmacy, claims and payment services. Still not determined to be material.",
+    "zh": "第一次修订：攻击者改称“网络犯罪威胁行为者”；给出药房、理赔和支付服务的恢复时间表。仍未认定为重大。"
+   },
+   "mat": true
+  },
+  {
+   "d": "2024-04-24",
+   "lane": 0,
+   "src": "k8a2",
+   "label": {
+    "en": "8-K/A",
+    "zh": "8-K/A"
+   },
+   "desc": {
+    "en": "Amendment 2: points to a press release on the data review and support for affected individuals and providers.",
+    "zh": "第二次修订：指向一份关于数据审查、以及向受影响个人和医疗机构提供支持的新闻稿。"
+   },
+   "mat": true
+  },
+  {
+   "d": "2024-02-28",
+   "lane": 1,
+   "src": "k23",
+   "label": {
+    "en": "10-K FY23",
+    "zh": "10-K 2023"
+   },
+   "desc": {
+    "en": "First Item 1C. Adds a paragraph on the incident: “not determined … reasonably likely to materially impact”.",
+    "zh": "第一份 Item 1C，加了一段关于事件的说明：“尚未认定……合理可能产生重大影响”。"
+   },
+   "mat": true
+  },
+  {
+   "d": "2024-05-09",
+   "lane": 1,
+   "src": "q1",
+   "label": {
+    "en": "10-Q Q1",
+    "zh": "10-Q Q1"
+   },
+   "desc": {
+    "en": "First cost figures: $593M direct response costs and $279M Optum Insight business disruption; ≈$3.9B in provider loans and advances.",
+    "zh": "首次披露成本：直接应对成本 5.93 亿美元，Optum Insight 业务中断 2.79 亿美元；向医疗机构提供约 39 亿美元贷款和预付款。"
+   },
+   "mat": false
+  },
+  {
+   "d": "2024-08-09",
+   "lane": 1,
+   "src": "q2",
+   "label": {
+    "en": "10-Q Q2",
+    "zh": "10-Q Q2"
+   },
+   "desc": {
+    "en": "Majority of services restored. Change Healthcare gave HIPAA breach notice in June; individual notices from late July.",
+    "zh": "大部分服务已恢复。Change Healthcare 于 6 月依据 HIPAA 发布泄露公告，7 月下旬开始通知个人。"
+   },
+   "mat": false
+  },
+  {
+   "d": "2024-11-04",
+   "lane": 1,
+   "src": "q3",
+   "label": {
+    "en": "10-Q Q3",
+    "zh": "10-Q Q3"
+   },
+   "desc": {
+    "en": "Nine-month direct response costs reach $1.7B; impact expected to continue “at a lesser extent” in 2025.",
+    "zh": "前九个月直接应对成本达 17 亿美元；预计 2025 年影响“程度较低”地延续。"
+   },
+   "mat": false
+  },
+  {
+   "d": "2025-02-27",
+   "lane": 1,
+   "src": "k24",
+   "label": {
+    "en": "10-K FY24",
+    "zh": "10-K 2024"
+   },
+   "desc": {
+    "en": "≈190 million individuals affected; full-year direct response costs $2.2B. Item 1C no longer mentions the incident.",
+    "zh": "受影响个人约 1.9 亿；全年直接应对成本 22 亿美元。Item 1C 不再提及这次事件。"
+   },
+   "mat": true
+  },
+  {
+   "d": "2026-03-02",
+   "lane": 1,
+   "src": "k25",
+   "label": {
+    "en": "10-K FY25",
+    "zh": "10-K 2025"
+   },
+   "desc": {
+    "en": "Item 1C rewritten around the NIST framework; XBRL tag “materially affected” = false.",
+    "zh": "Item 1C 围绕 NIST 框架重写；XBRL 标签“已产生重大影响” = 否。"
+   },
+   "mat": true
+  }
+ ],
+ "materiality": [
+  {
+   "from": "2024-02-22",
+   "to": "2025-02-27",
+   "text": {
+    "en": "“Not determined … reasonably likely to materially impact”",
+    "zh": "“尚未认定……合理可能产生重大影响”"
+   }
+  },
+  {
+   "from": "2025-02-27",
+   "to": "2026-03-31",
+   "text": {
+    "en": "Standard Item 1C line: no risk has “materially affected”",
+    "zh": "Item 1C 标准句：未发现已产生重大影响的风险"
+   }
+  }
+ ],
+ "cost": {
+  "series": [
+   {
+    "k": "direct",
+    "label": {
+     "en": "Direct response costs",
+     "zh": "直接应对成本"
+    },
+    "color": "primary"
+   },
+   {
+    "k": "disrupt",
+    "label": {
+     "en": "Optum Insight business disruption (not an expense)",
+     "zh": "Optum Insight 业务中断影响（非费用项）"
+    },
+    "color": "cat-2"
+   }
+  ],
+  "bars": [
+   {
+    "label": {
+     "en": "Q1 2024",
+     "zh": "2024 年 Q1"
+    },
+    "src": "q1",
+    "vals": {
+     "direct": 593,
+     "disrupt": 279
+    }
+   },
+   {
+    "label": {
+     "en": "Q2 2024",
+     "zh": "2024 年 Q2"
+    },
+    "src": "q2",
+    "vals": {
+     "direct": 776,
+     "disrupt": 334
+    }
+   },
+   {
+    "label": {
+     "en": "Q3 2024",
+     "zh": "2024 年 Q3"
+    },
+    "src": "q3",
+    "vals": {
+     "direct": 341,
+     "disrupt": 134
+    }
+   }
+  ],
+  "extra": {
+   "label": {
+    "en": "Interest-free loans to care providers, cumulative",
+    "zh": "向医疗机构提供的无息贷款（累计）"
+   },
+   "items": [
+    {
+     "v": {
+      "en": "≈ $3.9B",
+      "zh": "约 39 亿美元"
+     },
+     "note": {
+      "en": "as of 31 Mar",
+      "zh": "截至 3月31日"
+     }
+    },
+    {
+     "v": {
+      "en": "> $9B",
+      "zh": "超过 90 亿美元"
+     },
+     "note": {
+      "en": "as of 30 Jun",
+      "zh": "截至 6月30日"
+     }
+    },
+    {
+     "v": {
+      "en": "≈ $9B",
+      "zh": "近 90 亿美元"
+     },
+     "note": {
+      "en": "as of 30 Sep",
+      "zh": "截至 9月30日"
+     }
+    }
+   ]
+  },
+  "note": {
+   "en": "Full year 2024, per the 10-K: direct response costs <strong>$2.2 billion</strong>; Optum Insight business disruption <strong>$867 million</strong>; interest-free loans of more than $9 billion through 31 December. <a data-src=\"k24\">10-K FY2024 ↗</a>",
+   "zh": "2024 全年（据 10-K）：直接应对成本 <strong>22 亿美元</strong>；Optum Insight 业务中断影响 <strong>8.67 亿美元</strong>；截至 12 月 31 日无息贷款超过 90 亿美元。<a data-src=\"k24\">10-K 2024 财年 ↗</a>"
+  },
+  "label": {
+   "en": "Reported costs and disruption",
+   "zh": "报告成本与业务中断"
+  }
+ },
+ "item1c": {
+  "years": [
+   {
+    "fy": "2023",
+    "filed": "2024-02-28",
+    "words": 800,
+    "src": "k23"
+   },
+   {
+    "fy": "2024",
+    "filed": "2025-02-27",
+    "words": 790,
+    "src": "k24"
+   },
+   {
+    "fy": "2025",
+    "filed": "2026-03-02",
+    "words": 805,
+    "src": "k25"
+   }
+  ],
+  "rows": [
+   {
+    "label": {
+     "en": "Named security lead",
+     "zh": "安全负责人头衔"
+    },
+    "v": [
+     "CISO",
+     "CSO",
+     "CSO"
+    ],
+    "how": "read"
+   },
+   {
+    "label": {
+     "en": "Discloses lead’s years of experience",
+     "zh": "披露负责人从业年限"
+    },
+    "v": [
+     0,
+     1,
+     1
+    ],
+    "how": "read"
+   },
+   {
+    "label": {
+     "en": "Audit & Finance Committee oversight",
+     "zh": "审计与财务委员会监督"
+    },
+    "v": [
+     1,
+     1,
+     1
+    ],
+    "how": "rule"
+   },
+   {
+    "label": {
+     "en": "Outside incident-response firm advises the committee",
+     "zh": "委员会聘请外部事件响应顾问"
+    },
+    "v": [
+     0,
+     1,
+     1
+    ],
+    "how": "read"
+   },
+   {
+    "label": {
+     "en": "Enterprise Security Council",
+     "zh": "企业安全委员会"
+    },
+    "v": [
+     0,
+     0,
+     1
+    ],
+    "how": "read"
+   },
+   {
+    "label": {
+     "en": "Cites the NIST framework",
+     "zh": "引用 NIST 框架"
+    },
+    "v": [
+     0,
+     0,
+     1
+    ],
+    "how": "rule"
+   },
+   {
+    "label": {
+     "en": "Tabletop exercises",
+     "zh": "桌面演练"
+    },
+    "v": [
+     0,
+     0,
+     1
+    ],
+    "how": "rule"
+   },
+   {
+    "label": {
+     "en": "Employee training",
+     "zh": "员工培训"
+    },
+    "v": [
+     0,
+     0,
+     1
+    ],
+    "how": "rule"
+   },
+   {
+    "label": {
+     "en": "Section split into sub-headings",
+     "zh": "分小标题撰写"
+    },
+    "v": [
+     0,
+     0,
+     1
+    ],
+    "how": "read"
+   },
+   {
+    "label": {
+     "en": "Penetration testing",
+     "zh": "渗透测试"
+    },
+    "v": [
+     1,
+     1,
+     1
+    ],
+    "how": "rule"
+   },
+   {
+    "label": {
+     "en": "External assessors",
+     "zh": "外部评估机构"
+    },
+    "v": [
+     1,
+     1,
+     1
+    ],
+    "how": "rule"
+   },
+   {
+    "label": {
+     "en": "Third-party risk programme",
+     "zh": "第三方风险管理"
+    },
+    "v": [
+     1,
+     1,
+     1
+    ],
+    "how": "rule"
+   },
+   {
+    "label": {
+     "en": "Paragraph on the 2024 incident",
+     "zh": "提及 2024 年事件的段落"
+    },
+    "v": [
+     1,
+     0,
+     0
+    ],
+    "how": "read"
+   },
+   {
+    "label": {
+     "en": "“No material risk identified” sentence",
+     "zh": "“未发现重大风险”表述"
+    },
+    "v": [
+     1,
+     1,
+     1
+    ],
+    "how": "rule"
+   }
+  ]
+ },
+ "story": [
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "Background",
+    "zh": "背景"
+   },
+   "h": {
+    "en": "A claims hub inside a health conglomerate",
+    "zh": "医疗集团里的理赔枢纽"
+   },
+   "ps": [
+    {
+     "en": "UnitedHealth Group runs two businesses: <strong>UnitedHealthcare</strong>, which provides health benefits, and <strong>Optum</strong>, which provides health services. Change Healthcare, a recently acquired unit within Optum Insight, processes medical claims, pharmacy transactions and payments for providers and payers.",
+     "zh": "联合健康集团有两大业务：提供医疗保险福利的 <strong>UnitedHealthcare</strong>，和提供医疗服务的 <strong>Optum</strong>。Change Healthcare 是集团不久前收购、隶属 Optum Insight 的业务，为医疗机构和支付方处理医疗理赔、药房交易和支付。"
+    },
+    {
+     "en": "Its first Item 1C, in the 10-K for fiscal 2023, described a programme run by the Chief Digital and Technology Officer and the CISO and overseen by the board’s Audit and Finance Committee. That 10-K was filed on 28 February 2024, <strong>six days after</strong> the incident was disclosed, so it already carried a short paragraph on the attack.",
+     "zh": "集团的第一份 Item 1C 出现在 2023 财年 10-K 中：网络安全项目由首席数字与技术官和首席信息安全官（CISO）负责，董事会审计与财务委员会监督。这份 10-K 在 2024 年 2 月 28 日提交，<strong>比事件披露晚 6 天</strong>，所以已经带有一段关于这次攻击的说明。"
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "What happened",
+    "zh": "经过"
+   },
+   "h": {
+    "en": "From “nation-state” to “cybercrime” in two weeks",
+    "zh": "两周内从“国家背景”改称“网络犯罪”"
+   },
+   "ps": [
+    {
+     "en": "On <strong>21 February 2024</strong> the company identified that a threat actor had gained access to some Change Healthcare IT systems. It isolated them, brought in security experts and notified law enforcement. The 8-K filed the next day described a “suspected nation-state associated” actor, said the duration and extent of the disruption could not be estimated, and said the company had not determined that the incident was reasonably likely to be material. <a data-src=\"k8\"></a>",
+     "zh": "<strong>2024 年 2 月 21 日</strong>，公司发现有威胁行为者进入了 Change Healthcare 的部分 IT 系统。公司隔离了这些系统，聘请安全专家，并通知了执法部门。次日提交的 8-K 把攻击者描述为“疑似与国家相关”，表示无法估计中断的持续时间和范围，并称尚未认定该事件合理可能产生重大影响。 <a data-src=\"k8\"></a>"
+    },
+    {
+     "en": "The first amendment, on 8 March, called the attackers cybercrime threat actors and the event an “unprecedented cyberattack on the U.S. health system”, with a restoration timeline for pharmacy, claims and payment services. The second, on 24 April, pointed to a release on the data review and support for affected people and providers. In June Change Healthcare gave public notice of the breach under HIPAA, and it began notifying individuals in late July. <a data-src=\"k8a1\"></a> <a data-src=\"k8a2\"></a> <a data-src=\"q2\"></a>",
+     "zh": "3 月 8 日的第一次修订改称攻击者为网络犯罪威胁行为者，称此事件是对美国医疗体系“前所未有的网络攻击”，并给出药房、理赔和支付服务的恢复时间表。4 月 24 日的第二次修订指向一份关于数据审查、以及向受影响个人和医疗机构提供支持的新闻稿。6 月，Change Healthcare 依据 HIPAA 发布了泄露公告，7 月下旬开始通知个人。 <a data-src=\"k8a1\"></a> <a data-src=\"k8a2\"></a> <a data-src=\"q2\"></a>"
+    }
+   ]
+  },
+  {
+   "ex": "cost",
+   "k": {
+    "en": "Outcome",
+    "zh": "结果"
+   },
+   "h": {
+    "en": "$2.2 billion of direct response costs and $867 million of disruption in 2024",
+    "zh": "2024 年直接应对成本 22 亿美元，业务中断影响 8.67 亿美元"
+   },
+   "ps": [
+    {
+     "en": "Each 10-Q reported the cost for its quarter. For 2024 the company recorded <strong>$2.2 billion of direct response costs</strong> (network restoration, medical costs from pausing some care-management work, loan costs and notifications), and Optum Insight reported <strong>$867 million of business disruption</strong>, mostly lost revenue. To keep providers paid it extended <strong>more than $9 billion</strong> of interest-free loans and advances. <a data-src=\"q1\"></a> <a data-src=\"q2\"></a> <a data-src=\"q3\"></a> <a data-src=\"k24\"></a>",
+     "zh": "每份 10-Q 都报告了当季成本。2024 全年，公司记录 <strong>22 亿美元直接应对成本</strong>（网络恢复、暂停部分护理管理带来的医疗费用、贷款成本和通知费用），Optum Insight 另报告 <strong>8.67 亿美元业务中断影响</strong>，主要是收入损失。为了让医疗机构正常收款，公司提供了<strong>超过 90 亿美元</strong>的无息贷款和预付款。 <a data-src=\"q1\"></a> <a data-src=\"q2\"></a> <a data-src=\"q3\"></a> <a data-src=\"k24\"></a>"
+    },
+    {
+     "en": "The 10-K for 2024 (MD&amp;A) put the number of affected individuals at <strong>about 190 million</strong> and said the company was not aware of misuse of their information. Filings in 2025 describe the impact as declining and the provider loans as being repaid. <a data-src=\"k24\"></a>",
+     "zh": "2024 财年 10-K（管理层讨论与分析）估计受影响个人<strong>约 1.9 亿</strong>，并称未发现个人信息被滥用。2025 年的申报文件称影响逐步减弱，向医疗机构的贷款陆续收回。 <a data-src=\"k24\"></a>"
+    }
+   ]
+  },
+  {
+   "ex": "price",
+   "nodes": true,
+   "k": {
+    "en": "Share price",
+    "zh": "股价"
+   },
+   "h": {
+    "en": "The largest daily moves came with earnings and policy news, not with the Item 1.05 filings",
+    "zh": "最大的单日波动出现在业绩和政策消息前后，而不在 Item 1.05 申报日"
+   },
+   "ps": [
+    {
+     "en": "On the day of the first 8-K (22 February) UNH closed up 0.9%, behind the S&amp;P 500 ETF (+2.1%) and the health-care ETF (+1.2%). The 8-K and its two amendments gave no cost figure. The first estimate came with the first-quarter results on 16 April ($0.74 per share in the quarter, $1.15–1.35 for the year, full-year outlook kept), and UNH closed up 5.2% that day while SPY and XLV were flat. <a data-src='e202'></a> <a data-src='ap_q1'></a>",
+     "zh": "首份 8-K 当日（2月22日）UNH 收涨 0.9%，落后于标普 500 ETF（+2.1%）和医疗保健 ETF（+1.2%）。8-K 及两次修订都没有给出成本数字。第一个估计随 4月16日的一季度业绩发布（当季每股 0.74 美元，全年 1.15–1.35 美元，维持全年指引），当日 UNH 收涨 5.2%，SPY 和 XLV 基本持平。 <a data-src='e202'></a> <a data-src='ap_q1'></a>"
+    },
+    {
+     "en": "Two other pieces of news in the same weeks are not part of the incident. On 27 February the Wall Street Journal reported a Justice Department antitrust investigation (UNH −2.3%, XLV −0.2%), and after CMS set 2025 Medicare Advantage rates on 1 April UNH fell 6.4% the next day (XLV −1.6%). From the close on 20 February to the close on 15 April UNH lost 14.1% while SPY gained 1.9% and XLV lost 4.1%: about 10 points behind its sector, over a span that includes both. <a data-src='bl_doj'></a> <a data-src='rt_cms'></a>",
+     "zh": "同期另有两条与网络事件无关的消息。2月27日《华尔街日报》报道司法部展开反垄断调查（UNH −2.3%，XLV −0.2%）；4月1日 CMS 公布 2025 年 Medicare Advantage 费率后，UNH 次日下跌 6.4%（XLV −1.6%）。从 2月20日收盘到 4月15日收盘，UNH 下跌 14.1%，同期 SPY 上涨 1.9%、XLV 下跌 4.1%，即落后所在板块约 10 个百分点，而这段时间同时包含上述两条消息。 <a data-src='bl_doj'></a> <a data-src='rt_cms'></a>"
+    },
+    {
+     "en": "So the decline cannot be assigned to the incident alone. What the record shows is the channel: the 8-Ks described scope and status, and the cost reached investors through the earnings releases and 10-Qs. The two largest up days in the window were both results days (+5.2% on 16 April, +6.5% on 16 July). Over the whole window, from 22 February to 14 August, UNH rose 11.0%, against 7.8% for SPY and 3.9% for XLV. These comparisons are descriptive only.",
+     "zh": "因此，这段下跌不能单独归因于网络事件。记录能说明的是信息传递的渠道：8-K 说明范围和进展，成本则通过业绩发布和 10-Q 传达给投资者。窗口内两个最大的上涨日都是业绩发布日（4月16日 +5.2%，7月16日 +6.5%）。整个窗口（2月22日至8月14日）UNH 上涨 11.0%，SPY 上涨 7.8%，XLV 上涨 3.9%。以上对比仅作描述。"
+    },
+    {
+     "en": "All moves are computed from daily adjusted closes (Tiingo). Press figures differ slightly: Reuters gave 6.6% for 2 April and about 15% for the decline from the 21 February disclosure to the eve of the first-quarter results, against 6.4% and 14.1–14.3% here; such gaps usually come from intraday versus closing prices, the start date and the dividend adjustment. <a data-src='rt_q1'></a>",
+     "zh": "所有涨跌幅均按 Tiingo 的日调整收盘价计算。媒体数字略有不同：路透社报道 4月2日下跌 6.6%、从 2月21日披露到一季报前累计下跌约 15%，本页分别为 6.4% 和 14.1–14.3%。这类差异通常来自盘中价与收盘价、起算日以及分红调整的不同。 <a data-src='rt_q1'></a>"
+    },
+    {
+     "en": "Dated events in Exhibit C3 (numbers match the chart; grey rings are concurrent news):",
+     "zh": "图表 C3 中的事件（编号与图中一致；灰色空心圈为同期其他消息）："
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "focus": "mat",
+   "k": {
+    "en": "Primary text",
+    "zh": "原文对照"
+   },
+   "h": {
+    "en": "The same materiality stance in different documents",
+    "zh": "同一种重大性立场，出现在不同文件里"
+   },
+   "quotes": [
+    {
+     "src": "k8",
+     "text": "…has not determined the incident is reasonably likely to materially impact…",
+     "gl": {
+      "en": "",
+      "zh": "尚未认定该事件合理可能产生重大影响"
+     },
+     "cite": {
+      "en": "8-K · 22 Feb 2024",
+      "zh": "8-K · 2024年2月22日"
+     }
+    },
+    {
+     "src": "k24",
+     "text": "…has not identified any risks from cybersecurity threats that have materially affected…",
+     "gl": {
+      "en": "",
+      "zh": "未发现已对公司产生重大影响的网络安全威胁风险"
+     },
+     "cite": {
+      "en": "10-K FY2024 · Item 1C",
+      "zh": "10-K 2024 财年 · Item 1C"
+     }
+    },
+    {
+     "src": "k24",
+     "text": "…we incurred $2.2 billion of direct response costs…",
+     "gl": {
+      "en": "",
+      "zh": "产生直接应对成本 22 亿美元"
+     },
+     "cite": {
+      "en": "10-K FY2024 · MD&amp;A",
+      "zh": "10-K 2024 财年 · MD&amp;A"
+     }
+    }
+   ],
+   "after": [
+    {
+     "en": "Item 1C’s closing sentence is about risks that have materially affected the company; the costs appear in MD&A. The fiscal 2024 Item 1C no longer mentions the incident. It refers readers to the risk factors, where the attack appears as an example.",
+     "zh": "Item 1C 的结尾句讲的是“已产生重大影响的风险”，成本数字写在管理层讨论与分析（MD&A）里。2024 财年的 Item 1C 不再提及这次事件，只请读者参阅风险因素部分，攻击在那里作为例子出现。"
+    }
+   ]
+  },
+  {
+   "ex": "matrix",
+   "k": {
+    "en": "Observations",
+    "zh": "观察"
+   },
+   "h": {
+    "en": "What the filings show, without a verdict",
+    "zh": "申报文件呈现了什么（不作评判）"
+   },
+   "list": [
+    {
+     "en": "<strong>Speed.</strong> The 8-K came one day after identification. Item 1.05 allows four business days after a materiality determination, and no such determination had been made.",
+     "zh": "<strong>速度。</strong>8-K 在发现事件次日提交。Item 1.05 要求在认定重大后 4 个工作日内披露，而当时公司并未作出重大认定。"
+    },
+    {
+     "en": "<strong>Wording.</strong> Three 8-K filings and two later 10-Ks never described the incident as material, while the 10-K for 2024 reported $2.2 billion of direct response costs and $867 million of business disruption. Materiality also weighs qualitative factors and is the company’s call; this page records the wording, not a verdict.",
+     "zh": "<strong>措辞。</strong>三份 8-K 和之后两份 10-K 都没有把事件描述为重大，而 2024 财年 10-K 报告的直接应对成本为 22 亿美元、业务中断影响为 8.67 亿美元。重大性判断还包括定性因素，由公司自行作出；本页只记录措辞，不下结论。"
+    },
+    {
+     "en": "<strong>Context.</strong> In May 2024 SEC staff said incidents not yet found material could be reported under Item 8.01 instead. UnitedHealth’s filings came before that statement.",
+     "zh": "<strong>背景。</strong>2024 年 5 月，SEC 工作人员表示，尚未认定为重大的事件可以改用 Item 8.01 披露。联合健康集团的申报早于这一表态。"
+    },
+    {
+     "en": "<strong>Governance text.</strong> By fiscal 2025 Item 1C named the NIST framework, tabletop exercises, annual training, an Enterprise Security Council and an outside incident-response adviser to the Audit and Finance Committee. None of these appeared in fiscal 2023.",
+     "zh": "<strong>治理文本。</strong>到 2025 财年，Item 1C 写入了 NIST 框架、桌面演练、年度培训、企业安全委员会，以及为审计与财务委员会提供咨询的外部事件响应机构，这些在 2023 财年都没有出现。"
+    },
+    {
+     "en": "<strong>Method note.</strong> The rule-based coder missed the incident paragraph in the fiscal 2023 Item 1C. That is one reason the roadmap adds a hand-labelled validation set.",
+     "zh": "<strong>方法提示。</strong>规则编码没有识别出 2023 财年 Item 1C 里关于事件的段落，这也是路线图要加入人工标注验证集的原因之一。"
+    }
+   ]
+  }
+ ],
+ "rail": [
+  {
+   "h": {
+    "en": "Company",
+    "zh": "公司"
+   },
+   "rows": [
+    [
+     {
+      "en": "Ticker",
+      "zh": "代码"
+     },
+     "UNH"
+    ],
+    [
+     {
+      "en": "Name",
+      "zh": "名称"
+     },
+     "UnitedHealth Group"
+    ],
+    [
+     "CIK",
+     "0000731766"
+    ],
+    [
+     {
+      "en": "Sector",
+      "zh": "行业"
+     },
+     {
+      "en": "Health Care",
+      "zh": "医疗保健"
+     }
+    ],
+    [
+     {
+      "en": "Index",
+      "zh": "指数"
+     },
+     {
+      "en": "S&amp;P 500",
+      "zh": "标普 500"
+     }
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Incident",
+    "zh": "事件"
+   },
+   "rows": [
+    [
+     {
+      "en": "Identified",
+      "zh": "发现日期"
+     },
+     {
+      "en": "21 Feb 2024",
+      "zh": "2024年2月21日"
+     }
+    ],
+    [
+     {
+      "en": "8-K filed",
+      "zh": "8-K 提交"
+     },
+     {
+      "en": "22 Feb 2024",
+      "zh": "2024年2月22日"
+     }
+    ],
+    [
+     {
+      "en": "Days to file",
+      "zh": "提交用时（天）"
+     },
+     "1"
+    ],
+    [
+     {
+      "en": "Amendments",
+      "zh": "修订次数"
+     },
+     "2"
+    ],
+    [
+     {
+      "en": "Materiality",
+      "zh": "重大性"
+     },
+     {
+      "en": "Not determined",
+      "zh": "未认定"
+     }
+    ],
+    [
+     {
+      "en": "Unit affected",
+      "zh": "受影响业务"
+     },
+     "Change Healthcare (Optum Insight)"
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Key figures",
+    "zh": "关键数字"
+   },
+   "rows": [
+    [
+     {
+      "en": "Individuals affected",
+      "zh": "受影响个人"
+     },
+     [
+      {
+       "en": "≈ 190 million",
+       "zh": "约 1.9 亿"
+      },
+      "k24"
+     ]
+    ],
+    [
+     {
+      "en": "Direct response, 2024",
+      "zh": "直接应对成本（2024）"
+     },
+     [
+      {
+       "en": "$2.2 billion",
+       "zh": "22 亿美元"
+      },
+      "k24"
+     ]
+    ],
+    [
+     {
+      "en": "Business disruption, 2024",
+      "zh": "业务中断（2024）"
+     },
+     [
+      {
+       "en": "$867 million",
+       "zh": "8.67 亿美元"
+      },
+      "k24"
+     ]
+    ],
+    [
+     {
+      "en": "Provider loans",
+      "zh": "医疗机构贷款"
+     },
+     [
+      {
+       "en": "> $9 billion",
+       "zh": "超过 90 亿美元"
+      },
+      "k24"
+     ]
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Item 1C, FY2023",
+    "zh": "Item 1C（2023 财年）"
+   },
+   "rows": [
+    [
+     {
+      "en": "Security lead",
+      "zh": "安全负责人"
+     },
+     "CISO + CDTO"
+    ],
+    [
+     {
+      "en": "Board oversight",
+      "zh": "董事会监督"
+     },
+     {
+      "en": "Audit &amp; Finance Committee",
+      "zh": "审计与财务委员会"
+     }
+    ],
+    [
+     {
+      "en": "Framework named",
+      "zh": "引用框架"
+     },
+     {
+      "en": "None",
+      "zh": "无"
+     }
+    ],
+    [
+     {
+      "en": "Words",
+      "zh": "词数"
+     },
+     "800"
+    ]
+   ],
+   "note": {
+    "en": "Filed 6 days after the 8-K, so this is the nearest view of governance before the incident.",
+    "zh": "在 8-K 之后 6 天提交，是最接近事发前治理状况的文本。"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "src": "k8",
+   "label": {
+    "en": "8-K · 22 Feb 2024",
+    "zh": "8-K · 2024年2月22日"
+   }
+  },
+  {
+   "src": "k8a1",
+   "label": {
+    "en": "8-K/A · 8 Mar 2024",
+    "zh": "8-K/A · 2024年3月8日"
+   }
+  },
+  {
+   "src": "k8a2",
+   "label": {
+    "en": "8-K/A · 24 Apr 2024",
+    "zh": "8-K/A · 2024年4月24日"
+   }
+  },
+  {
+   "src": "k23",
+   "label": "10-K FY2023"
+  },
+  {
+   "src": "q1",
+   "label": "10-Q Q1 2024"
+  },
+  {
+   "src": "q2",
+   "label": "10-Q Q2 2024"
+  },
+  {
+   "src": "q3",
+   "label": "10-Q Q3 2024"
+  },
+  {
+   "src": "k24",
+   "label": "10-K FY2024"
+  },
+  {
+   "src": "k25",
+   "label": "10-K FY2025"
+  },
+  {
+   "src": "e202",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q1 results) · 16 Apr 2024",
+    "zh": "8-K 附件 99.1（一季度业绩）· 2024年4月16日"
+   }
+  },
+  {
+   "src": "uhg_q2",
+   "label": {
+    "en": "UnitedHealth Group, Q2 results · 16 Jul 2024",
+    "zh": "联合健康集团二季度业绩 · 2024年7月16日"
+   }
+  },
+  {
+   "src": "sfc",
+   "label": {
+    "en": "Senate Finance Committee testimony · 1 May 2024",
+    "zh": "参议院财政委员会证词 · 2024年5月1日"
+   }
+  },
+  {
+   "src": "bl_doj",
+   "label": {
+    "en": "Bloomberg Law · 27 Feb 2024",
+    "zh": "Bloomberg Law · 2024年2月27日"
+   }
+  },
+  {
+   "src": "spg_doj",
+   "label": {
+    "en": "S&amp;P Global · Mar 2024",
+    "zh": "S&amp;P Global · 2024年3月"
+   }
+  },
+  {
+   "src": "rt_cms",
+   "label": {
+    "en": "Reuters · Apr 2024",
+    "zh": "路透社 · 2024年4月"
+   }
+  },
+  {
+   "src": "ap_q1",
+   "label": {
+    "en": "AP · 16 Apr 2024",
+    "zh": "美联社 · 2024年4月16日"
+   }
+  },
+  {
+   "src": "rt_q1",
+   "label": {
+    "en": "Reuters · 16 Apr 2024",
+    "zh": "路透社 · 2024年4月16日"
+   }
+  },
+  {
+   "src": "ap_files",
+   "label": {
+    "en": "AP · 22 Apr 2024",
+    "zh": "美联社 · 2024年4月22日"
+   }
+  },
+  {
+   "src": "cnbc",
+   "label": {
+    "en": "CNBC · 1 May 2024",
+    "zh": "CNBC · 2024年5月1日"
+   }
+  },
+  {
+   "src": "ap_q2",
+   "label": {
+    "en": "AP · 16 Jul 2024",
+    "zh": "美联社 · 2024年7月16日"
+   }
+  }
+ ],
+ "notes": {
+  "en": "In-depth case. Facts come from the linked filings and dated news reports; rows marked † in Exhibit C4 were read by hand. Share prices are descriptive context only: no abnormal returns or statistical tests.",
+  "zh": "深度案例。事实来自所链接的申报文件和有日期的新闻报道；图表 C4 中带 † 的行为人工阅读判断。股价仅作描述性背景，不计算超额收益，不做统计检验。"
+ },
+ "price": {
+  "win": [
+   "2024-01-09",
+   "2024-08-14"
+  ],
+  "base": "2024-02-22",
+  "peers": [
+   "SPY",
+   "XLV"
+  ],
+  "nodes": [
+   {
+    "d": "2024-02-21",
+    "kind": "ev",
+    "src": "k8",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Attack identified",
+     "zh": "发现攻击"
+    },
+    "note": {
+     "en": "Change Healthcare, part of Optum Insight, identified the intrusion and isolated its systems (as described in the 8-K).",
+     "zh": "Optum Insight 旗下的 Change Healthcare 发现入侵并隔离了相关系统（据 8-K 描述）。"
+    }
+   },
+   {
+    "d": "2024-02-22",
+    "kind": "sec",
+    "src": "k8",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "First 8-K (Item 1.05)",
+     "zh": "首份 8-K（Item 1.05）"
+    },
+    "note": {
+     "en": "Filed the day after identification; the extent of the disruption could not be estimated and the incident was not determined to be material. UNH closed +0.9% that day, behind SPY (+2.1%) and XLV (+1.2%).",
+     "zh": "发现次日提交；无法估计中断的范围，未认定为重大。当日 UNH 收涨 0.9%，落后于 SPY（+2.1%）和 XLV（+1.2%）。"
+    }
+   },
+   {
+    "d": "2024-02-27",
+    "kind": "conf",
+    "src": "bl_doj",
+    "by": "Bloomberg Law",
+    "src2": "spg_doj",
+    "by2": "S&amp;P Global",
+    "label": {
+     "en": "Report: DOJ antitrust probe",
+     "zh": "报道：司法部反垄断调查"
+    },
+    "note": {
+     "en": "The Wall Street Journal reported a Justice Department antitrust investigation of UnitedHealth. UNH closed −2.3% that day (XLV −0.2%). Concurrent news, not part of the incident.",
+     "zh": "《华尔街日报》报道司法部对联合健康集团展开反垄断调查。当日 UNH 收跌 2.3%（XLV −0.2%）。属同期消息，与网络事件无关。"
+    }
+   },
+   {
+    "d": "2024-02-28",
+    "kind": "sec",
+    "src": "k23",
+    "by": "SEC 10-K",
+    "label": {
+     "en": "10-K FY2023, first Item 1C",
+     "zh": "2023 财年 10-K，首份 Item 1C"
+    },
+    "note": {
+     "en": "Adds a paragraph on the incident: not determined to be reasonably likely to have a material impact.",
+     "zh": "加入关于事件的一段：未认定为合理可能产生重大影响。"
+    }
+   },
+   {
+    "d": "2024-03-08",
+    "kind": "sec",
+    "src": "k8a1",
+    "by": "SEC 8-K/A",
+    "label": {
+     "en": "8-K/A, amendment 1",
+     "zh": "8-K/A 第一次修订"
+    },
+    "note": {
+     "en": "Attackers now described as cybercrime threat actors; restoration timeline for pharmacy, claims and payment services.",
+     "zh": "攻击者改称网络犯罪威胁行为者；给出药房、理赔和支付服务的恢复时间表。"
+    }
+   },
+   {
+    "d": "2024-04-01",
+    "kind": "conf",
+    "src": "rt_cms",
+    "by": "Reuters",
+    "label": {
+     "en": "CMS sets 2025 Medicare Advantage rates",
+     "zh": "CMS 公布 2025 年 Medicare Advantage 费率"
+    },
+    "note": {
+     "en": "Final rates came in below what insurers had sought. UNH closed −6.4% the next trading day (XLV −1.6%); Reuters reported 6.6%. Concurrent policy news, not part of the incident.",
+     "zh": "最终费率低于保险公司的预期。次一交易日 UNH 收跌 6.4%（XLV −1.6%）；路透社报道为 6.6%。属同期政策消息，与网络事件无关。"
+    }
+   },
+   {
+    "d": "2024-04-16",
+    "kind": "earn",
+    "src": "e202",
+    "by": "8-K Ex. 99.1",
+    "src2": "ap_q1",
+    "by2": "AP",
+    "label": {
+     "en": "Q1 results: first cost estimate",
+     "zh": "一季度业绩：首次给出成本估计"
+    },
+    "note": {
+     "en": "Cyberattack effects of $0.74 per share in the quarter and $1.15–1.35 expected for the year; full-year outlook kept. UNH closed +5.2% that day (SPY −0.2%, XLV +0.0%); AP reported about 5%.",
+     "zh": "当季网络攻击影响每股 0.74 美元，预计全年 1.15–1.35 美元；维持全年业绩指引。当日 UNH 收涨 5.2%（SPY −0.2%，XLV +0.0%）；美联社报道约 5%。"
+    }
+   },
+   {
+    "d": "2024-04-22",
+    "kind": "ev",
+    "src": "ap_files",
+    "by": "AP",
+    "label": {
+     "en": "Scope of stolen data",
+     "zh": "公布数据泄露范围"
+    },
+    "note": {
+     "en": "The company said files taken in the attack may cover a substantial proportion of people in America.",
+     "zh": "公司表示，被窃取的文件可能涉及相当大比例的美国人。"
+    }
+   },
+   {
+    "d": "2024-04-24",
+    "kind": "sec",
+    "src": "k8a2",
+    "by": "SEC 8-K/A",
+    "label": {
+     "en": "8-K/A, amendment 2",
+     "zh": "8-K/A 第二次修订"
+    },
+    "note": {
+     "en": "Points to the press release on the data review and support for affected individuals and providers.",
+     "zh": "指向关于数据审查、以及向受影响个人和医疗机构提供支持的新闻稿。"
+    }
+   },
+   {
+    "d": "2024-05-01",
+    "kind": "ev",
+    "src": "sfc",
+    "by": "Senate Finance Committee",
+    "src2": "cnbc",
+    "by2": "CNBC",
+    "label": {
+     "en": "CEO testifies to Congress",
+     "zh": "CEO 出席国会听证"
+    },
+    "note": {
+     "en": "Andrew Witty testified to the Senate Finance Committee and confirmed the company paid a $22 million ransom.",
+     "zh": "Andrew Witty 在参议院财政委员会作证，确认公司支付了 2200 万美元赎金。"
+    }
+   },
+   {
+    "d": "2024-05-09",
+    "kind": "sec",
+    "src": "q1",
+    "by": "SEC 10-Q",
+    "label": {
+     "en": "10-Q Q1: first cost figures",
+     "zh": "一季度 10-Q：首次披露成本"
+    },
+    "note": {
+     "en": "$593 million of direct response costs and $279 million of Optum Insight business disruption in the quarter.",
+     "zh": "当季直接应对成本 5.93 亿美元，Optum Insight 业务中断影响 2.79 亿美元。"
+    }
+   },
+   {
+    "d": "2024-07-16",
+    "kind": "earn",
+    "src": "uhg_q2",
+    "by": "UnitedHealth Group",
+    "src2": "ap_q2",
+    "by2": "AP",
+    "label": {
+     "en": "Q2 results",
+     "zh": "二季度业绩"
+    },
+    "note": {
+     "en": "Cyberattack effects of $0.92 per share in the quarter. UNH closed +6.5% that day (SPY +0.6%, XLV +1.4%).",
+     "zh": "当季网络攻击影响每股 0.92 美元。当日 UNH 收涨 6.5%（SPY +0.6%，XLV +1.4%）。"
+    }
+   },
+   {
+    "d": "2024-08-09",
+    "kind": "sec",
+    "src": "q2",
+    "by": "SEC 10-Q",
+    "label": {
+     "en": "10-Q Q2",
+     "zh": "二季度 10-Q"
+    },
+    "note": {
+     "en": "Most services restored; Change Healthcare gave HIPAA breach notice in June.",
+     "zh": "大部分服务已恢复；Change Healthcare 于 6 月发布 HIPAA 泄露公告。"
+    }
+   }
+  ]
+ }
+}

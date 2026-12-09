@@ -1,0 +1,19 @@
+holdings_date,raw_ticker,holding_name,decision,issuer_id,resolved_ticker,basis,source_url
+2026-12-04,TOWN,TOWNEBANK,include_bank,FDIC:35095,TOWN,Direct bank issuer; FDIC Exchange Act reporter.,https://www.fdic.gov/analysis/list-fdic-supervised-banks-filing-under-securities-exchange-act
+2026-12-04,NBN,NORTHEAST BANK,include_bank,FDIC:19690,NBN,Direct bank issuer; FDIC Exchange Act reporter.,https://www.fdic.gov/analysis/list-fdic-supervised-banks-filing-under-securities-exchange-act
+2026-12-04,-,NAVIGATOR GAS PLC,include_successor,0002152859,NVGS,2026-12-02 succession. Use predecessor CIK 0001581804 only for the research window.,https://www.sec.gov/Archives/edgar/data/2152859/000119312526485212/d94670d8k12b.htm
+2026-12-04,FRBA,FIRST BANK,include_bank,FDIC:58481,FRBA,Hamilton NJ bank; FDIC Exchange Act reporter.,https://www.fdic.gov/analysis/list-fdic-supervised-banks-filing-under-securities-exchange-act
+2026-12-04,HIFS,HINGHAM INSTITUTION FOR SAVINGS,include_bank,FDIC:90211,HIFS,Direct bank issuer; FDIC Exchange Act reporter.,https://www.fdic.gov/analysis/list-fdic-supervised-banks-filing-under-securities-exchange-act
+2026-12-04,AKE,AKERO THERAPEUTICS CVR,exclude_right,,,Non-transferable merger CVR identified by holding label and transaction terms.,https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=916467
+2026-12-04,INH,INHIBRX INC CVR,exclude_right,,,Legacy acquisition CVR. Distinct from publicly traded successor shares.,https://www.sec.gov/Archives/edgar/data/1739614/000110465924005941/tm243849d4_defa14a.htm
+2026-12-04,ADRO,CHINOOK THERAPEUTICS INC CVR,exclude_right,,,Merger CVR; common stock was converted at closing.,https://www.sec.gov/Archives/edgar/data/1435049/000119312523210803/d103891d8k.htm
+2026-12-04,ADRO,CHINOOK THERAPEUTICS INC,exclude_residual,,,Unlisted residual; former common shares converted into cash and a CVR. Exact residual class unconfirmed.,https://www.sec.gov/Archives/edgar/data/1435049/000119312523210803/d103891d8k.htm
+2026-12-04,P5N994,Petrocorp Inc Escrow,exclude_escrow,,,Fund identifies an escrow; acquisition report documents shareholder escrow.,https://www.sec.gov/Archives/edgar/vprr/0504/05049475.pdf
+2026-12-04,GTXI,GTXI INC - CVR,exclude_right,,,Fund explicitly identifies a CVR; the old ticker is not an active common-share identification.,IWV_holdings.csv
+2026-12-04,THRD,THIRD HARMONIC BIO INC,exclude_residual,,,Delisted and dissolved effective 2025-07-31.,https://infomemo.theocc.com/infomemos?number=58532
+2026-12-04,-,COHERUS ONCOLOGY INC,already_counted,0001512762,CHRS,Separate zero-price position; CHRS equity already present. Exact class of this line unconfirmed.,https://www.sec.gov/Archives/edgar/data/1512762/000110465926133632/chrs-20261201x8k.htm
+2026-12-04,-,VERDERA ENERGY CORP. CONTRA RESTRI,already_counted,0002111453,VUECF,Restricted spin-off position; VUECF equity already present.,https://www.sec.gov/Archives/edgar/data/2111453/000118518526004533/vuecfex99-1.htm
+2026-12-04,HOLX,HOLOGIC INC,exclude_residual,,,Unlisted post-acquisition position. Cash and a non-tradable CVR at closing.,https://www.hologic.com/about/press-release/blackstone-and-tpg-complete-acquisition-hologic
+2026-12-04,-,ARCELLX INC CVR,exclude_right,,,Non-transferable acquisition CVR.,https://www.sec.gov/Archives/edgar/data/1786205/000110465926049870/tm2612748d3_ex99-a5g.htm
+2026-12-04,-,OMNIAB INC $12.50 VESTING Prvt,exclude_earnout,,OABI,Private vesting tranche; listed OABI is already in the fund.,https://www.sec.gov/Archives/edgar/data/1893653/000110465922103700/tm2212882-9_ex99x1.htm
+2026-12-04,2200964D,OMNIAB INC $15.00 VESTING Prvt,exclude_earnout,,OABI,Private vesting tranche; listed OABI is already in the fund.,https://www.sec.gov/Archives/edgar/data/1893653/000110465922103700/tm2212882-9_ex99x1.htm

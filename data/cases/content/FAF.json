@@ -1,0 +1,32 @@
+{
+"short": ["First American Financial", "First American Financial"],
+"day0": "2023-12-20", "day0_label": ["Systems isolated", "系统断网日期"],
+"h1": ["First American: three filings in three weeks, ending in “material to the quarter”", "First American：三周三份申报，最终认定“对当季重大”"],
+"dek": ["The title insurer took systems offline days before Christmas 2023, one of the first incidents under the new rule. Two amendments followed within three weeks; the last said the incident would be material to fourth-quarter results but not to the company overall.", "这家产权保险公司在 2023 年圣诞节前几天把系统断网，这是新规生效后最早的事件之一。三周内又提交两份修订，最后一份称事件将对第四季度业绩产生重大影响，但对公司整体不重大。"],
+"bg_h": ["A title insurer whose deals close on its systems", "依靠自身系统完成交易的产权保险公司"],
+"what_h": ["Offline, then exfiltration and encryption confirmed", "断网，随后确认数据被窃和加密"],
+"what": [
+ ["First American identified unauthorised activity and on 20 December 2023 isolated systems from the internet; its main website could go dark and it set up a separate site for updates. The 8-K was filed on 22 December. <a data-src='k8_1'></a>",
+  "First American 发现未经授权的活动，于 2023 年 12 月 20 日将系统与互联网隔离；主网站可能无法访问，公司另设网站发布最新消息。8-K 于 12 月 22 日提交。<a data-src='k8_1'></a>"],
+ ["The first amendment, on 29 December, said the incident was contained and that the intruder had exfiltrated data and encrypted data on some non-production systems. The second, on 12 January 2024, said operations had resumed, and that some fourth-quarter deals were delayed into 2024 or lost to other providers. <a data-src='k8_2'></a> <a data-src='k8_3'></a>",
+  "12 月 29 日的第一份修订称事件已得到遏制，入侵者窃取了数据并加密了部分非生产系统上的数据。2024 年 1 月 12 日的第二份修订称业务已恢复，部分第四季度交易推迟到 2024 年或流失给其他服务商。<a data-src='k8_2'></a> <a data-src='k8_3'></a>"]
+],
+"mat_h": ["“Cannot be determined”, twice, then material to the quarter", "两次“无法确定”，然后对当季重大"],
+"mat_ps": [["The first two filings said materiality could not yet be determined. The third said the incident was expected to have a material impact on fourth-quarter 2023 results, but not on overall financial condition or ongoing results. The pipeline coded all three as “no statement”, which misses that last conclusion.",
+  "前两份申报都说重大性尚无法确定。第三份称事件预计将对 2023 年第四季度业绩产生重大影响，但不会对整体财务状况或持续经营成果产生重大影响。流水线把三份都编码为“无表述”，遗漏了最后这一结论。"]],
+"quotes": [
+ {"src": "k8_3", "text": "While the Company expects the incident to have a material impact on the fourth quarter of 2023 results of operations, the Company does not believe the incident will have a material impact on the Company’s overall financial condition or on its ongoing results of operations.", "gl": ["Material to one quarter, not to the company.", "对一个季度重大，对公司整体不重大。"]}
+],
+"out_h": ["A 36-cent shortfall and $11 million of direct expenses", "每股 36 美分的缺口和 1,100 万美元直接费用"],
+"out": [["The 10-K for 2023 said that before systems went offline it had forecast adjusted earnings of $1.00 per share for the quarter; most of the 36-cent shortfall was related to the incident, including $11 million of direct expenses and its $5 million insurance retention. Its Item 1C says threats had not materially affected the company, with the exception of this incident. <a data-src='k240221'></a>",
+  "2023 财年 10-K 称，系统断网前公司预测当季调整后每股收益为 1.00 美元；36 美分的缺口大部分与事件有关，其中包括 1,100 万美元直接费用及 500 万美元保险自留额。其 Item 1C 写道，网络威胁未对公司造成重大影响，但这起事件除外。<a data-src='k240221'></a>"]],
+"figs": [[["Direct expenses, Q4 2023", "2023 年 Q4 直接费用"], ["$11 million", "1,100 万美元"], "k240221"], [["Adjusted EPS shortfall vs. forecast", "调整后每股收益较预测缺口"], ["$0.36", "0.36 美元"], "k240221"], [["Amendments", "修订份数"], ["2 in three weeks", "三周内 2 份"], "k8_3"]],
+"tl": {"k8_1": ["Item 1.05 8-K: systems isolated; impact cannot be determined", "Item 1.05 8-K：系统断网；影响无法确定"],
+       "k8_2": ["8-K/A: contained; data exfiltrated and encrypted", "8-K/A：已遏制；数据被窃取和加密"],
+       "k8_3": ["8-K/A: material to Q4 2023 results, not to the company overall", "8-K/A：对 2023 年 Q4 业绩重大，对公司整体不重大"],
+       "k240221": ["10-K: Item 1C names the incident as the exception; $11 million of direct expenses", "10-K：Item 1C 将该事件列为例外；直接费用 1,100 万美元"],
+       "q240426": ["10-Q: higher escrow deposits held at its bank because of the incident", "10-Q：因事件在自有银行留存更多托管存款"]},
+"mat": {"k8_1": {"text": ["Cannot be determined", "无法确定"]}, "k8_2": {"text": ["Still cannot be determined", "仍无法确定"]}, "k8_3": {"text": ["Material to Q4 2023 results only", "仅对 2023 年 Q4 业绩重大"], "tone": "material"}},
+"horizon_days": 140,
+"issues": ["pipeline materiality code none/none, but the final 8-K/A says material to Q4 2023 results; review", "FY2023 Item 1C names this incident as an exception, yet prior_incident_mentioned is false; review"]
+}

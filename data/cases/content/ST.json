@@ -1,0 +1,27 @@
+{
+"short": ["Sensata Technologies", "森萨塔科技"],
+"day0": "2025-04-06", "day0_label": ["Ransomware hit", "勒索软件攻击"],
+"h1": ["Sensata: ransomware, a network taken offline, and an 8-K in three days", "森萨塔：勒索软件、网络下线，三天内提交 8-K"],
+"dek": ["Ransomware encrypted devices on Sensata’s network and files were taken. It filed three days later, said it did not expect a material effect on the next quarter, and kept first-quarter guidance.", "勒索软件加密了森萨塔网络中的设备，部分文件被窃取。公司三天后提交 8-K，表示预计不会对下一季度产生重大影响，并维持第一季度业绩指引。"],
+"bg_h": ["A sensor and electrical component maker", "传感器和电气元件制造商"],
+"what_h": ["Encrypted devices, production disrupted", "设备被加密，生产受扰"],
+"what": [
+ ["On 6 April 2025 a ransomware incident encrypted certain devices in Sensata’s network. It took the network offline, brought in outside professionals and notified law enforcement. Shipping, receiving, manufacturing and support functions were temporarily affected, and the investigation found that files had been taken. <a data-src='k8_1'></a>",
+  "2025 年 4 月 6 日，一起勒索软件事件加密了森萨塔网络中的部分设备。公司让网络下线、聘请外部专业人员并通知执法部门。收发货、生产和支持职能暂时受到影响，调查发现部分文件被窃取。<a data-src='k8_1'></a>"]
+],
+"mat_h": ["Not expected to be material to the quarter, with a caveat", "预计对当季不重大，但留有余地"],
+"mat_ps": [["The 8-K said Sensata did not expect a material impact on results and operations for the quarter ending 30 June 2025, while noting that the full scope was not known and a future determination could differ. It also said first-quarter results should be within or slightly above guidance. The pipeline coded the filing as “no statement”.",
+  "8-K 称森萨塔预计事件不会对截至 2025 年 6 月 30 日的季度业绩和运营产生重大影响，同时指出全部范围尚不清楚，未来的判断可能不同。申报还称第一季度业绩将达到或略高于指引。流水线把这份申报编码为“无表述”。"]],
+"quotes": [
+ {"src": "k8_1", "text": "…Sensata does not expect this incident to have a material impact on the Company’s financial results and operations for the three months ended June 30, 2025…", "gl": ["Not expected to be material to the second quarter.", "预计对第二季度不重大。"]}
+],
+"out_h": ["No amendment and no cost figure", "没有修订，也没有成本数字"],
+"out": [["No 8-K/A was filed. The 10-Q for the first quarter reported the attack as a subsequent event, and the 10-Q for the second quarter and the 10-K for 2025 describe it briefly; no cost figure for the incident was found in them. <a data-src='q250508'></a> <a data-src='q250729'></a> <a data-src='k260227'></a>",
+  "森萨塔没有提交 8-K/A。第一季度 10-Q 将此次攻击列为期后事项，第二季度 10-Q 和 2025 财年 10-K 也有简要描述，但其中没有找到事件成本数字。<a data-src='q250508'></a> <a data-src='q250729'></a> <a data-src='k260227'></a>"]],
+"tl": {"k8_1": ["Item 1.05 8-K: ransomware; not expected to be material to Q2", "Item 1.05 8-K：勒索软件；预计对 Q2 不重大"],
+       "q250508": ["10-Q: the attack reported as a subsequent event", "10-Q：将攻击列为期后事项"],
+       "q250729": ["10-Q describes the ransomware incident", "10-Q 描述勒索软件事件"],
+       "k260227": ["10-K FY2025 describes the incident", "2025 财年 10-K 描述此次事件"]},
+"mat": {"k8_1": {"text": ["Not expected to be material to Q2", "预计对 Q2 不重大"]}},
+"issues": ["pipeline materiality code none, but the 8-K says not expected to be material for Q2; review"]
+}

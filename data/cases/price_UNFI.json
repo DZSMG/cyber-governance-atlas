@@ -1,0 +1,171 @@
+{
+ "_about": "Share-price module content for the UNFI case page (2026-12-09, batch 3). Merged into web/data/cases/UNFI.json by scripts/cases/merge_price.py. Moves computed from Tiingo daily adjusted closes (scripts/cases/price_stats.py -> data/cases/price_stats_UNFI.json); filing times from EDGAR acceptance timestamps. Concurrent news is kind=conf and is not attributed to the incident; press figures are quoted only from the linked sources, differences noted.",
+ "src": {
+  "e_q3": "https://www.sec.gov/Archives/edgar/data/1020859/000102085925000025/q3fy25-earningsrelease.htm",
+  "e_jul": "https://www.sec.gov/Archives/edgar/data/1020859/000102085925000038/julyfy25-earningsreleasefo.htm",
+  "e_q4": "https://www.sec.gov/Archives/edgar/data/1020859/000102085925000050/f25q4earningsrelease.htm",
+  "rt_unfi": "https://www.claimsjournal.com/news/west/2025/07/16/331832.htm"
+ },
+ "price": {
+  "win": [
+   "2025-05-13",
+   "2025-12-16"
+  ],
+  "base": "2025-06-26",
+  "peers": [
+   "SPY",
+   "XLP"
+  ],
+  "nodes": [
+   {
+    "d": "2025-06-09",
+    "kind": "sec",
+    "src": "x8_9",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Item 8.01 8-K (before the open)",
+     "zh": "Item 8.01 8-K（开盘前提交）"
+    },
+    "note": {
+     "en": "Filed before the open: aware of unauthorised activity on 5 June; some systems taken offline, which temporarily affected order fulfilment; no statement on materiality. UNFI −6.9% that day (SPY +0.1%, XLP −0.1%).",
+     "zh": "开盘前提交：6月5日 发现未经授权活动；部分系统下线，暂时影响订单履行；没有重大性表述。当天 UNFI 下跌 6.9%（SPY +0.1%，XLP −0.1%）。"
+    }
+   },
+   {
+    "d": "2025-06-10",
+    "kind": "earn",
+    "src": "e_q3",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q3 fiscal 2025 results (before the open)",
+     "zh": "2025 财年三季度业绩（开盘前）"
+    },
+    "note": {
+     "en": "Released before the open, the day after the 8.01 filing; the release does not mention the incident, and the outlook change it describes concerns a customer contract exit. UNFI −10.2% (XLP +0.2%).",
+     "zh": "开盘前发布，在 8.01 申报次日；新闻稿没有提到事件，其中的展望调整涉及退出一份客户合同。UNFI 下跌 10.2%（XLP +0.2%）。"
+    }
+   },
+   {
+    "d": "2025-06-26",
+    "kind": "sec",
+    "src": "k8_1",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Item 1.05 8-K (after the close)",
+     "zh": "Item 1.05 8-K（收盘后提交）"
+    },
+    "note": {
+     "en": "Filed after the close: activity contained, products shipping again; reasonably likely material to fourth-quarter net income and adjusted EBITDA against internal projections, not to financial condition. UNFI +6.0% on 27 June (XLP +0.5%).",
+     "zh": "收盘后提交：入侵已控制，产品恢复发货；与内部预测相比，很可能对四季度净利润和调整后 EBITDA 重大，但对财务状况不重大。6月27日 UNFI 上涨 6.0%（XLP +0.5%）。"
+    }
+   },
+   {
+    "d": "2025-07-16",
+    "kind": "earn",
+    "src": "e_jul",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Outlook update with incident estimate (before the open)",
+     "zh": "含事件估计的展望更新（开盘前）"
+    },
+    "note": {
+     "en": "Furnished before the open: the incident estimated to cut fiscal 2025 net sales by about $350–400 million and adjusted EBITDA by about $40–50 million; full-year sales outlook slightly raised. Reuters reported the shares up nearly 8% premarket; UNFI closed +12.3% (XLP +0.4%).",
+     "zh": "开盘前提供：估计事件使 2025 财年净销售额减少约 3.5 亿至 4 亿美元、调整后 EBITDA 减少约 4,000 万至 5,000 万美元；全年销售展望略微上调。路透社报道盘前上涨近 8%；UNFI 收盘上涨 12.3%（XLP +0.4%）。"
+    },
+    "src2": "rt_unfi",
+    "by2": "Reuters"
+   },
+   {
+    "d": "2025-09-30",
+    "kind": "earn",
+    "src": "e_q4",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q4 fiscal 2025 results and fiscal 2026 guidance (before the open)",
+     "zh": "2025 财年四季度业绩及 2026 财年指引（开盘前）"
+    },
+    "note": {
+     "en": "Released before the open: fourth quarter included $15 million of incident costs in gross profit; fiscal 2026 guidance introduced. UNFI +18.5% (XLP +0.3%). The 10-K followed that evening.",
+     "zh": "开盘前发布：四季度毛利中含 1,500 万美元事件成本；发布 2026 财年指引。UNFI 上涨 18.5%（XLP +0.3%）。10-K 于当晚提交。"
+    }
+   }
+  ]
+ },
+ "ex": {
+  "title": {
+   "en": "UNFI fell 6.9% on the Item 8.01 filing and 22.9% over the outage weeks; it rose after the Item 1.05 8-K and on each later update",
+   "zh": "Item 8.01 申报当天 UNFI 下跌 6.9%，停运几周累计下跌 22.9%；Item 1.05 8-K 之后及此后每次更新都上涨"
+  },
+  "src": {
+   "en": "Prices: Tiingo, daily adjusted close, rebased to 100 at the close on 26 Jun 2025 (the 8-K was filed after that close); SPY = S&amp;P 500 ETF, XLP = consumer-staples ETF. Window: 30 trading days before to 120 after. Events: SEC EDGAR, Reuters; each marker links to its source. Descriptive only; no abnormal returns.",
+   "zh": "股价：Tiingo 日调整收盘价，以 2025年6月26日收盘为 100（8-K 在当日收盘后提交）；SPY 为标普 500 ETF，XLP 为必需消费 ETF。窗口：前 30 至后 120 个交易日。事件：SEC EDGAR、路透社；每个标记都链接到出处。仅作描述，不计算超额收益。"
+  }
+ },
+ "story": {
+  "after": "Outcome",
+  "ex": "price",
+  "nodes": true,
+  "k": {
+   "en": "Share price",
+   "zh": "股价"
+  },
+  "h": {
+   "en": "The fall came with the outage, before the Item 1.05 filing",
+   "zh": "跌幅出现在停运期间、Item 1.05 申报之前"
+  },
+  "ps": [
+   {
+    "en": "UNFI became aware of the intrusion on Thursday 5 June and filed an Item 8.01 8-K before the open on Monday 9 June; the shares fell 6.9% that day, with the consumer-staples ETF flat. Third-quarter results the next morning did not mention the incident, and UNFI fell another 10.2%. From the close on 6 June to the close on 26 June, while orders were disrupted and then restored, UNFI lost 22.9%, against +2.4% for SPY and −1.2% for XLP. <a data-src='x8_9'></a> <a data-src='e_q3'></a>",
+    "zh": "UNFI 于 6月5日（周四）发现入侵，6月9日（周一）开盘前提交 Item 8.01 8-K；当天股价下跌 6.9%，必需消费 ETF 持平。次日上午发布的三季度业绩没有提到事件，UNFI 再跌 10.2%。从 6月6日 收盘到 6月26日 收盘，订单先受阻后恢复，UNFI 累计下跌 22.9%，SPY 上涨 2.4%，XLP 下跌 1.2%。 <a data-src='x8_9'></a> <a data-src='e_q3'></a>"
+   },
+   {
+    "en": "The Item 1.05 8-K came after the close on 26 June, with the materiality statement and the news that shipping had resumed; UNFI rose 6.0% the next day. On 16 July the outlook update put the incident at about $350–400 million of lost sales but slightly raised the sales outlook; Reuters (Neil J Kanatt) reported the shares up nearly 8% premarket, and they closed 12.3% higher. Fourth-quarter results on 30 September added 18.5%. From the close on 26 June to 16 December UNFI gained 53.0%, against +11.3% for SPY and −0.4% for XLP. <a data-src='k8_1'></a> <a data-src='e_jul'></a> <a data-src='rt_unfi'></a> <a data-src='e_q4'></a>",
+    "zh": "Item 1.05 8-K 于 6月26日 收盘后提交，同时给出重大性表述和恢复发货的消息；次日 UNFI 上涨 6.0%。7月16日 的展望更新估计事件造成约 3.5 亿至 4 亿美元销售损失，但略微上调了销售展望；路透社（Neil J Kanatt）报道盘前上涨近 8%，收盘上涨 12.3%。9月30日 四季度业绩当天再涨 18.5%。从 6月26日收盘到 12月16日，UNFI 上涨 53.0%，SPY 上涨 11.3%，XLP 下跌 0.4%。 <a data-src='k8_1'></a> <a data-src='e_jul'></a> <a data-src='rt_unfi'></a> <a data-src='e_q4'></a>"
+   },
+   {
+    "en": "All moves are computed from daily adjusted closes (Tiingo). The Reuters figure for 16 July is premarket; the close-to-close move was +12.3%. Reports of the 9 June fall found online could not be checked against a bylined repost from this project’s outlet list, so they are not used.",
+    "zh": "所有涨跌幅均按 Tiingo 的日调整收盘价计算。路透社 7月16日 的数字是盘前数；当天收盘对收盘涨幅为 12.3%。网上找到的 6月9日 跌幅报道无法通过本项目名单内媒体的署名转载核对，因此不采用。"
+   }
+  ],
+  "after_ps": [
+   {
+    "en": "Dated events in Exhibit C3 (numbers match the chart):",
+    "zh": "图表 C3 中的事件（编号与图中一致）："
+   }
+  ]
+ },
+ "sources": [
+  {
+   "src": "rt_unfi",
+   "label": {
+    "en": "Reuters (Neil J Kanatt), repost by Claims Journal · 16 Jul 2025",
+    "zh": "路透社（Neil J Kanatt），Claims Journal 转载 · 2025年7月16日"
+   }
+  },
+  {
+   "src": "e_q3",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q3 fiscal 2025 results) · 10 Jun 2025",
+    "zh": "8-K 附件 99.1（2025 财年三季度业绩）· 2025年6月10日"
+   }
+  },
+  {
+   "src": "e_jul",
+   "label": {
+    "en": "8-K Ex. 99.1 (business update and revised outlook) · 16 Jul 2025",
+    "zh": "8-K 附件 99.1（业务更新及修订展望）· 2025年7月16日"
+   }
+  },
+  {
+   "src": "e_q4",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q4 fiscal 2025 results) · 30 Sep 2025",
+    "zh": "8-K 附件 99.1（2025 财年四季度业绩）· 2025年9月30日"
+   }
+  }
+ ],
+ "notes": {
+  "en": "Facts come from the linked filings and dated news reports. Share prices are descriptive context only: no abnormal returns or statistical tests. Filing times are EDGAR acceptance times.",
+  "zh": "事实来自所链接的申报文件和有日期的新闻报道。股价仅作描述性背景，不计算超额收益，不做统计检验。申报时间按 EDGAR 受理时间。"
+ }
+}

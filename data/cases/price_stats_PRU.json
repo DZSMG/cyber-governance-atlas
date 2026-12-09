@@ -1,0 +1,159 @@
+{
+ "source": "Tiingo adjClose (cache)",
+ "peers": [
+  "SPY",
+  "XLF"
+ ],
+ "rows": [
+  {
+   "label": "Detection day (5 Feb)",
+   "from": "2024-02-02",
+   "to": "2024-02-05",
+   "PRU": -0.47,
+   "SPY": -0.36,
+   "PRU-SPY": -0.11,
+   "XLF": -0.59,
+   "PRU-XLF": 0.12
+  },
+  {
+   "label": "Day after Q4 results (7 Feb)",
+   "from": "2024-02-06",
+   "to": "2024-02-07",
+   "PRU": 5.55,
+   "SPY": 0.83,
+   "PRU-SPY": 4.72,
+   "XLF": 0.75,
+   "PRU-XLF": 4.8
+  },
+  {
+   "label": "Hot CPI day, 8-K filed after close (13 Feb)",
+   "from": "2024-02-12",
+   "to": "2024-02-13",
+   "PRU": -1.86,
+   "SPY": -1.38,
+   "PRU-SPY": -0.48,
+   "XLF": -1.35,
+   "PRU-XLF": -0.51
+  },
+  {
+   "label": "First trading day after the 8-K (14 Feb)",
+   "from": "2024-02-13",
+   "to": "2024-02-14",
+   "PRU": 1.1,
+   "SPY": 0.91,
+   "PRU-SPY": 0.19,
+   "XLF": 0.96,
+   "PRU-XLF": 0.14
+  },
+  {
+   "label": "8-K/A before the open; 10-K in trading (21 Feb)",
+   "from": "2024-02-20",
+   "to": "2024-02-21",
+   "PRU": 0.33,
+   "SPY": 0.09,
+   "PRU-SPY": 0.24,
+   "XLF": 0.3,
+   "PRU-XLF": 0.03
+  },
+  {
+   "label": "Day after Q1 results (1 May)",
+   "from": "2024-04-30",
+   "to": "2024-05-01",
+   "PRU": 1.65,
+   "SPY": -0.32,
+   "PRU-SPY": 1.97,
+   "XLF": 0.0,
+   "PRU-XLF": 1.65
+  },
+  {
+   "label": "Day after Q2 results (2 Aug)",
+   "from": "2024-08-01",
+   "to": "2024-08-02",
+   "PRU": -9.98,
+   "SPY": -1.86,
+   "PRU-SPY": -8.12,
+   "XLF": -2.46,
+   "PRU-XLF": -7.52
+  },
+  {
+   "label": "Detection to eve of 8-K: close 2 Feb -> close 13 Feb",
+   "from": "2024-02-02",
+   "to": "2024-02-13",
+   "PRU": 1.97,
+   "SPY": -0.05,
+   "PRU-SPY": 2.02,
+   "XLF": -0.64,
+   "PRU-XLF": 2.61
+  },
+  {
+   "label": "Whole window: close 13 Feb -> close 6 Aug",
+   "from": "2024-02-13",
+   "to": "2024-08-06",
+   "PRU": 4.09,
+   "SPY": 6.35,
+   "PRU-SPY": -2.26,
+   "XLF": 7.97,
+   "PRU-XLF": -3.88
+  },
+  {
+   "label": "Top daily move (2024-02-07)",
+   "from": "2024-02-06",
+   "to": "2024-02-07",
+   "PRU": 5.55,
+   "SPY": 0.83,
+   "PRU-SPY": 4.72,
+   "XLF": 0.75,
+   "PRU-XLF": 4.8
+  },
+  {
+   "label": "Top daily move (2024-02-09)",
+   "from": "2024-02-08",
+   "to": "2024-02-09",
+   "PRU": -2.79,
+   "SPY": 0.58,
+   "PRU-SPY": -3.37,
+   "XLF": 0.28,
+   "PRU-XLF": -3.07
+  },
+  {
+   "label": "Top daily move (2024-02-15)",
+   "from": "2024-02-14",
+   "to": "2024-02-15",
+   "PRU": 2.72,
+   "SPY": 0.69,
+   "PRU-SPY": 2.03,
+   "XLF": 1.71,
+   "PRU-XLF": 1.01
+  },
+  {
+   "label": "Top daily move (2024-05-06)",
+   "from": "2024-05-03",
+   "to": "2024-05-06",
+   "PRU": 2.67,
+   "SPY": 1.03,
+   "PRU-SPY": 1.64,
+   "XLF": 1.28,
+   "PRU-XLF": 1.39
+  },
+  {
+   "label": "Top daily move (2024-08-02)",
+   "from": "2024-08-01",
+   "to": "2024-08-02",
+   "PRU": -9.98,
+   "SPY": -1.86,
+   "PRU-SPY": -8.12,
+   "XLF": -2.46,
+   "PRU-XLF": -7.52
+  },
+  {
+   "label": "Top daily move (2024-08-05)",
+   "from": "2024-08-02",
+   "to": "2024-08-05",
+   "PRU": -4.29,
+   "SPY": -2.91,
+   "PRU-SPY": -1.38,
+   "XLF": -2.9,
+   "PRU-XLF": -1.39
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+"short": ["SouthState", "SouthState"],
+"day0": "2024-02-06", "day0_label": ["Detected", "发现日期"],
+"h1": ["SouthState: “significant” to processes, “not material” to results, and a settlement two years on", "SouthState：对业务流程“影响重大”，对业绩“不重大”，两年后达成和解"],
+"dek": ["SouthState Bank isolated parts of its network after detecting an intrusion and filed three days later. Its amendment said the incident had a significant impact on some business processes but was not reasonably likely to be material. About $8 million of one-time costs, a class action and a settlement followed.", "SouthState 银行发现入侵后隔离了部分网络，三天后提交 8-K。修订称事件对部分业务流程影响重大，但不太可能产生重大财务影响。随后是约 800 万美元的一次性成本、一起集体诉讼和一份和解协议。"],
+"bg_h": ["A regional bank holding company", "一家地区性银行控股公司"],
+"what_h": ["Network isolated, personal data possibly involved", "网络被隔离，个人数据可能受影响"],
+"what": [
+ ["SouthState Bank detected a cybersecurity incident on 6 February 2024. It started its incident response and business continuity protocols and isolated parts of its network, which disrupted some business processes; operations continued in all material respects. Banking regulators and law enforcement were notified. <a data-src='k8_1'></a>",
+  "SouthState 银行于 2024 年 2 月 6 日发现一起网络安全事件。公司启动事件响应和业务连续性程序，隔离了部分网络，导致部分业务流程中断；运营在所有重大方面保持正常。公司已通知银行监管机构和执法部门。<a data-src='k8_1'></a>"],
+ ["The amendment of 29 March said the incident was contained and that the bank would mail notification letters to people whose personal information may have been involved. <a data-src='k8_2'></a>",
+  "3 月 29 日的修订称事件已得到遏制，银行将向个人信息可能受影响的人士寄发通知信。<a data-src='k8_2'></a>"]
+],
+"mat_h": ["From “not determined” to “not reasonably likely”", "从“尚未确定”到“不太可能重大”"],
+"mat_ps": [["The first 8-K said the bank had not determined whether the incident was reasonably likely to be material. The amendment said that, while it had a significant impact on certain business processes, it was not reasonably likely to have a material impact on financial condition or results. In the bank’s 10-K for 2024 and 2025, the XBRL flag that cybersecurity risks have materially affected, or are reasonably likely to materially affect, the company is set to true. The pipeline coded the first filing “not material”.",
+  "首份 8-K 称银行尚未确定事件是否可能重大。修订称事件虽然对部分业务流程影响重大，但不太可能对财务状况或经营成果产生重大影响。在该行 2024 和 2025 财年 10-K 中，表示网络安全风险已经或可能产生重大影响的 XBRL 标记为“是”。流水线把首份申报编码为“不重大”。"]],
+"quotes": [
+ {"src": "k8_2", "text": "While the cybersecurity incident had a significant impact on certain of SouthState’s business processes, as of the date of this filing, it has not had a material impact on SouthState’s overall financial condition or results of operations…", "gl": ["Significant to processes; not material to results.", "对业务流程影响重大；对业绩不重大。"]}
+],
+"out_h": ["About $8 million of one-time costs and a class settlement", "约 800 万美元一次性成本和集体诉讼和解"],
+"out": [
+ ["One-time costs were reported each quarter in 2024: about $4.4 million in the first quarter and about $7.9 million by mid-year; the 10-K for 2024 put the increase from the incident at about $8.3 million. A reimbursement of earlier costs was reported in the second quarter of 2025. <a data-src='q240503'></a> <a data-src='q240802'></a> <a data-src='k250221'></a> <a data-src='q250801'></a>",
+  "2024 年各季度均披露了一次性成本：第一季度约 440 万美元，上半年约 790 万美元；2024 财年 10-K 称事件带来的费用增加约 830 万美元。2025 年第二季度披露收到对此前成本的补偿。<a data-src='q240503'></a> <a data-src='q240802'></a> <a data-src='k250221'></a> <a data-src='q250801'></a>"],
+ ["A putative class action was filed on 3 April 2024; later suits were consolidated in the Circuit Court for Polk County, Florida. In the first quarter of 2026 the parties agreed to settle, subject to court approval, with the company funding documented losses, fees and credit monitoring. <a data-src='q240503'></a> <a data-src='q260501'></a>",
+  "2024 年 4 月 3 日有人提起拟议集体诉讼；之后的诉讼合并至佛罗里达州波尔克县巡回法院审理。2026 年第一季度，双方同意和解（尚需法院批准），由公司承担有据可查的损失、律师费和信用监控费用。<a data-src='q240503'></a> <a data-src='q260501'></a>"]
+],
+"figs": [[["One-time costs, 2024", "2024 年一次性成本"], ["≈ $8.3 million", "约 830 万美元"], "k250221"], [["Class settlement agreed", "同意集体和解"], ["Q1 2026", "2026 年第一季度"], "q260501"]],
+"tl": {"k8_1": ["Item 1.05 8-K: network isolated; materiality not determined", "Item 1.05 8-K：隔离网络；重大性尚未确定"],
+       "k8_2": ["8-K/A: contained; significant to processes, not reasonably likely to be material", "8-K/A：已遏制；对流程影响重大，但不太可能重大"],
+       "q240503": ["10-Q: about $4.4 million of one-time costs; first class action", "10-Q：一次性成本约 440 万美元；首起集体诉讼"],
+       "q240802": ["10-Q: about $7.9 million of one-time costs in the half", "10-Q：上半年一次性成本约 790 万美元"],
+       "k250221": ["10-K: about $8.3 million; XBRL material-effect flag set", "10-K：约 830 万美元；XBRL 重大影响标记为是"],
+       "q250801": ["10-Q: reimbursement of earlier incident costs", "10-Q：此前事件成本获得补偿"],
+       "q260501": ["10-Q: class action settlement agreed", "10-Q：同意集体诉讼和解"]},
+"mat": {"k8_1": {"text": ["Not determined", "尚未确定"]}, "k8_2": {"text": ["Not reasonably likely to be material", "不太可能重大"]}},
+"horizon_days": 780,
+"issues": ["pipeline code for the first 8-K is not_material; the text says not determined", "8-K/A says not reasonably likely to be material, yet the FY2024 and FY2025 10-K XBRL material-effect flag is true", "no pre-incident Item 1C (the FY2023 10-K was filed after the 8-K)"]
+}

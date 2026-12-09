@@ -1,0 +1,209 @@
+{
+ "source": "Tiingo adjClose (cache)",
+ "peers": [
+  "SPY",
+  "XLY"
+ ],
+ "rows": [
+  {
+   "label": "Q3 results before the open (7 Nov)",
+   "from": "2024-11-06",
+   "to": "2024-11-07",
+   "DNUT": -4.55,
+   "SPY": 0.77,
+   "DNUT-SPY": -5.32,
+   "XLY": 1.28,
+   "DNUT-XLY": -5.83
+  },
+  {
+   "label": "Notified, Black Friday half day (29 Nov)",
+   "from": "2024-11-27",
+   "to": "2024-11-29",
+   "DNUT": 0.27,
+   "SPY": 0.62,
+   "DNUT-SPY": -0.35,
+   "XLY": 1.03,
+   "DNUT-XLY": -0.76
+  },
+  {
+   "label": "First trading day after notice (2 Dec)",
+   "from": "2024-11-29",
+   "to": "2024-12-02",
+   "DNUT": -0.64,
+   "SPY": 0.18,
+   "DNUT-SPY": -0.82,
+   "XLY": 0.87,
+   "DNUT-XLY": -1.51
+  },
+  {
+   "label": "1.05 8-K before the open (11 Dec)",
+   "from": "2024-12-10",
+   "to": "2024-12-11",
+   "DNUT": -0.79,
+   "SPY": 0.77,
+   "DNUT-SPY": -1.56,
+   "XLY": 1.76,
+   "DNUT-XLY": -2.55
+  },
+  {
+   "label": "Day after the 8-K (12 Dec)",
+   "from": "2024-12-11",
+   "to": "2024-12-12",
+   "DNUT": 0.4,
+   "SPY": -0.52,
+   "DNUT-SPY": 0.92,
+   "XLY": -0.83,
+   "DNUT-XLY": 1.23
+  },
+  {
+   "label": "Q4 results before the open (25 Feb)",
+   "from": "2025-02-24",
+   "to": "2025-02-25",
+   "DNUT": -21.91,
+   "SPY": -0.5,
+   "DNUT-SPY": -21.41,
+   "XLY": -0.52,
+   "DNUT-XLY": -21.39
+  },
+  {
+   "label": "Day after the 10-K (28 Feb)",
+   "from": "2025-02-27",
+   "to": "2025-02-28",
+   "DNUT": 0.16,
+   "SPY": 1.56,
+   "DNUT-SPY": -1.4,
+   "XLY": 1.66,
+   "DNUT-XLY": -1.5
+  },
+  {
+   "label": "8.01 8-K before the open (23 Apr)",
+   "from": "2025-04-22",
+   "to": "2025-04-23",
+   "DNUT": 4.51,
+   "SPY": 1.55,
+   "DNUT-SPY": 2.96,
+   "XLY": 2.23,
+   "DNUT-XLY": 2.28
+  },
+  {
+   "label": "Q1 results before the open (8 May)",
+   "from": "2025-05-07",
+   "to": "2025-05-08",
+   "DNUT": -24.71,
+   "SPY": 0.7,
+   "DNUT-SPY": -25.41,
+   "XLY": 1.18,
+   "DNUT-XLY": -25.89
+  },
+  {
+   "label": "Notice to eve of 8-K: close 27 Nov -> close 10 Dec",
+   "from": "2024-11-27",
+   "to": "2024-12-10",
+   "DNUT": -8.01,
+   "SPY": 0.66,
+   "DNUT-SPY": -8.67,
+   "XLY": 5.64,
+   "DNUT-XLY": -13.65
+  },
+  {
+   "label": "8-K to Q4 results eve: close 10 Dec -> close 24 Feb",
+   "from": "2024-12-10",
+   "to": "2025-02-24",
+   "DNUT": -9.33,
+   "SPY": -0.6,
+   "DNUT-SPY": -8.73,
+   "XLY": -6.22,
+   "DNUT-XLY": -3.11
+  },
+  {
+   "label": "Whole window: close 11 Dec -> close 6 Jun",
+   "from": "2024-12-11",
+   "to": "2025-06-06",
+   "DNUT": -70.54,
+   "SPY": -0.74,
+   "DNUT-SPY": -69.8,
+   "XLY": -9.89,
+   "DNUT-XLY": -60.65
+  },
+  {
+   "label": "Top daily move (2025-02-25)",
+   "from": "2025-02-24",
+   "to": "2025-02-25",
+   "DNUT": -21.91,
+   "SPY": -0.5,
+   "DNUT-SPY": -21.41,
+   "XLY": -0.52,
+   "DNUT-XLY": -21.39
+  },
+  {
+   "label": "Top daily move (2025-02-26)",
+   "from": "2025-02-25",
+   "to": "2025-02-26",
+   "DNUT": -16.34,
+   "SPY": 0.05,
+   "DNUT-SPY": -16.39,
+   "XLY": -0.41,
+   "DNUT-XLY": -15.93
+  },
+  {
+   "label": "Top daily move (2025-03-28)",
+   "from": "2025-03-27",
+   "to": "2025-03-28",
+   "DNUT": -8.93,
+   "SPY": -2.01,
+   "DNUT-SPY": -6.92,
+   "XLY": -3.11,
+   "DNUT-XLY": -5.82
+  },
+  {
+   "label": "Top daily move (2025-04-03)",
+   "from": "2025-04-02",
+   "to": "2025-04-03",
+   "DNUT": -9.7,
+   "SPY": -4.93,
+   "DNUT-SPY": -4.77,
+   "XLY": -6.04,
+   "DNUT-XLY": -3.66
+  },
+  {
+   "label": "Top daily move (2025-04-09)",
+   "from": "2025-04-08",
+   "to": "2025-04-09",
+   "DNUT": 9.68,
+   "SPY": 10.5,
+   "DNUT-SPY": -0.82,
+   "XLY": 10.89,
+   "DNUT-XLY": -1.21
+  },
+  {
+   "label": "Top daily move (2025-05-08)",
+   "from": "2025-05-07",
+   "to": "2025-05-08",
+   "DNUT": -24.71,
+   "SPY": 0.7,
+   "DNUT-SPY": -25.41,
+   "XLY": 1.18,
+   "DNUT-XLY": -25.89
+  },
+  {
+   "label": "Top daily move (2025-05-09)",
+   "from": "2025-05-08",
+   "to": "2025-05-09",
+   "DNUT": -16.26,
+   "SPY": -0.13,
+   "DNUT-SPY": -16.13,
+   "XLY": 0.48,
+   "DNUT-XLY": -16.74
+  },
+  {
+   "label": "Top daily move (2025-05-12)",
+   "from": "2025-05-09",
+   "to": "2025-05-12",
+   "DNUT": 13.19,
+   "SPY": 3.3,
+   "DNUT-SPY": 9.89,
+   "XLY": 4.97,
+   "DNUT-XLY": 8.22
+  }
+ ]
+}

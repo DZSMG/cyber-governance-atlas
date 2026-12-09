@@ -1,0 +1,860 @@
+{
+ "id": "NUE",
+ "ticker": "NUE",
+ "deep": true,
+ "company": "NUCOR CORP",
+ "cik": "0000073309",
+ "short": {
+  "en": "Nucor",
+  "zh": "纽柯钢铁"
+ },
+ "sector": "Materials",
+ "sp500": true,
+ "day0": "2025-05-14",
+ "day0_is_filing": true,
+ "filed": "2025-05-14",
+ "src": {
+  "k8_1": "https://www.sec.gov/Archives/edgar/data/73309/000119312525119311/d795264d8k.htm",
+  "k8_2": "https://www.sec.gov/Archives/edgar/data/73309/000119312525143135/d926586d8ka.htm",
+  "k250227": "https://www.sec.gov/Archives/edgar/data/73309/000095017025028427/nue-20241231.htm",
+  "k260225": "https://www.sec.gov/Archives/edgar/data/73309/000119312526071575/nue-20251231.htm",
+  "k240227": "https://www.sec.gov/Archives/edgar/data/73309/000095017024021195/nue-20231231.htm",
+  "e_q1": "https://www.sec.gov/Archives/edgar/data/73309/000119312525100774/d809255dex991.htm",
+  "e_q2": "https://www.sec.gov/Archives/edgar/data/73309/000119312525166550/d82440dex991.htm",
+  "rt_nue": "https://www.aol.com/news/steelmaker-nucor-halts-production-cyber-105657389.html",
+  "bb_nue": "https://www.insurancejournal.com/news/southeast/2025/05/14/823663.htm",
+  "wh_tariff": "https://www.federalregister.gov/documents/2025/06/09/2025-10524/adjusting-imports-of-aluminum-and-steel-into-the-united-states"
+ },
+ "eyebrow": {
+  "en": "Case · Item 1.05 incident · Materials",
+  "zh": "案例 · Item 1.05 事件 · 原材料"
+ },
+ "h1": {
+  "en": "Nucor: production halted, then “not material” five weeks later",
+  "zh": "纽柯钢铁：停产，五周后认定“不重大”"
+ },
+ "dek": {
+  "en": "After an intrusion, Nucor halted some production as a precaution. The first 8-K left materiality open; the amendment five weeks later said the incident was not, and was not likely to be, material.",
+  "zh": "遭入侵后，纽柯钢铁出于谨慎暂停了部分生产。首份 8-K 对重大性未作结论；五周后的修订称事件没有也不太可能产生重大影响。"
+ },
+ "ex": {
+  "timeline": {
+   "title": {
+    "en": "“Monitoring” materiality in May; five weeks later the 8-K/A said limited data was taken and the incident was not material",
+    "zh": "5 月称“持续关注”重大性；五周后 8-K/A 称有限数据被窃取，事件不重大"
+   },
+   "src": {
+    "en": "Source: SEC EDGAR, Nucor 8-K (Item 1.05) of 14 May 2025 and 8-K/A of 20 Jun 2025, 10-Q filings for Q1–Q3 2025 and 10-K filings for fiscal 2024–2025. The left panel zooms into May – early Jul 2025.",
+    "zh": "来源：SEC EDGAR，纽柯 2025年5月14日 8-K（Item 1.05）和 2025年6月20日 8-K/A、2025 年一至三季度 10-Q、2024 至 2025 财年 10-K。左侧面板放大显示 2025年5月至7月上旬。"
+   }
+  },
+  "matrix": {
+   "title": {
+    "en": "Item 1C barely changes after the incident; a Cybersecurity Director leads in both years, though the rule coding finds no lead",
+    "zh": "事件后 Item 1C 几乎没变；两年都由网络安全总监负责，但规则编码没有识别出负责人"
+   },
+   "src": {
+    "en": "Source: Item 1C of the 10-K for fiscal 2024 (filed before the incident) and 2025. Rows are rule-coded by this project’s pipeline; the lead and incident sentences were read by hand (see the text).",
+    "zh": "来源：2024 财年（事发前提交）和 2025 财年 10-K 的 Item 1C。各行由本项目的规则编码得出；负责人和事件相关句子为人工阅读原文（见正文）。"
+   }
+  },
+  "price": {
+   "title": {
+    "en": "NUE fell 1.6% on the day of the Item 1.05 8-K and 1.4% the next; the largest rise in the weeks after came with a steel-tariff increase",
+    "zh": "Item 1.05 8-K 当天 NUE 下跌 1.6%，次日再跌 1.4%；之后几周最大的涨幅出现在钢铁关税上调时"
+   },
+   "src": {
+    "en": "Prices: Tiingo, daily adjusted close, rebased to 100 at the close on 14 May 2025; SPY = S&amp;P 500 ETF, XLB = materials ETF. Window: 30 trading days before to 120 after. Events: SEC EDGAR, Reuters, Bloomberg, Federal Register; each marker links to its source. Descriptive only; no abnormal returns.",
+    "zh": "股价：Tiingo 日调整收盘价，以 2025年5月14日收盘为 100；SPY 为标普 500 ETF，XLB 为原材料 ETF。窗口：前 30 至后 120 个交易日。事件：SEC EDGAR、路透社、彭博社、联邦公报；每个标记都链接到出处。仅作描述，不计算超额收益。"
+   }
+  }
+ },
+ "timeline": [
+  {
+   "d": "2025-02-27",
+   "lane": 1,
+   "src": "k250227",
+   "label": {
+    "en": "10-K FY2024",
+    "zh": "10-K 2024 财年"
+   },
+   "short": "10-K 2024",
+   "desc": {
+    "en": "Last annual report before the incident; Item 1C names a Cybersecurity Director",
+    "zh": "事发前最后一份年报；Item 1C 指明网络安全总监"
+   },
+   "mat": false
+  },
+  {
+   "d": "2025-05-14",
+   "lane": 0,
+   "src": "k8_1",
+   "label": "8-K",
+   "desc": {
+    "en": "Item 1.05 8-K: production halted as a precaution; materiality being monitored",
+    "zh": "Item 1.05 8-K：出于谨慎暂停生产；重大性持续关注"
+   },
+   "mat": true
+  },
+  {
+   "d": "2025-06-20",
+   "lane": 0,
+   "src": "k8_2",
+   "label": "8-K/A",
+   "desc": {
+    "en": "8-K/A: limited data taken; operations restored; not material",
+    "zh": "8-K/A：少量数据被窃；运营已恢复；不重大"
+   },
+   "mat": true
+  },
+  {
+   "d": "2026-02-25",
+   "lane": 1,
+   "src": "k260225",
+   "label": {
+    "en": "10-K FY2025",
+    "zh": "10-K 2025 财年"
+   },
+   "short": "10-K 2025",
+   "desc": {
+    "en": "10-K: Item 1C does not name the incident; no material effect from past incidents",
+    "zh": "10-K：Item 1C 未点名事件；称过往事件无重大影响"
+   },
+   "mat": false
+  }
+ ],
+ "materiality": [
+  {
+   "from": "2025-05-14",
+   "to": "2025-06-20",
+   "text": {
+    "en": "Being monitored",
+    "zh": "持续关注"
+   }
+  },
+  {
+   "from": "2025-06-20",
+   "to": "2026-02-25",
+   "text": {
+    "en": "Not material, not reasonably likely to be",
+    "zh": "不重大，也不太可能重大"
+   }
+  }
+ ],
+ "item1c": {
+  "years": [
+   {
+    "fy": "2023",
+    "filed": "2024-02-27",
+    "words": 1002,
+    "src": "k240227"
+   },
+   {
+    "fy": "2024",
+    "filed": "2025-02-27",
+    "words": 1047,
+    "src": "k250227"
+   },
+   {
+    "fy": "2025",
+    "filed": "2026-02-25",
+    "words": 1043,
+    "src": "k260225"
+   }
+  ],
+  "rows": [
+   {
+    "k": "m_lead",
+    "v": [
+     "v_unspec",
+     "v_unspec",
+     "v_unspec"
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_rep",
+    "v": [
+     "v_unspec",
+     "v_unspec",
+     "v_unspec"
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_ciso",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_comm",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_q",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_nist",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_assess",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_pen",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_table",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_irp",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_vendor",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_train",
+    "v": [
+     true,
+     true,
+     true
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_ins",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_prior",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   },
+   {
+    "k": "m_nomat",
+    "v": [
+     false,
+     false,
+     false
+    ],
+    "how": "rule"
+   }
+  ],
+  "empty": {
+   "en": "No Item 1C in the data for this company.",
+   "zh": "数据中没有该公司的 Item 1C。"
+  }
+ },
+ "story": [
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "Background",
+    "zh": "背景"
+   },
+   "h": {
+    "en": "A steelmaker with plants across the US",
+    "zh": "在全美设有工厂的钢铁企业"
+   },
+   "ps": [
+    {
+     "en": "Nucor is in the Materials sector and in the S&amp;P 500. Its last annual report before the incident, the 10-K filed on 27 Feb 2025, gave Item 1C 1,047 words; by the rule coding it named no security lead, though the text names a Cybersecurity Director. <a data-src=\"k250227\"></a>",
+     "zh": "纽柯钢铁属于原材料行业，是标普 500 成分股。事发前最后一份年报（2025年2月27日 提交的 10-K）的 Item 1C 共 1,047 词，按规则编码未指明安全负责人，但原文指明了网络安全总监。<a data-src=\"k250227\"></a>"
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "What happened",
+    "zh": "经过"
+   },
+   "h": {
+    "en": "Systems offline, production paused, limited data taken",
+    "zh": "系统下线、生产暂停、少量数据被窃"
+   },
+   "ps": [
+    {
+     "en": "Nucor recently identified unauthorised third-party access to some IT systems, the 8-K of 14 May 2025 said. It took affected systems offline and, as a precaution, halted certain production operations at various locations, which it was restarting at the time of filing. <a data-src='k8_1'></a>",
+     "zh": "2025 年 5 月 14 日的 8-K 称，纽柯钢铁近期发现第三方未经授权访问其部分 IT 系统。公司让受影响系统下线，并出于谨慎暂停了多个地点的部分生产，申报时正在恢复。<a data-src='k8_1'></a>"
+    },
+    {
+     "en": "The amendment of 20 June said a threat actor had exfiltrated limited data, that data had been restored from backups, and that production and access to applications had been restored. <a data-src='k8_2'></a>",
+     "zh": "6 月 20 日的修订称，攻击者窃取了少量数据，数据已从备份恢复，生产和应用访问均已恢复。<a data-src='k8_2'></a>"
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "focus": "mat",
+   "k": {
+    "en": "Materiality wording",
+    "zh": "重大性措辞"
+   },
+   "h": {
+    "en": "Open at first, then not material on every count",
+    "zh": "起初未定，随后在各方面都不重大"
+   },
+   "ps": [
+    {
+     "en": "The 8-K said Nucor would continue to monitor the timing and materiality of the incident. The amendment said it had not had, and was not reasonably likely to have, a material impact on operations, financial condition or results. The pipeline coded the first filing as “not material”, which matches the amendment rather than the first wording.",
+     "zh": "8-K 称纽柯将继续关注事件的时间和重大性。修订称事件没有也不太可能对运营、财务状况或经营成果产生重大影响。流水线把首份申报编码为“不重大”，这与修订一致，而不是首份申报的措辞。"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "k8_1",
+     "text": "As the investigation of the incident is ongoing, the Company will continue to monitor the timing and materiality of the incident.",
+     "gl": {
+      "en": "Materiality was left open in the first filing.",
+      "zh": "首份申报对重大性未作结论。"
+     },
+     "cite": {
+      "en": "8-K · 14 May 2025",
+      "zh": "8-K · 2025年5月14日"
+     }
+    },
+    {
+     "src": "k260225",
+     "text": "…no risks from cybersecurity threats, including as a result of cybersecurity incidents we have experienced in the past, have materially affected or are reasonably likely to materially affect the Company…",
+     "gl": {
+      "en": "The next annual report’s Item 1C: no material effect.",
+      "zh": "下一份年报的 Item 1C：没有重大影响。"
+     },
+     "cite": {
+      "en": "10-K FY2025",
+      "zh": "10-K 2025 财年"
+     }
+    },
+    {
+     "src": "k8_2",
+     "text": "The cybersecurity incident has not had a material impact, and is not reasonably likely to have a material impact, on the Company’s business operations, and has not had a material impact, and is not reasonably likely to have a material impact, on the Company’s financial condition or results of operations.",
+     "gl": {
+      "en": "",
+      "zh": "该网络安全事件没有、也不太可能对公司业务运营产生重大影响，没有、也不太可能对公司财务状况或经营成果产生重大影响。"
+     },
+     "cite": {
+      "en": "8-K/A (Item 1.05) · 20 Jun 2025",
+      "zh": "8-K/A（Item 1.05）· 2025年6月20日"
+     }
+    }
+   ],
+   "after": []
+  },
+  {
+   "ex": "timeline",
+   "k": {
+    "en": "Outcome",
+    "zh": "结果"
+   },
+   "h": {
+    "en": "No costs disclosed; Item 1C says no material effect",
+    "zh": "没有披露成本；Item 1C 称无重大影响"
+   },
+   "ps": [
+    {
+     "en": "None of the later 10-Q filings mention the incident. The Item 1C of the 10-K for 2025 says no cybersecurity risks, including past incidents, have materially affected the company. <a data-src='k260225'></a>",
+     "zh": "之后的 10-Q 都没有提及此次事件。2025 财年 10-K 的 Item 1C 称，包括过往事件在内的网络安全风险均未对公司产生重大影响。<a data-src='k260225'></a>"
+    },
+    {
+     "en": "No filing gives a cost for the incident: the 10-Q filings for 2025 and the results releases do not mention it, so there is no cost chart.",
+     "zh": "没有任何申报给出事件成本：2025 年的 10-Q 和业绩新闻稿都没有提到事件，因此本页没有成本图。"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "k8_2",
+     "text": "The Company’s investigation also determined that the threat actor exfiltrated limited data from the Company’s information technology systems.",
+     "gl": {
+      "en": "",
+      "zh": "公司的调查还确定，攻击者从公司的信息技术系统中窃取了有限的数据。"
+     },
+     "cite": {
+      "en": "8-K/A (Item 1.05) · 20 Jun 2025",
+      "zh": "8-K/A（Item 1.05）· 2025年6月20日"
+     }
+    }
+   ]
+  },
+  {
+   "ex": "price",
+   "nodes": true,
+   "k": {
+    "en": "Share price",
+    "zh": "股价"
+   },
+   "h": {
+    "en": "Two down days on the filing, then a tariff rally",
+    "zh": "申报后连跌两天，随后关税带动上涨"
+   },
+   "ps": [
+    {
+     "en": "Nucor filed the Item 1.05 8-K before the open on 14 May. Reuters (Aatreyee Dasgupta) and Bloomberg (Ryan Gallagher) reported the production halt that morning; neither gave a share-price figure. NUE closed 1.6% lower that day, while SPY rose 0.1% and the materials ETF fell 0.9%, and lost another 1.4% on 15 May as XLB rose 1.0%. Over the two days NUE fell 2.9%, against +0.1% for XLB. <a data-src='k8_1'></a> <a data-src='rt_nue'></a> <a data-src='bb_nue'></a>",
+     "zh": "纽柯于 5月14日开盘前提交 Item 1.05 8-K。路透社（Aatreyee Dasgupta）和彭博社（Ryan Gallagher）当天上午报道了停产，都没有给出股价数字。当天 NUE 收盘下跌 1.6%，SPY 上涨 0.1%，原材料 ETF 下跌 0.9%；5月15日 NUE 再跌 1.4%，XLB 上涨 1.0%。两天合计 NUE 下跌 2.9%，XLB 上涨 0.1%。 <a data-src='k8_1'></a> <a data-src='rt_nue'></a> <a data-src='bb_nue'></a>"
+    },
+    {
+     "en": "Between the 8-K and the 8-K/A the largest move was policy, not the incident: on 2 June NUE rose 10.1% while XLB rose 0.6%, the trading day before a proclamation raised the steel import tariff from 25% to 50%. The 8-K/A came before the open on 20 June, after the 19 June market holiday; from the close on 18 June NUE fell 1.5%, XLB 0.7%. From the close on 14 May to 4 November NUE gained 24.3%, against +15.6% for SPY and +0.3% for XLB; the tariff and steel prices weigh on that figure, so it is not attributed to the incident. <a data-src='wh_tariff'></a> <a data-src='k8_2'></a>",
+     "zh": "从 8-K 到 8-K/A 之间最大的波动来自政策，而不是事件：6月2日 NUE 上涨 10.1%，XLB 上涨 0.6%，次日总统公告把进口钢铁关税从 25% 提高到 50%。8-K/A 在 6月19日 休市后、6月20日 开盘前提交；从 6月18日 收盘算起 NUE 下跌 1.5%，XLB 下跌 0.7%。从 5月14日收盘到 11月4日，NUE 上涨 24.3%，SPY 上涨 15.6%，XLB 上涨 0.3%；关税和钢价对这一数字影响很大，因此不归因于事件。 <a data-src='wh_tariff'></a> <a data-src='k8_2'></a>"
+    },
+    {
+     "en": "All moves are computed from daily adjusted closes (Tiingo). Neither news report on 14 May gives a share-price figure, so there is nothing to compare with the close.",
+     "zh": "所有涨跌幅均按 Tiingo 的日调整收盘价计算。5月14日 的两篇报道都没有给出股价数字，所以无法与收盘价对照。"
+    },
+    {
+     "en": "Dated events in Exhibit C2 (numbers match the chart; grey rings are concurrent news):",
+     "zh": "图表 C2 中的事件（编号与图中一致；灰色空心圈为同期其他消息）："
+    }
+   ]
+  },
+  {
+   "ex": "matrix",
+   "k": {
+    "en": "Item 1C before and after",
+    "zh": "事发前后的 Item 1C"
+   },
+   "h": {
+    "en": "What the annual report said about governance",
+    "zh": "年报里的治理表述"
+   },
+   "ps": [
+    {
+     "en": "The fiscal 2024 Item 1C was filed in February 2025, before the incident, so the two versions are a before-and-after pair. Read by hand, both name a Cybersecurity Director who oversees monitoring and incident response and reports incidents to a management Risk Committee; the rule coding records no lead. The fiscal 2025 version does not name the May 2025 incident. It repeats, almost word for word, the sentence that no cyber risks, “including as a result of cybersecurity incidents we have experienced in the past”, have materially affected the company. The rule-coded “prior incident” row is off in both years.",
+     "zh": "2024 财年 Item 1C 于 2025 年 2 月、事发前提交，所以两版正好是事发前后对比。人工阅读原文：两版都指明一名网络安全总监，负责监控和事件响应，并向管理层风险委员会报告事件；规则编码没有识别出负责人。2025 财年版本没有点名 2025 年 5 月的事件，只是几乎逐字重复一句：没有网络风险（“包括我们过去经历的网络安全事件”）对公司产生重大影响。规则编码的“提及过往事件”一行两年都为否。"
+    }
+   ],
+   "quotes": [
+    {
+     "src": "k250227",
+     "text": "The current Cybersecurity Director has more than twenty years of experience in the cybersecurity field and has broad expertise in cybersecurity threat assessments and detection, mitigation technologies, cybersecurity training, and incident response.",
+     "gl": {
+      "en": "",
+      "zh": "现任网络安全总监在网络安全领域有二十多年经验，在威胁评估和检测、缓解技术、网络安全培训和事件响应方面有广泛专长。"
+     },
+     "cite": {
+      "en": "10-K FY2024 · Item 1C (before the incident)",
+      "zh": "10-K 2024 财年 · Item 1C（事发前）"
+     }
+    }
+   ]
+  },
+  {
+   "ex": "timeline",
+   "focus": "mat",
+   "k": {
+    "en": "Observations",
+    "zh": "观察"
+   },
+   "h": {
+    "en": "What the filings show, without a verdict",
+    "zh": "申报文件呈现了什么（不作评判）"
+   },
+   "list": [
+    {
+     "en": "<strong>Timing.</strong> The 8-K came before the open on 14 May and says only that Nucor “recently identified” the access, so the gap from discovery is not known. The 8-K/A followed 37 days later, also before the open.",
+     "zh": "<strong>节奏。</strong>8-K 于 5月14日开盘前提交，只说纽柯“最近发现”了入侵，所以无法得知从发现到申报相隔多久。37 天后 8-K/A 同样在开盘前提交。"
+    },
+    {
+     "en": "<strong>Wording.</strong> Undetermined at first (“continue to monitor the timing and materiality”), then not material on every count in the 8-K/A: operations, financial condition and results. The 8-K/A is a true Item 1.05 amendment, and it is the only filing that says data was taken.",
+     "zh": "<strong>措辞。</strong>起初未确定（“继续关注时间和重大性”），之后 8-K/A 称各方面都不重大：运营、财务状况和经营成果。8-K/A 是真正的 Item 1.05 修订，也是唯一说数据被窃取的申报。"
+    },
+    {
+     "en": "<strong>Cost channel.</strong> None disclosed: no cost, insurance or revenue figure in any later filing, and no SEC comment letter on the incident is public.",
+     "zh": "<strong>成本渠道。</strong>没有披露：之后的申报都没有成本、保险或收入数字，EDGAR 上也没有就事件公开的 SEC 意见函。"
+    },
+    {
+     "en": "<strong>Item 1C.</strong> Almost unchanged after the incident; the generic “past incidents” sentence stays, and the Cybersecurity Director the text names is missed by the rule coding.",
+     "zh": "<strong>Item 1C。</strong>事件后几乎没变；笼统的“过往事件”一句保留，正文指明的网络安全总监被规则编码漏掉。"
+    },
+    {
+     "en": "<strong>Share price.</strong> NUE fell 1.6% and 1.4% on the two days from the 8-K while the materials ETF was flat; the 10.1% jump on 2 June came with the steel-tariff increase, not the incident.",
+     "zh": "<strong>股价。</strong>8-K 后两天 NUE 分别下跌 1.6% 和 1.4%，原材料 ETF 基本持平；6月2日 上涨 10.1% 与钢铁关税上调同时发生，与事件无关。"
+    }
+   ]
+  }
+ ],
+ "rail": [
+  {
+   "h": {
+    "en": "Company",
+    "zh": "公司"
+   },
+   "rows": [
+    [
+     {
+      "en": "Ticker",
+      "zh": "代码"
+     },
+     "NUE"
+    ],
+    [
+     {
+      "en": "Name",
+      "zh": "名称"
+     },
+     {
+      "en": "Nucor",
+      "zh": "纽柯钢铁"
+     }
+    ],
+    [
+     "CIK",
+     "0000073309"
+    ],
+    [
+     {
+      "en": "Sector",
+      "zh": "行业"
+     },
+     {
+      "en": "Materials",
+      "zh": "原材料"
+     }
+    ],
+    [
+     {
+      "en": "S&amp;P 500",
+      "zh": "标普 500"
+     },
+     {
+      "en": "Yes",
+      "zh": "是"
+     }
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Incident",
+    "zh": "事件"
+   },
+   "rows": [
+    [
+     {
+      "en": "First 8-K",
+      "zh": "首份 8-K"
+     },
+     {
+      "en": "14 May 2025",
+      "zh": "2025年5月14日"
+     }
+    ],
+    [
+     {
+      "en": "8-K/A filed",
+      "zh": "8-K/A 份数"
+     },
+     "1"
+    ],
+    [
+     {
+      "en": "Materiality (hand-coded)",
+      "zh": "重大性（人工编码）"
+     },
+     {
+      "en": "not yet determined → not material",
+      "zh": "尚未确定 → 不重大"
+     }
+    ],
+    [
+     {
+      "en": "Financial effect",
+      "zh": "财务影响"
+     },
+     {
+      "en": "not yet determined → not material",
+      "zh": "尚未确定 → 不重大"
+     }
+    ],
+    [
+     {
+      "en": "Automatic code",
+      "zh": "自动编码"
+     },
+     {
+      "en": "not material",
+      "zh": "不重大"
+     }
+    ],
+    [
+     {
+      "en": "Flags",
+      "zh": "标记"
+     },
+     {
+      "en": "operations disrupted, data taken",
+      "zh": "运营中断、数据被窃取"
+     }
+    ],
+    [
+     {
+      "en": "SEC letters on the incident",
+      "zh": "SEC 就事件来函"
+     },
+     {
+      "en": "None public on EDGAR (checked 9 Dec 2026)",
+      "zh": "EDGAR 上没有公开函件（2026年12月9日 查询）"
+     }
+    ]
+   ]
+  },
+  {
+   "h": {
+    "en": "Item 1C before the incident",
+    "zh": "事发前的 Item 1C"
+   },
+   "rows": [
+    [
+     {
+      "en": "Security lead",
+      "zh": "安全负责人"
+     },
+     {
+      "en": "not stated by the rule coding (text: Cybersecurity Director)",
+      "zh": "规则编码未识别（原文：网络安全总监）"
+     }
+    ],
+    [
+     {
+      "en": "Reports to",
+      "zh": "汇报对象"
+     },
+     {
+      "en": "not stated",
+      "zh": "未说明"
+     }
+    ],
+    [
+     {
+      "en": "Words",
+      "zh": "词数"
+     },
+     "1,047"
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "src": "k240227",
+   "label": {
+    "en": "10-K FY2023",
+    "zh": "10-K 2023 财年"
+   }
+  },
+  {
+   "src": "k250227",
+   "label": {
+    "en": "10-K FY2024",
+    "zh": "10-K 2024 财年"
+   }
+  },
+  {
+   "src": "k8_1",
+   "label": {
+    "en": "8-K · 14 May 2025",
+    "zh": "8-K · 2025年5月14日"
+   }
+  },
+  {
+   "src": "k8_2",
+   "label": {
+    "en": "8-K/A · 20 Jun 2025",
+    "zh": "8-K/A · 2025年6月20日"
+   }
+  },
+  {
+   "src": "k260225",
+   "label": {
+    "en": "10-K FY2025",
+    "zh": "10-K 2025 财年"
+   }
+  },
+  {
+   "src": "rt_nue",
+   "label": {
+    "en": "Reuters (Aatreyee Dasgupta), repost by AOL · 14 May 2025",
+    "zh": "路透社（Aatreyee Dasgupta），AOL 转载 · 2025年5月14日"
+   }
+  },
+  {
+   "src": "bb_nue",
+   "label": {
+    "en": "Bloomberg (Ryan Gallagher), repost by Insurance Journal · 14 May 2025",
+    "zh": "彭博社（Ryan Gallagher），Insurance Journal 转载 · 2025年5月14日"
+   }
+  },
+  {
+   "src": "wh_tariff",
+   "label": {
+    "en": "Proclamation 10947, Adjusting Imports of Aluminum and Steel (Federal Register) · signed 3 Jun 2025",
+    "zh": "第 10947 号总统公告《调整铝和钢铁进口》（联邦公报）· 2025年6月3日 签署"
+   }
+  },
+  {
+   "src": "e_q1",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q1 2025 results) · 28 Apr 2025",
+    "zh": "8-K 附件 99.1（2025 年一季度业绩）· 2025年4月28日"
+   }
+  },
+  {
+   "src": "e_q2",
+   "label": {
+    "en": "8-K Ex. 99.1 (Q2 2025 results) · 28 Jul 2025",
+    "zh": "8-K 附件 99.1（2025 年二季度业绩）· 2025年7月28日"
+   }
+  }
+ ],
+ "price": {
+  "win": [
+   "2025-04-01",
+   "2025-11-04"
+  ],
+  "base": "2025-05-14",
+  "peers": [
+   "SPY",
+   "XLB"
+  ],
+  "nodes": [
+   {
+    "d": "2025-04-28",
+    "kind": "earn",
+    "src": "e_q1",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q1 2025 results (after the close)",
+     "zh": "2025 年一季度业绩（收盘后）"
+    },
+    "note": {
+     "en": "Released after the close, two weeks before the incident filing, with an outlook for higher second-quarter earnings. NUE +1.9% on 29 April (SPY +0.6%, XLB +0.8%).",
+     "zh": "收盘后发布，比事件申报早两周，并预计二季度盈利上升。4月29日 NUE 上涨 1.9%（SPY +0.6%，XLB +0.8%）。"
+    }
+   },
+   {
+    "d": "2025-05-14",
+    "kind": "sec",
+    "src": "k8_1",
+    "by": "SEC 8-K",
+    "label": {
+     "en": "Item 1.05 8-K (before the open)",
+     "zh": "Item 1.05 8-K（开盘前提交）"
+    },
+    "note": {
+     "en": "Filed before the open: unauthorised access to some IT systems; certain production halted as a precaution and being restarted; materiality still being monitored. Reuters and Bloomberg reported the halt the same morning, without share-price figures. NUE −1.6% that day (SPY +0.1%, XLB −0.9%) and −1.4% on 15 May (XLB +1.0%).",
+     "zh": "开盘前提交：部分 IT 系统遭未经授权访问；作为预防措施暂停部分生产，正在恢复；重大性仍在关注。路透社和彭博社当天上午报道了停产，没有给出股价数字。当天 NUE 下跌 1.6%（SPY +0.1%，XLB −0.9%），5月15日 再跌 1.4%（XLB +1.0%）。"
+    },
+    "src2": "rt_nue",
+    "by2": "Reuters"
+   },
+   {
+    "d": "2025-06-03",
+    "kind": "conf",
+    "src": "wh_tariff",
+    "by": "Federal Register",
+    "label": {
+     "en": "Steel tariff raised to 50% (proclamation)",
+     "zh": "钢铁关税提高到 50%（总统公告）"
+    },
+    "note": {
+     "en": "Concurrent news: a proclamation of 3 June raised the tariff on steel imports from 25% to 50% from 4 June. NUE rose 10.1% on 2 June, the trading day before (XLB +0.6%).",
+     "zh": "同期其他消息：6月3日 的总统公告把进口钢铁关税从 25% 提高到 50%，6月4日 起生效。前一个交易日 6月2日 NUE 上涨 10.1%（XLB +0.6%）。"
+    }
+   },
+   {
+    "d": "2025-06-20",
+    "kind": "sec",
+    "src": "k8_2",
+    "by": "SEC 8-K/A",
+    "label": {
+     "en": "8-K/A (before the open)",
+     "zh": "8-K/A（开盘前提交）"
+    },
+    "note": {
+     "en": "Filed before the open: a threat actor exfiltrated limited data; production and applications restored; not material to operations, financial condition or results. Markets were closed on 19 June; from the close on 18 June NUE fell 1.5% (SPY −0.2%, XLB −0.7%).",
+     "zh": "开盘前提交：攻击者窃取了有限数据；生产和应用已恢复；对运营、财务状况和经营成果都不重大。6月19日 休市；从 6月18日收盘算起 NUE 下跌 1.5%（SPY −0.2%，XLB −0.7%）。"
+    }
+   },
+   {
+    "d": "2025-07-28",
+    "kind": "earn",
+    "src": "e_q2",
+    "by": "SEC 8-K Ex. 99.1",
+    "label": {
+     "en": "Q2 2025 results (after the close)",
+     "zh": "2025 年二季度业绩（收盘后）"
+    },
+    "note": {
+     "en": "Released after the close; the release does not mention the incident. NUE −2.7% on 29 July (XLB −0.4%).",
+     "zh": "收盘后发布；新闻稿没有提到事件。7月29日 NUE 下跌 2.7%（XLB −0.4%）。"
+    }
+   }
+  ]
+ },
+ "notes": {
+  "en": "Facts come from the linked filings and dated news reports. Share prices are descriptive context only: no abnormal returns or statistical tests. Filing times are EDGAR acceptance times.",
+  "zh": "事实来自所链接的申报文件和有日期的新闻报道。股价仅作描述性背景，不计算超额收益，不做统计检验。申报时间按 EDGAR 受理时间。"
+ },
+ "zoom": [
+  "2025-05-01",
+  "2025-07-08"
+ ]
+}

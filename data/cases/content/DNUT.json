@@ -1,0 +1,46 @@
+{
+"short": ["Krispy Kreme", "Krispy Kreme"],
+"day0": "2024-11-29", "day0_label": ["Notified", "获通知日期"],
+"h1": ["Krispy Kreme: a material incident, quarter by quarter", "Krispy Kreme：一起重大事件的逐季账单"],
+"dek": ["Unauthorised activity disrupted online ordering in parts of the US. Krispy Kreme said up front that the incident was reasonably likely to be material, then reported remediation costs, lost sales and insurance recoveries in every report that followed.", "未经授权的活动导致美国部分地区的网上订购中断。Krispy Kreme 一开始就表示事件可能产生重大影响，随后在每份报告中披露修复成本、销售损失和保险赔付。"],
+"bg_h": ["A doughnut maker selling through shops, partners and online orders", "通过门店、合作伙伴和网上订购销售的甜甜圈企业"],
+"what_h": ["Shops open, online ordering down", "门店照常营业，网上订购中断"],
+"what": [
+ ["On 29 November 2024 Krispy Kreme was notified of unauthorised activity on part of its IT systems. Shops stayed open and daily deliveries to retail and restaurant partners continued, but online ordering was disrupted in parts of the US. It filed the 8-K on 11 December. <a data-src='k8_1'></a>",
+  "2024 年 11 月 29 日，Krispy Kreme 获悉其部分 IT 系统存在未经授权的活动。门店照常营业，对零售和餐饮合作伙伴的每日配送没有中断，但美国部分地区的网上订购受到影响。公司于 12 月 11 日提交 8-K。<a data-src='k8_1'></a>"],
+ ["A notice of data breach followed on 16 June 2025: the investigation had determined on 22 May 2025 that personal information of certain individuals was affected, and data breach litigation was reported in the 10-Q for the second quarter of 2025. <a data-src='q250808'></a>",
+  "2025 年 6 月 16 日，公司发布数据泄露通知：调查于 2025 年 5 月 22 日确认部分个人的个人信息受到影响。2025 年第二季度 10-Q 披露了相关的数据泄露诉讼。<a data-src='q250808'></a>"]
+],
+"mat_h": ["Material from the first filing", "从首份申报起就认定重大"],
+"mat_ps": [["Krispy Kreme is one of the few companies in this set to say material at once. The 8-K said the incident had had, and was reasonably likely to have, a material impact on operations until recovery, and that the expected costs, including lost digital sales, were reasonably likely to be material to results. It did not expect a long-term material impact.",
+  "Krispy Kreme 是本数据集中少数一开始就认定重大的公司之一。8-K 称事件已经并可能在恢复完成前对业务运营产生重大影响，预计成本（包括数字渠道销售损失）可能对经营成果产生重大影响，但预计不会造成长期重大影响。"]],
+"quotes": [
+ {"src": "k8_1", "text": "…the incident has had and is reasonably likely to have a material impact on the Company’s business operations until recovery efforts are completed.", "gl": ["Material to operations until recovery.", "在恢复完成前对运营构成重大影响。"]}
+],
+"out_h": ["Remediation costs every quarter, then insurance money", "每个季度都有修复成本，之后是保险赔付"],
+"out": [
+ ["Remediation costs were reported as an adjustment in each report: $3.1 million in fiscal 2024, then $4.4 million, $0.9 million and $1.5 million in the first three quarters of fiscal 2025. The 10-K for 2024 also estimated $11 million of lost US revenue and a $10 million hit to the US segment in the fourth quarter. <a data-src='k250227'></a> <a data-src='q250508'></a> <a data-src='q250808'></a> <a data-src='q251106'></a>",
+  "修复成本在每份报告中作为调整项列示：2024 财年 310 万美元，2025 财年前三个季度分别为 440 万、90 万和 150 万美元。2024 财年 10-K 还估计第四季度美国收入损失 1,100 万美元，美国分部受影响 1,000 万美元。<a data-src='k250227'></a> <a data-src='q250508'></a> <a data-src='q250808'></a> <a data-src='q251106'></a>"],
+ ["Insurance followed: $9.3 million of business interruption recoveries in the third quarter of fiscal 2025, and $16.5 million of cyber insurance proceeds for the year, including $14.1 million for business interruption. <a data-src='q251106'></a> <a data-src='k260306'></a>",
+  "随后是保险赔付：2025 财年第三季度收到 930 万美元营业中断保险赔款，全年网络安全保险赔付共 1,650 万美元，其中营业中断赔款 1,410 万美元。<a data-src='q251106'></a> <a data-src='k260306'></a>"]
+],
+"cost_title": ["Remediation costs by quarter, as disclosed", "按季度披露的修复成本"],
+"cost_src": ["Source: Krispy Kreme 10-K for fiscal 2024 and 10-Q filings for fiscal 2025, remediation costs including fees for experts and advisers, $ millions. Fourth-quarter fiscal 2025 is not shown because the 10-K reports only a full-year figure net of insurance.", "来源：Krispy Kreme 2024 财年 10-K 及 2025 财年各季度 10-Q 中的修复成本（含专家和顾问费用），单位百万美元。2025 财年第四季度不单列，因为 10-K 只披露扣除保险后的全年数字。"],
+"cost": {"series": [{"k": "rem", "label": ["Remediation costs", "修复成本"], "color": "primary"}],
+         "bars": [{"label": ["Q4 FY24", "2024 财年 Q4"], "src": "k250227", "vals": {"rem": 3.1}},
+                  {"label": ["Q1 FY25", "2025 财年 Q1"], "src": "q250508", "vals": {"rem": 4.4}},
+                  {"label": ["Q2 FY25", "2025 财年 Q2"], "src": "q250808", "vals": {"rem": 0.9}},
+                  {"label": ["Q3 FY25", "2025 财年 Q3"], "src": "q251106", "vals": {"rem": 1.5}}],
+         "extra": {"label": ["Estimated US segment Adjusted EBITDA impact", "美国分部调整后 EBITDA 估计影响"],
+                   "items": [{"v": ["≈ $10M", "约 1,000 万美元"], "note": ["incl. lost sales", "含销售损失"]}, {"v": ["≈ $5M", "约 500 万美元"], "note": ["early in Q1", "第一季度初"]}, {"v": "–", "note": ""}, {"v": "–", "note": ""}]},
+         "note": ["Fiscal 2025 in the 10-K: remediation <strong>$7.4 million</strong> net of $2.4 million of insurance; cyber insurance proceeds of <strong>$16.5 million</strong>, including $14.1 million of business interruption recoveries. <a data-src='k260306'>10-K FY2025 ↗</a>", "2025 财年（据 10-K）：扣除 240 万美元保险后修复成本 <strong>740 万美元</strong>；网络安全保险赔付 <strong>1,650 万美元</strong>，其中营业中断赔款 1,410 万美元。<a data-src='k260306'>2025 财年 10-K ↗</a>"]},
+"figs": [[["Remediation, FY2024", "2024 财年修复成本"], ["$3.1 million", "310 万美元"], "k250227"], [["Est. lost US revenue, Q4 FY2024", "2024 财年 Q4 美国收入损失估计"], ["$11 million", "1,100 万美元"], "k250227"], [["Cyber insurance proceeds, FY2025", "2025 财年网络安全保险赔付"], ["$16.5 million", "1,650 万美元"], "k260306"]],
+"tl": {"k8_1": ["Item 1.05 8-K: material to operations until recovery; costs likely material", "Item 1.05 8-K：恢复前对运营重大；成本可能重大"],
+       "k250227": ["10-K: $3.1 million remediation; about $11 million of lost US revenue", "10-K：修复成本 310 万美元；美国收入损失约 1,100 万美元"],
+       "q250508": ["10-Q: $4.4 million remediation; about $5 million US EBITDA impact", "10-Q：修复成本 440 万美元；美国 EBITDA 影响约 500 万美元"],
+       "q250808": ["10-Q: $0.9 million remediation; data breach notice and litigation", "10-Q：修复成本 90 万美元；数据泄露通知和诉讼"],
+       "q251106": ["10-Q: $1.5 million remediation; $9.3 million insurance recovery", "10-Q：修复成本 150 万美元；保险赔付 930 万美元"],
+       "k260306": ["10-K: $16.5 million of cyber insurance proceeds in fiscal 2025", "10-K：2025 财年网络安全保险赔付 1,650 万美元"]},
+"mat": {"k8_1": {"text": ["Material to operations until recovery", "恢复前对运营重大"], "tone": "material"}},
+"horizon_days": 460
+}

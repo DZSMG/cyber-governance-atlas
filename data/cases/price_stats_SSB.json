@@ -1,0 +1,89 @@
+{
+ "source": "Tiingo adjClose (cache)",
+ "peers": [
+  "SPY",
+  "XLF"
+ ],
+ "rows": [
+  {
+   "label": "First trading day after the 8-K (12 Feb)",
+   "from": "2024-02-09",
+   "to": "2024-02-12",
+   "SSB": 1.35,
+   "SPY": -0.04,
+   "SSB-SPY": 1.39,
+   "XLF": 0.46,
+   "SSB-XLF": 0.89
+  },
+  {
+   "label": "Hot CPI day (13 Feb)",
+   "from": "2024-02-12",
+   "to": "2024-02-13",
+   "SSB": -5.45,
+   "SPY": -1.38,
+   "SSB-SPY": -4.07,
+   "XLF": -1.35,
+   "SSB-XLF": -4.1
+  },
+  {
+   "label": "First trading day after the 8-K/A (1 Apr)",
+   "from": "2024-03-28",
+   "to": "2024-04-01",
+   "SSB": -2.14,
+   "SPY": -0.17,
+   "SSB-SPY": -1.97,
+   "XLF": -0.55,
+   "SSB-XLF": -1.59
+  },
+  {
+   "label": "Day after Q1 results (26 Apr)",
+   "from": "2024-04-25",
+   "to": "2024-04-26",
+   "SSB": -1.28,
+   "SPY": 0.95,
+   "SSB-SPY": -2.23,
+   "XLF": -0.15,
+   "SSB-XLF": -1.13
+  },
+  {
+   "label": "Independent Bank Group deal (20 May)",
+   "from": "2024-05-17",
+   "to": "2024-05-20",
+   "SSB": -1.21,
+   "SPY": 0.12,
+   "SSB-SPY": -1.33,
+   "XLF": -1.37,
+   "SSB-XLF": 0.16
+  },
+  {
+   "label": "Soft CPI day (11 Jul)",
+   "from": "2024-07-10",
+   "to": "2024-07-11",
+   "SSB": 5.6,
+   "SPY": -0.86,
+   "SSB-SPY": 6.46,
+   "XLF": 0.79,
+   "SSB-XLF": 4.81
+  },
+  {
+   "label": "Day after Q2 results (25 Jul)",
+   "from": "2024-07-24",
+   "to": "2024-07-25",
+   "SSB": 6.08,
+   "SPY": -0.52,
+   "SSB-SPY": 6.6,
+   "XLF": 0.38,
+   "SSB-XLF": 5.7
+  },
+  {
+   "label": "Whole window: close 9 Feb -> close 2 Aug",
+   "from": "2024-02-09",
+   "to": "2024-08-02",
+   "SSB": 11.0,
+   "SPY": 7.0,
+   "SSB-SPY": 4.0,
+   "XLF": 8.45,
+   "SSB-XLF": 2.55
+  }
+ ]
+}

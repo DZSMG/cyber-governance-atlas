@@ -1,0 +1,348 @@
+{
+  "_about": "Share-price module content for the UNH case page (2026-12-08). Merged into web/data/cases/UNH.json by scripts/cases/merge_price.py. Dated events only; figures quoted from the linked sources. Concurrent news is kind=conf and is not attributed to the incident. 2026-12-08 v3: moves recomputed from Tiingo daily adjusted closes (scripts/cases/price_stats.py -> data/cases/price_stats_UNH.json); press figures kept only where they agree, differences noted.",
+  "src": {
+    "bl_doj": "https://news.bloomberglaw.com/antitrust/unitedhealth-faces-justice-department-antitrust-probe-wsj-says",
+    "spg_doj": "https://www.spglobal.com/market-intelligence/en/news-insights/articles/2024/3/unitedhealth-shares-feel-fallout-after-cyberattack-antitrust-report-80957653",
+    "rt_cms": "https://sg.finance.yahoo.com/news/us-health-insurers-slide-final-095047309.html",
+    "ap_q1": "https://abcnews.go.com/Business/wireStory/cyberattack-costs-hit-unitedhealth-1q-turns-expected-109303978",
+    "rt_q1": "https://www.aol.com/unitedhealth-takes-872-million-hit-100039332.html",
+    "ap_files": "https://abcnews.go.com/Health/wireStory/unitedhealth-wide-swath-patient-files-change-cyberattack-109534879",
+    "sfc": "https://www.finance.senate.gov/imo/media/doc/0501_witty_testimony.pdf",
+    "cnbc": "https://www.cnbc.com/2024/05/01/unitedhealth-ceo-says-company-paid-hackers-22-million-ransom.html",
+    "uhg_q2": "https://www.unitedhealthgroup.com/newsroom/2024/2024-07-16-uhg-reports-second-quarter-results.html",
+    "ap_q2": "https://abcnews.go.com/Business/wireStory/unitedhealth-strong-quarter-cyberattack-cautious-outlook-year-111982604"
+  },
+  "price": {
+    "win": [
+      "2024-01-09",
+      "2024-08-14"
+    ],
+    "base": "2024-02-22",
+    "peers": [
+      "SPY",
+      "XLV"
+    ],
+    "nodes": [
+      {
+        "d": "2024-02-21",
+        "kind": "ev",
+        "src": "k8",
+        "by": "SEC 8-K",
+        "label": {
+          "en": "Attack identified",
+          "zh": "发现攻击"
+        },
+        "note": {
+          "en": "Change Healthcare, part of Optum Insight, identified the intrusion and isolated its systems (as described in the 8-K).",
+          "zh": "Optum Insight 旗下的 Change Healthcare 发现入侵并隔离了相关系统（据 8-K 描述）。"
+        }
+      },
+      {
+        "d": "2024-02-22",
+        "kind": "sec",
+        "src": "k8",
+        "by": "SEC 8-K",
+        "label": {
+          "en": "First 8-K (Item 1.05)",
+          "zh": "首份 8-K（Item 1.05）"
+        },
+        "note": {
+          "en": "Filed the day after identification; the extent of the disruption could not be estimated and the incident was not determined to be material. UNH closed +0.9% that day, behind SPY (+2.1%) and XLV (+1.2%).",
+          "zh": "发现次日提交；无法估计中断的范围，未认定为重大。当日 UNH 收涨 0.9%，落后于 SPY（+2.1%）和 XLV（+1.2%）。"
+        }
+      },
+      {
+        "d": "2024-02-27",
+        "kind": "conf",
+        "src": "bl_doj",
+        "by": "Bloomberg Law",
+        "src2": "spg_doj",
+        "by2": "S&amp;P Global",
+        "label": {
+          "en": "Report: DOJ antitrust probe",
+          "zh": "报道：司法部反垄断调查"
+        },
+        "note": {
+          "en": "The Wall Street Journal reported a Justice Department antitrust investigation of UnitedHealth. UNH closed −2.3% that day (XLV −0.2%). Concurrent news, not part of the incident.",
+          "zh": "《华尔街日报》报道司法部对联合健康集团展开反垄断调查。当日 UNH 收跌 2.3%（XLV −0.2%）。属同期消息，与网络事件无关。"
+        }
+      },
+      {
+        "d": "2024-02-28",
+        "kind": "sec",
+        "src": "k23",
+        "by": "SEC 10-K",
+        "label": {
+          "en": "10-K FY2023, first Item 1C",
+          "zh": "2023 财年 10-K，首份 Item 1C"
+        },
+        "note": {
+          "en": "Adds a paragraph on the incident: not determined to be reasonably likely to have a material impact.",
+          "zh": "加入关于事件的一段：未认定为合理可能产生重大影响。"
+        }
+      },
+      {
+        "d": "2024-03-08",
+        "kind": "sec",
+        "src": "k8a1",
+        "by": "SEC 8-K/A",
+        "label": {
+          "en": "8-K/A, amendment 1",
+          "zh": "8-K/A 第一次修订"
+        },
+        "note": {
+          "en": "Attackers now described as cybercrime threat actors; restoration timeline for pharmacy, claims and payment services.",
+          "zh": "攻击者改称网络犯罪威胁行为者；给出药房、理赔和支付服务的恢复时间表。"
+        }
+      },
+      {
+        "d": "2024-04-01",
+        "kind": "conf",
+        "src": "rt_cms",
+        "by": "Reuters",
+        "label": {
+          "en": "CMS sets 2025 Medicare Advantage rates",
+          "zh": "CMS 公布 2025 年 Medicare Advantage 费率"
+        },
+        "note": {
+          "en": "Final rates came in below what insurers had sought. UNH closed −6.4% the next trading day (XLV −1.6%); Reuters reported 6.6%. Concurrent policy news, not part of the incident.",
+          "zh": "最终费率低于保险公司的预期。次一交易日 UNH 收跌 6.4%（XLV −1.6%）；路透社报道为 6.6%。属同期政策消息，与网络事件无关。"
+        }
+      },
+      {
+        "d": "2024-04-16",
+        "kind": "earn",
+        "src": "e202",
+        "by": "8-K Ex. 99.1",
+        "src2": "ap_q1",
+        "by2": "AP",
+        "label": {
+          "en": "Q1 results: first cost estimate",
+          "zh": "一季度业绩：首次给出成本估计"
+        },
+        "note": {
+          "en": "Cyberattack effects of $0.74 per share in the quarter and $1.15–1.35 expected for the year; full-year outlook kept. UNH closed +5.2% that day (SPY −0.2%, XLV +0.0%); AP reported about 5%.",
+          "zh": "当季网络攻击影响每股 0.74 美元，预计全年 1.15–1.35 美元；维持全年业绩指引。当日 UNH 收涨 5.2%（SPY −0.2%，XLV +0.0%）；美联社报道约 5%。"
+        }
+      },
+      {
+        "d": "2024-04-22",
+        "kind": "ev",
+        "src": "ap_files",
+        "by": "AP",
+        "label": {
+          "en": "Scope of stolen data",
+          "zh": "公布数据泄露范围"
+        },
+        "note": {
+          "en": "The company said files taken in the attack may cover a substantial proportion of people in America.",
+          "zh": "公司表示，被窃取的文件可能涉及相当大比例的美国人。"
+        }
+      },
+      {
+        "d": "2024-04-24",
+        "kind": "sec",
+        "src": "k8a2",
+        "by": "SEC 8-K/A",
+        "label": {
+          "en": "8-K/A, amendment 2",
+          "zh": "8-K/A 第二次修订"
+        },
+        "note": {
+          "en": "Points to the press release on the data review and support for affected individuals and providers.",
+          "zh": "指向关于数据审查、以及向受影响个人和医疗机构提供支持的新闻稿。"
+        }
+      },
+      {
+        "d": "2024-05-01",
+        "kind": "ev",
+        "src": "sfc",
+        "by": "Senate Finance Committee",
+        "src2": "cnbc",
+        "by2": "CNBC",
+        "label": {
+          "en": "CEO testifies to Congress",
+          "zh": "CEO 出席国会听证"
+        },
+        "note": {
+          "en": "Andrew Witty testified to the Senate Finance Committee and confirmed the company paid a $22 million ransom.",
+          "zh": "Andrew Witty 在参议院财政委员会作证，确认公司支付了 2200 万美元赎金。"
+        }
+      },
+      {
+        "d": "2024-05-09",
+        "kind": "sec",
+        "src": "q1",
+        "by": "SEC 10-Q",
+        "label": {
+          "en": "10-Q Q1: first cost figures",
+          "zh": "一季度 10-Q：首次披露成本"
+        },
+        "note": {
+          "en": "$593 million of direct response costs and $279 million of Optum Insight business disruption in the quarter.",
+          "zh": "当季直接应对成本 5.93 亿美元，Optum Insight 业务中断影响 2.79 亿美元。"
+        }
+      },
+      {
+        "d": "2024-07-16",
+        "kind": "earn",
+        "src": "uhg_q2",
+        "by": "UnitedHealth Group",
+        "src2": "ap_q2",
+        "by2": "AP",
+        "label": {
+          "en": "Q2 results",
+          "zh": "二季度业绩"
+        },
+        "note": {
+          "en": "Cyberattack effects of $0.92 per share in the quarter. UNH closed +6.5% that day (SPY +0.6%, XLV +1.4%).",
+          "zh": "当季网络攻击影响每股 0.92 美元。当日 UNH 收涨 6.5%（SPY +0.6%，XLV +1.4%）。"
+        }
+      },
+      {
+        "d": "2024-08-09",
+        "kind": "sec",
+        "src": "q2",
+        "by": "SEC 10-Q",
+        "label": {
+          "en": "10-Q Q2",
+          "zh": "二季度 10-Q"
+        },
+        "note": {
+          "en": "Most services restored; Change Healthcare gave HIPAA breach notice in June.",
+          "zh": "大部分服务已恢复；Change Healthcare 于 6 月发布 HIPAA 泄露公告。"
+        }
+      }
+    ]
+  },
+  "ex": {
+    "title": {
+      "en": "The largest daily moves in the window came on earnings and policy days, not on the Item 1.05 filings",
+      "zh": "窗口内最大的单日波动出现在业绩和政策消息日，而不在 Item 1.05 申报日"
+    },
+    "src": {
+      "en": "Prices: Tiingo, daily adjusted close, rebased to 100 at the close on 22 Feb 2024 (first 8-K); SPY = S&amp;P 500 ETF, XLV = health-care ETF. Window: 30 trading days before to 120 after. Events: SEC EDGAR, company releases, the Senate Finance Committee, AP, Reuters, Bloomberg Law and S&amp;P Global; each marker links to its source. Descriptive only; no abnormal returns.",
+      "zh": "股价：Tiingo 日调整收盘价，以 2024年2月22日（首份 8-K）收盘为 100；SPY 为标普 500 ETF，XLV 为医疗保健 ETF。窗口：前 30 至后 120 个交易日。事件：SEC EDGAR、公司公告、参议院财政委员会、美联社、路透社、Bloomberg Law 和 S&amp;P Global；每个标记都链接到出处。仅作描述，不计算超额收益。"
+    }
+  },
+  "story": {
+    "after": "Outcome",
+    "ex": "price",
+    "nodes": true,
+    "k": {
+      "en": "Share price",
+      "zh": "股价"
+    },
+    "h": {
+      "en": "The largest daily moves came with earnings and policy news, not with the Item 1.05 filings",
+      "zh": "最大的单日波动出现在业绩和政策消息前后，而不在 Item 1.05 申报日"
+    },
+    "ps": [
+      {
+        "en": "On the day of the first 8-K (22 February) UNH closed up 0.9%, behind the S&amp;P 500 ETF (+2.1%) and the health-care ETF (+1.2%). The 8-K and its two amendments gave no cost figure. The first estimate came with the first-quarter results on 16 April ($0.74 per share in the quarter, $1.15–1.35 for the year, full-year outlook kept), and UNH closed up 5.2% that day while SPY and XLV were flat. <a data-src='e202'></a> <a data-src='ap_q1'></a>",
+        "zh": "首份 8-K 当日（2月22日）UNH 收涨 0.9%，落后于标普 500 ETF（+2.1%）和医疗保健 ETF（+1.2%）。8-K 及两次修订都没有给出成本数字。第一个估计随 4月16日的一季度业绩发布（当季每股 0.74 美元，全年 1.15–1.35 美元，维持全年指引），当日 UNH 收涨 5.2%，SPY 和 XLV 基本持平。 <a data-src='e202'></a> <a data-src='ap_q1'></a>"
+      },
+      {
+        "en": "Two other pieces of news in the same weeks are not part of the incident. On 27 February the Wall Street Journal reported a Justice Department antitrust investigation (UNH −2.3%, XLV −0.2%), and after CMS set 2025 Medicare Advantage rates on 1 April UNH fell 6.4% the next day (XLV −1.6%). From the close on 20 February to the close on 15 April UNH lost 14.1% while SPY gained 1.9% and XLV lost 4.1%: about 10 points behind its sector, over a span that includes both. <a data-src='bl_doj'></a> <a data-src='rt_cms'></a>",
+        "zh": "同期另有两条与网络事件无关的消息。2月27日《华尔街日报》报道司法部展开反垄断调查（UNH −2.3%，XLV −0.2%）；4月1日 CMS 公布 2025 年 Medicare Advantage 费率后，UNH 次日下跌 6.4%（XLV −1.6%）。从 2月20日收盘到 4月15日收盘，UNH 下跌 14.1%，同期 SPY 上涨 1.9%、XLV 下跌 4.1%，即落后所在板块约 10 个百分点，而这段时间同时包含上述两条消息。 <a data-src='bl_doj'></a> <a data-src='rt_cms'></a>"
+      },
+      {
+        "en": "So the decline cannot be assigned to the incident alone. What the record shows is the channel: the 8-Ks described scope and status, and the cost reached investors through the earnings releases and 10-Qs. The two largest up days in the window were both results days (+5.2% on 16 April, +6.5% on 16 July). Over the whole window, from 22 February to 14 August, UNH rose 11.0%, against 7.8% for SPY and 3.9% for XLV. These comparisons are descriptive only.",
+        "zh": "因此，这段下跌不能单独归因于网络事件。记录能说明的是信息传递的渠道：8-K 说明范围和进展，成本则通过业绩发布和 10-Q 传达给投资者。窗口内两个最大的上涨日都是业绩发布日（4月16日 +5.2%，7月16日 +6.5%）。整个窗口（2月22日至8月14日）UNH 上涨 11.0%，SPY 上涨 7.8%，XLV 上涨 3.9%。以上对比仅作描述。"
+      },
+      {
+        "en": "All moves are computed from daily adjusted closes (Tiingo). Press figures differ slightly: Reuters gave 6.6% for 2 April and about 15% for the decline from the 21 February disclosure to the eve of the first-quarter results, against 6.4% and 14.1–14.3% here; such gaps usually come from intraday versus closing prices, the start date and the dividend adjustment. <a data-src='rt_q1'></a>",
+        "zh": "所有涨跌幅均按 Tiingo 的日调整收盘价计算。媒体数字略有不同：路透社报道 4月2日下跌 6.6%、从 2月21日披露到一季报前累计下跌约 15%，本页分别为 6.4% 和 14.1–14.3%。这类差异通常来自盘中价与收盘价、起算日以及分红调整的不同。 <a data-src='rt_q1'></a>"
+      }
+    ],
+    "after_ps": [
+      {
+        "en": "Dated events in Exhibit C3 (numbers match the chart; grey rings are concurrent news):",
+        "zh": "图表 C3 中的事件（编号与图中一致；灰色空心圈为同期其他消息）："
+      }
+    ]
+  },
+  "sources": [
+    {
+      "src": "e202",
+      "label": {
+        "en": "8-K Ex. 99.1 (Q1 results) · 16 Apr 2024",
+        "zh": "8-K 附件 99.1（一季度业绩）· 2024年4月16日"
+      }
+    },
+    {
+      "src": "uhg_q2",
+      "label": {
+        "en": "UnitedHealth Group, Q2 results · 16 Jul 2024",
+        "zh": "联合健康集团二季度业绩 · 2024年7月16日"
+      }
+    },
+    {
+      "src": "sfc",
+      "label": {
+        "en": "Senate Finance Committee testimony · 1 May 2024",
+        "zh": "参议院财政委员会证词 · 2024年5月1日"
+      }
+    },
+    {
+      "src": "bl_doj",
+      "label": {
+        "en": "Bloomberg Law · 27 Feb 2024",
+        "zh": "Bloomberg Law · 2024年2月27日"
+      }
+    },
+    {
+      "src": "spg_doj",
+      "label": {
+        "en": "S&amp;P Global · Mar 2024",
+        "zh": "S&amp;P Global · 2024年3月"
+      }
+    },
+    {
+      "src": "rt_cms",
+      "label": {
+        "en": "Reuters · Apr 2024",
+        "zh": "路透社 · 2024年4月"
+      }
+    },
+    {
+      "src": "ap_q1",
+      "label": {
+        "en": "AP · 16 Apr 2024",
+        "zh": "美联社 · 2024年4月16日"
+      }
+    },
+    {
+      "src": "rt_q1",
+      "label": {
+        "en": "Reuters · 16 Apr 2024",
+        "zh": "路透社 · 2024年4月16日"
+      }
+    },
+    {
+      "src": "ap_files",
+      "label": {
+        "en": "AP · 22 Apr 2024",
+        "zh": "美联社 · 2024年4月22日"
+      }
+    },
+    {
+      "src": "cnbc",
+      "label": {
+        "en": "CNBC · 1 May 2024",
+        "zh": "CNBC · 2024年5月1日"
+      }
+    },
+    {
+      "src": "ap_q2",
+      "label": {
+        "en": "AP · 16 Jul 2024",
+        "zh": "美联社 · 2024年7月16日"
+      }
+    }
+  ],
+  "notes": {
+    "en": "In-depth case. Facts come from the linked filings and dated news reports; rows marked † in Exhibit C4 were read by hand. Share prices are descriptive context only: no abnormal returns or statistical tests.",
+    "zh": "深度案例。事实来自所链接的申报文件和有日期的新闻报道；图表 C4 中带 † 的行为人工阅读判断。股价仅作描述性背景，不计算超额收益，不做统计检验。"
+  }
+}
