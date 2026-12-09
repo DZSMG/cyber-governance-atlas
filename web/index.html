@@ -257,6 +257,12 @@ svg text { font-family: var(--font-body); fill: var(--ink); }
 .quote-spark { width: 100%; height: 84px; display: block; overflow: visible; }
 .quote-link { justify-self: start; display: inline-flex; align-items: center; gap: 6px; font: 600 var(--fs-small)/1 var(--font-body); color: var(--primary); text-decoration: none; padding: 10px 14px; border: 1px solid var(--rule); border-radius: 6px; transition: border-color .2s, background-color .2s; }
 .quote-link:hover { border-color: var(--primary); background: var(--primary-soft); }
+.quote-links { display: flex; flex-wrap: wrap; gap: 6px; }
+.quote-links .quote-link { white-space: nowrap; flex: 1 1 0; min-width: max-content; justify-content: center; padding: 9px 5px; font-size: 12.5px; }
+.tv-wrap { position: relative; height: 200px; border-radius: 4px; background: var(--surface); overflow: hidden; }
+.tv-wrap .tradingview-widget-container { opacity: 0; transition: opacity .3s; pointer-events: none; }
+.tv-wrap.ready .tradingview-widget-container { opacity: 1; }
+.tv-wrap iframe { display: block; border: 0; background: transparent; color-scheme: normal; }
 
 /* ---------- method notes: the method, folded into each section ---------- */
 .mnote { margin-top: 18px; max-width: 64ch; }
@@ -1135,7 +1141,7 @@ en: {
   peer_size: ["200 largest", "next 800", "smaller companies"], all_sizes: "all sizes",
   no_prior: "No prior year", similar_p: "{p}% similar", none: "None", not_stated: "Not stated",
   fy_item: "Item 1C, {fy}", edgar: "Read the 10-K on SEC EDGAR ↗",
-  q_k: "Share price", q_note: "Live quotes can’t load inside this report: the published page blocks outside data feeds and embedded widgets. The latest price and chart are one click away.", q_link: "{t} on Yahoo Finance ↗", q_tv: "Market data widget by TradingView, may be delayed. For reference only, not investment advice.", q_span: "over about 6 months", q_asof: "Daily close to {d} · {src}. Not a live quote.",
+  q_k: "Share price", q_note: "Live quotes can’t load inside this report: the published page blocks outside data feeds and embedded widgets. The latest price and chart are one click away.", q_link: "Yahoo Finance ↗", q_tv: "Market data widget by TradingView, may be delayed. For reference only, not investment advice.", q_tvlink: "TradingView ↗", q_span: "over about 6 months", q_asof: "Daily close to {d} · {src}. Not a live quote.",
   bench_hdr: "Practice · this company · share of peers who mention it", bench_sub: "Sub-scores, 0–100 · line = peer median",
   sub: ["Organisation", "Process", "Transparency"],
   s8_label: "Section 8 · Conclusions", s8_title: "Item 1C has made process visible. It has not yet made accountability visible.",
@@ -1270,7 +1276,7 @@ zh: {
   peer_size: ["市值前 200", "第 201–1000", "较小公司"], all_sizes: "全部规模",
   no_prior: "无上一年数据", similar_p: "相似度 {p}%", none: "无", not_stated: "未说明",
   fy_item: "Item 1C，{fy}", edgar: "在 SEC EDGAR 查看 10-K ↗",
-  q_k: "股价", q_note: "报告页面无法加载实时行情：发布页不允许外部数据源和嵌入组件。最新股价和走势可在 Yahoo Finance 查看。", q_link: "在 Yahoo Finance 查看 {t} ↗", q_tv: "行情组件由 TradingView 提供，可能有延迟。仅供参考，不构成投资建议。", q_span: "近 6 个月", q_asof: "日收盘价，截至 {d} · {src}。非实时行情。",
+  q_k: "股价", q_note: "报告页面无法加载实时行情：发布页不允许外部数据源和嵌入组件。最新股价和走势可在 Yahoo Finance 查看。", q_link: "Yahoo Finance ↗", q_tv: "行情组件由 TradingView 提供，可能有延迟。仅供参考，不构成投资建议。", q_tvlink: "TradingView ↗", q_span: "近 6 个月", q_asof: "日收盘价，截至 {d} · {src}。非实时行情。",
   bench_hdr: "做法 · 本公司 · 同行提及比例", bench_sub: "分项得分（0–100）· 竖线 = 同行中位数",
   sub: ["组织", "流程", "透明度"],
   s8_label: "第 8 部分 · 结论", s8_title: "Item 1C 让流程变得可见，但问责仍不可见",
@@ -2745,23 +2751,47 @@ function start(site, cos) {
     // On GitHub Pages (or with ?tvtest for a local check) the card loads TradingView's free mini-chart widget.
     // The claude.ai published page blocks outside scripts, so there the card keeps the static note.
     const LIVE_QUOTE = /\.github\.io$/i.test(location.hostname) || new URLSearchParams(location.search).has("tvtest");
-    function liveWidget(box, c) {
-      box.innerHTML = `<div class="tradingview-widget-container"><div class="tradingview-widget-container__widget"></div></div>
-        <p class="note">${t("q_tv")} <a href="https://www.tradingview.com/symbols/${encodeURIComponent(c.t.replace(/\./g, "-"))}/" rel="noopener nofollow" target="_blank">TradingView ↗</a></p>`;
+    // Ticker -> TradingView exchange prefix (from the IWV holdings file). Without the prefix TradingView's
+    // symbol pages return 404, so a company missing here gets no TradingView link.
+    let EXCH = null;
+    const exchanges = () => EXCH || (EXCH = fetch("data/exchanges.json").then(r => r.ok ? r.json() : {}).catch(() => ({})));
+    const tvSym = tk => tk.replace(/-/g, ".");
+    function liveWidget(box, c, ex) {
+      // The widget sits behind a transparent shield (pointer-events: none): its own hover layer flashes
+      // black/white in dark mode and its click-through opens a 404 page. Links are our buttons below.
+      box.innerHTML = `<div class="tv-wrap"><div class="tradingview-widget-container"><div class="tradingview-widget-container__widget"></div></div></div>
+        <p class="note">${t("q_tv")}</p>`;
+      const wrap = box.querySelector(".tv-wrap"), cont = wrap.firstElementChild;
+      new MutationObserver((m, obs) => {
+        const f = cont.querySelector("iframe"); if (!f) return;
+        obs.disconnect(); f.setAttribute("tabindex", "-1");
+        f.addEventListener("load", () => setTimeout(() => wrap.classList.add("ready"), 250), { once: true });
+      }).observe(cont, { childList: true, subtree: true });
+      setTimeout(() => wrap.classList.add("ready"), 6000);
       const s = document.createElement("script");
       s.src = "https://s3.tradingview.com/external-embedding/embed-widget-mini-symbol-overview.js"; s.async = true;
-      s.textContent = JSON.stringify({ symbol: c.t.replace(/-/g, "."), width: "100%", height: 200, locale: lang === "zh" ? "zh_CN" : "en",
-        dateRange: "6M", colorTheme: themeNow(), isTransparent: true, autosize: false, chartOnly: false, noTimeScale: false });
-      box.querySelector(".tradingview-widget-container").appendChild(s);
+      s.textContent = JSON.stringify({ symbol: ex ? `${ex}:${tvSym(c.t)}` : tvSym(c.t), width: "100%", height: 200, locale: lang === "zh" ? "zh_CN" : "en",
+        dateRange: "6M", colorTheme: themeNow(), isTransparent: true, autosize: false, chartOnly: false, noTimeScale: false, largeChartUrl: "" });
+      cont.appendChild(s);
     }
     if (LIVE_QUOTE) themeHooks.push(() => { if (current) renderQuote(current); });
     function renderQuote(c) {
       const q = document.getElementById("quote"); q.hidden = false;
       const sym = c.t.replace(/\./g, "-");
+      const yahoo = `<a class="quote-link" href="https://finance.yahoo.com/quote/${encodeURIComponent(sym)}" target="_blank" rel="noopener" aria-label="${c.t} · Yahoo Finance">${t("q_link", { t: c.t })}</a>`;
       q.innerHTML = `<div class="quote-head"><span class="label">${t("q_k")}</span><span class="quote-tk">${c.t}</span></div>
         <div class="quote-body"><p class="note">${t("q_note")}</p></div>
-        <a class="quote-link" href="https://finance.yahoo.com/quote/${encodeURIComponent(sym)}" target="_blank" rel="noopener">${t("q_link", { t: c.t })}</a>`;
-      if (LIVE_QUOTE) { liveWidget(q.querySelector(".quote-body"), c); return; }
+        <div class="quote-links">${yahoo}</div>`;
+      if (LIVE_QUOTE) {
+        exchanges().then(map => {
+          if (current !== c) return;
+          const ex = map[c.t];
+          liveWidget(q.querySelector(".quote-body"), c, ex);
+          if (ex) q.querySelector(".quote-links").insertAdjacentHTML("beforeend",
+            `<a class="quote-link" href="https://www.tradingview.com/symbols/${ex}-${encodeURIComponent(tvSym(c.t))}/" target="_blank" rel="noopener nofollow" aria-label="${c.t} · TradingView">${t("q_tvlink", { t: c.t })}</a>`);
+        });
+        return;
+      }
       PRICES.get(c.t).then(px => {
         if (!px || !px.rows || px.rows.length < 2 || current !== c) return;
         const rows = px.rows.slice(-130), last = rows[rows.length - 1], chg = 100 * (last[1] / rows[0][1] - 1);
