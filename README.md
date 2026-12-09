@@ -59,7 +59,7 @@ What the data show. Every figure below is checked against the files listed. Figu
 - **Half re-file nearly the same text:** 50.7% of companies' latest Item 1C is over 95% identical to the previous year's. (Exhibit 1.)
 - **Only 4.4% tag cyber risk as material** in their machine-readable XBRL data. (Exhibit 1.)
 - **At least 22.5% mention a past incident.** This feature is marked "use with caution": the rule misses some mentions, so the true share is likely higher. (`web/data/site.json` → `summary.prior_incident`; `data/labels/feature_tiers_v3_rev1.csv`.)
-- **Incident case studies.** The 35 incidents each have a page; 19 of them include a share-price chart. These pages are descriptive only. Across the 19, the median move over the two trading days around the first incident report was −0.8%, and 14 companies did worse than their sector fund. These figures do not show cause and effect: the sample is small, and other news often moved the price at the same time. (Computed from `web/data/prices/`: close the day before the filing to close the day after.)
+- **Incident case studies.** The 35 incidents each have a page; 34 of them include a share-price chart (the 35th, COR-2, is a pointer to the COR page). These pages are descriptive only. Across the 34, the median move over the two trading days around the first incident report was −1.0%, and 24 companies did worse than their sector fund. These figures do not show cause and effect: the sample is small, and other news often moved the price at the same time. (Computed from `web/data/prices/`: close the day before the filing to close the day after.)
 
 ## Using the website
 
@@ -104,7 +104,7 @@ What the data show. Every figure below is checked against the files listed. Figu
 - **Annual and incident reports use different wording.** The 10-K and the 8-K are written for different purposes, so they cannot be compared one-to-one.
 - **The sample is a snapshot.** Company membership comes from a single holdings list dated 4 Dec 2026, not from the index as it stood each year.
 - **News figures and closing prices differ.** Media often quote intraday moves; the charts use daily closing prices. Case pages say which is which.
-- **Incident pages cover only 35 incidents,** and only 19 have price charts. They are examples, not a representative sample.
+- **Incident pages cover only 35 incidents,** and 34 have price charts. They are examples, not a representative sample.
 
 ## Local review (optional)
 
