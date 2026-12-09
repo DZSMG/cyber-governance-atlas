@@ -24,7 +24,12 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
+      # The repository uses SHA-256 object IDs. actions/checkout@v4 creates a SHA-1 repository and then
+      # cannot fetch the commit, so clone with plain git (it detects the object format; the repo is public).
+      - name: Check out
+        run: |
+          git clone --depth 1 --branch "$GITHUB_REF_NAME" "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY.git" .
+          git log -1 --format='%H %an'
 
       - uses: actions/setup-python@v5
         with:
