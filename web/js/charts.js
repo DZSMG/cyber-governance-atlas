@@ -646,6 +646,7 @@ function start(site, cos) {
       return { p, basis };
     }
     let current = null;
+    const oneWindow = window.matchMedia("(min-width: 901px) and (min-height: 600px)");
     // On GitHub Pages (or with ?tvtest for a local check) the card loads TradingView's free mini-chart widget.
     // The claude.ai published page blocks outside scripts, so there the card keeps the static note.
     const LIVE_QUOTE = /\.github\.io$/i.test(location.hostname) || new URLSearchParams(location.search).has("tvtest");
@@ -668,8 +669,8 @@ function start(site, cos) {
       setTimeout(() => wrap.classList.add("ready"), 6000);
       const s = document.createElement("script");
       s.src = "https://s3.tradingview.com/external-embedding/embed-widget-mini-symbol-overview.js"; s.async = true;
-      s.textContent = JSON.stringify({ symbol: ex ? `${ex}:${tvSym(c.t)}` : tvSym(c.t), width: "100%", height: 200, locale: lang === "zh" ? "zh_CN" : "en",
-        dateRange: "6M", colorTheme: themeNow(), isTransparent: true, autosize: false, chartOnly: false, noTimeScale: false, largeChartUrl: "" });
+      s.textContent = JSON.stringify({ symbol: ex ? `${ex}:${tvSym(c.t)}` : tvSym(c.t), width: "100%", height: oneWindow.matches ? "100%" : 200, locale: lang === "zh" ? "zh_CN" : "en",
+        dateRange: "6M", colorTheme: themeNow(), isTransparent: true, autosize: oneWindow.matches, chartOnly: false, noTimeScale: false, largeChartUrl: "" });
       cont.appendChild(s);
     }
     if (LIVE_QUOTE) themeHooks.push(() => { if (current) renderQuote(current); });
@@ -723,14 +724,18 @@ function start(site, cos) {
         [L[3], t("g_freq")[site.freq[c.q]]],
         [L[4], fmtInt(c.w)], [L[5], c.yy == null ? t("no_prior") : t("similar_p", { p: (100 * c.yy).toFixed(0) })],
         [L[6], c.xt ? `${c.xt} (${t("similar_p", { p: (100 * c.xs).toFixed(0) })})` : "–"], [L[7], c.i ? String(c.i) : t("none")]];
-      rows.forEach(([k, v]) => { kv.append("dt").text(k); kv.append("dd").text(v); });
+      rows.forEach(([k, v]) => { const d = kv.append("div").attr("class", "pair"); d.append("dt").text(k); d.append("dd").text(v); });
       if (c.url) prof.append("a").attr("href", c.url).attr("target", "_blank").attr("rel", "noopener").text(t("edgar"));
       renderQuote(c);
       drawBars(c, p);
     }
     function drawBars(c, p) {
       const W = svg.node().getBoundingClientRect().width;
-      const top = 56, rowH = 32, H = top + (F.length + 4) * rowH + 34;
+      // in one-window mode the rows shrink to what the card has; otherwise they keep their usual height
+      const room = oneWindow.matches ? svg.node().parentNode.clientHeight : 0;
+      const top = 56, rowH = room ? Math.max(17, Math.min(32, (room - top - 8) / (F.length + 4.4))) : 32;
+      const H = room ? Math.round(top + (F.length + 4.4) * rowH + 4) : top + (F.length + 4) * rowH + 34;
+      const tight = rowH < 27;
       svg.attr("height", H).attr("viewBox", `0 0 ${W} ${H}`);
       const labW = lang === "zh" ? 200 : 236, x = d3.scaleLinear().domain([0, 100]).range([labW + 40, W - 60]);
       svg.selectAll("g.hdr").data([0]).join(en => { const g = en.append("g").attr("class", "hdr"); g.append("text"); g.append("g").attr("class", "ax"); return g; })
@@ -748,14 +753,14 @@ function start(site, cos) {
         g.append("text").attr("class", "pv grp-val");
         return g;
       }).attr("transform", d => `translate(0,${top + d.i * rowH + rowH / 2})`);
-      rowsG.select(".fl").attr("x", 0).attr("y", 4.5).style("font-size", "13.5px").style("fill", "var(--ink)").text(d => fLabel(d.f))
+      rowsG.select(".fl").attr("x", 0).attr("y", 4.5).style("font-size", tight ? "12.5px" : "13.5px").style("fill", "var(--ink)").text(d => fLabel(d.f))
         .call(markTier, d => d.f.key);
-      rowsG.select(".mark").attr("cx", labW + 14).attr("cy", 0).style("fill", d => d.yes ? "var(--primary)" : "var(--surface)").style("stroke", d => d.yes ? "var(--primary)" : "var(--faint)").style("stroke-width", 1.5);
+      rowsG.select(".mark").attr("r", tight ? 5 : 6.5).attr("cx", labW + 14).attr("cy", 0).style("fill", d => d.yes ? "var(--primary)" : "var(--surface)").style("stroke", d => d.yes ? "var(--primary)" : "var(--faint)").style("stroke-width", 1.5);
       rowsG.select(".track").attr("x", x(0)).attr("y", -4).attr("width", x(100) - x(0));
       rowsG.select(".bar").attr("x", x(0)).attr("y", -4).style("fill", d => d.yes ? "var(--primary)" : "var(--faint)").style("opacity", d => d.yes ? .9 : .55)
         .transition(tr).attr("width", d => x(d.peer) - x(0));
       rowsG.select(".pv").attr("x", W - 52).attr("y", 4.5).text(d => fmtPct(d.peer, 0));
-      const y0 = top + F.length * rowH + 30;
+      const y0 = top + F.length * rowH + (room ? rowH * 0.9 : 30);
       svg.selectAll("text.sc-h").data([0]).join("text").attr("class", "sc-h").attr("x", 0).attr("y", y0).style("font", "600 12.5px var(--font-body)").style("fill", "var(--muted)").text(t("bench_sub"));
       const sG = svg.selectAll("g.sc").data(scores, d => d.k).join(en => {
         const g = en.append("g").attr("class", "sc");
@@ -763,15 +768,22 @@ function start(site, cos) {
         g.append("rect").attr("class", "bar").attr("height", 12).attr("rx", 1).attr("width", 0).style("fill", "var(--primary)");
         g.append("line").attr("class", "pm").style("stroke", "var(--accent)").style("stroke-width", 3);
         g.append("text").attr("class", "pv grp-val"); return g;
-      }).attr("transform", d => `translate(0,${y0 + 20 + d.j * rowH + rowH / 2})`);
+      }).attr("transform", d => `translate(0,${y0 + (room ? rowH * 0.3 : 20) + d.j * rowH + rowH / 2})`);
       sG.select(".fl").attr("x", 0).attr("y", 4.5).style("fill", "var(--ink)").style("font-weight", 650).text(d => d.lab);
       sG.select(".track").attr("x", x(0)).attr("y", -6).attr("width", x(100) - x(0));
       sG.select(".bar").attr("x", x(0)).attr("y", -6).transition(tr).attr("width", d => x(d.v) - x(0));
       sG.select(".pm").transition(tr).attr("x1", d => x(d.peer)).attr("x2", d => x(d.peer)).attr("y1", -11).attr("y2", 11);
       sG.select(".pv").attr("x", W - 52).attr("y", 4.5).style("fill", "var(--ink)").style("font-weight", 600).text(d => d.v.toFixed(0));
     }
-    pick(byT.MSFT && byT.MSFT.l != null ? byT.MSFT : pool[0]);
+    exchanges().then(map => {
+      if (current) return;                     // the reader already chose one
+      const full = pool.filter(c => c.l != null && c.y && c.url && c.w && c.yy != null && c.xt);
+      const listed = full.filter(c => map[c.t]);
+      const from = listed.length ? listed : full.length ? full : pool;
+      pick(from[Math.floor(Math.random() * from.length)]);
+    });
     new ResizeObserver(() => current && drawBars(current, peersOf(current).p)).observe(svg.node().parentNode);
     redraws.push(() => { titleEl.textContent = ""; pick(current); });
+    oneWindow.addEventListener("change", () => current && pick(current));
   })();
 }
