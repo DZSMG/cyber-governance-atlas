@@ -50,3 +50,52 @@ function onScroll() {
 let tocCur = -1;
 window.addEventListener("scroll", onScroll, { passive: true });
 onScroll();
+
+/* ---------- collapsed navigation and the header that steps aside (<= 900px) ---------- */
+const header = document.querySelector("header.top");
+const menuBtn = document.getElementById("menuBtn");
+const menuScrim = document.getElementById("menuScrim");
+const nav = header.querySelector(".toc");
+const curSec = document.getElementById("curSec");
+const phoneNav = window.matchMedia("(max-width: 900px)");
+const menuIsOpen = () => header.classList.contains("menu-open");
+const menuLabel = () => menuBtn.setAttribute("aria-label", t(menuIsOpen() ? "menu_close" : "menu_open"));
+const setAway = on => { header.classList.toggle("away", on); root.classList.toggle("hdr-away", on); };
+function setMenu(open, focusButton) {
+  header.classList.toggle("menu-open", open);
+  menuScrim.classList.toggle("on", open);
+  menuBtn.setAttribute("aria-expanded", open);
+  document.querySelectorAll("body > main, body > .skip-link").forEach(el => { el.inert = open; });
+  menuLabel();
+  if (open) { setAway(false); (nav.querySelector("a.on") || nav.querySelector("a")).focus(); }
+  else if (focusButton) menuBtn.focus();
+}
+menuBtn.addEventListener("click", () => setMenu(!menuIsOpen(), true));
+menuScrim.addEventListener("click", () => setMenu(false, true));
+document.addEventListener("keydown", e => { if (e.key === "Escape" && menuIsOpen()) setMenu(false, true); });
+phoneNav.addEventListener("change", () => { setAway(false); if (menuIsOpen()) setMenu(false); });
+let lastY = window.scrollY, run = 0, hold = 0;
+// jumping to a section scrolls the page by itself: keep the header where it is until that settles
+const holdHeader = ms => { hold = Date.now() + ms; run = 0; };
+header.addEventListener("click", e => { if (e.target.closest("a")) { if (menuIsOpen()) setMenu(false); setAway(false); holdHeader(900); } });
+window.addEventListener("hashchange", () => { setAway(false); holdHeader(900); });
+window.addEventListener("scroll", () => {
+  const y = window.scrollY, d = y - lastY; lastY = y;
+  if (!phoneNav.matches || menuIsOpen() || root.classList.contains("cv-open")) return;
+  if (Date.now() < hold) { hold = Math.max(hold, Date.now() + 150); return; }
+  if (y < 120) { setAway(false); run = 0; return; }
+  const a = document.activeElement;
+  if (header.contains(a) && a.matches(":focus-visible")) return;
+  run = (d > 0) === (run > 0) ? run + d : d;
+  if (run > 60) setAway(true);
+  else if (run < -20) setAway(false);
+}, { passive: true });
+function syncCurSec() {
+  const a = nav.querySelector("a.on");
+  curSec.textContent = a ? a.textContent : "";
+  header.classList.toggle("has-sec", !!a);
+}
+new MutationObserver(syncCurSec).observe(nav, { subtree: true, attributes: true, attributeFilter: ["class"], childList: true, characterData: true });
+new MutationObserver(menuLabel).observe(root, { attributes: true, attributeFilter: ["data-lang"] });
+syncCurSec();
+menuLabel();

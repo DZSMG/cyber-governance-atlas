@@ -101,7 +101,7 @@ function fillLinks(rootEl) {
   });
 }
 function applyCaseText() {
-  document.querySelectorAll("[data-c]").forEach(el => { el.innerHTML = t(el.dataset.c); });
+  document.querySelectorAll('[data-c]:not([data-c="cases_hint"])').forEach(el => { el.innerHTML = t(el.dataset.c); });
   if (!DATA) return;
   const D = DATA;
   document.getElementById("cvLogo").innerHTML = logoHTML(D.ticker || caseId.split("-")[0]);
@@ -151,13 +151,17 @@ function applyCaseText() {
   document.getElementById("cvFoot").innerHTML = t("foot", { name: L(D.short) || D.company, cik: D.cik });
   // pager
   const i = ORDER.indexOf(caseId);
-  document.getElementById("cvPos").textContent = i >= 0 ? t("pos", { i: i + 1, n: ORDER.length }) : "";
-  document.getElementById("cvPrev").disabled = i <= 0;
-  document.getElementById("cvNext").disabled = i < 0 || i >= ORDER.length - 1;
+  ["", "B"].forEach(x => {
+    document.getElementById("cvPos" + x).textContent = i >= 0 ? t("pos", { i: i + 1, n: ORDER.length }) : "";
+    document.getElementById("cvPrev" + x).disabled = i <= 0;
+    document.getElementById("cvNext" + x).disabled = i < 0 || i >= ORDER.length - 1;
+  });
 }
 const go = d => { const i = ORDER.indexOf(caseId) + d; if (i >= 0 && i < ORDER.length) { history.replaceState(null, "", `#case/${ORDER[i]}`); openCase(ORDER[i], false); } };
 document.getElementById("cvPrev").addEventListener("click", () => go(-1));
 document.getElementById("cvNext").addEventListener("click", () => go(1));
+document.getElementById("cvPrevB").addEventListener("click", () => go(-1));
+document.getElementById("cvNextB").addEventListener("click", () => go(1));
 
 /* ---- exhibit switching inside the view ---- */
 let curEx = "timeline", focusMat = false;
@@ -494,10 +498,11 @@ function resetView() {
   curEx = ""; showEx("timeline");
 }
 let pageY = 0;
+const setBehind = on => document.querySelectorAll("body > header, body > main, body > .skip-link").forEach(el => { el.inert = on; });
 if ("scrollRestoration" in history) history.scrollRestoration = "manual";
 function reveal() {
   pageY = root.scrollTop;
-  cv.hidden = false; root.classList.add("cv-open");
+  cv.hidden = false; root.classList.add("cv-open"); setBehind(true);
   applyCaseText(); resetView(); drawAll();
   if (!reduce) { cv.classList.add("entering"); setTimeout(() => cv.classList.remove("entering"), 1200); }
   cv.focus({ preventScroll: true });
@@ -532,6 +537,7 @@ function zoom(card, opening, update) {
   } else flip(card, opening, update);
 }
 function openCase(id, animate) {
+  loadLogos();
   const load = CASES[id] ? Promise.resolve(CASES[id]) : fetch(caseURL(id)).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(d => (CASES[id] = d));
   load.then(d => {
     DATA = d; caseId = id;
@@ -541,6 +547,7 @@ function openCase(id, animate) {
 }
 function closeCase(animate) {
   if (cv.hidden) return;
+  setBehind(false);
   const card = cardOf(caseId);
   if (card) {
     const sb = root.style.scrollBehavior; root.style.scrollBehavior = "auto"; root.scrollTop = pageY;
@@ -618,7 +625,23 @@ function cards() {
 
 /* ---- logos and the hover panel ---- */
 let LOGOS = {};
-fetch("data/logos.json").then(r => r.ok ? r.json() : {}).then(d => { LOGOS = d || {}; cards(); }).catch(() => {});
+let logoReq = null;
+// swap the monograms in place, so the card strip keeps its scroll position and focus
+function paintLogos() {
+  document.querySelectorAll(".ccard").forEach(el => {
+    const lg = el.querySelector(".lg");
+    if (lg) lg.outerHTML = logoHTML(el.dataset.t.replace(/-\d+$/, ""));
+  });
+  if (DATA && !cv.hidden) document.getElementById("cvLogo").innerHTML = logoHTML(DATA.ticker || caseId.split("-")[0]);
+}
+function loadLogos() {
+  return logoReq || (logoReq = fetch("data/logos.json").then(r => r.ok ? r.json() : {})
+    .then(d => { LOGOS = d || {}; paintLogos(); }).catch(() => { logoReq = null; }));
+}
+if ("IntersectionObserver" in window) {
+  const lo = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { lo.disconnect(); loadLogos(); } }, { rootMargin: "400px 0px" });
+  lo.observe(document.getElementById("incidents"));
+} else loadLogos();
 function logoHTML(tk, sm) {
   const L = LOGOS[tk], cls = "lg" + (sm ? " sm" : "");
   return L ? `<span class="${cls} lg-${L.m}${L.w ? " lg-w" : ""}"><img src="${L.src}" alt="" loading="lazy" decoding="async"></span>`

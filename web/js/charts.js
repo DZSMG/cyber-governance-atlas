@@ -72,18 +72,66 @@ function start(site, cos) {
 
   /* ---- scrollytelling driver ---- */
   const handlers = {};
+  const oneCol = window.matchMedia("(max-width: 900px) and (min-height: 560px)");
+  const shortScreen = window.matchMedia("(max-width: 1024px) and (max-height: 559px)");
   document.querySelectorAll(".scrolly").forEach(sc => {
     const steps = [...sc.querySelectorAll(".step")];
     const name = sc.dataset.chart;
-    let current = null;
+    const stage = sc.querySelector(".stage");
+    const ind = document.createElement("div");
+    ind.className = "step-ind";
+    ind.innerHTML = `<span></span>${steps.map(() => "<i></i>").join("")}${steps.map((s, i) => `<button type="button" aria-pressed="false">${i + 1}</button>`).join("")}`;
+    stage.querySelector(".ex-head").appendChild(ind);
+    const dots = [...ind.querySelectorAll("i")], btns = [...ind.querySelectorAll("button")];
+    let current = null, io = null;
+    const mark = s => {
+      const i = steps.indexOf(s);
+      ind.querySelector("span").textContent = `${i + 1} / ${steps.length}`;
+      dots.forEach((d, j) => d.classList.toggle("on", j === i));
+      btns.forEach((b, j) => b.setAttribute("aria-pressed", j === i));
+    };
     const activate = s => {
       if (s === current) return; current = s;
       steps.forEach(x => x.classList.toggle("on", x === s));
+      mark(s);
       handlers[name] && handlers[name](s.dataset.step);
     };
-    const io = new IntersectionObserver(es => { es.filter(e => e.isIntersecting).forEach(e => activate(e.target)); }, { rootMargin: "-48% 0px -48% 0px" });
-    steps.forEach(s => io.observe(s));
+    btns.forEach((b, i) => b.addEventListener("click", () => activate(steps[i])));
+    const watch = () => {
+      if (io) io.disconnect();
+      io = null;
+      sc.style.removeProperty("--step-h");
+      steps.forEach(s => s.style.removeProperty("--text-h"));
+      if (shortScreen.matches) return;
+      let margin = "-48% 0px -48% 0px";
+      if (oneCol.matches) {
+        // text height of each step, then switch at the point where the new text is fully on screen below the card
+        const hs = steps.map(s => {
+          const k = [...s.children].filter(c => c.offsetHeight);
+          const h = k.length ? k[k.length - 1].getBoundingClientRect().bottom - k[0].getBoundingClientRect().top : 0;
+          s.style.setProperty("--text-h", Math.ceil(h + 28) + "px");
+          return h;
+        });
+        const textH = Math.max(...hs) + 28;
+        const vh = window.innerHeight;
+        // reading downwards the header is tucked away, so the card sits 8px from the top
+        const bottom = 8 + stage.offsetHeight;
+        const line = Math.round(Math.min(vh - 2, Math.max(bottom + 8, vh - textH - 6)));
+        sc.style.setProperty("--step-h", Math.round(Math.max(textH + 24, (vh - bottom) * 0.9)) + "px");
+        margin = `-${line}px 0px -${vh - line - 1}px 0px`;
+      }
+      io = new IntersectionObserver(es => { es.filter(e => e.isIntersecting).forEach(e => activate(e.target)); }, { rootMargin: margin });
+      steps.forEach(s => io.observe(s));
+    };
     steps[0].classList.add("on");
+    mark(steps[0]);
+    let timer = 0, vw = window.innerWidth, vh0 = window.innerHeight;
+    const again = () => { clearTimeout(timer); timer = setTimeout(watch, 200); };
+    // phone address bars change the height by a little on every swipe: only react to real changes
+    window.addEventListener("resize", () => { if (window.innerWidth !== vw || Math.abs(window.innerHeight - vh0) > 120) { vw = window.innerWidth; vh0 = window.innerHeight; again(); } });
+    redraws.push(again);
+    setTimeout(watch, 0);
+    if (document.fonts) document.fonts.ready.then(again);
   });
 
   /* =========================================================
@@ -168,6 +216,8 @@ function start(site, cos) {
       setTitle(titleEl, t(`ex2_t_${v}`));
       const tg = document.getElementById("ex2Tier"); tg.hidden = !(v === "lead" && isCaution("lead_role")); tg.title = t("tier_tip");
       // waffle on the left
+      const listOnly = W < 480 && (H - 8) / gs.length < 36;
+      gW.style("display", listOnly ? "none" : null);
       const side = Math.min(H - 8, W * 0.46), gap = Math.max(2, side * 0.012), cs = (side - gap * 9) / 10;
       const oy = Math.max(0, (H - side) / 2);
       const owner = i => gs.find(g => i >= g.start && i < g.start + g.sq) || gs[gs.length - 1];
@@ -175,8 +225,9 @@ function start(site, cos) {
         .style("transition-delay", d => animate && !reduce ? `${d.i * 4}ms` : "0ms")
         .style("fill", d => cat(owner(d.i).col));
       // ranked list on the right
-      const lx = side + 40, lw = W - lx;
-      const rowH = Math.min(56, (H - 8) / gs.length), ly = Math.max(0, (H - rowH * gs.length) / 2);
+      const lx = listOnly ? 0 : side + (W < 480 ? 20 : 40), lw = W - lx;
+      const rowH = Math.min(W < 480 ? 64 : 56, (H - (listOnly ? 18 : 8)) / gs.length), ly = Math.max(0, (H - rowH * gs.length - (listOnly ? 14 : 0)) / 2);
+      const tight = rowH < 36;
       // narrow cards (phones): the value moves down beside the bar so the label gets the full row
       const narrow = lw < 200;
       const x = d3.scaleLinear().domain([0, 100]).range([0, narrow ? lw - 62 : lw - 70]);
@@ -196,11 +247,19 @@ function start(site, cos) {
       all.select(".val").attr("x", lw).attr("y", narrow ? 32 : 16).attr("text-anchor", "end").style("font", narrow ? "600 13px var(--font-body)" : "600 15px var(--font-body)").style("font-variant-numeric", "tabular-nums")
         .style("fill", "var(--ink)").text(g => fmtPct(g.p));
       const bar = all.select(".bar").attr("x", 18).attr("y", 26).style("fill", g => cat(g.col));
+      if (tight) {   // swatch, label and value on one line with a thin bar under them
+        all.select(".sw").attr("y", 2);
+        all.select(".grp-name").attr("y", 11).style("font-size", "12px");
+        all.select(".val").attr("y", 11).style("font", "600 12px var(--font-body)");
+      }
+      all.select(".trk").attr("y", tight ? 15 : 26).attr("height", tight ? 3 : 6).attr("width", tight ? lw - 18 : x(100));
+      if (tight) x.range([0, lw - 18]);
+      bar.attr("y", tight ? 15 : 26).attr("height", tight ? 3 : 6);
       const d0 = animate && !reduce ? 200 : 0;
       en.transition().delay(d0).duration(animate && !reduce ? 350 : 0).style("opacity", 1);
       sel.style("opacity", 1);
       bar.transition().delay((g, i) => d0 + (animate && !reduce ? i * 40 : 0)).duration(animate && !reduce ? 600 : 0).ease(d3.easeCubicOut).attr("width", g => x(g.p));
-      svg.selectAll("text.n-note").data([0]).join("text").attr("class", "ax-label n-note").attr("x", lx + 18).attr("y", ly + rowH * gs.length + 14)
+      svg.selectAll("text.n-note").data([0]).join("text").attr("class", "ax-label n-note").attr("x", lx + 18).attr("y", ly + rowH * gs.length + (tight ? 11 : 14))
         .text(t("companies_n", { n: fmtInt(N) }));
     }
     handlers.waffle = s => render(s);

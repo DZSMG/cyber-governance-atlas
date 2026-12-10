@@ -109,3 +109,85 @@
   .ctrls { gap: 4px; }
   .seg button { padding-inline: 9px; }
 }
+
+/* ================= collapsed navigation (<= 900px) ================= */
+.cur-sec, #menuBtn, .menu-scrim, .step-ind { display: none; }
+@media (max-width: 900px) {
+  .top .wrap { display: flex; flex-wrap: nowrap; height: var(--header-h); gap: 8px; }
+  .top { transition: transform .25s var(--ease); }
+  .top.away { transform: translateY(-100%); }
+  .top .brand { flex: 0 1 auto; height: auto; }
+  .cur-sec { display: block; flex: 1 1 0; min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis;
+    font-size: var(--fs-small); color: var(--muted); }
+  .top .ctrls { height: var(--header-h); flex: none; }
+  #menuBtn { display: grid; place-items: center; }
+  .top .toc { display: none; position: absolute; top: 100%; left: 0; right: 0; margin: 0; padding: 6px 12px 10px;
+    flex-direction: column; gap: 0; overflow-x: hidden; overflow-y: auto; counter-reset: toc;
+    max-height: calc(100vh - var(--header-h) - 8px); max-height: calc(100svh - var(--header-h) - 8px);
+    background: var(--surface); border-bottom: 1px solid var(--rule); box-shadow: 0 18px 32px -18px rgb(0 0 0 / .35); }
+  .top.menu-open .toc { display: flex; }
+  .top .toc a { counter-increment: toc; display: flex; align-items: center; gap: 12px; min-height: 48px; flex: none;
+    padding: 0 10px; border-bottom: 1px solid var(--rule-soft); font-size: 1rem; }
+  .top .toc a::before { content: counter(toc, decimal-leading-zero); font-variant-numeric: tabular-nums; font-size: var(--fs-micro); color: var(--faint-ink); }
+  .top .toc a.on { background: var(--primary-soft); color: var(--ink); font-weight: 650; }
+  .top .toc a.on::after { left: 0; right: auto; top: 8px; bottom: 8px; width: 3px; height: auto; }
+  .menu-scrim { position: fixed; inset: 0; z-index: 8; background: rgb(0 0 0 / .32); }
+  .menu-scrim.on { display: block; }
+  .chapter { scroll-margin-top: calc(var(--header-h) - 12px); }
+}
+@media (max-width: 600px) {
+  .top .brand { font-size: .85rem; }
+  .top.has-sec .brand span[data-i18n] { display: none; }
+  .top:not(.has-sec) .cur-sec { display: none; }
+  .top:not(.has-sec) .brand { flex: 1 1 0; }
+}
+@media (max-width: 400px) {
+  .top .wrap { gap: 6px; }
+  .top .ctrls { gap: 4px; }
+  .top .seg button { min-width: 38px; padding-inline: 8px; }
+}
+@media (prefers-reduced-motion: reduce) { .top, .stage { transition: none !important; } }
+
+/* ================= scrollytelling in one column ================= */
+@media (max-width: 900px) and (min-height: 560px) {
+  .scrolly .stage { top: calc(var(--header-h) + 8px + env(safe-area-inset-top, 0px)); min-height: 0;
+    height: clamp(330px, 50vh, 520px); height: clamp(330px, 50svh, 520px); box-shadow: 0 -10px 0 var(--bg), 0 0 0 1px var(--rule-soft), 0 10px 14px -12px rgb(0 0 0 / .25);
+    transition: top .25s var(--ease); }
+  html.hdr-away .scrolly .stage { top: calc(8px + env(safe-area-inset-top, 0px)); }
+  .scrolly[data-chart="waffle"] .stage { height: auto; }
+  .scrolly .step, .scrolly .step:first-child { min-height: var(--step-h, 40vh); justify-content: flex-start; padding: 14px 12px 14px 16px; }
+  .scrolly .step { opacity: .55; }
+  .scrolly .step.on { opacity: 1; background: linear-gradient(var(--surface), var(--surface)) top / 100% var(--text-h, 100%) no-repeat; }
+  .scrolly .step .big { font-size: 2.1rem; margin-bottom: 8px; }
+  .scrolly .steps { padding-bottom: 30vh; }
+  .step-ind { display: flex; align-items: center; gap: 8px; margin-top: 6px; font-size: var(--fs-micro); color: var(--faint-ink); font-variant-numeric: tabular-nums; }
+  .step-ind i { width: 7px; height: 7px; border-radius: 50%; background: var(--rule); }
+  .step-ind i.on { background: var(--accent); }
+  .step-ind button { display: none; }
+  .scrolly .stage .ex-head { margin-bottom: 6px; }
+  .scrolly .stage .source { font-size: 11.5px; line-height: 1.45; padding-top: 6px; margin-top: 6px; }
+}
+/* short screens (phone on its side): no sticky card, the reader taps a step */
+@media (max-width: 1024px) and (max-height: 559px) {
+  .scrolly { display: flex; flex-direction: column-reverse; gap: 12px; }
+  .scrolly .stage { position: static; height: 380px; min-height: 0; }
+  .scrolly[data-chart="waffle"] .stage { height: auto; }
+  .scrolly .steps { padding-bottom: 0; }
+  .scrolly .step, .scrolly .step:first-child { display: none; min-height: 0; opacity: 1; padding: 8px 0 8px 16px; }
+  .scrolly .step.on { display: flex; }
+  .step-ind { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+  .step-ind span, .step-ind i { display: none; }
+  .step-ind button { min-width: 44px; min-height: 44px; border-radius: 6px; border: 1px solid var(--rule); background: var(--surface); color: var(--muted); font: 600 var(--fs-small)/1 var(--font-body); cursor: pointer; }
+  .step-ind button[aria-pressed="true"] { background: var(--primary); border-color: var(--primary); color: var(--surface); }
+}
+/* in one column the card takes the full width (it used to shrink to the chart's own width) */
+@media (max-width: 900px), (max-width: 1024px) and (max-height: 559px) { .scrolly .stage { align-self: stretch; width: 100%; } }
+/* waffle: the drawing area follows its content instead of filling a tall card */
+@media (max-width: 1280px) { .scrolly .stage > .chart-x > svg#waffle { flex: none; height: 290px; } }
+@media (max-width: 900px) { .scrolly .stage > .chart-x > svg#waffle { height: 260px; } }
+@media (max-width: 600px) { .scrolly .stage > .chart-x > svg#waffle { height: 230px; } }
+/* narrow desktop windows: two columns stay, with less empty scrolling */
+@media (min-width: 901px) and (max-width: 1280px) and (min-height: 560px) {
+  .scrolly[data-chart="waffle"] .stage { height: auto; min-height: 0; }
+  .scrolly .step { min-height: 60vh; }
+}

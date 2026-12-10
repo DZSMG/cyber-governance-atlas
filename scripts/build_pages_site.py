@@ -36,7 +36,7 @@ HEAD = (
     f'<meta property="og:description" content="{DESCRIPTION}">\n'
     '<meta name="twitter:card" content="summary">\n'
 )
-BODY_START = '<header class="top">'
+BODY_START = '<a class="skip-link"'
 HOST_ONLY = re.compile(r'<meta name="claude:[^>]*>\r?\n')
 CSS_LINK = re.compile(r'<link rel="stylesheet" href="(css/[\w.\-]+\.css)">')
 JS_SRC = re.compile(r'<script src="(js/[\w.\-]+\.js)"></script>')

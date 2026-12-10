@@ -10,10 +10,12 @@
 <link rel="stylesheet" href="css/components.css">
 <link rel="stylesheet" href="css/cases.css">
 <link rel="stylesheet" href="css/responsive.css">
+<a class="skip-link" href="#top" data-i18n="skip">Skip to content</a>
 <header class="top">
   <div class="wrap">
     <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"></span><span data-i18n="brand">Cyber Governance Atlas</span></a>
-    <nav class="toc" aria-label="Sections">
+    <span class="cur-sec" id="curSec"></span>
+    <nav class="toc" id="toc" aria-label="Sections">
       <a href="#who" data-i18n="toc_who">Who leads</a>
       <a href="#oversight" data-i18n="toc_oversight">Oversight</a>
       <a href="#size" data-i18n="toc_size">Size</a>
@@ -32,12 +34,16 @@
         <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg>
         <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M20 14.6A8.2 8.2 0 0 1 9.4 4a8.2 8.2 0 1 0 10.6 10.6Z"/></svg>
       </button>
+      <button type="button" class="iconbtn" id="menuBtn" aria-controls="toc" aria-expanded="false" aria-label="Open section menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
     </div>
   </div>
   <div class="progress" id="progress"></div>
 </header>
+<div class="menu-scrim" id="menuScrim" aria-hidden="true"></div>
 
-<main id="top">
+<main id="top" tabindex="-1">
   <!-- Hero: one exhibit first, then the reading -->
   <section class="hero">
     <div class="wrap">
@@ -410,6 +416,11 @@
       <article class="story" id="cvStory"></article>
 
       <aside class="rail" id="cvRail" aria-label="Case facts"></aside>
+    </div>
+    <div class="cv-pager-b">
+      <button type="button" id="cvPrevB" data-c="prev">‹ Previous</button>
+      <span class="pos" id="cvPosB"></span>
+      <button type="button" id="cvNextB" data-c="next">Next ›</button>
     </div>
     <footer class="cv-foot" id="cvFoot"></footer>
   </div>
