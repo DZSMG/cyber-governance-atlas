@@ -8,7 +8,7 @@ Static checks (no browser):
   3. Chinese string literals in the page scripts (web/js/*.js) that are not inside a zh table and not behind a
      `lang === "zh"` test, i.e. text that would show in both languages.
 The runtime check (switch zh -> en in the browser, scan visible DOM text, aria-label/title/placeholder/alt and
-SVG <title>, then open all 35 case pages) is in DESIGN.md §7B.8; it was run on 2026-12-08 with 0 findings.
+SVG <title>, then open all 35 case pages) was run on 2026-12-08 with 0 findings.
 """
 import json, re, sys
 from pathlib import Path

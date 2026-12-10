@@ -1,6 +1,6 @@
 """python -I scripts/cases/build_deep_batch1.py [ID ...]
 
-Deep modules for batch 1 (CNDT, T, VFC, FAF, MSFT, SSB), per web/DESIGN.md §7B.9 and the UNH template:
+Deep modules for batch 1 (CNDT, T, VFC, FAF, MSFT, SSB), following the UNH template:
 zoomed timeline, cost chart (only where the filings give per-period figures), primary-text quotes (first Item 1.05
 materiality sentence, amendment, 10-Q/10-K, Item 1C before/after), an "Observations" section, and finding-style
 exhibit titles with sources. Run after scripts/cases/merge_price.py; idempotent. Backs up each case once to

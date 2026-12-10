@@ -1,4 +1,4 @@
-"""English count agreement for generated case text (DESIGN.md §5.4), the Python twin of plural() in web/index.html."""
+"""English count agreement for generated case text, the Python twin of plural() in web/index.html."""
 
 
 def plural(n, one, many=None):

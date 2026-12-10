@@ -15,7 +15,7 @@ ISSUES = {}
 # the pipeline's ("auto") and are shown next to the manual code
 import csv
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from textfmt import plural, count  # English count agreement (DESIGN.md §5.4)
+from textfmt import plural, count  # English count agreement
 def _csv(name):
     p = ROOT / "data" / "cases" / name
     return list(csv.DictReader(open(p, encoding="utf-8-sig"))) if p.exists() else []

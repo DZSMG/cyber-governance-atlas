@@ -1,0 +1,35 @@
+# Tests and publish checks. Does not deploy and uses no secrets.
+name: Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      # SHA-256 repository: actions/checkout cannot fetch it, so use plain git (see pages.yml).
+      - name: Check out
+        run: |
+          git clone "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY.git" .
+          git fetch origin "$GITHUB_REF"
+          git checkout --detach FETCH_HEAD
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - run: pip install -r requirements.txt
+      - run: python -m pytest -q
+      - run: python scripts/build_pages_site.py --out _site
+      - run: python scripts/prepublish_check.py
+      - run: python scripts/prepublish_check.py _site

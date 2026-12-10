@@ -1,8 +1,8 @@
-/* Language state, the K number table, plural(), t(), applyText() and setLang(). DESIGN.md §5.2 and §5.4. */
+/* Language state, the K number table, plural(), t(), applyText() and setLang(). */
 "use strict";
 let lang = store.get("cga-lang") || ((navigator.language || "").toLowerCase().startsWith("zh") ? "zh" : "en");
 const K = {};
-/* English count agreement (DESIGN.md §5.4). plural(1, "filing") → "filing", plural(2, "company", "companies") → "companies".
+/* English count agreement. plural(1, "filing") → "filing", plural(2, "company", "companies") → "companies".
    Copy strings write "{n} {n|company|companies}"; the word follows the value of n (numbers or formatted strings such as "1,204"
    or "−1"). Exactly 1 (or −1) is singular, everything else (0, 2, 1.5, "–") plural. Verbs agree the same way: "{n|says|say}". */
 const plural = (n, one, many) => {

@@ -1,4 +1,4 @@
-"""English count agreement and grammar (DESIGN.md §5.4): every count goes through plural()."""
+"""English count agreement and grammar: every count goes through plural()."""
 import importlib.util
 import json
 import re

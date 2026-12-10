@@ -1,5 +1,5 @@
 """The page keeps structure, styles and scripts apart (2026-12-09): web/index.html holds markup and references only;
-styles live in web/css/, scripts in web/js/ (DESIGN.md §9)."""
+styles live in web/css/, scripts in web/js/."""
 import importlib.util
 import re
 import shutil

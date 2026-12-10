@@ -1,7 +1,7 @@
 """python -I scripts/cases/build_deep_batch6.py [ID ...]
 
 Deep modules for batch 6 (AHCO, AMGN, ASTH). Same template and builder as build_deep_batch5.py
-(DESIGN.md §7B.9-10): this file only holds the per-case content. Run after scripts/cases/merge_price.py; idempotent.
+: this file only holds the per-case content. Run after scripts/cases/merge_price.py; idempotent.
 Quotes are checked verbatim by scripts/cases/verify_quotes.py and tests/test_deep_batch2.py (its BATCH2 list covers
 batch 6 too). Disputed codes and flags get notes from flag_notes.py (user decision 2026-12-09); values are unchanged.
 """

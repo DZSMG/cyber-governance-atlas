@@ -1,7 +1,7 @@
-/* Case library and case detail pages (caseModule): cards, hover panel, scrollbar, routing, charts C1-C4. DESIGN.md §7B. */
+/* Case library and case detail pages (caseModule): cards, hover panel, scrollbar, routing, charts C1-C4. */
 "use strict";
 /* =========================================================
-   Case library + case detail view (DESIGN.md §7B)
+   Case library + case detail view
    Cards in section 6 open #case/<TICKER>; the card zooms into a full-screen
    layer (View Transitions API, FLIP fallback). Own copy table: CT.
    ========================================================= */
@@ -575,7 +575,6 @@ document.addEventListener("keydown", e => {
 
 /* ---- case library cards (built once site.json is loaded) ---- */
 let site = null, filter = "all";
-const DEEP = new Set(["UNH"]);
 // a company with two incidents gets "-2" on the later one (COR, COR-2)
 const idOf = e => { if (!site) return e.t; const same = site.events.filter(x => x.t === e.t).map(x => x.d).sort(); const k = same.indexOf(e.d); return k > 0 ? `${e.t}-${k + 1}` : e.t; };
 const MATC = { material: "var(--alert)", undetermined: "var(--accent)", not_material: "var(--cat-1)", none: "var(--faint)" };
@@ -738,7 +737,6 @@ function apply() { cards(); if (DATA && !cv.hidden) { applyCaseText(); seen.add(
 redraws.push(apply);
 applyCaseText();
 return {
-  isDeep: tk => DEEP.has(tk),
   idOf,
   setSite(s) { site = s; cards(); },
   start() { route(false); },

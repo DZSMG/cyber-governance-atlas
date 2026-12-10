@@ -1,7 +1,7 @@
 """python -I scripts/cases/build_deep_batch2.py [ID ...]
 
 Deep modules for batch 2, one case per round (PRU first; COR, DBX, BDN, SAH, HAL after approval). Same template and
-builder as scripts/cases/build_deep_batch1.py (DESIGN.md §7B.9-10): this file only holds the per-case content and
+builder as scripts/cases/build_deep_batch1.py: this file only holds the per-case content and
 reuses build_deep_batch1.build(). Run after scripts/cases/merge_price.py; idempotent; backs up each case once to
 web/_backup/<ID>_20261208_pre_deep.json. Quotes are checked verbatim by scripts/cases/verify_quotes.py and
 tests/test_deep_batch2.py.

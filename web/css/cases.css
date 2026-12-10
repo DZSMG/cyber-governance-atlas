@@ -1,6 +1,6 @@
-/* Case library (glass cards, logos, hover panel, scrollbar) and the case detail view. DESIGN.md §7B. */
+/* Case library (glass cards, logos, hover panel, scrollbar) and the case detail view. */
 /* =========================================================
-   Case library (section 6) and case detail view (DESIGN.md §7B)
+   Case library (section 6) and case detail view
    ========================================================= */
 .cases { margin-top: 64px; }
 .cases-head { display: grid; grid-template-columns: 1fr 2fr; gap: 56px; align-items: end; margin-bottom: 20px; }

@@ -1,4 +1,4 @@
-/* Header, exhibit frame, hero, chapters, chart text and the side-by-side modules. DESIGN.md §3. */
+/* Header, exhibit frame, hero, chapters, chart text and the side-by-side modules. */
 /* ---------- header ---------- */
 .top {
   position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20;

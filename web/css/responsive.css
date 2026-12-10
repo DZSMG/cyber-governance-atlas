@@ -1,11 +1,11 @@
-/* Responsive rules (phone 360-430, tablet 768-1024, small laptop 1280) and utilities. Loaded last. DESIGN.md §9.
+/* Responsive rules (phone 360-430, tablet 768-1024, small laptop 1280) and utilities. Loaded last.
    Desktop (>= 1101px, mouse) renders exactly as before: every rule below sits in a media query except the
    .chart-x wrapper, which is layout-neutral at desktop widths. */
 
 /* Former style="" attributes in index.html (2026-12-09 split); last in the cascade like the attributes were. */
-.m0 { margin: 0 !important; }
-.mb10 { margin-bottom: 10px !important; }
-.mt14 { margin-top: 14px !important; }
+.m0 { margin: 0; }
+.mb10 { margin-bottom: 10px; }
+.mt14 { margin-top: 14px; }
 .dot.dot-fill { background: var(--primary) !important; }
 .dot.dot-hollow { box-shadow: inset 0 0 0 1.5px var(--faint) !important; }
 .dot.dot-ring { box-shadow: 0 0 0 1.5px var(--accent) !important; }

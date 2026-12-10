@@ -1,7 +1,7 @@
 """python -I scripts/cases/build_deep_batch3.py [ID ...]
 
 Deep modules for batch 3, one case per round (DNUT first; NUE, COIN, UNFI, FFIV, CPNG after approval). Same template
-and builder as build_deep_batch2.py / build_deep_batch1.py (DESIGN.md §7B.9-10): this file only holds the per-case
+and builder as build_deep_batch2.py / build_deep_batch1.py: this file only holds the per-case
 content. Run after scripts/cases/merge_price.py; idempotent; backs up each case once to
 web/_backup/<ID>_20261208_pre_deep.json (file name kept from batch 1). Quotes are checked verbatim by
 scripts/cases/verify_quotes.py and tests/test_deep_batch2.py (BATCH2 list covers batch 3 too).

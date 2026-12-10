@@ -6,7 +6,7 @@
 Hard checks (tests/test_en_grammar.py fails on any of them):
   1. a hard-coded "1" followed by a plural count noun, e.g. "1 filings", "1 companies";
   2. in the copy tables (T.en, CT.en), a placeholder followed by a count noun that does not go through the
-     plural token, e.g. "{n} filings" instead of "{n} {n|filing|filings}" (DESIGN.md §5.4);
+     plural token, e.g. "{n} filings" instead of "{n} {n|filing|filings}";
   3. a repeated word ("the the"), a double space, or a space before , ; : . ? !;
   4. "a" before a vowel sound or "an" before a consonant sound (acronyms by letter name: an SEC, a CEO, an 8-K).
 Verbatim quotations (text inside “ ” or "", and story quotes) are skipped: they are the company's words.

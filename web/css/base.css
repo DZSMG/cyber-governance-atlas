@@ -1,4 +1,4 @@
-/* Design tokens (light and dark), fonts, page base and the .wrap container. DESIGN.md §2. */
+/* Design tokens (light and dark), fonts, page base and the .wrap container. */
 /* Direction: a consulting report you could lift straight into a board deck.
    White paper, navy ink, one ochre highlight. Every chart is an "Exhibit" with an action title and a source line.
    Layout follows thirds: narrative in one third, exhibit in two thirds. */
@@ -37,6 +37,8 @@
   --font-display: "Noto Serif SC", "Source Serif 4", serif;
   --font-body: "Noto Sans SC", "Source Sans 3", "Microsoft YaHei", sans-serif;
 }
+/* The dark tokens are listed twice on purpose: this block follows the system setting before any script runs
+   (no light flash), the [data-theme="dark"] block below follows the header button. Change both together. */
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --bg: #0f1522; --surface: #161e2e; --ink: #e9edf3; --muted: #a7b0bf; --faint: #6f7a8c;
