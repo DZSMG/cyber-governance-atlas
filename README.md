@@ -2,70 +2,50 @@
 
 **English** | [简体中文](README.zh-CN.md)
 
-![Home page of the Cyber Governance Atlas (English, light theme)](docs/img/homepage-en.png)
+![Home page of the Cyber Governance Atlas (English, light theme)](docs/img/homepage-en.jpg)
 
 **An independent, personal data analysis and visualization project.** It reads what U.S. listed companies say about cybersecurity in their annual reports (10-K, Item 1C) and incident reports (8-K, Item 1.05), turns that text into comparable figures, and shows the results on an interactive bilingual website.
 
-### [<u>Open the Link</u>](https://dzsmg.github.io/cyber-governance-atlas/)
+### [<u>Open the report</u>](https://dzsmg.github.io/cyber-governance-atlas/?lang=en)
 
-No install and no code needed. It opens in any modern browser, on desktop or phone, in English or Chinese, light or dark.
+**The charts are large. For the best experience, open the report in a desktop browser.** No installation is required. Switch between English and Chinese or between light and dark themes.
 
-## What it answers
+## What the filings tell us
 
-1. **Who is accountable?** Do companies say who leads cybersecurity, and to whom that person reports?
-2. **What do they actually do?** Which practices (frameworks, testing, vendor checks, insurance) do they describe?
-3. **What happens when something goes wrong?** How do companies word their incident reports?
+The sample starts with 2,542 companies in the iShares Russell 3000 ETF holdings on 4 December 2026. Across three filing cohorts, 6,948 Item 1C sections were usable. The headline figures use one section per company, the latest usable one for each of 2,433 companies. Two come from an earlier cohort.
 
-## Key findings
+- **Who leads cybersecurity?** 1,162 companies (47.8%) mention a chief information security officer, while 1,046 (43.0%) identify a CISO as the lead. The rules identify a single management reporting line for 792 (32.6%).
+- **How often does the board hear about cybersecurity?** 1,080 companies (44.4%) describe briefings at least quarterly.
+- **How much wording carries over?** 1,208 of 2,369 comparable pairs (51.0%) exceed 0.95 similarity. The other 64 companies have no comparable pair.
+- **What do incident disclosures say?** The 35 Item 1.05 records cover 34 issuers. Twelve describe a material event at the start of the record. Six describe a material financial impact at that point. The Cencora amendment links to the original disclosure.
 
-Sample: 2,542 companies (the iShares Russell 3000 ETF holdings of 4 Dec 2026), with 6,948 usable Item 1C sections and 35 incident reports. All figures are on the website with their sources.
+## Explore the evidence
 
-- **Two-thirds do not state the reporting line:** only 32.5% say whom their security lead reports to.
-- **Fewer than half name a CISO (47.8%);** 57.7% cite the NIST framework; about 72% describe a vendor or third-party risk program.
-- **Half re-file nearly the same text:** 50.7% of latest Item 1C sections are over 95% identical to the year before.
-- **Only 4.4% tag cyber risk as material** in their XBRL data.
-- **Incident case pages are descriptive only.** Across 34 cases with price charts, the median two-day move around the first report was −1.0%. This does not show cause and effect.
-
-Figures marked "caution" on the site come from rules that are less reliable; treat them as rough.
+Select a finding to jump to its chart. Pin an industry comparison, open a year-by-year breakdown or filter incidents by the initial assessment. Search a company to compare it with peers, follow its SEC filing link or copy a comparison URL. [Open Microsoft’s comparison](https://dzsmg.github.io/cyber-governance-atlas/?lang=en&co=MSFT&peer=auto#benchmark) or [read with reduced motion](https://dzsmg.github.io/cyber-governance-atlas/?lang=en&motion=reduce).
 
 ## Data sources
 
 [SEC EDGAR](https://www.sec.gov/edgar) (10-K, 8-K and XBRL tags; public records), [iShares IWV holdings](https://www.ishares.com/) (the sample list), [Tiingo](https://www.tiingo.com/) (daily prices, shown only as indices rebased to 100), a [TradingView](https://www.tradingview.com/) widget loaded in your browser, company logos for identification, and briefly quoted news and government sources, each linked where used. Logos are their owners' trademarks; Tiingo and TradingView data keep their own terms, and raw prices are not published.
 
-## Methods
+## Methods and limitations
 
-1. Collect every 10-K for the sample, cut out Item 1C, and find cybersecurity 8-Ks.
-2. Code each Item 1C for 24 features with fixed written rules.
-3. Check the rules against 150 hand-labelled filings (100 to develop, 50 to test, scored once).
-4. Grade features: 17 **usable**, 7 **use with caution**.
-5. Build each incident page from the company's own filings, with quotes checked word for word against SEC copies.
-6. Show share prices as context only: no event study and no forecasts.
+Python extracts filing sections and applies 24 rules. The original evaluation used 150 hand-labelled filings, with 100 for development and 50 held out. The report distinguishes 16 measures suitable for conclusions, seven to interpret cautiously and one withheld. The three-year panel covers 2,146 companies. The later two cohorts contain 4,441 valid filings for the XBRL materiality flag, including 194 positive flags (4.4%).
 
-## Tech
+The results are **provisional**. Reporting lines for 876 companies await review. The report marks those profiles and links to original filings. One person labelled the original sample, so inter-rater agreement remains unmeasured. A missing match may reflect wording or extraction limits. These measures describe disclosure. They cannot establish operational security.
 
-Python (pandas, scikit-learn, SciPy, pytest) for the pipeline; a static HTML page with D3.js charts; GitHub Actions publishes it to GitHub Pages. The workflow collects no data and uses no keys.
+Item 1.05 does not capture all cyber disclosures. A separate review of Items 8.01 and 7.01 identified 344 filings at 128 companies, including follow-ups. These cannot simply be added to the case count. Prices provide context only.
 
-## Limitations
+## Build the published snapshot locally
 
-- One person did the labelling, so agreement between labellers is not measured.
-- The test set is small (50 filings) and the rules miss some mentions.
-- The sample is a single-day snapshot, and incident pages are examples, not a representative sample.
-- Annual and incident reports are written for different purposes and cannot be compared one-to-one.
-
-## Rebuild it yourself (optional)
-
-Most readers can skip this. You need your own SEC contact header (`SEC_USER_AGENT`) and, for price charts only, your own Tiingo key. Copy `.env.example` to `.env` and never commit it. A full rebuild downloads about 40 GB.
+GitHub Actions builds a static D3 site from the versioned files in `web/`. With Python 3, run these commands from the repository root. Use a fresh output directory because the builder replaces its output.
 
 ```bash
-pip install -r requirements.txt
-python -m pytest -q
-python run_all.py --step all --limit 10
-python build_curated.py --rules v3
-python build_web_data.py
-python -m http.server 8765 --directory web
+python scripts/build_pages_site.py --out _site
+python scripts/prepublish_check.py _site
+python -m http.server 8765 --bind 127.0.0.1 --directory _site
 ```
 
-Then open `http://127.0.0.1:8765/index.html`. Raw downloads and intermediate tables are not stored in this repository; the commands above regenerate them.
+Open [the local report](http://127.0.0.1:8765/?lang=en). No data collection or keys are needed for this build. D3 and fonts load over the network. To embed the styles, scripts and data in one HTML file, run `python scripts/build_pages_site.py --single report.html`. Recomputing the research requires the original extracts and intermediate tables, which are outside this repository.
 
 ## Feedback
 

@@ -109,3 +109,10 @@ data/labels/snapshots/
 /scripts/cases/digest.py
 /scripts/cases/fix_cost_labels.py
 /scripts/make_label_pack_v2.py
+# Local previews and audit scratch files are outside the Pages build.
+/web/index_interim_*.html
+/web/legacy-v23/
+/docs/cleanup_moved_*.csv
+/notebooks/*_executed.ipynb
+/data/labels/*_before_*.csv
+/report.html
