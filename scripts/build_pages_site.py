@@ -11,7 +11,7 @@ What it does:
   under /cyber-governance-atlas/ or any other sub-path) and web/data/ as is (prices only as indices rebased to 100).
 - copies nothing else: no dev pages, screenshots, backups or old versions.
 - --single writes index.html with every css/*.css and js/*.js reference replaced by the file's contents
-  (<style> / <script>), for hosts that take one HTML file. Data files are still fetched from data/.
+  (<style> / <script>), for hosts that take one HTML file. The review copy embeds JSON. D3 and fonts still use the original CDNs.
 It runs no data collection and needs no API key, so the site can be opened without rerunning the pipeline.
 """
 import argparse
@@ -68,6 +68,15 @@ def document(fragment: str) -> str:
     return HEAD + head + "</head>\n<body>\n" + sep + body.rstrip() + "\n</body>\n</html>\n"
 
 
+def portable() -> str:
+    blocks = []
+    for f in sorted((WEB / "data").rglob("*.json")):
+        path = f.relative_to(WEB).as_posix()
+        text = f.read_text(encoding="utf-8-sig").replace("<", "\\u003c")
+        blocks.append(f'<script type="application/json" id="asset-{path}">{text}</script>')
+    return inline(document(page())).replace('<script src="https://cdnjs.', "\n".join(blocks) + '\n<script src="https://cdnjs.', 1)
+
+
 def build(out: Path) -> list[str]:
     if out.exists():
         shutil.rmtree(out)
@@ -87,11 +96,11 @@ def build(out: Path) -> list[str]:
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", default=str(ROOT / "_site"))
-    ap.add_argument("--single", help="write one self-contained HTML file (css/js inlined) to this path and stop")
+    ap.add_argument("--single", help="write one self-contained HTML file (css/js/data inlined) to this path and stop")
     a = ap.parse_args()
     if a.single:
-        Path(a.single).write_text(inline(page()), encoding="utf-8", newline="")
-        print(f"{a.single}: css/js inlined")
+        Path(a.single).write_text(portable(), encoding="utf-8", newline="")
+        print(f"{a.single}: css/js/data inlined")
         return
     files = build(Path(a.out))
     print(f"_site: {len(files)} files")

@@ -59,4 +59,4 @@ def test_single_file_build_inlines_everything(tmp_path):
     one = out.read_text(encoding="utf-8")
     assert bps.assets(one) == []
     assert one.count("<style>") == len([r for r in bps.assets(HTML) if r.endswith(".css")])
-    assert "const T = {" in one and "function start(site, cos)" in one
+    assert "const T = {" in one and "function start(site, cos, analysis)" in one

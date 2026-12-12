@@ -78,9 +78,9 @@ def problems(text, where, table=False):
 
 
 def table_strings(js):
-    for m in re.finditer(r"(\w+): (\"(?:[^\"\\]|\\.)*\")", js):
+    for m in re.finditer(r"\"?(\w+)\"?: (\"(?:[^\"\\]|\\.)*\")", js):
         yield m.group(1), json.loads(m.group(2))
-    for m in re.finditer(r"(\w+): \[((?:\"(?:[^\"\\]|\\.)*\",?\s*)+)\]", js):
+    for m in re.finditer(r"\"?(\w+)\"?: \[((?:\"(?:[^\"\\]|\\.)*\",?\s*)+)\]", js):
         for i, v in enumerate(re.findall(r"\"((?:[^\"\\]|\\.)*)\"", m.group(2))):
             yield f"{m.group(1)}[{i}]", json.loads(f'"{v}"')
 

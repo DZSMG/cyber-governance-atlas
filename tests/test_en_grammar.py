@@ -29,6 +29,12 @@ def run_js(body):
     return json.loads(out.stdout)
 
 
+def test_reader_copy_checks_quoted_and_unquoted_keys():
+    entries = dict(chk.table_strings('{"first": "{n} filings", second: "Another entry"}'))
+    assert entries == {"first": "{n} filings", "second": "Another entry"}
+    assert chk.problems(entries["first"], "first", table=True)
+
+
 def test_english_copy_is_clean():
     assert chk.check() == []
 
@@ -40,20 +46,20 @@ def test_plural_by_count():
 
 
 def table_entry(table, key):
-    m = re.search(r"\b" + key + r': ("(?:[^"\\]|\\.)*")', SRC[SRC.index(f"const {table} = {{"):])
+    m = re.search(r'\b' + re.escape(key) + r'"?: ("(?:[^"\\]|\\.)*")', SRC[SRC.index(f"const {table} = {{"):])
     return json.loads(m.group(1))
 
 
 @pytest.mark.parametrize("table,key,var,expect", [
     ("CT", "filings", "n", {0: "0 filings", 1: "1 filing", 2: "2 filings", 12: "12 filings"}),
-    ("CT", "cases_hint", "n", {1: "1 incident shown", 2: "2 incidents shown"}),
+    ("CT", "cases_hint", "n", {1: "1 record shown", 2: "2 records shown"}),
     ("T", "companies_n", "n", {0: "0 companies", 1: "1 company", 2: "2 companies", 1204: "1204 companies"}),
     ("T", "ro_few", "n", {1: "Only 1 company,", 3: "Only 3 companies,"}),
     ("T", "ro_gap", "d", {1: "1 point against", "−1": "−1 point against", 4: "4 points against"}),
     ("T", "higher_than", "n", {1: "of 1 peer", 9: "of 9 peers"}),
-    ("T", "s6_p", "incMat", {1: "1 calls the incident material", 7: "7 call the incident material"}),
-    ("T", "s6_p", "incFin", {1: "only 1 first filing says", 3: "only 3 first filings say"}),
-    ("T", "c6_p", "incFin", {1: "1 was material", 2: "2 were material"}),
+    ("T", "s6_p", "incMat", {1: "1 describes a material event", 7: "7 describe a material event"}),
+    ("T", "s6_p", "incFin", {1: "1 describes a material financial impact", 3: "3 describe a material financial impact"}),
+    ("T", "c6_p", "incidents", {1: "1 record covers", 2: "2 records cover"}),
     ("T", "pts", "gapSmall", {1: "point", 6: "points"}),
 ])
 def test_copy_strings_follow_the_count(table, key, var, expect):

@@ -17,7 +17,7 @@ def test_checker_catches_chinese_in_english_copy(tmp_path):
     web = tmp_path / "web"
     (web / "data" / "cases").mkdir(parents=True)
     src = chk.page_source()  # index.html with web/js/*.js inlined
-    src = src.replace('brand: "Cyber Governance Atlas"', 'brand: "网络安全治理图谱"', 1)
+    src = src.replace('"brand": "Cyber Governance Atlas"', '"brand": "网络安全治理图谱"', 1)
     (web / "index.html").write_text(src, encoding="utf-8")
     shutil.copy(ROOT / "web" / "data" / "cases" / "MSFT.json", web / "data" / "cases" / "MSFT.json")
     (web / "data" / "cases" / "BAD.json").write_text('{"h1": {"en": "联合健康", "zh": "联合健康"}}', encoding="utf-8")
