@@ -1,6 +1,7 @@
 /* Language state, the K number table, plural(), t(), applyText() and setLang(). */
 "use strict";
-let lang = store.get("cga-lang") || ((navigator.language || "").toLowerCase().startsWith("zh") ? "zh" : "en");
+const initialLang = new URLSearchParams(location.search).get("lang");
+let lang = (["zh", "en"].includes(initialLang) && initialLang) || store.get("cga-lang") || ((navigator.language || "").toLowerCase().startsWith("zh") ? "zh" : "en");
 const K = {};
 /* English count agreement. plural(1, "filing") → "filing", plural(2, "company", "companies") → "companies".
    Copy strings write "{n} {n|company|companies}"; the word follows the value of n (numbers or formatted strings such as "1,204"
@@ -25,11 +26,35 @@ function applyText() {
   syncThemeBtn();
 }
 const redraws = [];
+let langSequence=0;
 function setLang(l) {
   if (l === lang) return;
-  lang = l; store.set("cga-lang", l);
-  if (reduce) { applyText(); redraws.forEach(f => f()); return; }
+  // Translation changes the height of earlier sections. Keep the active chart in view.
+  const reading = !location.hash.startsWith("#case/") && (reportNav.chosen() || [...document.querySelectorAll(".scrolly .step.on")].find(step=>{
+    const r=step.getBoundingClientRect(),stage=step.closest(".scrolly").querySelector(".stage").getBoundingClientRect();
+    return stage.top<innerHeight*.5 && stage.bottom>80 && r.top<innerHeight && r.bottom>0;
+  }));
+  const selected=document.activeElement;
+  if(reading){setAway(false);holdHeader(900);}
+  const token=++langSequence;
+  lang = l; store.set("cga-lang", l); reportNav.update({lang:l});
+  const refresh=()=>{
+    if(token!==langSequence)return;
+    applyText(); redraws.forEach(f => f());
+    document.body.classList.remove("switching");
+    if(reading){
+      const align=()=>{
+        if(token!==langSequence || location.hash.startsWith("#case/"))return;
+        setAway(false);holdHeader(900);
+        reading.dispatchEvent(new Event("restore-reading"));
+      };
+      align();
+      requestAnimationFrame(align);
+    }
+    if(selected?.matches("button[data-lang]") && document.activeElement===document.body)selected.focus({preventScroll:true});
+  };
+  if (reduce) { refresh(); return; }
   document.body.classList.add("switching");
-  setTimeout(() => { applyText(); redraws.forEach(f => f()); document.body.classList.remove("switching"); }, 200);
+  setTimeout(refresh, 200);
 }
 document.querySelectorAll(".seg [data-lang]").forEach(b => b.addEventListener("click", () => setLang(b.dataset.lang)));

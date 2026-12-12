@@ -4,8 +4,8 @@
    ========================================================= */
 .cases { margin-top: 64px; }
 .cases-head { display: grid; grid-template-columns: 1fr 2fr; gap: 56px; align-items: end; margin-bottom: 20px; }
-.cases-head h3 { font: 600 1.45rem/1.25 var(--font-display); margin-top: 8px; }
-.cases-head p { color: var(--muted); max-width: 64ch; }
+.cases-head h3 { font: 600 1.6rem/1.25 var(--font-display); margin-top: 8px; }
+.cases-head p { color: var(--muted); max-width: 64ch; font-size: 1.0625rem; line-height: 1.7; }
 .cases .chips { margin-bottom: 18px; }
 .chip .ct { margin-left: 6px; opacity: .7; font-variant-numeric: tabular-nums; }
 /* one scrolling row of glass cards over a soft colour field; details live in the hover panel */

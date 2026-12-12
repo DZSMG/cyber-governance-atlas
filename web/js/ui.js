@@ -10,6 +10,7 @@ function syncThemeBtn() {
   const b = document.getElementById("themeBtn");
   const label = t(themeNow() === "dark" ? "theme_to_light" : "theme_to_dark");
   b.setAttribute("aria-label", label); b.title = label;
+  document.getElementById("cvTheme")?.setAttribute("aria-label",label);
 }
 document.getElementById("themeBtn").addEventListener("click", () => {
   const next = themeNow() === "dark" ? "light" : "dark";
@@ -85,7 +86,7 @@ window.addEventListener("scroll", () => {
   if (Date.now() < hold) { hold = Math.max(hold, Date.now() + 150); return; }
   if (y < 120) { setAway(false); run = 0; return; }
   const a = document.activeElement;
-  if (header.contains(a) && a.matches(":focus-visible")) return;
+  if (header.contains(a) && a.matches(":focus-visible,button[data-lang]")) return;
   run = (d > 0) === (run > 0) ? run + d : d;
   if (run > 60) setAway(true);
   else if (run < -20) setAway(false);
@@ -99,3 +100,103 @@ new MutationObserver(syncCurSec).observe(nav, { subtree: true, attributes: true,
 new MutationObserver(menuLabel).observe(root, { attributes: true, attributeFilter: ["data-lang"] });
 syncCurSec();
 menuLabel();
+
+// Shared routes for the report. Case overlays retain their own history and focus.
+const reportNav=(()=>{
+  const steps=new Map();
+  let ready=false,revision=0;
+  // Browser focus and translation can scroll the document without a reading gesture.
+  let selectedStep=null;
+  function release(){selectedStep=null;}
+  for(const event of ["wheel","touchmove"])window.addEventListener(event,release,{passive:true});
+  window.addEventListener("pointerdown",e=>{
+    if(e.clientX>=document.documentElement.clientWidth || e.button===1)release();
+  },true);
+  window.addEventListener("keydown",e=>{
+    if(["ArrowDown","ArrowUp","PageDown","PageUp","Home","End","Tab"," "].includes(e.key))release();
+  },true);
+  window.addEventListener("focusin",e=>{
+    if(selectedStep && !e.target.closest("header,.scrolly,.seg"))release();
+  });
+  function chosen(){
+    if(!selectedStep)return null;
+    const box=selectedStep.closest(".scrolly").getBoundingClientRect();
+    return box.top<innerHeight && box.bottom>0?selectedStep:null;
+  }
+  const hashId=()=>location.hash.slice(1);
+  function params(values){
+    const url=new URL(location.href);
+    for(const [k,v] of Object.entries(values)) v==null?url.searchParams.delete(k):url.searchParams.set(k,v);
+    return url;
+  }
+  function update(values,hash){
+    const url=params(values);
+    if(hash)url.hash=hash;
+    history.replaceState(hash?{target:hash}:history.state,"",url);
+  }
+  function focusAt(el){
+    if(!el.matches("a,button,input,summary,[tabindex]"))el.tabIndex=-1;
+    el.focus({preventScroll:true});
+  }
+  function restore(id=hashId(),origin=false,focus=true){
+    if(!ready||id.startsWith("case/"))return;
+    const el=document.getElementById(id||"top");
+    if(!el)return;
+    const detail=el.closest("details");if(detail)detail.open=true;
+    setAway(false);holdHeader(450);
+    selectedStep=steps.has(id)?el:null;
+    if(steps.has(id)){
+      steps.get(id)();
+    }else{
+      if(id==="gapsLarge"||id==="gapsReg"){
+        const m=id==="gapsReg"?"R":"L";
+        document.querySelector('#gapSeg button[data-m="'+m+'"]')?.click();
+      }
+      const target=id==="gapsReg"?document.getElementById("gapsLarge"):el;
+      target.scrollIntoView({behavior:"instant",block:origin?"center":"start"});
+    }
+    if(focus)focusAt(el.tagName==="DETAILS"?el.querySelector("summary"):el);
+  }
+  function go(id,source,keep=false){
+    if(!ready||!document.getElementById(id))return;
+    revision++;
+    if(keep){
+      const previous=source.closest(".scrolly")?.querySelector(".step.on");
+      if(previous)history.replaceState({step:previous.id},"");
+    }else if(source?.id)history.replaceState({backTo:source.id},"");
+    const state=keep?{step:id}:{target:id};
+    if(hashId()===id)history.replaceState(state,"","#"+id);
+    else history.pushState(state,"","#"+id);
+    restore(id,false,!keep);
+    if(keep)source?.focus({preventScroll:true});
+  }
+  document.addEventListener("click",e=>{
+    const link=e.target.closest('a[href^="#"]');
+    if(!ready||!link||link.closest("#caseView")||link.hash.startsWith("#case/")||!link.hash||e.defaultPrevented||e.metaKey||e.ctrlKey||e.altKey||e.shiftKey||e.button!==0)return;
+    const id=link.hash.slice(1);
+    if(!document.getElementById(id))return;
+    e.preventDefault();go(id,link);
+  });
+  window.addEventListener("popstate",e=>{
+    revision++;
+    if(params({}).searchParams.get("lang")!==lang)update({lang});
+    if(hashId().startsWith("case/")||!document.getElementById("caseView").hidden)return;
+    if(e.state?.step && steps.has(e.state.step)){
+      restore(e.state.step,false,false);
+      document.getElementById(e.state.step.replace(/^step-/,"choose-"))?.focus({preventScroll:true});
+      return;
+    }
+    const dest=e.state?.backTo;
+    restore(dest||hashId(),!!dest);
+  });
+  function start(){
+    ready=true;
+    document.querySelectorAll(".toc a,.s5jump a").forEach((a,i)=>{if(!a.id)a.id="nav6-"+i;});
+    const id=hashId(),seq=revision;
+    if(!id||id.startsWith("case/"))return;
+    const sync=()=>{if(revision===seq && hashId()===id)restore(id,false,false)};
+    requestAnimationFrame(sync);
+    document.fonts?.ready.then(()=>requestAnimationFrame(sync));
+  }
+  return {go,update,params,start,chosen,register:(id,fn)=>steps.set(id,fn)};
+})();

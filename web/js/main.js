@@ -10,14 +10,15 @@ document.querySelectorAll(".mnote summary").forEach(s => {
 const loading = document.getElementById("loading");
 loading.textContent = t("loading", { kb: 0 });
 async function getJSON(url) {
-  const r = await fetch(url);
+  const r = await loadAsset(url);
   if (!r.ok) throw new Error(`${url}: ${r.status}`);
   const reader = r.body.getReader(); let got = 0; const chunks = [];
   for (;;) { const { done, value } = await reader.read(); if (done) break; chunks.push(value); got += value.length; loading.textContent = t("loading", { kb: Math.round(got / 1024) }); }
   const all = new Uint8Array(got); let o = 0; for (const c of chunks) { all.set(c, o); o += c.length; }
   return JSON.parse(new TextDecoder().decode(all));
 }
-Promise.all([getJSON("data/site.json"), getJSON("data/companies.json")]).then(([site, cos]) => {
+Promise.all([getJSON("data/site.json"), getJSON("data/companies.json"), getJSON("data/s5.json")]).then(([site, cos, analysis]) => {
   loading.hidden = true;
-  start(site, cos);
+  start(site, cos, analysis);
+  reportNav.start();
 }).catch(err => { loading.textContent = t("load_err", { e: err.message }); });

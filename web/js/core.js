@@ -1,7 +1,14 @@
 /* Shared helpers: root element, motion preference, number formats, company display names, storage, share-price index loader. */
 "use strict";
+// The portable review copy carries the identical JSON files as inert text.
+function loadAsset(path) {
+  const packed = document.getElementById("asset-"+path);
+  return packed ? Promise.resolve(new Response(packed.textContent,{headers:{"Content-Type":"application/json"}})) : fetch(path);
+}
 const root = document.documentElement;
-const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches ||
+  new URLSearchParams(location.search).get("motion")==="reduce";
+if(reduce)root.classList.add("reduce-motion");
 const DUR = reduce ? 0 : 800;
 const fmtPct = (v, d = 1) => v == null ? "–" : `${(+v).toFixed(d)}%`;
 const fmtInt = d3.format(",");
@@ -14,6 +21,6 @@ const store = { get(k) { try { return localStorage.getItem(k); } catch (e) { ret
 // Daily closes built locally into data/prices/ by scripts/fetch_prices.py. The published page cannot
 // load live quotes or outside widgets (CSP), so only these static files are read; index.json lists them.
 const PRICES = { idx: null, got: {},
-  index() { return this.idx || (this.idx = fetch("data/prices/index.json").then(r => r.ok ? r.json() : {}).catch(() => ({}))); },
-  get(tk) { return this.got[tk] || (this.got[tk] = this.index().then(ix => (ix.series || []).includes(tk) ? fetch(`data/prices/${tk}.json`).then(r => r.ok ? r.json() : null).catch(() => null) : null)); },
-  case(id) { const k = "case:" + id; return this.got[k] || (this.got[k] = this.index().then(ix => (ix.cases || []).includes(id) ? fetch(`data/prices/${id}.json`).then(r => r.ok ? r.json() : null).catch(() => null) : null)); } };
+  index() { return this.idx || (this.idx = loadAsset("data/prices/index.json").then(r => r.ok ? r.json() : {}).catch(() => ({}))); },
+  get(tk) { return this.got[tk] || (this.got[tk] = this.index().then(ix => (ix.series || []).includes(tk) ? loadAsset(`data/prices/${tk}.json`).then(r => r.ok ? r.json() : null).catch(() => null) : null)); },
+  case(id) { const k = "case:" + id; return this.got[k] || (this.got[k] = this.index().then(ix => (ix.cases || []).includes(id) ? loadAsset(`data/prices/${id}.json`).then(r => r.ok ? r.json() : null).catch(() => null) : null)); } };

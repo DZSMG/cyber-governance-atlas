@@ -10,12 +10,12 @@ const caseModule = ((mt) => {
    as {en, zh} pairs, so one template serves every incident. */
 const CT = {
 en: {
-  back: "← All incidents", prev: "‹ Previous", next: "Next ›", pos: "Case {i} / {n}",
-  cases_k: "Case library", cases_h: "Every incident, one card each",
-  cases_p: "Hover a card for the details; click it to open a case page built only from the company’s own SEC filings: timeline, materiality wording, background, what happened, outcome and Item 1C before and after.",
-  cases_hint: "Drag the cards or the bar below, or use the arrows · {n} {n|incident|incidents} shown",
+  back: "← Back to records", prev: "‹ Previous", next: "Next ›", pos: "Case {i} / {n}",
+  cases_k: "Case library", cases_h: "Read the filings behind each record",
+  cases_p: "Each card represents one filing record. The materiality filter uses the first Item 1.05 in that record. SEC filings provide company statements. News and prices provide separate context.",
+  cases_hint: "{n} {n|record|records} shown · drag the cards or use the arrows to browse",
   bar_label: "Scroll the case cards",
-  f_all: "All", f_deep: "In-depth", deep_badge: "In-depth", read: "Click the card to read the case →", filings: "{n} {n|filing|filings}",
+  f_all: "All", f_deep: "In-depth", deep_badge: "In-depth", read: "Open the case →", filings: "{n} {n|filing|filings}",
   pp_fin: "Financial effect", pp_ran_inf: "* Inferred from the description; the company does not use the word “ransomware”.", pp_ops_scope: "* Operations disrupted: only the Dropbox Sign business; the filings say operations outside it were not affected.",
   pp_sector: "Sector", pp_date: "First filed", pp_mat: "Materiality", pp_filings: "Filings", pp_risk: "Risk type", pp_none: "None stated", pp_earn: "Timing",
   tag_ops: "Operations disrupted", tag_exf: "Data taken", tag_ran: "Ransomware", tag_near: "Near earnings",
@@ -37,16 +37,16 @@ en: {
   m_vendor: "Third-party risk programme", m_train: "Employee training", m_ins: "Cyber insurance", m_prior: "Mentions a past incident", m_nomat: "“No material effect” sentence",
   v_none: "–", v_board: "Board", v_unspec: "Not stated", v_itvp: "IT VP/Dir.", v_secvp: "Sec. VP/Dir.", v_oexec: "Other exec.", v_legal: "Legal",
   rh_src: "Sources", rh_notes: "Notes", fn: "source",
-  notes_p: "Descriptive case built from the linked SEC filings only. No abnormal returns or statistical tests. Rule-coded rows are provisional until the hand-labelled validation is finished.",
-  foot: "Data: SEC EDGAR filings of {name} (CIK {cik}). Text summarised by this project; quotations are verbatim.",
+  notes_p: "Descriptive only. Where shown, news and market data provide context. Automated classifications remain provisional.",
+  foot: "Company disclosures from SEC EDGAR · {name} (CIK {cik}). Supplementary sources are identified separately.",
 },
 zh: {
-  back: "← 全部事件", prev: "‹ 上一个", next: "下一个 ›", pos: "案例 {i} / {n}",
-  cases_k: "案例库", cases_h: "每起事件一张卡片",
-  cases_p: "把鼠标移到卡片上查看详情；点击卡片打开案例页，内容只来自公司自己的 SEC 申报文件：时间线、重大性措辞、背景、经过、结果，以及事发前后的 Item 1C。",
-  cases_hint: "拖动卡片或下方滑动条，或点击箭头浏览 · 当前显示 {n} 起事件",
+  back: "← 返回记录", prev: "‹ 上一个", next: "下一个 ›", pos: "案例 {i} / {n}",
+  cases_k: "案例库", cases_h: "查阅每条记录背后的申报",
+  cases_p: "每张卡片对应一条披露记录，按该记录首份 Item 1.05 的重大性判断筛选。公司陈述取自 SEC 申报，新闻和行情另作背景。",
+  cases_hint: "共 {n} 条记录 · 拖动卡片或点击箭头浏览",
   bar_label: "滚动案例卡片",
-  f_all: "全部", f_deep: "深度案例", deep_badge: "深度", read: "点击卡片阅读案例 →", filings: "{n} 份申报",
+  f_all: "全部", f_deep: "深度案例", deep_badge: "深度", read: "查看案例 →", filings: "{n} 份申报",
   pp_fin: "财务影响", pp_ran_inf: "* 依据描述推断，公司未使用 ransomware 一词。", pp_ops_scope: "* 运营中断：仅限 Dropbox Sign 业务；申报称其他业务的运营未受影响。",
   pp_sector: "行业", pp_date: "首次披露", pp_mat: "重大性", pp_filings: "申报份数", pp_risk: "风险类型", pp_none: "未说明", pp_earn: "披露时点",
   tag_ops: "运营中断", tag_exf: "数据被窃取", tag_ran: "勒索软件", tag_near: "临近财报",
@@ -68,8 +68,8 @@ zh: {
   m_vendor: "第三方风险管理", m_train: "员工培训", m_ins: "网络安全保险", m_prior: "提及过往事件", m_nomat: "“未产生重大影响”表述",
   v_none: "–", v_board: "董事会", v_unspec: "未说明", v_itvp: "IT 副总裁/总监", v_secvp: "安全副总裁/总监", v_oexec: "其他高管", v_legal: "法务",
   rh_src: "原文链接", rh_notes: "说明", fn: "原文",
-  notes_p: "描述性案例，只使用所链接的 SEC 申报文件。不计算超额收益，不做统计检验。规则编码的各行在人工标注核验完成前均为暂定。",
-  foot: "数据：{name}（CIK {cik}）在 SEC EDGAR 的申报文件。正文为本项目的概述，引文为原文。",
+  notes_p: "仅作描述。新闻和行情如有列示，仅供背景参考。自动编码结果为暂定。",
+  foot: "公司披露来自 SEC EDGAR · {name}（CIK {cik}）。补充来源单列。",
 }};
 const t = (key, vars) => {
   let s = CT[lang][key]; if (s == null) s = CT.en[key]; if (s == null) return key;
@@ -83,7 +83,7 @@ const fmtD = d => (lang === "zh" ? d3.utcFormat("%Y年%-m月%-d日") : d3.utcFor
 const cv = document.getElementById("caseView");
 const CASES = {};
 let DATA = null, caseId = null, cameFromList = false, busy = false;
-let ORDER = [];            // tickers in card order, for the pager
+let ORDER = [], loadSeq=0, originCard=null, shownFilter="all";
 let EX = ["timeline", "matrix"];
 const caseURL = id => `data/cases/${id}.json`;
 
@@ -107,7 +107,8 @@ function applyCaseText() {
   document.getElementById("cvLogo").innerHTML = logoHTML(D.ticker || caseId.split("-")[0]);
   document.getElementById("cvEyebrow").innerHTML = L(D.eyebrow);
   document.getElementById("cvTitle").innerHTML = L(D.h1);
-  document.getElementById("cvDek").innerHTML = L(D.dek);
+  document.getElementById("cvDek").innerHTML = caseId==="COR-2" ?
+    (lang === "zh"?'2024 年 7 月的 8-K/A 补充了 2 月的数据失窃披露。<a href="#case/COR">查看 Cencora 首报及后续披露</a>。':'The July 2024 amendment updates the February data theft disclosure. <a href="#case/COR">Read the Cencora filing history</a>.') : L(D.dek);
   // exhibits present for this case
   EX = ["timeline"].concat(D.cost ? ["cost"] : [], D.price ? ["price"] : [], ["matrix"]);
   const tabsBox = document.getElementById("cvTabs");
@@ -130,7 +131,9 @@ function applyCaseText() {
   const story = document.getElementById("cvStory");
   story.innerHTML = D.story.map((s, i) => {
     const q = (s.quotes || []).map(q => `<blockquote class="q"><p class="qt">“${q.text}”</p>${q.gl ? `<p class="gl">${L(q.gl)}</p>` : ""}<p class="qc">${link(q.src, L(q.cite) + " ↗")}</p></blockquote>`).join("");
-    const ps = (s.ps || []).map(p => `<p>${L(p)}</p>`).join("");
+    const ps = caseId==="COR-2" && s.h?.en==="Why it shows up twice"
+      ? (lang === "zh"?"<p>修订比首报晚 155 天。时间线保留两条记录，按首报归组时只计一次。</p>":"<p>The amendment followed 155 days later. The timeline keeps both filings in one first-report group.</p>")
+      : (s.ps || []).map(p => `<p>${L(p)}</p>`).join("");
     const li = s.list ? `<ul>${s.list.map(x => `<li>${L(x)}</li>`).join("")}</ul>` : "";
     const after = (s.after || []).map(p => `<p>${L(p)}</p>`).join("");
     const fD = lang === "zh" ? d3.utcFormat("%-m月%-d日") : d3.utcFormat("%-d %b");
@@ -145,14 +148,21 @@ function applyCaseText() {
   const rail = document.getElementById("cvRail");
   const val = v => Array.isArray(v) ? link(v[1], L(v[0]) + " ↗") : L(v);
   rail.innerHTML = D.rail.map(g => `<section><h4>${L(g.h)}</h4><dl>${g.rows.map(r => `<div><dt>${L(r[0])}</dt><dd>${val(r[1])}</dd></div>`).join("")}</dl>${g.note ? `<p class="note" style="margin-top:6px">${L(g.note)}</p>` : ""}</section>`).join("")
-    + `<section><h4>${t("rh_src")}</h4><ul>${D.sources.map(s => `<li>${link(s.src, L(s.label) + " ↗")}</li>`).join("")}</ul></section>`
-    + `<section><h4>${t("rh_notes")}</h4><p class="note">${D.notes ? L(D.notes) : t("notes_p")}</p></section>`;
+    + [[true,lang === "zh"?"公司申报 · SEC":"Company filings · SEC"],[false,lang === "zh"?"补充来源 · 新闻与背景":"Supplementary sources · News and context"]].map(([isSec,label])=>{
+      const items=D.sources.filter(x=>/^https?:\/\/(?:www\.)?sec\.gov\//i.test(D.src[x.src])===isSec);
+      return items.length?`<section><h4>${label}</h4><ul>${items.map(s=>`<li>${link(s.src,L(s.label)+" ↗")}</li>`).join("")}</ul></section>`:"";
+    }).join("")
+    + `<section><h4>${t("rh_notes")}</h4><p class="note">${caseId==="COR-2" ? (lang === "zh"?"依据首份 8-K 及其 8-K/A 修订。":"Based on the original 8-K and its amendment.") : D.notes ? L(D.notes) : t("notes_p")}</p></section>`;
   fillLinks(rail);
   document.getElementById("cvFoot").innerHTML = t("foot", { name: L(D.short) || D.company, cik: D.cik });
   // pager
-  const i = ORDER.indexOf(caseId);
+  const i=ORDER.indexOf(caseId);
+  const note=document.createElement("p");note.className="s4-record-note";
+  if(caseId==="COR-2"||caseId==="COR")note.textContent=lang === "zh"?"COR-2 修订 COR 的首报。保留两条记录，归为一个首报组。":"COR-2 amends COR. The two records share one first report.";
+  else if(caseId==="VFC")note.textContent=lang === "zh"?"公司判断见首份 Item 1.05。新闻与行情仅作背景，不能据此推断因果关系。":"See the first Item 1.05 for the company’s assessment. News and prices provide context only.";
+  if(note.textContent)rail.prepend(note);
   ["", "B"].forEach(x => {
-    document.getElementById("cvPos" + x).textContent = i >= 0 ? t("pos", { i: i + 1, n: ORDER.length }) : "";
+    document.getElementById("cvPos" + x).textContent = i >= 0 ? t("pos", { i: i + 1, n: ORDER.length }) + (filter==="all"?"":" · "+mt("mat")[filter]) : "";
     document.getElementById("cvPrev" + x).disabled = i <= 0;
     document.getElementById("cvNext" + x).disabled = i < 0 || i >= ORDER.length - 1;
   });
@@ -526,29 +536,41 @@ function flip(card, opening, done) {
   });
 }
 function zoom(card, opening, update) {
-  if (!card || reduce) { update(); return; }
+  if (!card || reduce || innerWidth<=900) { update(); return; }
   if (canVT) {
     const [a, b] = opening ? [card, cv] : [cv, card];
     a.style.viewTransitionName = "case-zoom";
     root.classList.toggle("vt-close", !opening);
     busy = true;
     const tr = document.startViewTransition(() => { a.style.viewTransitionName = ""; update(); b.style.viewTransitionName = "case-zoom"; });
-    tr.finished.finally(() => { b.style.viewTransitionName = ""; root.classList.remove("vt-close"); busy = false; });
+    const cleanup=()=>{ b.style.viewTransitionName=""; root.classList.remove("vt-close"); busy=false; };
+    tr.finished.then(cleanup,cleanup);
   } else flip(card, opening, update);
 }
 function openCase(id, animate) {
   loadLogos();
-  const load = CASES[id] ? Promise.resolve(CASES[id]) : fetch(caseURL(id)).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(d => (CASES[id] = d));
+  const ticket=++loadSeq;
+  if(site&&!ORDER.includes(id)){
+    if(!site.events.some(e=>idOf(e)===id)){history.replaceState(null,"","#incidents");closeCase(false);return;}
+    filter="all";reportNav.update({mf:null});cards();
+  }
+  const load = CASES[id] ? Promise.resolve(CASES[id]) : loadAsset(caseURL(id)).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(d => (CASES[id] = d));
   load.then(d => {
+    if(ticket!==loadSeq||location.hash.toUpperCase()!=="#CASE/"+id.toUpperCase())return;
     DATA = d; caseId = id;
+    if (DATA.item1c && DATA.item1c.rows) DATA.item1c.rows = DATA.item1c.rows.filter(r => r.k !== "m_assess");   // rule not reported (specificity 0.43)
     if (!cv.hidden) { applyCaseText(); resetView(); drawAll(); return; }
-    zoom(animate ? cardOf(id) : null, true, reveal);
+    zoom(animate&&!originPoint ? cardOf(id) : null, true, ()=>{if(ticket===loadSeq)reveal();});
   }).catch(e => { console.error("case data", id, e); if (!cv.hidden) closeCase(false); });
 }
 function closeCase(animate) {
-  if (cv.hidden) return;
+  loadSeq++; if (cv.hidden) return;
   setBehind(false);
-  const card = cardOf(caseId);
+  const point=originPoint&&document.getElementById("event-"+originPoint);
+  if(point){
+    originPoint=null;conceal();point.focus({preventScroll:true});return;
+  }
+  const card = cardOf(originCard||caseId);
   if (card) {
     const sb = root.style.scrollBehavior; root.style.scrollBehavior = "auto"; root.scrollTop = pageY;
     const r = card.getBoundingClientRect();
@@ -558,14 +580,18 @@ function closeCase(animate) {
     if (cr.left < trr.left || cr.right > trr.right) tr.scrollLeft += cr.left - trr.left - (trr.width - cr.width) / 2;
     root.style.scrollBehavior = sb;
   }
-  zoom(animate ? card : null, false, conceal);
-  if (card) setTimeout(() => card.focus({ preventScroll: true }), reduce ? 0 : 320);
+  const ticket=loadSeq;
+  zoom(animate ? card : null, false, ()=>{
+    if(ticket!==loadSeq)return;
+    conceal();
+    card?.focus({preventScroll:true});
+  });
 }
 function route(animate) {
   const mm = location.hash.match(/^#case\/([A-Za-z0-9.\-]+)$/);
   const id = mm && mm[1].toUpperCase();
-  if (id) openCase(id, animate);
-  else closeCase(animate);
+  if (id) { if(!cameFromList){originPoint=null;originCard=null;}openCase(id, animate); }
+  else { cameFromList=false; closeCase(animate); }
 }
 function goBack() {
   if (cameFromList) { cameFromList = false; history.back(); }
@@ -577,39 +603,56 @@ document.getElementById("cvTheme").addEventListener("click", () => document.getE
 document.addEventListener("keydown", e => {
   if (cv.hidden) return;
   if (e.key === "Escape") goBack();
-  else if ((e.key === "ArrowRight" || e.key === "ArrowLeft") && e.altKey) go(e.key === "ArrowRight" ? 1 : -1);
+
 });
 
 /* ---- case library cards (built once site.json is loaded) ---- */
-let site = null, filter = "all";
-// a company with two incidents gets "-2" on the later one (COR, COR-2)
-const idOf = e => { if (!site) return e.t; const same = site.events.filter(x => x.t === e.t).map(x => x.d).sort(); const k = same.indexOf(e.d); return k > 0 ? `${e.t}-${k + 1}` : e.t; };
+let site=null, filter=new URLSearchParams(location.search).get("mf")||"all", originPoint=null;
+window.addEventListener("popstate",()=>{
+  const next=new URLSearchParams(location.search).get("mf")||"all";
+  if(site && next!==filter){filter=next;cards();}
+});
+function fromPoint(id){
+  if(!ORDER.includes(id))return;
+  originPoint=id;originCard=id;cameFromList=true;location.hash="case/"+id;
+}
+// COR-2 is an amendment.
+const idOf=e=>e.case_id||e.t;
 const MATC = { material: "var(--alert)", undetermined: "var(--accent)", not_material: "var(--cat-1)", none: "var(--faint)" };
 function cards() {
   if (!site) return;
   const ev = site.events.map(e => ({ ...e, id: idOf(e) })).sort((a, b) => d3.ascending(a.d, b.d));
-  ORDER = ev.map(e => e.id);
+
   // static labels follow the current language (they were set only once before)
   document.querySelectorAll("[data-c]").forEach(el => { el.innerHTML = t(el.dataset.c); });
   const fl = [["all", t("f_all"), ev.length]]
     .concat(Object.keys(MATC).map(k => [k, mt("mat")[k], ev.filter(e => e.mf === k).length]).filter(f => f[2] > 0));
   if (!fl.some(f => f[0] === filter)) filter = "all";
-  const fbox = document.getElementById("caseFilter");
+  ORDER=ev.filter(e=>filter==="all"||e.mf===filter).map(e=>e.id);
+  for(const fbox of [document.getElementById("caseFilter"),document.getElementById("timeFilter")]){
+  fbox.setAttribute("aria-label",mt("filter6"));
   fbox.innerHTML = fl.map(([k, l, n]) => `<button type="button" class="chip" data-f="${k}" aria-pressed="${k === filter}">${l}<span class="ct">${n}</span></button>`).join("");
-  fbox.querySelectorAll(".chip").forEach(b => b.addEventListener("click", () => { filter = b.dataset.f; cards(); }));
+  fbox.querySelectorAll(".chip").forEach(b => b.addEventListener("click", () => { filter = b.dataset.f; reportNav.update({mf:filter==="all"?null:filter},fbox.id==="caseFilter"?"cases":"incidents"); cards(); fbox.querySelector('[aria-pressed="true"]')?.focus({preventScroll:true}); }));
+  }
+  document.getElementById("timeStatus").textContent=mt("timeCount",{n:ORDER.length,total:ev.length});
+  document.dispatchEvent(new Event("filter-cases"));
   const box = document.getElementById("caseList");
   hidePop(true);
-  box.innerHTML = "";
+  const savedOffset=box.scrollLeft;box.innerHTML = "";
   let shown = 0;
   ev.forEach((e, i) => {
     const el = document.createElement("a");
     el.className = "ccard"; el.draggable = false; el.dataset.t = e.id; el.dataset.i = i;
     el.href = `#case/${e.id}`;
-    el.addEventListener("click", () => { cameFromList = true; hidePop(true); });
+    el.addEventListener("click", (event) => { if(event.ctrlKey||event.metaKey)return; originPoint=null;originCard=e.id;cameFromList = true; hidePop(true); });
     el.setAttribute("aria-describedby", "ccPop");
     el.innerHTML = `${logoHTML(e.t)}<span class="cc-tk"></span><span class="cc-name"></span>`;
     el.querySelector(".cc-tk").textContent = e.id === e.t ? e.t : e.t + " · " + e.id.split("-").pop();
     el.querySelector(".cc-name").textContent = coName(e.t, nice(e.n));
+    const label=document.createElement("span"); label.className="card-state";
+    label.textContent=mt("mat")[e.mf];label.dataset.status=e.mf;
+    const stamp=document.createElement("time");stamp.dateTime=e.d;stamp.textContent=e.d;
+    el.append(stamp,label);
     el.hidden = !(filter === "all" || e.mf === filter);
     if (!el.hidden) shown++;
     el.addEventListener("mouseenter", () => { if (hoverOK.matches && !dragging) showPop(el, e, 90); });
@@ -619,7 +662,9 @@ function cards() {
     box.appendChild(el);
   });
   document.querySelector('[data-c="cases_hint"]').innerHTML = t("cases_hint", { n: shown });
-  box.scrollLeft = 0; syncTrack(); syncBar();
+  if(shownFilter!==filter)box.scrollLeft=0;
+  else box.scrollLeft=savedOffset;
+  shownFilter=filter;syncTrack();syncBar();
   if (DATA && !cv.hidden) applyCaseText();
 }
 
@@ -635,7 +680,7 @@ function paintLogos() {
   if (DATA && !cv.hidden) document.getElementById("cvLogo").innerHTML = logoHTML(DATA.ticker || caseId.split("-")[0]);
 }
 function loadLogos() {
-  return logoReq || (logoReq = fetch("data/logos.json").then(r => r.ok ? r.json() : {})
+  return logoReq || (logoReq = loadAsset("data/logos.json").then(r => r.ok ? r.json() : {})
     .then(d => { LOGOS = d || {}; paintLogos(); }).catch(() => { logoReq = null; }));
 }
 if ("IntersectionObserver" in window) {
@@ -760,9 +805,9 @@ function apply() { cards(); if (DATA && !cv.hidden) { applyCaseText(); seen.add(
 redraws.push(apply);
 applyCaseText();
 return {
-  idOf,
-  setSite(s) { site = s; cards(); },
+  idOf,fromPoint,includes:id=>ORDER.includes(id),
+  setSite(s) { site = s; cards(); if(DATA&&!cv.hidden)applyCaseText(); },
   start() { route(false); },
 };
 })(t);
-caseModule.start();
+// Initial route runs after site data is available.

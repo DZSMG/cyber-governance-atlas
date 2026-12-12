@@ -1,4 +1,4 @@
-<title>Cyber Governance Atlas</title>
+<title>Cyber Governance Atlas · v2.4</title>
 <meta name="claude:search" content="A bilingual (English/Chinese) data report on how U.S. public companies describe cybersecurity governance in the 10-K Item 1C section, built from SEC EDGAR filings. Readers scroll through chapters of charts, search a company to compare it with peers, and open case pages on companies that filed cyber-incident 8-Ks, with disclosure timelines, reported costs and share-price charts. Consulting-report look: white paper, navy ink, one ochre highlight, light and dark themes.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -58,25 +58,23 @@
             <p class="label"><span class="n" data-i18n="ex1">Exhibit 1</span><span data-i18n="at_glance">At a glance</span></p>
             <p class="ex-title i18n-fade" data-i18n="ex1_title">Share of companies whose latest Item 1C…</p>
           </div>
-          <svg id="heroChart" role="img" aria-label="Headline shares"></svg>
+          <div id="heroChart"></div>
           <figcaption class="source i18n-fade" data-i18n="ex1_source">Source: SEC EDGAR 10-K Item 1C and Inline XBRL.</figcaption>
         </figure>
         <div class="hero-read reveal i18n-fade">
           <h2 data-i18n="read_h">How to read this</h2>
           <p data-i18n="read_p1"></p>
           <p data-i18n="read_p2"></p>
-          <dl class="facts">
-            <div><dt data-i18n="f_cos">Companies with a 10-K</dt><dd data-v="with10k">–</dd></div>
-            <div><dt data-i18n="f_secs">Item 1C sections read</dt><dd data-v="usable">–</dd></div>
-            <div><dt data-i18n="f_years">Fiscal years covered</dt><dd>3</dd></div>
-            <div><dt data-i18n="f_inc">Incidents filed under 8-K Item 1.05</dt><dd data-v="incidents">–</dd></div>
-          </dl>
           <p class="caveat" data-i18n="m_l1"></p>
+          <div class="s5jump">
+            <a href="#conclusions" data-i18n="s5find"></a>
+            <a href="#benchmark" data-i18n="s5company"></a>
+            <a href="#incidents" data-i18n="s5case"></a>
+          </div>
           <details class="mnote">
             <summary><span data-i18n="mn_data_h">How the sample and the sections were built</span></summary>
             <div class="mn-body"><p data-i18n="m_sample"></p><p data-i18n="m_extract"></p></div>
           </details>
-          <div class="cue" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v11M3.5 8.5 8 13l4.5-4.5"/></svg><span data-i18n="cue">Scroll to explore</span></div>
         </div>
       </div>
     </div>
@@ -89,14 +87,15 @@
         <p class="label" data-i18n="s1_label">Section 1 · Who leads</p>
         <div><h2 data-i18n="s1_title"></h2><p data-i18n="s1_intro"></p>
           <details class="mnote"><summary><span data-i18n="mn_s1_h"></span></summary><div class="mn-body"><p data-i18n="mn_s1"></p></div></details>
+        <details class="mnote s5note" id="audit5"><summary><span data-i18n="audit5"></span></summary><div class="mn-body"><p data-i18n="crossText"></p><div class="t5" id="cross5"></div><p data-i18n="crossNote"></p><p data-i18n="crossExample"></p></div></details>
         </div>
       </div>
       <div class="scrolly" data-chart="waffle">
         <div class="steps i18n-fade">
           <div class="step" data-step="size"><div class="big" data-v="latest">–</div><h3 data-i18n="st1_size_h"></h3><p data-i18n="st1_size_p"></p></div>
-          <div class="step" data-step="lead"><div class="big" data-v="pctCiso">–</div><h3 data-i18n="st1_lead_h"></h3><p data-i18n="st1_lead_p"></p></div>
-          <div class="step" data-step="reports"><div class="big alert" data-v="pctNoLine">–</div><h3 data-i18n="st1_rep_h"></h3><p data-i18n="st1_rep_p"></p></div>
-          <div class="step" data-step="freq"><div class="big" data-v="pctQuarterly">–</div><h3 data-i18n="st1_freq_h"></h3><p data-i18n="st1_freq_p"></p></div>
+          <div class="step" data-step="lead"><div class="big" data-v="pctLead">–</div><h3 data-i18n="st1_lead_h"></h3><p data-i18n="st1_lead_p"></p><p class="ci" data-ci="ciso_lead"></p></div>
+          <div class="step" data-step="reports"><div class="big alert" data-v="pctNoLine">–</div><h3 data-i18n="st1_rep_h"></h3><p data-i18n="st1_rep_p"></p><p class="ci" data-ci="reports_to_disclosed" data-inv="1"></p></div>
+          <div class="step" data-step="freq"><div class="big" data-v="pctQuarterly">–</div><h3 data-i18n="st1_freq_h"></h3><p data-i18n="st1_freq_p"></p><p class="ci" data-ci="quarterly"></p></div>
         </div>
         <figure class="stage exhibit m0">
           <div class="ex-head">
@@ -126,7 +125,7 @@
               <button class="chip" data-mode="diff" aria-pressed="false" data-i18n="mode_diff">Gap to all companies</button>
             </div>
           </div>
-          <div class="readout" id="heatReadout" aria-live="polite"></div>
+          <div class="readout" id="heatReadout"><div id="heatValue" aria-live="polite" aria-atomic="true"></div><button id="clearCell" class="chip" data-i18n="unpin" hidden></button></div>
           <details class="mnote i18n-fade"><summary><span data-i18n="mn_s2_h"></span></summary><div class="mn-body"><p data-i18n="m_coding"></p><p data-i18n="mn_s2"></p><p data-i18n="mn_tier"></p><div id="tierTable"></div></div></details>
         </div>
         <figure class="exhibit chart reveal m0">
@@ -149,6 +148,7 @@
         <p class="label" data-i18n="s3_label"></p>
         <div><h2 data-i18n="s3_title"></h2><p data-i18n="s3_intro"></p>
           <details class="mnote"><summary><span data-i18n="mn_s3_h"></span></summary><div class="mn-body"><p data-i18n="mn_s3a"></p><p data-i18n="mn_s3b"></p></div></details>
+        <details class="mnote s5note" id="weights5"><summary><span data-i18n="weights5"></span></summary><div class="mn-body"><p data-i18n="weightText"></p><div class="t5" id="score5"></div><p data-i18n="weightNote"></p></div></details>
         </div>
       </div>
       <div class="scrolly" data-chart="strip">
@@ -167,6 +167,20 @@
           <figcaption class="source i18n-fade" data-i18n="ex4_source"></figcaption>
         </figure>
       </div>
+      <div class="gapblock reveal" id="gapsLarge"><span id="gapsReg" aria-hidden="true"></span>
+      <div class="gb-text i18n-fade" aria-live="polite"><p class="label" data-i18n="gb_k"></p><h3 data-i18n="gb_h"></h3><p data-i18n="gb_p"></p></div>
+      <figure class="exhibit chart m0" id="gapFig">
+        <div class="ex-head">
+          <p class="label"><span class="n" data-i18n="ex4b">Exhibit 4b</span><span data-i18n="toc_size">Size</span></p>
+          <p class="ex-title" id="ex4bTitle"></p>
+        </div>
+        <div class="seg" id="gapSeg" role="group"></div>
+        <div class="legend" id="gapLegend"></div>
+        <svg id="gapChart" role="img" aria-label="Gaps between company groups before and after adjusting for sector"></svg>
+        <button class="chip expand6" id="gapMore" aria-controls="gapChart" aria-expanded="false"></button><details class="s4-table"><summary data-i18n="gb_table"></summary><div><table id="gapValues"></table></div></details>
+          <figcaption class="source i18n-fade" data-i18n="ex4b_source"></figcaption>
+      </figure>
+      </div>
     </div>
   </section>
 
@@ -177,11 +191,13 @@
         <p class="label" data-i18n="s4_label"></p>
         <div><h2 data-i18n="s4_title"></h2><p data-i18n="s4_intro"></p>
           <details class="mnote"><summary><span data-i18n="mn_s4_h"></span></summary><div class="mn-body"><p data-i18n="mn_s4a"></p><p data-i18n="mn_s4b"></p></div></details>
+        <details class="mnote s5note" id="words5"><summary><span data-i18n="words5"></span></summary><div class="mn-body"><p data-i18n="lengthText"></p><p data-i18n="lengthLimit"></p><div class="t5" id="length10"></div><p data-i18n="length20"></p><div class="t5" id="length20"></div></div></details>
         </div>
       </div>
       <div class="scrolly" data-chart="change">
         <div class="steps i18n-fade">
           <div class="step" data-step="slope"><h3 data-i18n="st4_slope_h"></h3><p data-i18n="st4_slope_p"></p></div>
+          <div class="step" data-step="noise"><h3 data-i18n="st4_noise_h"></h3><p data-i18n="st4_noise_p"></p></div>
           <div class="step" data-step="hist"><div class="big" data-v="pctSame">–</div><h3 data-i18n="st4_hist_h"></h3><p data-i18n="st4_hist_p"></p></div>
           <div class="step" data-step="pairs"><h3 data-i18n="st4_pairs_h"></h3><p data-i18n="st4_pairs_p"></p></div>
         </div>
@@ -190,7 +206,8 @@
             <p class="label"><span class="n" data-i18n="ex5">Exhibit 5</span><span data-i18n="toc_change">Change</span></p>
             <p class="ex-title" id="ex5Title"></p>
           </div>
-          <div class="chart-x" data-chart-x="changeChart"><svg id="changeChart" role="img" aria-label="Change over three years"></svg></div>
+          <div class="seg" id="panelSet" role="group"><button type="button" data-set="tested" data-i18n="tested"></button><button type="button" data-set="overview" data-i18n="overview"></button></div>
+          <div id="yearRows"></div><div class="chart-x" data-chart-x="changeChart"><svg id="changeChart" role="img" aria-label="Change over three years"></svg></div>
           <figcaption class="source i18n-fade" data-i18n="ex5_source"></figcaption>
         </figure>
       </div>
@@ -217,8 +234,8 @@
             <p class="label"><span class="n" data-i18n="ex6">Exhibit 6</span><span data-i18n="toc_xbrl">XBRL</span></p>
             <p class="ex-title i18n-fade" data-i18n="ex6_title"></p>
           </div>
-          <svg id="xbrl" role="img" aria-label="XBRL flags compared with text"></svg>
-          <figcaption class="source i18n-fade" data-i18n="ex6_source"></figcaption>
+          <div class="s4-tagscroll"><svg id="xbrl" role="img" aria-label="XBRL flags compared with text"></svg></div>
+          <div class="s4-context" id="xContext"></div><figcaption class="source i18n-fade" data-i18n="ex6_source"></figcaption>
         </figure>
       </div>
     </div>
@@ -231,6 +248,7 @@
         <p class="label" data-i18n="s6_label"></p>
         <div><h2 data-i18n="s6_title"></h2><p data-i18n="s6_intro"></p>
           <details class="mnote"><summary><span data-i18n="mn_s6_h"></span></summary><div class="mn-body"><p data-i18n="m_l3"></p><p data-i18n="mn_s6"></p></div></details>
+          <details class="mnote s5note" id="evPair5"><summary><span data-i18n="evPair5"></span></summary><div class="mn-body"><p data-i18n="evDetail"></p></div></details>
         </div>
       </div>
       <div class="flat">
@@ -244,7 +262,9 @@
             <p class="label"><span class="n" data-i18n="ex7">Exhibit 7</span><span data-i18n="toc_incidents">Incidents</span></p>
             <p class="ex-title i18n-fade" data-i18n="ex7_title"></p>
           </div>
-          <div class="chart-x" data-chart-x="timeline"><svg id="timeline" role="img" aria-label="Timeline of disclosed cyber incidents"></svg></div>
+          <div class="chips" id="timeFilter" role="group"></div>
+          <p id="timeStatus" class="scope6" aria-live="polite"></p>
+          <div class="chart-x" data-chart-x="timeline"><svg id="timeline" role="group" aria-label="Timeline of disclosed cyber incidents"></svg></div>
           <figcaption class="source i18n-fade" data-i18n="ex7_source"></figcaption>
         </figure>
       </div>
@@ -280,11 +300,18 @@
         <div class="reveal">
           <div class="search">
             <label class="label i18n-fade" for="q" data-i18n="search_label">Ticker or company</label>
-            <input id="q" type="text" autocomplete="off" spellcheck="false" aria-autocomplete="list" aria-controls="suggest">
-            <div class="suggest" id="suggest" hidden></div>
+            <input id="q" role="combobox" aria-expanded="false" type="text" autocomplete="off" spellcheck="false" aria-autocomplete="list" aria-controls="suggest">
+            <div class="suggest" id="suggest" role="listbox" hidden></div>
+            <span id="searchStatus" role="status"></span>
           </div>
+          <div class="controls6">
+            <label for="peerMode" data-i18n="peerCtrl"></label>
+            <select id="peerMode"><option value="auto" data-i18n="peerAuto"></option><option value="sector" data-i18n="peerAll"></option></select>
+            <button class="chip" id="copyPeer" data-i18n="copyPeer"></button>
+          </div>
+          <div id="copyStatus" role="status"></div>
           <div class="profile" id="profile"></div>
-          <div class="quote" id="quote" hidden></div>
+          <details id="extraPeer" class="s6-extra"><summary data-i18n="extraPeer"></summary><div id="percentile"></div><div class="quote" id="quote" hidden></div></details>
         </div>
         <figure class="exhibit chart reveal m0">
           <div class="ex-head">
@@ -306,21 +333,14 @@
         <div><h2 data-i18n="s8_title"></h2><p class="prov" data-i18n="s8_prov"></p><p data-i18n="s8_intro"></p></div>
       </div>
       <ol class="findings reveal i18n-fade">
-        <li><a class="fd" href="#who"><span class="fd-n">01</span><span class="fd-v alert" data-v="pctNoLine">–</span><h3 data-i18n="c1_h"></h3><p data-i18n="c1_p"></p><span class="fd-go" data-i18n="go_1"></span></a></li>
-        <li><a class="fd" href="#who"><span class="fd-n">02</span><span class="fd-v" data-v="pctQuarterly">–</span><h3 data-i18n="c2_h"></h3><p data-i18n="c2_p"></p><span class="fd-go" data-i18n="go_1"></span></a></li>
-        <li><a class="fd" href="#size"><span class="fd-n">03</span><span class="fd-v"><span data-v="gapSmall">–</span><small data-i18n="pts"></small></span><h3 data-i18n="c3_h"></h3><p data-i18n="c3_p"></p><span class="fd-go" data-i18n="go_3"></span></a></li>
-        <li><a class="fd" href="#change"><span class="fd-n">04</span><span class="fd-v" data-v="pctSame">–</span><h3 data-i18n="c4_h"></h3><p data-i18n="c4_p"></p><span class="fd-go" data-i18n="go_4"></span></a></li>
-        <li><a class="fd" href="#checkbox"><span class="fd-n">05</span><span class="fd-v alert" data-v="matFlag">–</span><h3 data-i18n="c5_h"></h3><p data-i18n="c5_p"></p><span class="fd-go" data-i18n="go_5"></span></a></li>
-        <li><a class="fd" href="#incidents"><span class="fd-n">06</span><span class="fd-v"><span data-v="incMat">–</span><small>/ <span data-v="incidents">–</span></small></span><h3 data-i18n="c6_h"></h3><p data-i18n="c6_p"></p><span class="fd-go" data-i18n="go_6"></span></a></li>
+        <li><a class="fd" id="finding1" href="#step-lead"><span class="fd-n">01</span><span class="fd-v" data-v="pctCiso">–</span><h3 data-i18n="c1_h"></h3><p data-i18n="c1_p"></p><span class="fd-go" data-i18n="go_1"></span></a></li>
+        <li><a class="fd" id="finding2" href="#step-freq"><span class="fd-n">02</span><span class="fd-v" data-v="pctQuarterly">–</span><h3 data-i18n="c2_h"></h3><p data-i18n="c2_p"></p><span class="fd-go" data-i18n="go_1"></span></a></li>
+        <li><a class="fd" id="finding3" href="#step-m"><span class="fd-n">03</span><span class="fd-v"><span data-v="gapSmall">–</span><small data-i18n="pts"></small></span><h3 data-i18n="c3_h"></h3><p data-i18n="c3_p"></p><span class="fd-go" data-i18n="go_3"></span></a></li>
+        <li><a class="fd" id="finding4" href="#step-hist"><span class="fd-n">04</span><span class="fd-v" data-v="pctSame">–</span><h3 data-i18n="c4_h"></h3><p data-i18n="c4_p"></p><span class="fd-go" data-i18n="go_4"></span></a></li>
+        <li><a class="fd" id="finding5" href="#checkbox"><span class="fd-n">05</span><span class="fd-v alert" data-v="matFlag">–</span><h3 data-i18n="c5_h"></h3><p data-i18n="c5_p"></p><span class="fd-go" data-i18n="go_5"></span></a></li>
+        <li><a class="fd" id="finding6" href="#incidents"><span class="fd-n">06</span><span class="fd-v"><span data-v="incMat">–</span><small>/ <span data-v="incidents">–</span></small></span><h3 data-i18n="c6_h"></h3><p data-i18n="c6_p"></p><span class="fd-go" data-i18n="go_6"></span></a></li>
       </ol>
-      <div class="implic reveal i18n-fade">
-        <div><p class="label" data-i18n="imp_k"></p><h3 data-i18n="imp_h"></h3><p data-i18n="imp_p"></p></div>
-        <div class="imp-cols">
-          <div><h4 data-i18n="imp_inv_h"></h4><p data-i18n="imp_inv"></p></div>
-          <div><h4 data-i18n="imp_brd_h"></h4><p data-i18n="imp_brd"></p></div>
-          <div><h4 data-i18n="imp_reg_h"></h4><p data-i18n="imp_reg"></p></div>
-        </div>
-      </div>
+      <div class="register reveal" id="register"></div>
     </div>
     <footer><div class="wrap i18n-fade" data-i18n="footer"></div></footer>
   </section>
