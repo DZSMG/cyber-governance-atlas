@@ -14,7 +14,7 @@ import math
 
 import pandas as pd
 
-from src import config, overrides
+from src import config, depth_web, overrides
 
 FEATURES = [  # key in disclosures -> label on the page
     ("has_ciso", "Names a CISO"),
@@ -25,7 +25,6 @@ FEATURES = [  # key in disclosures -> label on the page
     ("reports_to_disclosed", "States the reporting line"),
     ("fw_nist", "Cites NIST"),
     ("fw_iso27001", "Cites ISO 27001"),
-    ("third_party_assessor", "Uses outside assessors"),
     ("pen_testing", "Penetration testing"),
     ("tabletop", "Tabletop exercises"),
     ("incident_response_plan", "Incident response plan"),
@@ -161,7 +160,10 @@ def main():
         seen.add(key)
         pairs.append({"a": key[0], "b": key[1], "sim": num(r.max_peer_similarity, 3)})
 
-    xbrl = [{"flag": row.meaning, "xbrl": num(100 * row.xbrl_true_share), "text": num(100 * row.text_true_share),
+    # the text rule behind the "third parties engaged" row (outside assessors) is not reported (specificity 0.43):
+    # the tag's own share is kept, the text bar is left empty
+    xbrl = [{"flag": row.meaning, "xbrl": num(100 * row.xbrl_true_share),
+             "text": None if row.meaning.startswith("Third parties") else num(100 * row.text_true_share),
              "n": int(row.n)} for row in xc.itertuples()]
 
     ev = [{"t": r.ticker, "n": str(r.company).title(), "d": r.first_filing_date, "s": r.gics_sector,
@@ -186,6 +188,15 @@ def main():
     }
     if a.rules == "v3":
         site["rules"] = rule_meta()
+        tiers = pd.read_csv(config.DATA / "labels" / "feature_tiers_v3_rev1.csv")
+        site["rules"]["tier_counts"] = {"conclusive": int((tiers.tier_final == "结论").sum()),
+                                        "caution": int((tiers.tier_final == "谨慎").sum()),
+                                        "removed": int((tiers.tier_final == "移除").sum())}
+        if depth_web.available():  # scripts/depth_step1.py, depth_step2.py, depth_step3_baseline.py
+            skip = set(tiers[tiers.tier_final == "移除"].feature)
+            site.update(depth_web.depth(skip))
+            (out / "register.json").write_text(json.dumps(depth_web.register(), separators=(",", ":"), ensure_ascii=False),
+                                               encoding="utf-8")
         # extra shares (latest usable filing per company) that the page quotes in text
         b = lambda k: latest[k].astype("boolean").fillna(False).astype(bool)
         site["summary"].update({"prior_incident": num(100 * b("prior_incident_mentioned").mean()),
