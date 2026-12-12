@@ -224,8 +224,9 @@ def maturity_scores(d):
 
     Organization: CISO, named lead role, stated reporting line, any board committee,
                   board reporting at least quarterly.
-    Process:      any framework, third-party assessor, penetration testing, tabletop,
-                  incident response plan, vendor risk program, training, cyber insurance.
+    Process:      any framework, penetration testing, tabletop, incident response plan,
+                  vendor risk program, training, cyber insurance. (The third-party-assessor rule is no longer
+                  counted: specificity 0.43 on the 150 hand-labelled filings, tier "not reported", 2026-12-12.)
     Transparency: specificity percentile within cohort, leader experience disclosed,
                   CISSP/CISM mentioned, board reporting frequency stated.
     """
@@ -235,7 +236,7 @@ def maturity_scores(d):
                      d[COMMITTEES].astype("boolean").fillna(False).any(axis=1).astype(float),
                      (d["board_reporting_freq"] == "quarterly_or_more").astype(float)], axis=1).mean(axis=1)
     proc = pd.concat([(d["n_frameworks"].fillna(0) > 0).astype(float)] +
-                     [b(c) for c in ["third_party_assessor", "pen_testing", "tabletop", "incident_response_plan",
+                     [b(c) for c in ["pen_testing", "tabletop", "incident_response_plan",
                                      "vendor_risk_program", "employee_training", "cyber_insurance"]],
                      axis=1).mean(axis=1)
     spec = d.groupby("cohort")["specificity_per_1k"].transform(_pct_rank).fillna(0)
