@@ -2,13 +2,13 @@
 
 **English** | [简体中文](README.zh-CN.md)
 
-![Home page of the Cyber Governance Atlas (English, light theme)](docs/img/homepage-en.jpg)
+**How do U.S. public companies describe cybersecurity governance?** This independent project examines annual reports (10-K Item 1C) and incident filings (8-K Item 1.05). Explore who leads cybersecurity, how often boards receive updates and how companies describe incident impacts. These measures describe disclosures and cannot establish security performance.
 
-**An independent, personal data analysis and visualization project.** It reads what U.S. listed companies say about cybersecurity in their annual reports (10-K, Item 1C) and incident reports (8-K, Item 1.05), turns that text into comparable figures, and shows the results on an interactive bilingual website.
-
-### [<u>Open the report</u>](https://dzsmg.github.io/cyber-governance-atlas/?lang=en)
+### [Open the interactive report · v2.5](https://dzsmg.github.io/cyber-governance-atlas/?lang=en)
 
 **The charts are large. For the best experience, open the report in a desktop browser.** No installation is required. Switch between English and Chinese or between light and dark themes.
+
+![Home page of the Cyber Governance Atlas (English, light theme)](docs/img/homepage-en.jpg)
 
 ## What the filings tell us
 
@@ -19,9 +19,13 @@ The sample starts with 2,542 companies in the iShares Russell 3000 ETF holdings 
 - **How much wording carries over?** 1,208 of 2,369 comparable pairs (51.0%) exceed 0.95 similarity. The other 64 companies have no comparable pair.
 - **What do incident disclosures say?** The 35 Item 1.05 records cover 34 issuers. Twelve describe a material event at the start of the record. Six describe a material financial impact at that point. The Cencora amendment links to the original disclosure.
 
-## Explore the evidence
+## Three questions to explore in v2.5
 
-Select a finding to jump to its chart. Pin an industry comparison, open a year-by-year breakdown or filter incidents by the initial assessment. Search a company to compare it with peers, follow its SEC filing link or copy a comparison URL. [Open Microsoft’s comparison](https://dzsmg.github.io/cyber-governance-atlas/?lang=en&co=MSFT&peer=auto#benchmark) or [read with reduced motion](https://dzsmg.github.io/cyber-governance-atlas/?lang=en&motion=reduce).
+- **How much do sectors differ?** [Open the financials heatmap](https://dzsmg.github.io/cyber-governance-atlas/?lang=en&hg=sp&hm=diff&hp=1&hs=financials&hf=has_ciso&dv=20261212-a897ea0#oversight). In the S&P 500 sample, 67 of 73 financial firms mention a CISO compared with 379 of 488 firms overall, a **14.1 percentage point** gap. Pin a cell to share the view. Shares are hidden for sectors with fewer than 15 firms.
+- **Who counts as a peer?** [Compare Microsoft with its peers](https://dzsmg.github.io/cyber-governance-atlas/?lang=en&co=MSFT&peer=auto#benchmark). Compare firms of similar size in the same sector, then switch to all sizes. Expand the checks and follow the SEC filing link.
+- **Where did the estimate come from?** [Inspect baseline R1-03](https://dzsmg.github.io/cyber-governance-atlas/?lang=en#evidence-R1-03). After sector adjustment, the share with one identifiable supervisor was **12.8 percentage points** higher among large firms than small firms (95% interval from 5.3 to 19.7 points). Review each of the 30 baselines behind 11 recommendations and return to the same row.
+
+[Six findings](https://dzsmg.github.io/cyber-governance-atlas/?lang=en#conclusions) · [Incident timeline](https://dzsmg.github.io/cyber-governance-atlas/?lang=en#incidents) · [Reduced motion](https://dzsmg.github.io/cyber-governance-atlas/?lang=en&motion=reduce)
 
 ## Data sources
 

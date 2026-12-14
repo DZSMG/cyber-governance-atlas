@@ -2,13 +2,13 @@
 
 [English](README.md) | **简体中文**
 
-![网络安全治理图谱首页（中文，浅色主题）](docs/img/homepage-zh.jpg)
+**美国上市公司如何披露网络安全治理？** 本项目分析 10-K 年报的 Item 1C 和 8-K 事件申报的 Item 1.05，比较谁牵头、如何向董事会通报，以及公司如何描述事件影响。所有比例均反映公开披露，不能据此评判实际安全能力。
 
-**这是一个个人独立完成的数据分析与可视化项目。** 它阅读美国上市公司在年报（10-K 的 Item 1C）和事件报告（8-K 的 Item 1.05）里关于网络安全的披露，把文字整理成可以比较的数字，并做成一个中英双语的交互网页。
-
-### [<u>打开网页报告</u>](https://dzsmg.github.io/cyber-governance-atlas/?lang=zh)
+### [打开交互报告 · v2.5](https://dzsmg.github.io/cyber-governance-atlas/?lang=zh)
 
 **由于图表尺寸较大，建议使用电脑浏览器打开，以获得更好的阅读和交互体验。** 无需安装软件，支持中英文和浅深两种主题。
+
+![网络安全治理图谱首页（中文，浅色主题）](docs/img/homepage-zh.jpg)
 
 ## 主要发现
 
@@ -19,9 +19,13 @@
 - **年报措辞有多大变化？** 2,369 对可比文本中，1,208 对（51.0%）的相似度超过 0.95。另有 64 家缺少可比文本。
 - **事件重大性如何表述？** 35 条 Item 1.05 记录涉及 34 家发行人。每条记录的首份申报中，12 条称事件重大，6 条称财务影响重大。Cencora 的修订记录可回查首报。
 
-## 如何回查证据
+## 用三个问题探索 v2.5
 
-点击结论可直达图表。行业热图支持固定读数，跨年数据可展开查看，案例可按首报判断筛选。搜索公司后，可查看同行比较、打开 SEC 原文或复制当前对标链接。[查看微软对标](https://dzsmg.github.io/cyber-governance-atlas/?lang=zh&co=MSFT&peer=auto#benchmark) · [减少动态效果](https://dzsmg.github.io/cyber-governance-atlas/?lang=zh&motion=reduce)
+- **行业差异有多大？** [打开金融业热图](https://dzsmg.github.io/cyber-governance-atlas/?lang=zh&hg=sp&hm=diff&hp=1&hs=financials&hf=has_ciso&dv=20261212-a897ea0#oversight)。标普 500 样本中，金融业有 67/73 家提到 CISO，组内整体为 379/488 家，相差 **14.1 个百分点**。固定单元格后可复制当前视图，少于 15 家的行业隐藏比例。
+- **如何选择同行？** [查看微软对标](https://dzsmg.github.io/cyber-governance-atlas/?lang=zh&co=MSFT&peer=auto#benchmark)。先比较同行业、同规模公司，再切到同行业全部规模。可展开完整核查项并回看 SEC 原文。
+- **怎样核对建议中的数字？** [查看 R1-03 来源](https://dzsmg.github.io/cyber-governance-atlas/?lang=zh#evidence-R1-03)。控制行业后，大型组识别出单一上级的比例比小型组高 **12.8 个百分点**（95% 区间为 5.3 至 19.7 个百分点）。11 条建议的 30 行基线可逐行核对并返回。
+
+[六项发现](https://dzsmg.github.io/cyber-governance-atlas/?lang=zh#conclusions) · [事件时间线](https://dzsmg.github.io/cyber-governance-atlas/?lang=zh#incidents) · [减少动态效果](https://dzsmg.github.io/cyber-governance-atlas/?lang=zh&motion=reduce)
 
 ## 数据来源
 
