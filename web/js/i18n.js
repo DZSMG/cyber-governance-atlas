@@ -22,7 +22,7 @@ function applyText() {
   document.querySelectorAll("[data-v]").forEach(el => { if (K[el.dataset.v] != null) el.textContent = K[el.dataset.v]; });
   document.getElementById("q").placeholder = t("search_ph");
   document.querySelectorAll(".seg [data-lang]").forEach(b => b.setAttribute("aria-pressed", b.dataset.lang === lang));
-  document.title = t("brand");
+  document.title = t("brand") + " · v2.5";
   syncThemeBtn();
 }
 const redraws = [];
@@ -51,6 +51,7 @@ function setLang(l) {
       align();
       requestAnimationFrame(align);
     }
+    if(/^#(base-|evidence-)/.test(location.hash)&&!reading)reportNav.restore(undefined,false,false);
     if(selected?.matches("button[data-lang]") && document.activeElement===document.body)selected.focus({preventScroll:true});
   };
   if (reduce) { refresh(); return; }

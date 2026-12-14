@@ -647,7 +647,7 @@ function cards() {
     el.addEventListener("click", (event) => { if(event.ctrlKey||event.metaKey)return; originPoint=null;originCard=e.id;cameFromList = true; hidePop(true); });
     el.setAttribute("aria-describedby", "ccPop");
     el.innerHTML = `${logoHTML(e.t)}<span class="cc-tk"></span><span class="cc-name"></span>`;
-    el.querySelector(".cc-tk").textContent = e.id === e.t ? e.t : e.t + " · " + e.id.split("-").pop();
+    el.querySelector(".cc-tk").textContent = e.id==="COR"?mt("firstCOR"):e.id==="COR-2"?mt("secondCOR"):e.id;
     el.querySelector(".cc-name").textContent = coName(e.t, nice(e.n));
     const label=document.createElement("span"); label.className="card-state";
     label.textContent=mt("mat")[e.mf];label.dataset.status=e.mf;

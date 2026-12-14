@@ -141,6 +141,8 @@ const reportNav=(()=>{
   function restore(id=hashId(),origin=false,focus=true){
     if(!ready||id.startsWith("case/"))return;
     const el=document.getElementById(id||"top");
+    document.querySelectorAll(".proof.is-open").forEach(node=>node.classList.remove("is-open"));
+    if(el?.matches(".proof"))el.classList.add("is-open");
     if(!el)return;
     const detail=el.closest("details");if(detail)detail.open=true;
     setAway(false);holdHeader(450);
@@ -153,7 +155,10 @@ const reportNav=(()=>{
         document.querySelector('#gapSeg button[data-m="'+m+'"]')?.click();
       }
       const target=id==="gapsReg"?document.getElementById("gapsLarge"):el;
-      target.scrollIntoView({behavior:"instant",block:origin?"center":"start"});
+      const offset=history.state?.lineTop;
+      if(el.matches(".evidenceLink")&&Number.isFinite(offset))
+        window.scrollBy({top:el.getBoundingClientRect().top-offset,behavior:"instant"});
+      else target.scrollIntoView({behavior:"instant",block:origin?"center":"start"});
     }
     if(focus)focusAt(el.tagName==="DETAILS"?el.querySelector("summary"):el);
   }
@@ -163,6 +168,13 @@ const reportNav=(()=>{
     if(keep){
       const previous=source.closest(".scrolly")?.querySelector(".step.on");
       if(previous)history.replaceState({step:previous.id},"");
+    }else if(source?.matches(".evidenceLink")){
+      const lineTop=source.getBoundingClientRect().top;
+      history.replaceState({backTo:source.id,lineTop},"","#"+source.id);
+      history.pushState({target:id,lineTop,from:source.id},"","#"+id);
+      restore(id);return;
+    }else if(source?.matches(".proofBack")&&history.state?.from===id){
+      history.back();return;
     }else if(source?.id)history.replaceState({backTo:source.id},"");
     const state=keep?{step:id}:{target:id};
     if(hashId()===id)history.replaceState(state,"","#"+id);
@@ -198,5 +210,19 @@ const reportNav=(()=>{
     requestAnimationFrame(sync);
     document.fonts?.ready.then(()=>requestAnimationFrame(sync));
   }
-  return {go,update,params,start,chosen,register:(id,fn)=>steps.set(id,fn)};
+  return {go,update,params,start,chosen,restore,register:(id,fn)=>steps.set(id,fn)};
 })();
+
+// Native popovers handle keyboard dismissal, outside clicks and focus return.
+for(const note of document.querySelectorAll(".gloss")){
+  const position=()=>{
+    if(!note.matches(":popover-open"))return;
+    const a=document.querySelector('[popovertarget="'+note.id+'"]');
+    const box=a.getBoundingClientRect(),w=note.offsetWidth,h=note.offsetHeight;
+    note.style.left=Math.max(10,Math.min(innerWidth-w-12,box.left+box.width/2-w/2))+"px";
+    note.style.top=Math.max(8,box.bottom+h+18<innerHeight?box.bottom+10:box.top-h-10)+"px";
+  };
+  note.addEventListener("toggle",position);
+  for(const type of ["scroll","resize"])window.addEventListener(type,position,{passive:true});
+}
+window.addEventListener("pagehide",()=>document.querySelector(".gloss:popover-open")?.hidePopover(),{passive:true});

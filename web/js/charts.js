@@ -36,6 +36,9 @@ function start(site, cos, analysis) {
   const rates=(metric,cut)=>analysis.length.filter(x=>x.metric===metric && x.cutoff===cut).map(x=>signed(x.pp)).join(" / ");
   const mainScores=analysis.scores.filter(x=>x.group==="all").map(x=>x.same);
   Object.assign(K, {
+    overlapN:fmtInt(live.filter(c=>has(c,"has_ciso")&&site.lead[c.l]==="CISO").length),
+    justMention:fmtInt(live.filter(c=>has(c,"has_ciso")&&site.lead[c.l]!=="CISO").length),
+    justLead:fmtInt(live.filter(c=>!has(c,"has_ciso")&&site.lead[c.l]==="CISO").length),
     beforeN:analysis.event.before.join(" / "),afterN:analysis.event.after.join(" / "),
     evPaired:analysis.event.pair[1],evGain:analysis.event.pair[0],
     both:fmtInt(cross["11"]),bothPct:fmtPct(100*cross["11"]/live.length),
@@ -266,7 +269,7 @@ function start(site, cos, analysis) {
       reports: { key: c => RGROUP[site.reports[c.r]] || "none", cats: [["CIO", 1], ["board", 0], ["other", 5], ["tech", 2], ["fin", 3], ["CEO", 4], ["none", 7]], lab: id => t("g_rep")[id] },
       freq: { key: c => site.freq[c.q], cats: [["quarterly_or_more", 0], ["annual", 3], ["periodic_unspecified", 1], ["not_mentioned", 7]], lab: id => t("g_freq")[id] },
     };
-    let view = "size";
+    let view = "lead";
     const cells = d3.range(100).map(i => ({ i, col: Math.floor(i / 10), row: i % 10 }));
     const rects = gW.selectAll("rect").data(cells).join("rect").attr("class", "wf").attr("rx", 2);
 
@@ -338,7 +341,7 @@ function start(site, cos, analysis) {
         .text(t("companies_n", { n: fmtInt(N) }));
     }
     handlers.waffle = s => render(s);
-    render("size", false);
+    render("lead", false);
     let rw = 0;
     new ResizeObserver(() => { const r = svg.node().getBoundingClientRect(); if (Math.abs(r.width - rw) > 2) { rw = r.width; render(view, false); } }).observe(svg.node());
     redraws.push(() => { titleEl.textContent = ""; render(view, false); });
@@ -367,12 +370,71 @@ function start(site, cos, analysis) {
     }
     positionReadout();phoneNav.addEventListener("change",positionReadout);
     const fbox = d3.select("#heatFilter");
+    const version="20261212-a897ea0";
+    const sectorKeys=["all",...site.sectors.map(s=>s.toLowerCase().replace(/ /g,"-"))];
+    const byID=id=>document.getElementById(id);
+    const notice=byID("heatNotice"),feedback=byID("heatFeedback");
+    let warning="",copyID=0;
+    function message(){
+      notice.hidden=!warning;
+      notice.textContent=warning?t(warning,{version}):"";
+    }
+    function shareURL(reset=false){
+      const col=pinned<0?null:pinned%sectorKeys.length;
+      const opts=reset?{hg:null,hm:null,hs:null,hf:null,hp:null,dv:null}:
+        {hg:filt,hm:mode,hp:pinned<0?"0":"1",hs:col===null?null:sectorKeys[col],
+        hf:pinned<0?null:F[Math.floor(pinned/sectorKeys.length)].key,dv:version};
+      const url=reportNav.params({...opts,lang});url.hash="oversight";return url;
+    }
+    function renderControls(){
+      chips();
+      d3.selectAll("#heatMode .chip").attr("aria-pressed",function(){return this.dataset.mode===mode});
+      message();
+    }
+    function saveHeat(reset=false){
+      ++copyID;feedback.replaceChildren();warning="";message();
+      const url=shareURL(reset);
+      if(url.href!==location.href)history.pushState({target:"oversight"},"",url);
+    }
+    function restoreHeat(){
+      ++copyID;feedback.replaceChildren();
+      const p=new URLSearchParams(location.search);
+      const hg=p.get("hg")??"all",hm=p.get("hm")??"share",hp=p.get("hp")??"0";
+      filt=filters.some(x=>x.id===hg)?hg:"all";
+      mode=hm==="diff"?"diff":"share";
+      const r=F.findIndex(x=>x.key===p.get("hf")),ci=sectorKeys.indexOf(p.get("hs"));
+      const valid=filt===hg&&mode===hm&&((hp==="0"&&!p.has("hf")&&!p.has("hs"))||(hp==="1"&&r>=0&&ci>=0));
+      pinned=valid&&hp==="1"?r*sectorKeys.length+ci:-1;active=Math.max(0,pinned);
+      warning=!valid?"heatInvalid":p.has("dv")&&p.get("dv")!==version?"heatStale":"";
+      renderControls();draw();
+      if(pinned>=0)requestAnimationFrame(revealColumn);
+    }
+    function revealColumn(){
+      if(pinned<0)return;
+      const sc=svg.node().parentNode,cell=svg.node().querySelector('[aria-pressed="true"]');
+      if(!cell||sc.scrollWidth<=sc.clientWidth)return;
+      const a=sc.getBoundingClientRect(),b=cell.getBoundingClientRect();
+      if(b.left<a.left||b.right>a.right)sc.scrollLeft+=b.left-a.left-sc.clientWidth/2+b.width/2;
+    }
+    byID("resetHeat").onclick=()=>{pinned=-1;active=0;filt="all";mode="share";saveHeat(true);renderControls();draw();svg.node().parentNode.scrollLeft=0};
+    byID("shareHeat").onclick=async()=>{
+      const url=shareURL().href,token=++copyID;
+      feedback.replaceChildren();
+      try{await navigator.clipboard.writeText(url);if(token===copyID)feedback.textContent=t("heatCopied")}
+      catch{
+        if(token!==copyID)return;
+        const field=document.createElement("input");field.readOnly=true;field.value=url;field.setAttribute("aria-label",t("shareHeat"));
+        feedback.append(t("heatManual"),field);field.select();
+      }
+    };
+    window.addEventListener("popstate",restoreHeat);
+
     function chips() {
       fbox.selectAll("button").data(filters).join("button").attr("class", "chip").attr("type", "button")
         .attr("aria-pressed", f => f.id === filt).text(f => t(f.k))
-        .on("click", (e, f) => { pinned=-1;active=0;filt = f.id; fbox.selectAll("button").attr("aria-pressed", d => d.id === filt); draw(); });
+        .on("click", (e, f) => { if(filt===f.id)return;pinned=-1;active=0;filt = f.id;saveHeat(); fbox.selectAll("button").attr("aria-pressed", d => d.id === filt); draw(); });
     }
-    d3.selectAll("#heatMode .chip").on("click", function () { mode = this.dataset.mode; d3.selectAll("#heatMode .chip").attr("aria-pressed", function () { return this.dataset.mode === mode; }); draw(); });
+    d3.selectAll("#heatMode .chip").on("click", function () { mode = this.dataset.mode; saveHeat(); d3.selectAll("#heatMode .chip").attr("aria-pressed", function () { return this.dataset.mode === mode; }); draw(); });
     const readout = d3.select("#heatValue");
     const resetReadout = () => readout.html(`<div class="r-title">${t("ro_title")}</div><div class="r-sub">${t("ro_sub")}</div>`);
     function compute() {
@@ -394,22 +456,28 @@ function start(site, cos, analysis) {
       document.querySelector('[data-i18n="ex3_source"]').textContent=t("ex3_source",{group,n:fmtInt(base.length),valid,total:cols.length-1});
       setTitle(document.getElementById("ex3Title"), group+" · "+t(mode === "share" ? "ex3_title" : "ex3_title_diff"));
       const W = svg.node().getBoundingClientRect().width;
-      const labW = lang === "zh" ? 190 : 214, top = 96, cw = (W - labW) / cols.length, ch = 31;
+      const labW = lang === "zh" ? 206 : 254, top = lang === "zh" ? 80 : 163, cw = (W - labW - 16) / cols.length, ch = 31;
       const H = top + F.length * ch + 4;
       svg.attr("height", H).attr("viewBox", `0 0 ${W} ${H}`);
       const seqStops = [0, 1, 2, 3, 4].map(i => tok(`--heat-${i}`)), divStops = [0, 1, 2, 3, 4].map(i => tok(`--div-${i}`));
       const seq = d3.piecewise(d3.interpolateLab, seqStops), div = d3.piecewise(d3.interpolateLab, divStops);
       const empty = c => c.v == null || c.n < 15;
       const color = c => empty(c) ? "transparent" : mode === "share" ? seq(c.v / 100) : div(Math.max(0, Math.min(1, (c.d + 25) / 50)));
-      const textCol = c => empty(c) ? tok("--faint") : (d3.lab(color(c)).l < 58 ? "#ffffff" : "#14213a");
+      const textCol = c => {
+        if(empty(c))return tok("--muted");
+        const {r,g,b}=d3.rgb(color(c));
+        const lum=v=>v<11?v/3294.6:Math.pow((v/255+.055)/1.055,2.4);
+        const L=.2126*lum(r)+.7152*lum(g)+.0722*lum(b);
+        return L<.18?"#ffffff":L<.247?"#000000":"#14213a";
+      };
       const short = t("sec_short");
 
       svg.selectAll("text.colh").data(cols, d => d.id).join("text").attr("class", "colh ax-label")
-        .attr("transform", (d, i) => `translate(${labW + i * cw + cw / 2 - 4},${top - 12}) rotate(-40)`)
+        .attr("transform", (d, i) => `translate(${labW + i * cw + cw / 2 - 4},${top - 12}) rotate(-57)`)
         .style("fill", d => d.id === -1 ? "var(--ink)" : null).style("font-weight", d => d.id === -1 ? 650 : null)
-        .text(d => d.id === -1 ? t("col_all") : (short[d.name] || d.name));
+        .text(d => d.id === -1 ? t("col_all") : (lang==="en"?d.name:short[d.name] || d.name));
       svg.selectAll("text.rowh").data(F).join("text").attr("class", "rowh").attr("x", labW - 14).attr("y", (d, i) => top + i * ch + ch / 2 + 4.5)
-        .attr("text-anchor", "end").style("font-size", "13.5px").style("fill", "var(--ink)").text(d => fLabel(d))
+        .attr("text-anchor", "end").style("font-size", "13.5px").style("fill", "var(--ink)").text(d => lang==="en" ? fLabel(d).replace("Technology committee oversees","Tech committee oversees") : fLabel(d))
         .call(markTier, d => d.key);
       svg.selectAll("line.sep").data([0]).join("line").attr("class", "sep").attr("x1", labW + cw).attr("x2", labW + cw).attr("y1", top - 4).attr("y2", H)
         .style("stroke", "var(--surface)").style("stroke-width", 5);
@@ -425,11 +493,11 @@ function start(site, cos, analysis) {
         .text(d => empty(d) ? "–" : mode === "share" ? Math.round(d.v) : (Math.round(d.d)>0?"+":"")+Math.round(d.d));
       const hl = svg.selectAll("rect.cell-hi").data([0]).join("rect").attr("class", "cell-hi").attr("rx", 3).style("opacity", 0);
       const describe=d=>empty(d)?t("ro_few",{n:d.n}):t("ro_compare",{
-        a:fmtInt(Math.round(d.v*d.n/100)),n:fmtInt(d.n),b:fmtInt(Math.round((d.v-d.d)*base.length/100)),
+        pct:fmtPct(d.v),a:fmtInt(Math.round(d.v*d.n/100)),n:fmtInt(d.n),b:fmtInt(Math.round((d.v-d.d)*base.length/100)),
         m:fmtInt(base.length),p:fmtPct(d.v-d.d),gap:signed(d.d)});
       svg.attr("role","group").attr("aria-label",t("toc_oversight"));
       rect.attr("tabindex",(d,i)=>i===active?0:-1).attr("role","button").attr("aria-pressed",(d,i)=>i===pinned)
-        .attr("aria-label",d=>(d.col.id<0?t("col_all"):short[d.col.name]||d.col.name)+" · "+fLabel(d.f)+" · "+describe(d))
+        .attr("aria-label",d=>(d.col.id<0?t("col_all"):lang==="en"?d.col.name:short[d.col.name]||d.col.name)+" · "+fLabel(d.f)+" · "+describe(d))
         .on("keydown",function(e,d){
           if(e.key==="Escape"){e.preventDefault();clear();return;}
           const delta={ArrowLeft:-1,ArrowRight:1,ArrowUp:-cols.length,ArrowDown:cols.length}[e.key];
@@ -446,13 +514,13 @@ function start(site, cos, analysis) {
             active=i;rect.attr("tabindex",(_,j)=>j===i?0:-1);
             if(e.type==="click"){
               if(pinned===i){clear();return;}
-              pinned=i;this.focus({preventScroll:true});
-            }else if(pinned!==-1&&pinned!==i)clear();
+              pinned=i;saveHeat();this.focus({preventScroll:true});
+            }else if(pinned!==-1&&pinned!==i)return;
           }
           display(d);
         });
       function clear(){
-        pinned=-1;clearBtn.hidden=true;rect.attr("aria-pressed",false);
+        const wasPinned=pinned!==-1;pinned=-1;if(wasPinned)saveHeat();clearBtn.hidden=true;rect.attr("aria-pressed",false);
         hl.style("opacity",0);resetReadout();
       }
       clearBtn.hidden=pinned===-1;
@@ -462,11 +530,11 @@ function start(site, cos, analysis) {
         rect.attr("aria-pressed",(_,j)=>j===pinned);
         hl.attr("x", labW + d.ci * cw).attr("y", top + d.r * ch).attr("width", cw).attr("height", ch).style("opacity", 1);
         const fname = t(filters.find(f => f.id === filt).k);
-        const colName = d.col.id === -1 ? t("col_all") : (short[d.col.name] || d.col.name);
+        const colName = d.col.id === -1 ? t("col_all") : (lang==="en"?d.col.name:short[d.col.name]||d.col.name);
         readout.html("");
         readout.append("div").attr("class", "r-title").text(`${colName} · ${fLabel(d.f)}`)
           .call(s => { if (isCaution(d.f.key)) s.append("span").attr("class", "tier-tag").attr("title", t("tier_tip")).text(t("tier_caution")); });
-        readout.append("div").attr("class","r-val").text(empty(d)?"–":mode==="share"?fmtPct(d.v):signed(d.d)+(lang === "zh"?" 点":" pp"));
+        readout.append("div").attr("class","r-val").text(empty(d)?"–":mode==="share"?fmtPct(d.v):signed(d.d)+(lang === "zh"?" 个百分点":" pp"));
         readout.append("div").attr("class","r-sub").text(fname+" · "+describe(d));
 
       }
@@ -480,10 +548,10 @@ function start(site, cos, analysis) {
       lg.append("span").text(mode === "share" ? t("lg_share_hi") : t("lg_diff_hi"));
       lg.append("span").style("margin-left", "auto").text(t("companies_n", { n: fmtInt(base.length) }));
     }
-    chips(); resetReadout(); draw();
+    restoreHeat();
     new ResizeObserver(() => draw()).observe(svg.node().parentNode);
     themeHooks.push(draw);
-    redraws.push(() => { chips(); resetReadout(); draw(); });
+    redraws.push(()=>{++copyID;feedback.replaceChildren();renderControls();draw();revealColumn()});
   })();
 
   /* =========================================================
@@ -756,7 +824,7 @@ function start(site, cos, analysis) {
     const box = document.getElementById("register"); if (!box) return;
     let R = null;
     const iv = b => b.lo != null && b.hi != null ? ` [${b.lo.toFixed(1)}, ${b.hi.toFixed(1)}]` : "";
-    const val = b => b.v == null ? "–" : (b.u === "pp" ? `${b.v > 0 ? "+" : ""}${b.v.toFixed(1)} pp` : b.u === "%" ? `${b.v.toFixed(1)}%` : b.v.toFixed(2)).replace("-", "−") + iv(b);
+    const val = b => b.v == null ? "–" : (b.u === "pp" ? `${b.v > 0 ? "+" : ""}${b.v.toFixed(1)} ${t("pointsUnit")}` : b.u === "%" ? `${b.v.toFixed(1)}%` : b.v.toFixed(3)).replace("-", "−") + iv(b);
     function draw() {
       if (!R) return;
       const X = R.text[lang];
@@ -785,16 +853,40 @@ function start(site, cos, analysis) {
         "R2-06":(lang === "zh" ? "小型组 · " : "Small companies · ")+t("g_freq").periodic_unspecified,
         "R2-07":(lang === "zh" ? "小型组 · " : "Small companies · ")+t("g_freq").quarterly_or_more
       };
-      const rowsFor = i => R.baselines.filter(b=>b.rec_id===i.id).map((b,j)=>{
-        const card = i.base.find(c=>c.row_id===b.row_id);
-        if(card) return card;
-        const label = i.id==="R8" ? (lang === "zh" ? "标签为是 · " : "Flag true · ")+t("xbrl_labels")[j] : extra[b.row_id];
-        return {...b, u:"%", v:b.baseline, [lang]:label};
+      const rowsFor = i => R.baselines.filter(b=>b.rec_id===i.id).map(b=>{
+        const card=i.base.find(c=>c.row_id===b.row_id);
+        const flag=Number(b.row_id.slice(-2))-21;
+        const label=i.id==="R8" ? (lang === "zh" ? "标签为是 · " : "Flag true · ")+t("xbrl_labels")[flag] : extra[b.row_id];
+        return {...card,...b, u:card?.u??"%", v:b.baseline, [lang]:card?.[lang]||label};
       });
+      const name=b=>(b.f?dLabel(b.f)+" · ":"")+rowLabel(b);
+      const fact=(k,v)=>`<div><dt>${t(k)}</dt><dd>${v}</dd></div>`;
+      function sourceRow(b){
+        const id=b.row_id,r=b.rec_id,pp=b.u==="pp";
+        const sample=r==="R8"?"flagSample":r==="R9"?"negativeSample":r==="R10"?"recordSample":r==="R11"?"eventSample":b.group.startsWith("Small")?"smallSample":"fullSample";
+        const method=b.interval==="none"?"noInterval":b.interval.startsWith("issuer")?"byIssuer":"byCompany";
+        const model=r==="R7"?"regFE":"sizeFE";
+        const num=v=>(pp&&v>0?"+":"")+v.toFixed(b.u?1:3).replace("-","−")+(pp?" "+t("pointsUnit"):b.u);
+        const count=b.k==null?"n = "+fmtInt(b.n):fmtInt(b.k)+" / "+fmtInt(b.n);
+        const interval=b.lo==null?t(method):num(b.lo)+" – "+num(b.hi)+" · "+t(method);
+        return `<section class="proof" id="evidence-${id}" tabindex="-1" aria-labelledby="metric-${id}">
+          <p class="label">${id} · ${t("sourceRow")}${r==="R10"||r==="R11"?" · "+X.obs:""}</p>
+          <h5 id="metric-${id}">${name(b)}</h5>
+          <p class="proofValue">${num(b.v)} <span>· ${count}</span></p>
+          <dl>${fact("evSample",t(sample))}${pp?fact("evModel",t(model)):""}${fact("evInterval",interval)}
+          ${fact("evSource",b.source+" · "+id+"<br><code>"+b.metric+"</code>")}</dl>
+          <a class="proofBack" href="#base-${id}">↑ ${t("evBack")} ${id}</a>
+          ${id==="R1-02"?'<a href="#audit5">'+t("crossLink")+' →</a>':""}
+          ${pp?'<a href="#'+(r==="R7"?"gapsReg":"gapsLarge")+'">'+t("evCompare")+' →</a>':""}
+        </section>`;
+      }
+      function baseline(b){
+        return `<a id="base-${b.row_id}" href="#evidence-${b.row_id}" class="rb evidenceLink"><span class="rl"><small>${b.row_id}</small> · ${name(b)}</span> <span class="rv">${val(b)} · n=${fmtInt(b.n)} ↘</span></a>${sourceRow(b)}`;
+      }
       const item = i => `<article class="reg-item"><div class="ract"><p class="rmeta"><span class="rid">${i.id}</span><span class="rp p${i.p}">${i.p === 3 ? X.obs : "P" + i.p}</span></p><p class="act">${t(i.id+"_act")}</p></div>`
         + `<div class="rbody"><p class="rk"><b>${t("rec_check")}</b>${t(i.id+"_check")}</p><p class="rk"><b>${t("rec_limit")}</b>${t(i.id+"_limit")}</p>`
-        + (i.base.length ? `<div class="rbase"><span class="rbh">${lang === "zh" ? "基线 · 方括号内为 95% 区间" : "Baseline · 95% intervals in brackets"}</span>${rowsFor(i).map(b => `<span class="rb"><span class="rl"><small>${b.row_id}</small> · ${b.f ? dLabel(b.f) + ": " : ""}${rowLabel(b)}</span> <span class="rv">${val(b)} · n=${fmtInt(b.n)}</span></span>`).join("")}</div>` : "")
-        + '<a class="rec5link" id="rec-'+i.id+'" href="#'+evidence[Number(i.id.slice(1))-1]+'">'+t("rec_link")+' ↑</a>'
+        + (i.base.length ? `<div class="rbase"><span class="rbh">${lang === "zh" ? "基线 · 方括号内为 95% 区间" : "Baseline · 95% intervals in brackets"}</span>${rowsFor(i).map(baseline).join("")}</div>` : "")
+        + '<a class="rec5link" id="rec-'+i.id+'" href="#'+evidence[Number(i.id.slice(1))-1]+'">'+i.id+" · "+t("rec_link")+' ↑</a>'
         + (notes[i.id] ? `<p class="rk">${notes[i.id]}</p>` : "")
         + `</div></article>`;
       box.innerHTML = `<div class="reg-head"><div><p class="label">${t("reg_k")}</p><h3>${t("rec_title")}</h3></div><div><p class="reg-lede">${t("rec_intro")}</p><p>${t("rec_prior")}</p><p>${t("rec_last")}</p></div></div>`
@@ -802,7 +894,7 @@ function start(site, cos, analysis) {
           + `<p class="rg-n">${t(g.k === "ev" ? "reg_n_obs" : "reg_n", { n: g.items.length })}</p></div><p class="rg-sum">${t("reg_sum_" + g.k)}</p><span class="rg-chev" aria-hidden="true"></span></summary>`
           + `<div class="reg-list">${g.items.map(item).join("")}</div></details>`).join("");
     }
-    loadAsset("data/register.json").then(r => r.ok ? r.json() : null).then(j => { R = j; draw(); }).catch(() => {});
+    loadAsset("data/register.json").then(r => r.ok ? r.json() : null).then(j => { R = j; draw(); if(/^#(base-|rec-|evidence-)/.test(location.hash)) requestAnimationFrame(()=>reportNav.restore()); }).catch(() => {});
     redraws.push(draw);
   })();
 
@@ -856,20 +948,22 @@ function start(site, cos, analysis) {
   (function incidents() {
     const svg = d3.select("#timeline");
     const ev = site.events.map(e => ({ ...e, date: d3.timeParse("%Y-%m-%d")(e.d) }));
+    const recordName=e=>e.case_id==="COR"?t("firstCOR"):e.case_id==="COR-2"?t("secondCOR"):e.case_id;
+    const widthOf=e=>Math.max(36,18+[...recordName(e)].reduce((n,c)=>n+(c.charCodeAt(0)>255?14:9),0));
     const MAT = [["material", "var(--alert)"], ["undetermined", "var(--accent)"], ["not_material", "var(--cat-1)"], ["none", "var(--faint)"]];
     const matCol = Object.fromEntries(MAT);
     function side() {
       const rows = t("inc_rows"), vals = [ev.length, ev.filter(e => e.p).length, ev.filter(e => e.mf === "material").length, ev.filter(e => e.ff === "material").length, ev.filter(e => e.e).length];
       d3.select("#incLedger").selectAll("div").data(rows.map((r, i) => [r, vals[i]])).join("div").html(d => `<dt>${d[0]}</dt><dd>${d[1]}</dd>`);
       d3.select("#incLegend").html(MAT.map(m => `<span><span class="sw" style="background:${m[1]}"></span>${t("mat")[m[0]]}</span>`).join("")
-        + `<span>${lang === "zh" ? "选择高亮标记查看案例" : "Select a highlighted point to open the record"}</span>`);
+        + `<span>${t("goCase")}</span>`);
     }
     function draw(animate) {
       const W = svg.node().getBoundingClientRect().width;
-      const x = d3.scaleTime().domain([new Date(2023, 11, 1), new Date(2026, 11, 1)]).range([16, W - 16]);
+      const x = d3.scaleTime().domain([new Date(2023, 11, 1), new Date(2026, 11, 1)]).range([16, W - 52]);
       const lanes = [];
-      ev.slice().sort((a, b) => a.date - b.date).forEach(e => { const cx = x(e.date); let r = lanes.findIndex(end => cx - 9 > end); if (r < 0) { r = lanes.length; lanes.push(0); } lanes[r] = cx + 20 + e.t.length * 7.5; });
-      const H = 36 + 22 + lanes.length * 30 + 12;
+      ev.slice().sort((a, b) => a.date - b.date).forEach(e => { const cx = x(e.date); let r = lanes.findIndex(end => cx - 16 > end); if (r < 0) { r = lanes.length; lanes.push(0); } lanes[r] = cx + widthOf(e); });
+      const H = 36 + 22 + lanes.length * 42 + 12;
       svg.attr("height", H).attr("viewBox", `0 0 ${W} ${H}`).selectAll("*").remove();
       const base = H - 36;
       const loc = lang === "zh" ? (d => d.getMonth() === 0 ? `${d.getFullYear()}` : `${d.getMonth() + 1}月`) : (d => d.getMonth() === 0 ? d3.timeFormat("%Y")(d) : d3.timeFormat("%b")(d));
@@ -877,22 +971,26 @@ function start(site, cos, analysis) {
         .call(g => g.select(".domain").style("stroke", "var(--ink)"));
       const ends = [], pts = [];
       ev.slice().sort((a, b) => a.date - b.date).forEach(e => {
-        const cx = x(e.date), w = 20 + e.t.length * 7.5;
-        let r = ends.findIndex(end => cx - 9 > end);
+        const cx = x(e.date), w = widthOf(e);
+        let r = ends.findIndex(end => cx - 16 > end);
         if (r < 0) { r = ends.length; ends.push(0); }
         ends[r] = cx + w;
-        pts.push({ e, cx, cy: base - 22 - r * 30 });
+        pts.push({ e, cx, cy: base - 24 - r * 42 });
       });
       const g = svg.selectAll("g.ev").data(pts).join("g").attr("class", "ev").attr("transform", d => `translate(${d.cx},${d.cy})`);
-      g.append("line").attr("y1", 0).attr("y2", d => base - d.cy).style("stroke", "var(--rule)");
+      svg.insert("g","g.ev").selectAll("line").data(pts).join("line")
+        .attr("x1",d=>d.cx).attr("x2",d=>d.cx).attr("y1",d=>d.cy).attr("y2",base)
+        .style("stroke","var(--rule)").style("pointer-events","none");
+
+      g.append("rect").attr("class","hit").attr("x",-14).attr("y",-20).attr("width",d=>widthOf(d.e)+14).attr("height",40).attr("rx",4).attr("fill","var(--surface)");
       const c = g.append("circle").style("fill", d => matCol[d.e.mf] || "var(--faint)").style("stroke", d => d.e.e ? "var(--ink)" : "none").style("stroke-width", 1.6);
       if (animate && !reduce) c.attr("r", 0).transition().duration(500).delay((d, i) => i * 35).ease(d3.easeCubicOut).attr("r", 7);
       else c.attr("r", 7);
-      g.append("text").attr("x", 11).attr("y", 4.5).style("font", "600 12px var(--font-body)").style("fill", "var(--ink)").text(d => d.e.t);
-      g.append("title").text(d => `${coName(d.e.t, d.e.n)} · ${d.e.d} · ${d.e.s}${d.e.e ? " · " + t("near_earn") : ""}`);
+      g.append("text").attr("x", 11).attr("y", 4.5).style("font", "600 13px var(--font-body)").style("fill", "var(--ink)").text(d => recordName(d.e));
+      g.append("title").text(d => `${recordName(d.e)} · ${coName(d.e.t, d.e.n)} · ${d.e.d} · ${d.e.s}${d.e.e ? " · " + t("near_earn") : ""}`);
       // every incident opens its case page
       g.classed("go",true).attr("id",d=>"event-"+d.e.case_id).attr("role","link")
-        .attr("aria-label",d=>[d.e.case_id,d.e.d,t("mat")[d.e.mf]].join(" · "))
+        .attr("aria-label",d=>[recordName(d.e),d.e.d,t("mat")[d.e.mf]].join(" · "))
         .on("click",(ev,d)=>caseModule.fromPoint(d.e.case_id))
         .on("keydown",(ev,d)=>{if(ev.key==="Enter"||ev.key===" "){ev.preventDefault();caseModule.fromPoint(d.e.case_id);}});
       refreshFilter();
@@ -922,22 +1020,49 @@ function start(site, cos, analysis) {
     const byT = Object.fromEntries(cos.map(c => [c.t, c]));
     const pool = live.slice().sort((a, b) => (a.k ?? 1e9) - (b.k ?? 1e9));
     let sel = -1, list = [];
-    function search(q) {
-      q = q.trim().toLowerCase(); if (!q) return [];
-      const a = pool.filter(c => c.t.toLowerCase() === q), b = pool.filter(c => c.t.toLowerCase().startsWith(q) && !a.includes(c)),
-        n = pool.filter(c => c.n.toLowerCase().includes(q) && !a.includes(c) && !b.includes(c));
-      return a.concat(b, n).slice(0, 8);
+    // Match aliases by stable issuer identity. Never commit text until a candidate is chosen.
+    const aliases=new Map(Object.entries(T.zh.companyAliases));
+    const codeIndex=new Map(pool.map(c=>[c.t.toUpperCase(),c]));
+    function search(value){
+      const q=value.trim().toLowerCase();
+      if(!q)return [];
+      const groups=[[],[],[],[]];
+      for(const c of pool){
+        const code=c.t.toLowerCase(), names=aliases.get(c.cik)||[];
+        if(code===q||names.includes(q))groups[0].push(c);
+        else if(code.startsWith(q))groups[1].push(c);
+        else if(names.some(n=>n.startsWith(q)))groups[2].push(c);
+        else if(c.n.toLowerCase().includes(q))groups[3].push(c);
+      }
+      return groups.flat().slice(0,8);
     }
-    const peerMode=document.getElementById("peerMode"),status=document.getElementById("searchStatus");
+    const el=id=>document.getElementById(id);
+    const peerMode=el("peerMode"),status=el("searchStatus"),copy=el("copyPeer"),box=el("copyStatus");
+    const restore=el("restoreCompany"),extraBox=el("extraPeer"),chart=el("benchChart").closest("figure");
     const query=()=>new URLSearchParams(location.search);
     const peerValue=()=>query().get("peer")==="sector"?"sector":"auto";
+    let draft=false,copyRevision=0,expanded=false;
+    function clearCopy(){copyRevision++;box.replaceChildren()}
     function closeList(){
       sug.hidden=true; input.setAttribute("aria-expanded","false");
-      input.removeAttribute("aria-activedescendant");status.textContent="";
+      input.removeAttribute("aria-activedescendant");sel=-1;
     }
+    function feedback(){
+      const q=input.value.trim();
+      restore.hidden=!draft||!current;
+      restore.textContent=current?t("restore25",{tk:current.t}):"";
+      const still=current?t("still25",{tk:current.t}):t("empty25");
+      status.textContent=draft?(q&&!list.length?t("miss25",{q:q.slice(0,64)})+" ":"")+still:
+        current?"":t("invalid25");
+    }
+    function resetDraft(){
+      draft=false;list=[];closeList();input.value=current?current.t+" · "+current.n:"";feedback();
+    }
+    restore.onclick=()=>{resetDraft();input.focus();input.select()};
     function showSug(){
-      list=search(input.value);sel=-1;closeList();sug.replaceChildren();
-      if(!list.length){if(input.value.trim())status.textContent=t("noMatch6");return;}
+      draft=true;clearCopy();closeList();sug.replaceChildren();
+      list=search(input.value);feedback();
+      if(!list.length)return;
       list.forEach((c,i)=>{
         const b=document.createElement("button");b.type="button";b.id="sg-"+i;b.tabIndex=-1;
         b.setAttribute("role","option");b.setAttribute("aria-selected","false");
@@ -947,34 +1072,44 @@ function start(site, cos, analysis) {
       });
       sug.hidden=false;input.setAttribute("aria-expanded","true");
     }
-    input.addEventListener("input",showSug);
-    input.addEventListener("focus",()=>input.select());
+    input.addEventListener("input",e=>{if(!e.isComposing)showSug()});
+    input.addEventListener("compositionend",showSug);
+    input.addEventListener("focus",()=>{if(draft)showSug();else input.select()});
     input.addEventListener("keydown",e=>{
       if(e.isComposing)return;
-      if(e.key==="Escape"){closeList();input.value=current?current.t+" · "+current.n:"";return;}
+      if(e.key==="Escape"){e.preventDefault();resetDraft();input.select();return}
       if(sug.hidden)return;
       if(e.key==="ArrowDown"||e.key==="ArrowUp"){
         e.preventDefault();sel=sel<0?(e.key==="ArrowDown"?0:list.length-1):(sel+(e.key==="ArrowDown"?1:-1)+list.length)%list.length;
         [...sug.children].forEach((b,i)=>{b.classList.toggle("sel",i===sel);b.setAttribute("aria-selected",sel===i);});
         input.setAttribute("aria-activedescendant","sg-"+sel);
         sug.children[sel].scrollIntoView({block:"nearest",behavior:"instant"});
-      }else if(e.key==="Enter"){e.preventDefault();choose(list[Math.max(0,sel)]);}
+      }else if(e.key==="Enter"){e.preventDefault();choose(list[Math.max(0,sel)])}
     });
-    input.addEventListener("blur",()=>setTimeout(()=>{if(document.activeElement!==input)closeList();},160));
-    function choose(c){
+    input.addEventListener("blur",()=>setTimeout(()=>{if(document.activeElement!==input)closeList()},150));
+    function choose(c,keepDraft=false){
       if(!c)return;
-      reportNav.update({co:c.t,peer:peerMode.value},"benchmark");
-      document.getElementById("copyStatus").textContent="";
-      pick(c);
+      const url=reportNav.params({co:c.t,peer:peerMode.value,lang});url.hash="benchmark";
+      if(url.href!==location.href){
+        try{history.pushState({target:"benchmark"},"",url)}
+        catch{location.hash="benchmark"}
+      }
+      expanded=false;pick(c,keepDraft);
     }
-    peerMode.addEventListener("change",()=>choose(current));
-    document.getElementById("copyPeer").onclick=async()=>{
+    peerMode.addEventListener("change",()=>choose(current,draft));
+    copy.onclick=async()=>{
       if(!current)return;
       const url=reportNav.params({co:current.t,peer:peerMode.value,lang});url.hash="benchmark";
-      const box=document.getElementById("copyStatus");box.textContent="";
-      try{await navigator.clipboard.writeText(url.href);box.textContent=t("copied6");}
-      catch{const field=document.createElement("input");field.readOnly=true;field.value=url.href;
-        field.setAttribute("aria-label",t("copyPeer"));box.append(field);field.select();}
+      clearCopy();const rev=copyRevision;
+      try{
+        await navigator.clipboard.writeText(url.href);
+        if(rev===copyRevision)box.textContent=t("copied6")+" · "+current.t;
+      }catch{
+        if(rev!==copyRevision)return;
+        const field=document.createElement("input");field.readOnly=true;field.value=url.href;
+        field.setAttribute("aria-label",copy.textContent);
+        box.append(document.createTextNode(t("manual25",{tk:current.t})),field);field.select();
+      }
     };
     const svg = d3.select("#benchChart");
     const secName = i => lang === "zh" ? (t("sec_short")[site.sectors[i]] || site.sectors[i]) : site.sectors[i];
@@ -1043,13 +1178,28 @@ function start(site, cos, analysis) {
         sp.append("path").attr("d", d3.line().x(r => x(pd(r[0]))).y(r => y(+r[1]))(rows)).attr("fill", "none").attr("stroke", "var(--primary)").attr("stroke-width", 1.75);
       });
     }
-    function pick(c) {
-      if (!c) return; current = c; input.value = `${c.t} · ${c.n}`; sug.hidden = true;
-      closeList();
+    function comparison(c,p){
+      const data=F.map((f,i)=>({f,i,yes:has(c,f.key),peer:share(p,o=>has(o,f.key))}));
+      const missing=data.filter(d=>!d.yes&&d.peer>=50).sort((a,b)=>b.peer-a.peer||a.i-b.i);
+      return {data,missing};
+    }
+    let metrics=null;
+    function pick(c,keepDraft=false) {
+      current=c;clearCopy();closeList();
+      peerMode.disabled=copy.disabled=!c;
+      chart.hidden=extraBox.hidden=!c;el("profile").hidden=!c;el("peerEmpty").hidden=!!c;
+      copy.textContent=c?t("link25",{tk:c.t}):t("copyPeer");
+      if(!keepDraft)resetDraft();else feedback();
+      if(!c){
+        metrics=null;el("profile").replaceChildren();titleEl.textContent="";svg.selectAll("*").remove();
+        extraBox.open=false;el("quote").replaceChildren();el("percentile").replaceChildren();return;
+      }
       const { p, basis, fallback } = peersOf(c);
+      metrics=comparison(c,p);
       const pm = d3.median(p, o => o.m), rank = 100 * p.filter(o => o.m < c.m).length / p.length;
       setTitle(titleEl, t("ex8_t", { t: c.t, n: fmtInt(p.length) }));
       const prof = d3.select("#profile").html("");
+      prof.append("div").attr("class","view-name").text(t("view25")+" · "+c.t);
       prof.append("h3").text(c.n);
       const tags = prof.append("div").attr("class", "tags");
       const dateLine=(lang === "zh"?"期末 ":"Period end ")+c.report_date+(lang === "zh"?" · 申报 ":" · Filed ")+c.filing_date;
@@ -1061,11 +1211,24 @@ function start(site, cos, analysis) {
         note.append("strong").text(t("review7")+" ");
         note.append("span").text(t(c.accession==="0001140859-26-000044"?"cor7":"pending7"));
       }
-      const missing=F.map(f=>({f,v:share(p,o=>has(o,f.key))})).filter(x=>x.v>=50&&!has(c,x.f.key)).sort((a,b)=>b.v-a.v).slice(0,3);
+      const {missing}=metrics;
       const diff=prof.append("div").attr("class","diff6");
-      diff.append("b").text(t("compare6",{n:fmtInt(p.length)}));
-      if(fallback)diff.append("p").text(t("fall6"));
-      diff.append("p").text(missing.length?missing.map(x=>fLabel(x.f)+" "+fmtPct(x.v)).join(" · "):t("noDiff6"));
+      const head=diff.append("div").attr("class","check-head");
+      head.append("b").text(t("checks25",{n:missing.length}));
+      const more=head.append("button").attr("type","button").attr("id","moreChecks")
+        .attr("aria-controls","checkList").property("hidden",missing.length<=3);
+      diff.append("p").text(t("compare6",{n:fmtInt(p.length)}));
+      if(fallback)diff.append("p").attr("class","expandedBasis").text(t("fall6"));
+      const items=diff.append("ul").attr("id","checkList").selectAll("li").data(missing).join("li")
+        .attr("data-key",d=>d.f.key);
+      items.append("span").text(d=>fLabel(d.f));
+      items.append("strong").text(d=>fmtPct(d.peer));
+      function fold(){
+        items.property("hidden",(_,i)=>i>=3&&!expanded);
+        more.attr("aria-expanded",String(expanded)).text(t(expanded?"less25":"more25",{n:missing.length}));
+      }
+      more.on("click",()=>{expanded=!expanded;fold()});fold();
+      if(!missing.length)diff.append("p").text(t("noDiff6"));
       const sr=d3.select("#percentile").html("").attr("class","score-row");
       sr.append("div").html('<div class="label">'+t("gov_score")+'</div><div class="val">'+c.m.toFixed(0)+'</div>');
       sr.append("div").attr("class","vs").html(t("peer_med",{v:pm.toFixed(0)})+"<br>"+t("higher_than",{r:rank.toFixed(0),n:fmtInt(p.length)}));
@@ -1078,7 +1241,7 @@ function start(site, cos, analysis) {
         [L[6], c.xt ? `${c.xt} (${t("similar_p", { p: (100 * c.xs).toFixed(0) })})` : "–"], [L[7], c.i ? String(c.i) : t("none")]];
       rows.forEach(([k, v]) => { const d = kv.append("div").attr("class", "pair"); d.append("dt").text(k); d.append("dd").text(v); });
       const extra=document.getElementById("extraPeer");
-      extra.ontoggle=()=>{if(extra.open)renderQuote(current);};
+      extra.ontoggle=()=>{if(extra.open&&current)renderQuote(current);};
       if(extra.open)renderQuote(c);
       drawBars(c, p);
     }
@@ -1090,13 +1253,11 @@ function start(site, cos, analysis) {
       const H = room ? Math.round(top + (F.length + 4.4) * rowH + 4) : top + (F.length + 4) * rowH + 34;
       const tight = rowH < 27;
       svg.attr("height", H).attr("viewBox", `0 0 ${W} ${H}`);
-      const labW = lang === "zh" ? 200 : 236, x = d3.scaleLinear().domain([0, 100]).range([labW + 40, W - 60]);
+      const labW = lang === "zh" ? 200 : 242, x = d3.scaleLinear().domain([0, 100]).range([labW + 40, W - 60]);
       svg.selectAll("g.hdr").data([0]).join(en => { const g = en.append("g").attr("class", "hdr"); g.append("text"); g.append("g").attr("class", "ax"); return g; })
         .call(g => g.select(".ax").attr("transform", `translate(0,${top - 14})`).call(d3.axisTop(x).ticks(5).tickFormat(d => d + "%")).call(a => a.select(".domain").remove()))
         .call(g => g.select("text").attr("x", 0).attr("y", 12).style("font", "600 12.5px var(--font-body)").style("fill", "var(--muted)").text(t("bench_hdr")));
-      const data=F.map(f=>({f,yes:has(c,f.key),peer:share(p,o=>has(o,f.key))}));
-      const priority=d=>!d.yes&&d.peer>=50?d.peer:0;
-      data.sort((a,b)=>priority(b)-priority(a)).forEach((d,i)=>d.i=i);
+      const {data,missing}=metrics;
       const scores = ["mo", "mp", "mt"].map((k, j) => ({ lab: t("sub")[j], k, j, v: c[k], peer: d3.median(p, o => o[k]) }));
       const tr = d3.transition().duration(reduce ? 0 : 600).ease(d3.easeCubicInOut);
       const rowsG = svg.selectAll("g.feat-row").data(data, d => d.f.key).join(en => {
@@ -1110,7 +1271,8 @@ function start(site, cos, analysis) {
       }).attr("transform", d => `translate(0,${top + d.i * rowH + rowH / 2})`);
       rowsG.select(".fl").attr("x", 0).attr("y", 4.5).style("font-size", tight ? "12.5px" : "13.5px").style("fill", "var(--ink)").text(d => fLabel(d.f))
         .call(markTier, d => d.f.key);
-      const gapKeys = new Set(data.filter(d => !d.yes && d.peer >= 50).sort((a, b) => b.peer - a.peer).slice(0, 3).map(d => d.f.key));
+      const gapKeys=new Set(missing.map(d=>d.f.key));
+      rowsG.attr("data-key",d=>d.f.key).attr("data-check",d=>String(gapKeys.has(d.f.key)));
       rowsG.select(".fl").each(function (d) { if (gapKeys.has(d.f.key)) d3.select(this).append("tspan").attr("dx", 6).style("fill", "var(--accent)").text("▲").append("title").text(t("bench_gap_tip")); });
       rowsG.select(".mark").attr("r", tight ? 5 : 6.5).attr("cx", labW + 14).attr("cy", 0).style("fill", d => d.yes ? "var(--primary)" : "var(--surface)").style("stroke", d => d.yes ? "var(--primary)" : "var(--faint)").style("stroke-width", 1.5);
       rowsG.select(".track").attr("x", x(0)).attr("y", -4).attr("width", x(100) - x(0));
@@ -1137,18 +1299,13 @@ function start(site, cos, analysis) {
       sG.select(".pv").attr("x", W - 52).attr("y", 4.5).style("fill", "var(--ink)").style("font-weight", 600).text(d => d.v.toFixed(0));
     }
     function restoreCompany(){
-      const tk=(query().get("co")||"MSFT").toUpperCase();
-      const desired=pool.find(c=>c.t===tk);
-      peerMode.value=peerValue();
-      pick(desired||pool.find(c=>c.t==="MSFT")||pool[0]);
-      if(!desired)status.textContent=t("noMatch6");
+      const tk=(query().get("co")??"MSFT").trim().toUpperCase();
+      peerMode.value=peerValue();expanded=false;pick(codeIndex.get(tk)||null);
     }
     restoreCompany();
-    window.addEventListener("popstate",()=>{
-      if(peerMode.value!==peerValue()||current?.t!==(query().get("co")||"MSFT"))restoreCompany();
-    });
-    new ResizeObserver(() => current && drawBars(current, peersOf(current).p)).observe(svg.node().parentNode);
-    redraws.push(() => { titleEl.textContent = ""; pick(current); });
-    oneWindow.addEventListener("change", () => current && pick(current));
+    window.addEventListener("popstate",restoreCompany);
+    new ResizeObserver(()=>{if(current)drawBars(current,peersOf(current).p)}).observe(svg.node().parentNode);
+    redraws.push(()=>{titleEl.textContent="";pick(current,draft)});
+    oneWindow.addEventListener("change",()=>{if(current)drawBars(current,peersOf(current).p)});
   })();
 }
